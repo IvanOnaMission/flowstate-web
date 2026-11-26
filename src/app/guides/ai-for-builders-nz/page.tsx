@@ -1,7 +1,7 @@
 import AnswerPage, { answerMetadata } from "@/components/AnswerPage";
 
 // Ivan's answers Q9 and Q20 (D12, D25 a, m). Q20: no "95%" (no percentages on public pages) and
-// no "we work with" until Ivan confirms whose business it is (status.md, questions for Ivan).
+// no "we work with": Ivan confirmed it is Jordan's own business, not a client (D42).
 const page = {
   title: "How NZ builders and tradies use AI to cut admin",
   description: "Which admin a builder, plumber or electrician can hand to AI today, what stays with you, and what the trade businesses getting ahead are doing differently.",
