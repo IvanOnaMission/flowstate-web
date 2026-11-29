@@ -57,16 +57,16 @@ Still open:
 - Client examples (D53, proposed): did the three clients he named agree to be named on the site, or only described? May "over 10 hours a week" for the one-man business go public, given D45 keeps Flow State's own results off public pages?
 - Not answered from question 5: does Flow State chase overdue invoices, and how (row 8); has Flow State built on ServiceM8 (rows 5 and 9); which trades has it built for (row 11); any AroFlo client example (row 13); and his answer to the prospect question "Does it only do quoting, or can it help with emails and invoicing too?"
 
-### Follow-up message to Ivan (draft, not sent)
+### Follow-up message to Ivan (sent 2026-11-30, Slack DM)
 
-Thanks Ivan, all logged. Three short ones left:
+Thanks Ivan, all logged.
 
 1. The three client examples you gave: can we name them on the site, or describe them without names? Have they said yes?
-2. Can the site say "saved over 10 hours a week" for the one-man business? Until now we've kept Flow State's own results off the site.
+2. Can the site say "saved over 10 hours a week" for the one-man business? Until now the only result on the site is Jordan's 35 hours.
 3. When you have a minute: a prospect asks "does it only do quoting, or can it help with emails and invoicing too?" What do you tell them? And have we built on ServiceM8 or AroFlo, chased overdue invoices for anyone, and which trades have we built for so far?
 
 ## Changes since last update
-2026-11-30: Ivan answered the six questions the same day (Slack DM, recorded word for word in `docs/interviews/ivan-answers-2026-11-30.md`, client names removed). D48 settled; D49 to D52, D54 to D56 added as settled, D53 proposed. Auckland page approved (row 12), plumbing and HVAC rows stay parked (no clients there yet), and Ivan asked for the weekly live session on the site; `/live/` already exists as a noindex ad page, so it's a placement change. Follow-up questions drafted, not sent.
+2026-11-30: Ivan answered the six questions the same day (Slack DM, recorded word for word in `docs/interviews/ivan-answers-2026-11-30.md`, client names removed). D48 settled; D49 to D52, D54 to D56 added as settled, D53 proposed. Auckland page approved (row 12), plumbing and HVAC rows stay parked (no clients there yet), and Ivan asked for the weekly live session on the site; `/live/` already exists as a noindex ad page, so it's a placement change. Follow-up questions sent to Ivan the same day (Slack DM).
 2026-11-30: End-to-end run (Johan: "finish this end to end"). Bing Request indexing for the uncrawled pages (sweep file). Google description fixed to "Flow State". li-03 posted. T17: Fergus accepted (Bronze), Simpro silent. Third-party pitches drafted for agencies.nz, Levy Street, TradeFlow and Fergus in `docs/listings/third-party-pitches-2026-11.md` (Johan sends). Scheduled tasks in the Claude app for 1, 2, 3, 7, 11, 14 and 21 Dec and 5 Jan, one per dated plan step.
 2026-11-30: Messages sent (Johan's go): Jordan the three build rows in #mktg-seo, Ivan the six questions by DM. End-to-end plan for December and January in `docs/plans/2026-11-30-end-to-end-plan.md`.
 2026-11-27: Jordan's LinkedIn clips (Focus 7): 27 clips built, passed QA and uploaded to the Drive folder "LinkedIn ready". Plan and post texts are in PR 92. D49 waits on Ivan's email text. Nothing posted. The clips decision was renumbered D49 on 2026-11-30, since D48 went to Jordan's blog claims.

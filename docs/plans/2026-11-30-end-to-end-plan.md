@@ -24,7 +24,7 @@ supersedes: none
 | Google profile | Renamed, categories, description (now "Flow State", 30 Nov), services, UTM link, one review reply. The two held reviews stay (D49). | Service 5 text. Photos. Review-request link. Weekly posts (gbp-01 waiting for a photo). | 55% |
 | LinkedIn | Renamed, li-01, li-02 and li-03 posted. | li-04, then one a week. | 50% |
 | Third-party sources | Pass A map, 5 targets ranked. T17 Fergus and Simpro partner applications sent. | Pick 3 to 5 targets and act on them. Wait for the T17 replies, then sign and send the listing text (with the two cuts). Pass B on 21 Dec. | 30% |
-| Decisions waiting on Ivan | Batch 1 (D38 to D42). The six questions of 30 Nov, answered the same day (D48 to D56). | Client examples (D53: names and the hours figure), and the unanswered backlog facts (invoices, ServiceM8, trades, AroFlo). Follow-up drafted in `status.md`, not sent. | 85% |
+| Decisions waiting on Ivan | Batch 1 (D38 to D42). The six questions of 30 Nov, answered the same day (D48 to D56). | Client examples (D53: names and the hours figure), and the unanswered backlog facts (invoices, ServiceM8, trades, AroFlo). Follow-up sent 2026-11-30, answers pending. | 85% |
 | Tooling | `flowstate-seo` agent, `/seo-interview`. | Dry run, then close issue 77. | 80% |
 
 **Overall:** the foundations are mostly built. What's left is mainly waiting (indexing, replies) and steady output (pages, profile activity, third-party listings).
@@ -64,7 +64,7 @@ Owner **J** = Johan, **A** = agent in a session with Johan, **Iv** = Ivan, **Jo*
 7. **Checked 2026-11-30: T17 replies.** Fergus accepted (Bronze referral tier, 26 Nov); the Marketplace listing question is drafted. No Simpro reply. Both cuts were already handled (D39, "almost fully built").
    - What: check PartnerStack and Simpro.
    - Before any listing text goes out, A takes out "95% built" and "runs on your own accounts".
-- **7a. J: send Ivan the follow-up** (draft in `status.md`): client names, the hours figure, the unanswered backlog facts.
+- **7a. Done 2026-11-30: send Ivan the follow-up** (text in `status.md`): client names, the hours figure, the unanswered backlog facts.
 - **7b. A, then J: put the weekly live session on the site (D55).** `/live/` already exists (Tuesday 10am, noindex ad page). Proposed: a short section on `/services/` and the FAQ hub linking to `/live/`, in one PR into staging; Johan decides whether `/live/` itself becomes indexable.
 8. **J + A (optional, 20 minutes): `/seo-interview` dry run.**
    - Then delete its two test files and close issue 77.
