@@ -233,6 +233,7 @@ const post: Post = {
   ],
   closing:
     "If you want someone to look over what's been built in your business and tell you how exposed you are, [Flow State is happy to have a look](https://flowstate.net.nz/services/). A quick chat, no pitch deck.",
+  image: { src: "/assets/blog/key-person-risk-in-ai-automations/hero.jpg", alt: "Two people at a desk with three monitors, one watching closely as the other works through a system on screen", width: 1600, height: 1066 },
   claims: [
     "Every line of the post: Jordan's copy, docs/interviews/key-person-risk-in-ai-automations-answers-jordan.md (sent 2026-11-30), published as written except the D41 cuts below",
     "Byline, title and author bio: D46",
