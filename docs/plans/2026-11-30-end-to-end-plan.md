@@ -19,10 +19,10 @@ supersedes: none
 | workstream | done | left | roughly |
 |---|---|---|---|
 | Measurement | Baseline 360 of 360. Search Console and Bing set up. Index check. Contact form "how did you hear" field. | The 7 Dec `site:` counts. URL Inspection checks. The 21 Dec run (with D37 sources). The first read of the form answers on 21 Dec. | 60% |
-| Site foundations | Name in every claim, opening sentences, schema, llms.txt, robots, FAQ hub, six answer pages, 301s, the rename to "Flow State" (D43). | Rule 4: from 7 Dec, check H2s against Search Console queries. An audit after each release. 7 Bing URLs never crawled (Request indexing not recorded as pressed). | 85% |
+| Site foundations | Name in every claim, opening sentences, schema, llms.txt, robots, FAQ hub, six answer pages, 301s, the rename to "Flow State" (D43). | Rule 4: from 7 Dec, check H2s against Search Console queries. An audit after each release. Bing: Request indexing pressed 30 Nov; check on 7 Dec. Cost page title too long in Bing. | 85% |
 | New pages (blog) | Pipeline, SOP, `/seo-draft`, build checks. Post 1 live, post 2 in staging for 7 Dec. Backlog triaged, 3 briefs. | Jordan's answers for rows 1, 4, 3. Publish 14, 21 and 28 Dec. Indexing for each. | 35% (2 of December's 4 under way, none indexed) |
-| Google profile | Renamed, categories, description, services, UTM link, one review reply. | Description still says "Flowstate" twice. Service 5 text. Photos. Review-request link. Weekly posts (gbp-01 waiting for a photo). The two held reviews (Ivan). | 55% |
-| LinkedIn | Renamed, li-01 and li-02 posted. | li-03, li-04, then one a week. | 40% |
+| Google profile | Renamed, categories, description (now "Flow State", 30 Nov), services, UTM link, one review reply. | Service 5 text. Photos. Review-request link. Weekly posts (gbp-01 waiting for a photo). The two held reviews (Ivan). | 55% |
+| LinkedIn | Renamed, li-01, li-02 and li-03 posted. | li-04, then one a week. | 50% |
 | Third-party sources | Pass A map, 5 targets ranked. T17 Fergus and Simpro partner applications sent. | Pick 3 to 5 targets and act on them. Wait for the T17 replies, then sign and send the listing text (with the two cuts). Pass B on 21 Dec. | 30% |
 | Decisions waiting on Ivan | Most of batch 1 answered (D38 to D42). | D48, the reviews, the site-pages lines, training on data, backlog questions, Auckland. All in one message, sent 2026-11-30, awaiting answers. | open |
 | Tooling | `flowstate-seo` agent, `/seo-interview`. | Dry run, then close issue 77. | 80% |
@@ -32,6 +32,8 @@ supersedes: none
 **The main risk to D17:** pages published on 14 to 28 Dec will hardly be indexed, let alone picked up by AI engines, by 21 Dec. So the 21 Dec result mostly reflects what was live by about 7 Dec.
 
 ## Plan by week
+
+Dated steps from 1 Dec on have one-time scheduled tasks in the Claude desktop app (Scheduled in the sidebar). Each runs while the app is open, or on its next launch.
 
 Owner **J** = Johan, **A** = agent in a session with Johan, **Iv** = Ivan, **Jo** = Jordan.
 
@@ -44,22 +46,22 @@ Owner **J** = Johan, **A** = agent in a session with Johan, **Iv** = Ivan, **Jo*
 2. **Done 2026-11-30: send Ivan the message.** Sent as a DM; recording his answers is what's left.
    - What: the draft in `docs/status.md`.
    - Done when: it's sent. As answers arrive, A records them: D48 is settled after a judge review, and new pages or lines open up.
-3. **J (about 10 minutes): Bing Request indexing for the 7 "Discovered, not crawled" URLs.**
+3. **Done 2026-11-30: Bing Request indexing for the 7 "Discovered, not crawled" URLs.** Five requested, two already indexed (see the sweep file).
    - What: the list is in `docs/sweeps/2026-11-index-check.md`, Actions.
    - Why it matters: Bing feeds ChatGPT search and Copilot. It's the cheapest lever before 21 Dec.
    - Done when: A notes it in the sweep file.
-4. **J: Google profile fixes. One change a day, spot-checked the next day (D31).**
-   - Day 1: replace the two "Flowstate" in the description.
+4. **Under way: Google profile fixes. One change a day, spot-checked the next day (D31).** Scheduled tasks remind Johan on 1, 2 and 3 Dec.
+   - Day 1 (done 2026-11-30, pending Google review): replace the two "Flowstate" in the description.
    - Day 2: paste the new service 5 text from the profile copy doc.
    - Day 3: add the photo to gbp-01 and post it.
    - Day 4: add the logo, cover and team photos.
-5. **J: LinkedIn li-03.**
+5. **Done 2026-11-30: LinkedIn li-03.** Posted, linking to `/ai-quoting-for-electricians/`.
    - What: from `docs/content/profile-copy-google-linkedin.md`.
    - It can point to post 1, and from 7 Dec to post 2.
-6. **J: pick 3 to 5 third-party targets.**
+6. **Drafted 2026-11-30: third-party targets.** Recommended agencies.nz, Fergus, Levy Street (agencies page only) and TradeFlow; texts in `docs/listings/third-party-pitches-2026-11.md`. Johan submits or sends each one.
    - What: from `docs/research/third-party-sources-2026-11.md`, "Do next".
    - Then A drafts each submission or pitch. J sends them (no agent sends).
-7. **J: chase the T17 replies.**
+7. **Checked 2026-11-30: T17 replies.** Fergus accepted (Bronze referral tier, 26 Nov); the Marketplace listing question is drafted. No Simpro reply. Both cuts were already handled (D39, "almost fully built").
    - What: check PartnerStack and Simpro.
    - Before any listing text goes out, A takes out "95% built" and "runs on your own accounts".
 8. **J + A (optional, 20 minutes): `/seo-interview` dry run.**
