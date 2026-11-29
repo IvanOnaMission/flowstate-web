@@ -4,9 +4,10 @@
  * so a new page only needs adding here (the home page links a hand-picked few).
  *
  * Every claim on these pages needs a source in docs/decisions.md (D06, D12, D14, D15,
- * D24, D25). Held until Ivan answers, so do not add: "10+ clients" / "six years" (D13),
- * that Flow State doesn't sell an AI receptionist (D16), Q15 hosting claims, Q16 package
- * terms, "first month" checks, and any percentage.
+ * D24, D25, plus D13 "10+ clients" / "six years", D39 own accounts). Do not add: that
+ * Flow State doesn't sell an AI receptionist (D16), any hosting region (D40), Q16 package
+ * terms or "first month" checks (off until Ivan says they're set, D50), any percentage.
+ * The training-on-data line only as D51 words it.
  */
 export const answerPages = [
   { href: "/ai-automation-cost/", label: "What AI automation costs" },

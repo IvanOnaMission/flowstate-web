@@ -1,6 +1,6 @@
 ---
 title: Ivan's answers to the six questions of 2026-11-30, as sent
-purpose: Source for D48 to D55 and for the page claims they allow
+purpose: Source for D48 to D56 and for the page claims they allow
 read_when: checking where a claim from Ivan's 30 Nov answers came from, drafting the Auckland page, the prospect-question pages or the live-session mention
 updated: 2026-11-30
 audience: [Johan, agents]

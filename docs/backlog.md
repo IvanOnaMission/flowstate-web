@@ -111,7 +111,7 @@ Score = D x G x F (maximum 125). Triage: Johan writes build, park or reject in t
 | 14 | Automatic review requests for tradies (`/review-requests-for-tradies/`) | 2 (estimate) | 3 | 3 | 18 | 1 | sourced (D12 figure pending) | park |
 | 15 | AI for HVAC businesses in NZ (`/ai-for-hvac-businesses/`) | 2 (estimate) | 3 | 3 | 18 | 1 | none yet: no HVAC clients (D52) | park |
 
-Triage plan and reasons per row: `docs/plans/2026-11-30-backlog-triage.md`. Briefs: `docs/briefs/`. Rows 11, 12 and 14: the "D12 pending" proof note is settled by D42 (the Auckland business is Jordan's own, not a client). Rows 5, 8, 9, 10, 11, 12, 13, 15 wait on Ivan (questions in the separate Ivan message). Add "google reviews tradie" and "ai for hvac nz" to the next pull.
+Triage plan and reasons per row: `docs/plans/2026-11-30-backlog-triage.md`. Briefs: `docs/briefs/`. Rows 11, 12 and 14: the "D12 pending" proof note is settled by D42 (the Auckland business is Jordan's own, not a client). Ivan answered 2026-11-30 (D49 to D56): row 12 approved (D56); rows 10 and 15 stay parked, no plumbing or HVAC clients yet (D52); rows 5, 8, 9, 11 and 13 wait on the follow-up drafted in `status.md`. Add "google reviews tradie" and "ai for hvac nz" to the next pull.
 
 Ties are ordered by the rule above. Rows 3, 5 and 6 overlap each other and row 1: build at most one of them per month, and only after row 1, or the D30 similarity check will likely fail.
 
@@ -201,7 +201,7 @@ Ties are ordered by the rule above. Rows 3, 5 and 6 overlap each other and row 1
 - Wordings: Q2 "Best AI automation company for tradies in New Zealand"; "ai automation for tradies"; "best ai for tradies"; "ai tools for tradies"; "best ai for tradesmen".
 - Evidence: Flow State absent on Q2, Google and Bing, 26 Nov (measured). Autocomplete (measured). Context, not scored: the old URL `/ai-for-trades-businesses/` had 15 impressions at #16.3 and now returns 404 (GSC pages export, measured); that is page-level data, and the queries export has no trades-wide wording, so it doesn't count under the scoring method.
 - Scores: D 2 (no listed wording is a who can, how much or is it worth it question; "who can automate my trade business nz" belongs to the live Q1 pages, dedupe table), G 4 (absent on Q2, measured), F 3 (feeds `/services/`).
-- Proof: sourced, except D12. D13 ("10+ clients", "six years" for the electrical company), D25 (e) and (p). D12 (the Auckland client) is pending until Ivan answers whether that business is Jordan's own (`status.md`, Questions for Ivan); if it is, "client" is wrong.
+- Proof: sourced, except D12. D13 ("10+ clients", "six years" for the electrical company), D25 (e) and (p). D12: the Auckland business is Jordan's own (D42), so "one Auckland electrical business", never "client".
 - Gate likely to fail: 1, retrieval (absent on Q2; engines read competitor trade pages).
 - Other risk: D30 similarity with `/` and `/ai-for-electricians/`. Needs its own material, such as which trades Flow State has built for, from Ivan. Reusing the old slug recovers the 404 (adjacent issue A1).
 
