@@ -148,6 +148,7 @@ const post: Post = {
   closing:
     "If you want to see where the background work is hiding in your trade business, [we're happy to have a look](https://flowstate.net.nz/services/). A quick chat, no pitch deck.",
   figures: ["87%", "57%", "20%", "52.5%", "53.8%", "25%", "100%", "$200 a month", "$199 a month"],
+  image: { src: "/assets/blog/ai-receptionist-for-tradies/hero.jpg", alt: "A tradie in a hard hat and hi-vis vest working on a box mounted to a fence post on site", width: 1600, height: 1304 },
   claims: [
     "Every line of the post: Jordan's copy, docs/interviews/ai-receptionist-for-tradies-answers-jordan.md (sent 2026-11-27), published as written",
     "Byline, title \"Partner, Business Strategy\" and the author bio (registered electrician, electrical inspector, runs an Auckland electrical contracting business, built its office automations): Jordan's own statement, D46",
