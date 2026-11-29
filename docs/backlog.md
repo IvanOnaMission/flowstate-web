@@ -257,6 +257,12 @@ Not received yet. This draft is for Johan to send to Ivan, or to use in the next
 
 Answers add 1 to Demand on matching rows and may add new rows.
 
+## Author-sourced questions
+
+Questions a post author brought themselves (SOP step 1). Not scored; each is checked against live pages before drafting.
+
+- **J1** "What happens to your automations if the builder leaves?" (key-person risk), with Jordan's eight related questions (hit by a bus, away for a month, who did you make critical, handover pack, month seven, 4pm on a Friday...). Source: Jordan, Slack, 2026-11-30, as a finished post (`docs/interviews/key-person-risk-in-ai-automations-answers-jordan.md`). No live page answers it. Status: drafting, plan `docs/plans/2026-11-30-blog-post-2.md`.
+
 ## Adjacent issues
 
 - **A1** Old URLs in Search Console: `/ai-for-trades-businesses/` (15 impressions, #16.3) and `/business-essentials/` (15 impressions, #6.3) return 404. `/ai-makeover/` returns a 302. Fixed 26 Nov in PR 78 (check on the Netlify preview before merging): both 404s now 301 to `/services/` (`public/_redirects`). If row 11 is built at `/ai-for-trades-businesses/`, delete that redirect. `/ai-makeover/` stays a 302: it carries the live Meta ad to `/essentials/` on purpose.
