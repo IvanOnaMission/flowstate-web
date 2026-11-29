@@ -21,10 +21,10 @@ supersedes: none
 | Measurement | Baseline 360 of 360. Search Console and Bing set up. Index check. Contact form "how did you hear" field. | The 7 Dec `site:` counts. URL Inspection checks. The 21 Dec run (with D37 sources). The first read of the form answers on 21 Dec. | 60% |
 | Site foundations | Name in every claim, opening sentences, schema, llms.txt, robots, FAQ hub, six answer pages, 301s, the rename to "Flow State" (D43). | Rule 4: from 7 Dec, check H2s against Search Console queries. An audit after each release. Bing: Request indexing pressed 30 Nov; check on 7 Dec. Cost page title too long in Bing. | 85% |
 | New pages (blog) | Pipeline, SOP, `/seo-draft`, build checks. Post 1 live, post 2 in staging for 7 Dec. Backlog triaged, 3 briefs. | Jordan's answers for rows 1, 4, 3. Publish 14, 21 and 28 Dec. Indexing for each. | 35% (2 of December's 4 under way, none indexed) |
-| Google profile | Renamed, categories, description (now "Flow State", 30 Nov), services, UTM link, one review reply. | Service 5 text. Photos. Review-request link. Weekly posts (gbp-01 waiting for a photo). The two held reviews (Ivan). | 55% |
+| Google profile | Renamed, categories, description (now "Flow State", 30 Nov), services, UTM link, one review reply. The two held reviews stay (D49). | Service 5 text. Photos. Review-request link. Weekly posts (gbp-01 waiting for a photo). | 55% |
 | LinkedIn | Renamed, li-01, li-02 and li-03 posted. | li-04, then one a week. | 50% |
 | Third-party sources | Pass A map, 5 targets ranked. T17 Fergus and Simpro partner applications sent. | Pick 3 to 5 targets and act on them. Wait for the T17 replies, then sign and send the listing text (with the two cuts). Pass B on 21 Dec. | 30% |
-| Decisions waiting on Ivan | Most of batch 1 answered (D38 to D42). | D48, the reviews, the site-pages lines, training on data, backlog questions, Auckland. All in one message, sent 2026-11-30, awaiting answers. | open |
+| Decisions waiting on Ivan | Batch 1 (D38 to D42). The six questions of 30 Nov, answered the same day (D48 to D56). | Client examples (D53: names and the hours figure), and the unanswered backlog facts (invoices, ServiceM8, trades, AroFlo). Follow-up drafted in `status.md`, not sent. | 85% |
 | Tooling | `flowstate-seo` agent, `/seo-interview`. | Dry run, then close issue 77. | 80% |
 
 **Overall:** the foundations are mostly built. What's left is mainly waiting (indexing, replies) and steady output (pages, profile activity, third-party listings).
@@ -43,7 +43,7 @@ Owner **J** = Johan, **A** = agent in a session with Johan, **Iv** = Ivan, **Jo*
    - What: the draft in `docs/plans/2026-11-30-backlog-triage.md`, section 3.
    - Done when: it's sent and recorded in `status.md` (A).
    - Why now: it's the critical path for 14 Dec. Jordan's answers are needed by about Wed 9 Dec.
-2. **Done 2026-11-30: send Ivan the message.** Sent as a DM; recording his answers is what's left.
+2. **Done 2026-11-30: send Ivan the message.** Sent as a DM, answered the same day, recorded as D48 to D56 (`docs/interviews/ivan-answers-2026-11-30.md`).
    - What: the draft in `docs/status.md`.
    - Done when: it's sent. As answers arrive, A records them: D48 is settled after a judge review, and new pages or lines open up.
 3. **Done 2026-11-30: Bing Request indexing for the 7 "Discovered, not crawled" URLs.** Five requested, two already indexed (see the sweep file).
@@ -64,6 +64,8 @@ Owner **J** = Johan, **A** = agent in a session with Johan, **Iv** = Ivan, **Jo*
 7. **Checked 2026-11-30: T17 replies.** Fergus accepted (Bronze referral tier, 26 Nov); the Marketplace listing question is drafted. No Simpro reply. Both cuts were already handled (D39, "almost fully built").
    - What: check PartnerStack and Simpro.
    - Before any listing text goes out, A takes out "95% built" and "runs on your own accounts".
+- **7a. J: send Ivan the follow-up** (draft in `status.md`): client names, the hours figure, the unanswered backlog facts.
+- **7b. A, then J: put the weekly live session on the site (D55).** `/live/` already exists (Tuesday 10am, noindex ad page). Proposed: a short section on `/services/` and the FAQ hub linking to `/live/`, in one PR into staging; Johan decides whether `/live/` itself becomes indexable.
 8. **J + A (optional, 20 minutes): `/seo-interview` dry run.**
    - Then delete its two test files and close issue 77.
 
@@ -127,7 +129,7 @@ Owner **J** = Johan, **A** = agent in a session with Johan, **Iv** = Ivan, **Jo*
     - Index check of every sitemap URL.
     - If December's batch is indexed and clean, D30's step up to 2 pages a week applies. J settles that under D03.
 25. **J + A: pick January's pages.**
-    - From the parked backlog rows unblocked by Ivan's answers (ServiceM8, invoices, trades, Auckland).
+    - The Auckland page (row 12, approved by Ivan, D56) first, then rows unblocked by his follow-up answers (ServiceM8, invoices, trades). Plumbing and HVAC (rows 10, 15) stay parked (D52).
     - Send Jordan the next batch.
 26. **A: proposed context updates.**
     - Settle D30 and D37 if Johan agrees.
@@ -145,9 +147,9 @@ Proposed, for Johan to decide:
 
 | item | waits on | effect if it never comes |
 |---|---|---|
-| D48 settled | Ivan | Jordan's posts keep running on Johan's call. Each one still gets the contradiction check. |
-| Site-pages lines: cheat sheet, 30 days, a person checks drafts, training on data | Ivan | They stay off the site. |
-| Backlog rows 5, 8 to 13, 15 | Ivan's facts | They stay parked. |
+| Client names and the "10 hours" figure (D53) | Ivan, and each client's agreement | Examples go on pages without names or figures. |
+| Cheat sheet, 30 days, a person checks drafts (D50) | Ivan saying they're set | They stay off the site. |
+| Backlog rows 5, 8, 9, 11, 13 | Ivan's follow-up answers | They stay parked. Rows 10 and 15 stay parked until there's a plumbing or HVAC client (D52). |
 | T17 listings | Fergus and Simpro partner teams | No marketplace listing. Other targets carry it. |
 | Case studies, podcasts, guest posts (plan 4.5) | Ivan, and each client's permission | Not in this plan. |
 | GA4 and Clarity (plan 2.1) | Johan, under D22. Against the local-first rule. | Not in this plan. |

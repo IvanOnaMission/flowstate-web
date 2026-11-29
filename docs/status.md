@@ -44,39 +44,27 @@ Competitors named across engines: Automate AI, Stride AI, Ez-AI, Sophiie, Tradie
 - Copilot needs a Microsoft sign-in; Bing AI answer used instead (no AI answer on 5 of 12 questions).
 - CRM access granted (2026-11-26). Johan has Netlify access (2026-11-26, later the same day; replaces the earlier note that he wasn't on the team). Branch deploys switched from "production branch only" to "all branches" (Johan, 2026-11-26): every pushed branch builds at `<branch>--flowstate-nz.netlify.app`, so changes are checked there and batched before one merge to main. Only production deploys (every push to main) cost credits; branch deploys and deploy previews don't appear in the team's credit breakdown (usage page, 2026-11-26: Pro plan, 118 credits used this period Nov 24 to Dec 23, 1.4K last period). Contact-form leads (form "contact") stay in Netlify Forms and are not sent to the CRM: `netlify/functions/submission-created.mjs` only forwards the forms in its FORMS list, so the D35 answers are readable only in Netlify until that changes. Checked 2026-11-26 on the PR 72 preview: form detection is on and a test enquiry recorded the "How did you hear about us?" answer (test entry deleted afterwards). Each contact enquiry now emails both Ivan (existing) and Johan (added 2026-11-26). Claude Team invite sent by Ivan (2026-11-25), to accept. GitHub granted.
 - Jordan's SEO plan (task ids T1...) not yet in this project; brief, MVP plan and issues wait on it. His playbook is found and linked in `AGENTS.md` (D29), so method questions no longer wait.
-- Questions for Ivan, below: sent to Ivan as one Slack DM on 2026-11-30, awaiting answers.
+- Questions for Ivan: the six sent on 2026-11-30 were answered the same day (D48 to D56). What is still open is below; nothing sent yet.
 
 ## Questions for Ivan
 Only what Johan can't decide himself; everything else Johan settles (D22, D16).
-- Google profile: the reviews from Elish Barnett (family?) and Jordan Statham (our advisor) may breach Google's conflict-of-interest rules. Reply, leave, or ask them to remove the reviews?
-- Site pages: are the one-page cheat sheet, 30 days of support and "a person checks every draft for the first month" standard for every client? (Training sessions are out, D41.)
-- Site pages: can the site say business AI plans don't train on client data (Q15)?
-- Backlog (sent 2026-11-30): the five questions prospects ask most before booking a call, in their words; does Flow State chase overdue invoices, and how (row 8); has Flow State built on ServiceM8 (rows 5 and 9); any plumbing or HVAC client we could mention (rows 10 and 15); which trades Flow State has built for (row 11); any AroFlo client example (row 13). Draft message in `docs/backlog.md`, Customer-sourced questions.
-- Backlog (sent 2026-11-30): a page targeting Auckland (row 12) is a targeting choice. Build it or not?
-- Blog posts: Johan's call (2026-11-30) is that Jordan, as co-founder, may make Flow State claims in his own posts unless they contradict a decision or Ivan's words (D48, proposed). It conflicts with D07 ("Jordan advises; he does not sign off", Ivan's) and D42's "advisor", so one yes from Ivan settles it for every Jordan post.
 
-### Message to Ivan (sent 2026-11-30 as a Slack DM, cut to six short points; draft kept below)
+Answered 2026-11-30 (Slack DM, `docs/interviews/ivan-answers-2026-11-30.md`): Jordan's posts may carry first-hand Flow State detail (D48 settled); the two held Google reviews stay (D49); the cheat sheet, 30 days of support and "a person checks every draft" stay off until he says they're set (D50); "the business plans we set up don't train on your data by default" may go on the site in that wording (D51); no plumbing or HVAC clients yet (D52); his prospect answers are sourced for pages (D54); build the Auckland page (D56); put the weekly live session on the site (D55).
 
-Hi Ivan, a few things only you can decide. One-word answers are fine.
+Still open:
+- Client examples (D53, proposed): did the three clients he named agree to be named on the site, or only described? May "over 10 hours a week" for the one-man business go public, given D45 keeps Flow State's own results off public pages?
+- Not answered from question 5: does Flow State chase overdue invoices, and how (row 8); has Flow State built on ServiceM8 (rows 5 and 9); which trades has it built for (row 11); any AroFlo client example (row 13); and his answer to the prospect question "Does it only do quoting, or can it help with emails and invoicing too?"
 
-1. Jordan's blog posts. Jordan writes his posts with first-hand detail about how Flow State works: our offer, our team, how we build, client examples. Can his posts say these things without a line-by-line check from you? I'd still cut anything that contradicts something you've decided or said. (Last week we had it as "Jordan advises, doesn't sign off". This would change that for his own posts.) Yes or no?
-2. Google reviews. Elish Barnett (family?) and Jordan both left us reviews. Google's rules can treat reviews from family or staff as a conflict of interest. Should we reply, leave them as they are, or ask them to remove them?
-3. Site pages. Is the one-page cheat sheet, 30 days of support, and "a person checks every draft for the first month" standard for every client?
-4. Site pages. Can the site say business AI plans don't train on client data?
-5. For future pages:
-   - What are the five questions prospects ask most before booking a call, in their words?
-   - Does Flow State chase overdue invoices, and how?
-   - Have we built on ServiceM8?
-   - Is there a plumbing or HVAC client we could mention?
-   - Which trades have we built for?
-   - Is there an AroFlo client example?
-6. Auckland page. Should we build a page aimed at Auckland? Yes or no?
+### Follow-up message to Ivan (draft, not sent)
 
-Thanks!
+Thanks Ivan, all logged. Three short ones left:
 
-Point 1 settles D48 (proposed in `decisions.md`).
+1. The three client examples you gave: can we name them on the site, or describe them without names? Have they said yes?
+2. Can the site say "saved over 10 hours a week" for the one-man business? Until now we've kept Flow State's own results off the site.
+3. When you have a minute: a prospect asks "does it only do quoting, or can it help with emails and invoicing too?" What do you tell them? And have we built on ServiceM8 or AroFlo, or chased overdue invoices for anyone?
 
 ## Changes since last update
+2026-11-30: Ivan answered the six questions the same day (Slack DM, recorded word for word in `docs/interviews/ivan-answers-2026-11-30.md`, client names removed). D48 settled; D49 to D52, D54 to D56 added as settled, D53 proposed. Auckland page approved (row 12), plumbing and HVAC rows stay parked (no clients there yet), and Ivan asked for the weekly live session on the site; `/live/` already exists as a noindex ad page, so it's a placement change. Follow-up questions drafted, not sent.
 2026-11-30: End-to-end run (Johan: "finish this end to end"). Bing Request indexing for the uncrawled pages (sweep file). Google description fixed to "Flow State". li-03 posted. T17: Fergus accepted (Bronze), Simpro silent. Third-party pitches drafted for agencies.nz, Levy Street, TradeFlow and Fergus in `docs/listings/third-party-pitches-2026-11.md` (Johan sends). Scheduled tasks in the Claude app for 1, 2, 3, 7, 11, 14 and 21 Dec and 5 Jan, one per dated plan step.
 2026-11-30: Messages sent (Johan's go): Jordan the three build rows in #mktg-seo, Ivan the six questions by DM. End-to-end plan for December and January in `docs/plans/2026-11-30-end-to-end-plan.md`.
 2026-11-27: Blog section and Jordan's first post (Focus 6): `/blog/`, nav link, `/blog/ai-receptionist-for-tradies/`, 301 from `/ai-receptionist-for-tradies/`, D44 to D46. Ivan gave his go the same day (D45, D46 settled); `/about/` now shows Jordan as "Partner, Business Strategy".
