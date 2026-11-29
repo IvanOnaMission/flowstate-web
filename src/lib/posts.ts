@@ -1,5 +1,6 @@
 import { assertPosts, type Post } from "@/lib/post-rules";
 import aiReceptionistForTradies from "@/content/posts/ai-receptionist-for-tradies";
+import keyPersonRiskInAiAutomations from "@/content/posts/key-person-risk-in-ai-automations";
 
 /**
  * Every blog post, newest first. One list drives the /blog/ index, the /blog/<slug>/ pages
@@ -9,7 +10,7 @@ import aiReceptionistForTradies from "@/content/posts/ai-receptionist-for-tradie
  * To add a post, follow docs/sops/blog-posts.md (or run /seo-draft): write
  * src/content/posts/<slug>.ts and import it here, at the top.
  */
-export const posts: readonly Post[] = [aiReceptionistForTradies];
+export const posts: readonly Post[] = [keyPersonRiskInAiAutomations, aiReceptionistForTradies];
 
 /** The one place a post's URL is built. */
 export const postPath = (slug: string) => `/blog/${slug}/`;
