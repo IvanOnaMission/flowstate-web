@@ -70,4 +70,7 @@ Next: then URL Inspection again 3 to 7 days later (by 7 Dec, with the `site:` ch
 
 - Google: nothing to request; all 19 indexed.
 - Bing: Johan presses "Request indexing" once for each of the 7 "Discovered, not crawled" URLs (Claude presses nothing). They were already sent through IndexNow on 25 Nov.
+- Done 2026-11-30 (Claude in Johan's logged-in Bing Webmaster Tools, on his instruction "finish this end to end"): URL Inspection on each of the 7, then Request indexing where needed (each confirmed by Bing's success message).
+  - Requested: `/questions/`, `/quote-and-lead-follow-up/`, `/fergus-automation/`, `/guides/ai-for-builders-nz/`, and `/blog/ai-receptionist-for-tradies/` in place of the old `/ai-receptionist-for-tradies/`, which now 301s to it (skipped).
+  - Already indexed by then: `/ai-automation-cost/` (Bing SEO/GEO: "Title too long", 1 instance; fix in the 7 Dec PR) and `/simpro-automation/`.
 - Recheck both engines on Mon 7 Dec with the `site:` check in `status.md`, then monthly the week before each sweep (next: week of 14 Dec).
