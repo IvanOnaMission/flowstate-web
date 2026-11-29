@@ -55,6 +55,27 @@ Only what Johan can't decide himself; everything else Johan settles (D22, D16).
 - Backlog (draft, not sent): a page targeting Auckland (row 12) is a targeting choice. Build it or not?
 - Blog posts: Johan's call (2026-11-30) is that Jordan, as co-founder, may make Flow State claims in his own posts unless they contradict a decision or Ivan's words (D48, proposed). It conflicts with D07 ("Jordan advises; he does not sign off", Ivan's) and D42's "advisor", so one yes from Ivan settles it for every Jordan post.
 
+### Draft message to Ivan (2026-11-30, not sent; Johan sends it)
+
+Hi Ivan, a few things only you can decide. One-word answers are fine.
+
+1. Jordan's blog posts. Jordan writes his posts with first-hand detail about how Flow State works: our offer, our team, how we build, client examples. Can his posts say these things without a line-by-line check from you? I'd still cut anything that contradicts something you've decided or said. (Last week we had it as "Jordan advises, doesn't sign off". This would change that for his own posts.) Yes or no?
+2. Google reviews. Elish Barnett (family?) and Jordan both left us reviews. Google's rules can treat reviews from family or staff as a conflict of interest. Should we reply, leave them as they are, or ask them to remove them?
+3. Site pages. Is the one-page cheat sheet, 30 days of support, and "a person checks every draft for the first month" standard for every client?
+4. Site pages. Can the site say business AI plans don't train on client data?
+5. For future pages:
+   - What are the five questions prospects ask most before booking a call, in their words?
+   - Does Flow State chase overdue invoices, and how?
+   - Have we built on ServiceM8?
+   - Is there a plumbing or HVAC client we could mention?
+   - Which trades have we built for?
+   - Is there an AroFlo client example?
+6. Auckland page. Should we build a page aimed at Auckland? Yes or no?
+
+Thanks!
+
+Point 1 settles D48 (proposed in `decisions.md`).
+
 ## Changes since last update
 2026-11-27: Blog section and Jordan's first post (Focus 6): `/blog/`, nav link, `/blog/ai-receptionist-for-tradies/`, 301 from `/ai-receptionist-for-tradies/`, D44 to D46. Ivan gave his go the same day (D45, D46 settled); `/about/` now shows Jordan as "Partner, Business Strategy".
 2026-11-26: Blog pipeline for Jordan's posts built (Focus 6): SOP, `/seo-draft` formatter, build-time rule check, Jordan added as an author with his `/about/` name and role. Rename PR 82 opened (two judge reviews, upheld on the second).
