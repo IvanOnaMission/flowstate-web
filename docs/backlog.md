@@ -104,14 +104,14 @@ Score = D x G x F (maximum 125). Triage: Johan writes build, park or reject in t
 | 7 | Tradify automation (`/tradify-automation-for-trades/`) | 3 | 3 | 3 | 27 | 1 | sourced | park |
 | 8 | Invoice follow-up automation (`/invoice-follow-up-automation/`) | 3 | 3 | 3 | 27 | 1 | partly sourced | park |
 | 9 | ServiceM8 automation (`/servicem8-automation-for-trades/`) | 3 | 3 | 3 | 27 | 1 | pending | park |
-| 10 | AI for plumbers in NZ (`/ai-for-plumbers/`) | 3 | 3 | 3 | 27 | 1 | pending | park |
+| 10 | AI for plumbers in NZ (`/ai-for-plumbers/`) | 3 | 3 | 3 | 27 | 1 | none yet: no plumbing clients (D52) | park |
 | 11 | AI automation for NZ trade businesses (`/ai-for-trades-businesses/`) | 2 | 4 | 3 | 24 | 1 | sourced (D12 part pending) | park |
-| 12 | AI automation in Auckland (`/ai-automation-auckland/`) | 2 | 4 | 3 | 24 | 1 | pending (D12) | park |
+| 12 | AI automation in Auckland (`/ai-automation-auckland/`) | 2 | 4 | 3 | 24 | 1 | pending (D12, D42 wording); Ivan approved the page (D56) | park |
 | 13 | AroFlo automation (`/aroflo-automation-for-trades/`) | 2 | 3 | 3 | 18 | 1 | sourced | park |
 | 14 | Automatic review requests for tradies (`/review-requests-for-tradies/`) | 2 (estimate) | 3 | 3 | 18 | 1 | sourced (D12 figure pending) | park |
-| 15 | AI for HVAC businesses in NZ (`/ai-for-hvac-businesses/`) | 2 (estimate) | 3 | 3 | 18 | 1 | pending | park |
+| 15 | AI for HVAC businesses in NZ (`/ai-for-hvac-businesses/`) | 2 (estimate) | 3 | 3 | 18 | 1 | none yet: no HVAC clients (D52) | park |
 
-Triage plan and reasons per row: `docs/plans/2026-11-30-backlog-triage.md`. Briefs: `docs/briefs/`. Rows 11, 12 and 14: the "D12 pending" proof note is settled by D42 (the Auckland business is Jordan's own, not a client). Rows 5, 8, 9, 10, 11, 12, 13, 15 wait on Ivan (questions in the separate Ivan message). Add "google reviews tradie" and "ai for hvac nz" to the next pull.
+Triage plan and reasons per row: `docs/plans/2026-11-30-backlog-triage.md`. Briefs: `docs/briefs/`. Rows 11, 12 and 14: the "D12 pending" proof note is settled by D42 (the Auckland business is Jordan's own, not a client). Ivan answered 2026-11-30 (D49 to D56): row 12 approved (D56); rows 10 and 15 stay parked, no plumbing or HVAC clients yet (D52); rows 5, 8, 9, 11 and 13 wait on the follow-up drafted in `status.md`. Add "google reviews tradie" and "ai for hvac nz" to the next pull.
 
 Ties are ordered by the rule above. Rows 3, 5 and 6 overlap each other and row 1: build at most one of them per month, and only after row 1, or the D30 similarity check will likely fail.
 
@@ -201,7 +201,7 @@ Ties are ordered by the rule above. Rows 3, 5 and 6 overlap each other and row 1
 - Wordings: Q2 "Best AI automation company for tradies in New Zealand"; "ai automation for tradies"; "best ai for tradies"; "ai tools for tradies"; "best ai for tradesmen".
 - Evidence: Flow State absent on Q2, Google and Bing, 26 Nov (measured). Autocomplete (measured). Context, not scored: the old URL `/ai-for-trades-businesses/` had 15 impressions at #16.3 and now returns 404 (GSC pages export, measured); that is page-level data, and the queries export has no trades-wide wording, so it doesn't count under the scoring method.
 - Scores: D 2 (no listed wording is a who can, how much or is it worth it question; "who can automate my trade business nz" belongs to the live Q1 pages, dedupe table), G 4 (absent on Q2, measured), F 3 (feeds `/services/`).
-- Proof: sourced, except D12. D13 ("10+ clients", "six years" for the electrical company), D25 (e) and (p). D12 (the Auckland client) is pending until Ivan answers whether that business is Jordan's own (`status.md`, Questions for Ivan); if it is, "client" is wrong.
+- Proof: sourced, except D12. D13 ("10+ clients", "six years" for the electrical company), D25 (e) and (p). D12: the Auckland business is Jordan's own (D42), so "one Auckland electrical business", never "client".
 - Gate likely to fail: 1, retrieval (absent on Q2; engines read competitor trade pages).
 - Other risk: D30 similarity with `/` and `/ai-for-electricians/`. Needs its own material, such as which trades Flow State has built for, from Ivan. Reusing the old slug recovers the 404 (adjacent issue A1).
 
@@ -209,9 +209,9 @@ Ties are ordered by the rule above. Rows 3, 5 and 6 overlap each other and row 1
 - Wordings: Q10 "AI automation agency Auckland"; "ai automation auckland"; "ai consultant auckland"; "best ai consultant nz auckland"; "ai automation agency nz".
 - Evidence: Flow State absent on Q10, Google and Bing, 26 Nov; three baseline competitors have Auckland pages (measured). Autocomplete (measured).
 - Scores: D 2 (no listed wording is a who can, how much or is it worth it question; "ai automation nz costs" belongs to `/ai-automation-cost/`, dedupe table), G 4, F 3.
-- Proof: pending. It rests on D12 alone (Auckland electrical business, "150 reviews in three months"; the "95%" figure can't go on a public page, D06), and Ivan hasn't yet said whether that business is Jordan's own (`status.md`, Questions for Ivan).
+- Proof: pending. It rests on D12 alone (Auckland electrical business, "150 reviews in three months"; the "95%" figure can't go on a public page, D06), and that business is Jordan's own (D42), so it's "one Auckland electrical business", never a client. 2026-11-30: Ivan approved the page (D56: "Yes, go for an Auckland page for sure"). Usable proof since then: Jordan's business runs fully through AI and saves over 35 hours a week of admin (D54 (c)).
 - Gate likely to fail: 1, retrieval (three competitors already have Auckland pages).
-- Other risk: thin page (D30: under 300 words of its own). A location page is also a targeting choice, so Ivan should confirm.
+- Other risk: thin page (D30: under 300 words of its own). The targeting choice is made (D56).
 
 **13. AroFlo automation.** Money page: `/services/`. Linked from `/simpro-automation/`, `/guides/job-software-or-custom-ai/`.
 - Wordings: "aroflo automation"; "how aroflo automation works"; "aroflo automation vs xero".
@@ -249,13 +249,22 @@ None. Every candidate has sourced proof or proof Ivan can give in an interview, 
 - **I2** Done differently 2026-11-27: the page now 301s to Jordan's post `/blog/ai-receptionist-for-tradies/`, which answers "is it worth it", "AI vs a person" and cost (D44 to D46). Re-check Q4 and Q7 in the next sweep. Original note: `/ai-receptionist-for-tradies/`: #15 for Q7 and absent for S3. Answer "is it worth it" and "AI vs a person" from D25 (k) and (o), with no prices, and add an electricians section if row 2 isn't built.
 - **I3** `/guides/job-software-or-custom-ai/`: Q8 is answered by `/questions/` at #15, not by the guide. Link the guide from the Q8 answer on `/questions/`.
 - **I4** `/ai-for-electricians/`: 47 impressions at #8.3, but absent on Q12. Answer "who can automate admin for an electrician" in its first lines, and link `/guides/ai-quoting-for-electricians/` (today only `/guides/` links to it, and it sits at #20.7).
+- **I6** `/fergus-automation/` and `/simpro-automation/`: answer the prospect question "is it better than Fergus's (or Simpro's) own AI?" with D54 (b), worded as how the setup differs, not as a ranking. Add "how does it work, and which AI?" (D54 (a)) to `/questions/`. Source: Ivan, 2026-11-30.
 - **I5** `/ai-quoting-for-electricians/`: add the wordings "ai trade quote generator" and "ai quoting for tradies" where they fit naturally.
 
 ## Customer-sourced questions (input 5)
 
-Not received yet. This draft is for Johan to send to Ivan, or to use in the next interview. **It hasn't been sent.**
+Received 2026-11-30 from Ivan, in prospects' words (`docs/interviews/ivan-answers-2026-11-30.md`, question 5). The message was sent; the draft is no longer needed.
 
-> Hi Ivan, quick one for the website. What are the five questions prospects ask you most often before they book a call? Their own words if you remember them, even roughly. We'll use them to pick the next pages. Also, if you can: (1) do we chase overdue invoices for any client, and how? (2) have we built on ServiceM8? (3) any plumbing or HVAC client we could mention, even without naming them? (4) do you want a page aimed at Auckland businesses? (5) which trades have we built for so far? (6) any AroFlo client we could mention?
+| question (prospects' words) | matching page or row | answer source |
+|---|---|---|
+| "How much does it cost? Do you charge hourly or a set fee?" | live `/ai-automation-cost/` (check it answers "hourly or set fee": one-off fee or monthly retainer, D06) | D06 |
+| "How does it work? And what AI do you suggest?" | live `/questions/` and `/services/`; improvement I6 | D54 (a) |
+| "Does it only do quoting, or can it help with emails and invoicing too?" | row 8 (invoices); live `/services/` | Ivan didn't answer it; D25 covers drafted emails and invoices |
+| "Does it work with Fergus / Simpro? And is it better then there internal ai?" | row 6; live `/fergus-automation/`, `/simpro-automation/`; improvement I6 | D25 (h), (i); D54 (b) |
+| "Have you helped other electrical companies? Got an example you can show?" | live `/ai-for-electricians/`, row 12 | D53 (proposed, no names), D54 (c) |
+
+Per the rule below, rows 6 and 8 each get +1 Demand at the January triage (re-ranked then, not now, so the December build order stands).
 
 Answers add 1 to Demand on matching rows and may add new rows.
 

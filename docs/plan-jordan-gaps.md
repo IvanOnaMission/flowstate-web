@@ -29,7 +29,7 @@ Checked 2026-11-25 against Jordan's SEO plan (Project only, owned by Jordan). Jo
 Judgement calls:
 - Generic how-to advice in guides (for example "brief AI like an employee") isn't a claim about Flowstate, so the name isn't forced into every advice sentence. Claims about what Flowstate does, first sentences and descriptions all name it.
 - Ivan's first-person lines ("I build the systems myself") stay; the nearby sentence names Flowstate.
-- Rule 2 held: no new claims. Wording that's still held stays out: "Flowstate fixes it" (D25, fixes come "within the support agreed"), hosting (Q15), the Auckland business as a Flowstate client (D12, question open with Ivan), and any offer of an AI receptionist (D16). No prices (D06).
+- Rule 2 held: no new claims. Wording that's still held stays out: "Flowstate fixes it" (D25, fixes come "within the support agreed"), any hosting region (D40; "runs on your own accounts" is cleared, D39), the Auckland business as a Flow State client (it's Jordan's own, D42), and any offer of an AI receptionist (D16). No prices (D06).
 - Out of scope: privacy page (legal "we"), "Why we joined forces" on `/about/` (Ivan and Jordan as people), pages not in the sitemap.
 
 Audit after this pass (plan 2.7), 2026-11-25:

@@ -2,7 +2,7 @@ import type { Post } from "@/lib/post-rules";
 
 /**
  * Jordan's second post, as he wrote it (docs/interviews/key-person-risk-in-ai-automations-answers-jordan.md).
- * Flow State lines rest on Jordan as co-founder (D48, proposed); training lines cut for D41: docs/plans/2026-11-30-blog-post-2.md.
+ * Flow State lines rest on Jordan as co-founder (D48, settled 2026-11-30); training lines cut for D41: docs/plans/2026-11-30-blog-post-2.md.
  */
 const post: Post = {
   slug: "key-person-risk-in-ai-automations",
@@ -237,7 +237,7 @@ const post: Post = {
   claims: [
     "Every line of the post: Jordan's copy, docs/interviews/key-person-risk-in-ai-automations-answers-jordan.md (sent 2026-11-30), published as written except the D41 cuts below",
     "Byline, title and author bio: D46",
-    "Flow State claims (offer, positioning, team, how systems are built, client examples): Jordan as co-founder, D48 (proposed); checked 2026-11-30 against decisions.md and Ivan's answers batch 1, no contradiction found",
+    "Flow State claims (offer, positioning, team, how systems are built, client examples): Jordan as co-founder, D48 (settled by Ivan 2026-11-30); checked 2026-11-30 against decisions.md and Ivan's answers batch 1, no contradiction found",
     "Monthly retainer, upkeep and building more over time: D06, answers batch 1 Q1",
     "Testing before go-live: D25 (d)",
     "Built into the software the business already uses: D25 (q)",

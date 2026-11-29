@@ -29,7 +29,7 @@ Rule used: build only rows that (a) Jordan can answer from his own work, (b) nee
 | 9 | ServiceM8 automation | 27 | park | Waits on Ivan: ServiceM8 build and client example. |
 | 10 | AI for plumbers in NZ | 27 | park | Waits on Ivan: a plumbing client example (D05 wants the page eventually). |
 | 11 | AI automation for NZ trade businesses | 24 | park | Waits on Ivan: which trades Flow State has built for. The "D12 pending" note is stale: D42 settled that the Auckland business is Jordan's own, so wording must say that, not "client". Needs its own material or it fails D30 against `/`. |
-| 12 | AI automation in Auckland | 24 | park | Waits on Ivan: the targeting decision. Thin-page risk (D30). |
+| 12 | AI automation in Auckland | 24 | park | Waits on Ivan: the targeting decision (approved 2026-11-30, D56; Johan schedules it). Thin-page risk (D30). |
 | 13 | AroFlo automation | 18 | park | Lowest score, no client example. Waits on Ivan's AroFlo answer. |
 | 14 | Automatic review requests | 18 | park | No demand data. Add "google reviews tradie" to the next autocomplete pull. |
 | 15 | AI for HVAC businesses | 18 | park | Estimate only. Waits on Ivan: HVAC example. |
@@ -65,6 +65,8 @@ Per SOP step 1: the build rows, each with searched wordings and its question pac
 3. Johan reads it, edits and sends it himself. No agent sends it.
 
 ## 4. Rows that wait on Ivan
+
+2026-11-30: answered (D49 to D56). Row 12 approved (D56); rows 10 and 15 stay parked, no plumbing or HVAC clients yet (D52); rows 5, 8, 9, 11 and 13 wait on the follow-up drafted in `docs/status.md`. The text below is as written before the answers.
 
 Rows 5, 8, 9, 10, 11, 12, 13 and 15 (and the D12 wording on 14). Their questions are already in the Ivan message Johan is sending separately (the "Backlog (draft, not sent)" lines in `docs/status.md`, Questions for Ivan): ServiceM8 build (5, 9), overdue invoices (8), plumbing or HVAC client (10, 15), which trades (11), AroFlo (13), Auckland targeting (12), plus the five prospect questions. Don't re-ask. When Ivan answers, re-score the matching rows (his answers add 1 to Demand) and re-triage in January.
 
