@@ -106,7 +106,7 @@ Score = D x G x F (maximum 125). Triage: Johan writes build, park or reject in t
 | 9 | ServiceM8 automation (`/servicem8-automation-for-trades/`) | 3 | 3 | 3 | 27 | 1 | pending | park |
 | 10 | AI for plumbers in NZ (`/ai-for-plumbers/`) | 3 | 3 | 3 | 27 | 1 | none yet: no plumbing clients (D52) | park |
 | 11 | AI automation for NZ trade businesses (`/ai-for-trades-businesses/`) | 2 | 4 | 3 | 24 | 1 | sourced (D12 part pending) | park |
-| 12 | AI automation in Auckland (`/ai-automation-auckland/`) | 2 | 4 | 3 | 24 | 1 | pending (D12, D42 wording); Ivan approved the page (D56) | park |
+| 12 | AI automation in Auckland (`/ai-automation-auckland/`) | 2 | 4 | 3 | 24 | 1 | sourced (D12, D42 wording, D54 c); Ivan approved the page (D56) | build (14 Dec) |
 | 13 | AroFlo automation (`/aroflo-automation-for-trades/`) | 2 | 3 | 3 | 18 | 1 | sourced | park |
 | 14 | Automatic review requests for tradies (`/review-requests-for-tradies/`) | 2 (estimate) | 3 | 3 | 18 | 1 | sourced (D12 figure pending) | park |
 | 15 | AI for HVAC businesses in NZ (`/ai-for-hvac-businesses/`) | 2 (estimate) | 3 | 3 | 18 | 1 | none yet: no HVAC clients (D52) | park |
