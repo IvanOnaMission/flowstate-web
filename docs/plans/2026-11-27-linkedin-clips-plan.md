@@ -2,7 +2,7 @@
 title: Jordan clips on LinkedIn, end-to-end plan
 purpose: Pick, fix, clear and post Jordan's Mastercraft talk clips and September interview clips on the Flow State LinkedIn page
 read_when: preparing, clearing or scheduling a Jordan video post
-updated: 2026-11-27
+updated: 2026-11-30
 audience: [Johan, Ivan]
 status: proposed
 stability: changing
@@ -103,11 +103,13 @@ Proposed row (for `decisions.md`, after a judge review):
 
 | id | date | decision | why | decided by | status | source | replaces |
 |---|---|---|---|---|---|---|---|
-| D49 | 2026-11-27 | Jordan's Mastercraft talk clips and September interview clips may be posted on the Flow State LinkedIn page as edited (cuts, dips and cards as in `docs/content/linkedin-clips.md`). Cleared in the clip audio and pictures: the `CLIPS.md` flags (Jordan's reported results in his own business, staff references, call recording, the EWRB standards, the Ivan endorsement, use of the Mastercraft footage) and, in the interview clips, his own estimates of time saved and output, the review count (D12) and the "95% of jobs quoted" line (audio only). Post text repeats none of his figures or results unless another D-row backs them | Every `CLIPS.md` "needs care" flag needed an answer before posting | pending Ivan (public claims) | proposed | Johan, session 2026-11-27: "all issues are resolved"; to settle, quote Ivan's email or reply with its date | none |
+| D57 | 2026-11-30 | Jordan's Mastercraft talk clips and September interview clips may be posted on the Flow State LinkedIn page as edited (cuts, dips and cards as in `docs/content/linkedin-clips.md`). Cleared in the clip audio and pictures: the `CLIPS.md` flags (Jordan's reported results in his own business, staff references, call recording, the EWRB standards, the Ivan endorsement, use of the Mastercraft footage) and, in the interview clips, his own estimates of time saved and output, the review count (D12) and the "95% of jobs quoted" line (audio only). Post text repeats none of his figures or results unless another D-row backs them | Every `CLIPS.md` "needs care" flag needed an answer before posting | pending Ivan (public claims) | proposed | Johan, session 2026-11-27: "all issues are resolved"; to settle, quote Ivan's email or reply with its date | none |
 
 Judge review 2026-11-27: upheld with conditions (new id, Ivan's text as source, interview clips covered, no figures in post text, D46 role wording). All but the Ivan source are applied.
 
 ## 6. Posting plan
+
+**Changed 2026-11-30 (Johan):** eight clips only, posted across two weeks once D57 is settled: interview 01, talk 17, interview 03, talk 04, interview 06, talk 06, talk 20, interview 09. Order and status are in the tracker in `docs/content/linkedin-clips.md`. The other 16 built clips are held. The weekly cadence and dated order below are kept for the record only. The clearance row is now D57, because D49 went to the Google reviews decision.
 
 - **Where:** Flow State company page, native video. Ivan and Johan reshare from their own profiles (D09); ask Jordan to reshare or comment from his.
 - **Cadence:** one video a week on Tuesday, alongside the weekly text post (li-03, li-04 and on). Pause for the trade shutdown, 21 Dec to 11 Jan.
@@ -149,4 +151,4 @@ Batch 2, weekly from 16 Mar: interviews 06, 17, 14, 18, 03, 09, 12 and 04 (li-v1
 | 7. Schedule the first two posts on LinkedIn | Johan | by 7 Dec |
 | 8. Monthly review of results | Johan | with each sweep |
 
-Progress, 27 Nov: steps 1 to 5 done. 27 clips built and passing QA (format, loudness -14 LUFS, A/V sync, frame checks); the interviewer name card "Ivan / Flowstate" is covered with "Flow State" wherever it shows (D43). All 27 are in the Drive folder "LinkedIn ready", inside "Jordan interview clips for LinkedIn (Johan to sort)". Open: Johan listens to talk 02's dips; D49 waits on Ivan's own text (step 6); scheduling (step 7).
+Progress, 27 Nov: steps 1 to 5 done. 27 clips built and passing QA (format, loudness -14 LUFS, A/V sync, frame checks); the interviewer name card "Ivan / Flowstate" is covered with "Flow State" wherever it shows (D43). All 27 are in the Drive folder "LinkedIn ready", inside "Jordan interview clips for LinkedIn (Johan to sort)". Open: Johan listens to talk 02's dips; D57 waits on Ivan's own text (step 6); scheduling (step 7).
