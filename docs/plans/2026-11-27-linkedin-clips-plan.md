@@ -2,7 +2,7 @@
 title: Jordan clips on LinkedIn, end-to-end plan
 purpose: Pick, fix, clear and post Jordan's Mastercraft talk clips and September interview clips on the Flow State LinkedIn page
 read_when: preparing, clearing or scheduling a Jordan video post
-updated: 2026-11-27
+updated: 2026-11-30
 audience: [Johan, Ivan]
 status: proposed
 stability: changing
@@ -108,6 +108,8 @@ Proposed row (for `decisions.md`, after a judge review):
 Judge review 2026-11-27: upheld with conditions (new id, Ivan's text as source, interview clips covered, no figures in post text, D46 role wording). All but the Ivan source are applied.
 
 ## 6. Posting plan
+
+**Changed 2026-11-30 (Johan):** eight clips only, posted across two weeks once D57 is settled: interview 01, talk 17, interview 03, talk 04, interview 06, talk 06, talk 20, interview 09. Order and status are in the tracker in `docs/content/linkedin-clips.md`. On Drive, "LinkedIn ready" holds only those eight; the rest are in its subfolder "Held (not posting)". The weekly cadence and dated order below are kept for the record only.
 
 - **Where:** Flow State company page, native video. Ivan and Johan reshare from their own profiles (D09); ask Jordan to reshare or comment from his.
 - **Cadence:** one video a week on Tuesday, alongside the weekly text post (li-03, li-04 and on). Pause for the trade shutdown, 21 Dec to 11 Jan.
