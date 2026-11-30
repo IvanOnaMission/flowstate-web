@@ -10,7 +10,7 @@ owner: Johan
 supersedes: none
 ---
 
-Fifteen candidate pages, ranked. The top row scores 125 and the bottom three 18. No page gets written until Johan marks it "build" (D03), and December takes at most four (D30, proposed). Most demand evidence is autocomplete strings, because Search Console data is thin and mostly brand searches.
+Fifteen candidate pages, ranked. The top row scores 125 and the bottom three 18. No page gets written until Johan marks it "build" (D03), and December takes at most four (D30, settled 2026-11-30). Most demand evidence is autocomplete strings, because Search Console data is thin and mostly brand searches.
 
 ## Method and inputs
 
