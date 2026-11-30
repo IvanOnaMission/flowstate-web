@@ -10,17 +10,17 @@ owner: Johan
 supersedes: none
 ---
 
-The first cycle runs from the baseline (week of 2026-11-23) to the "after" run on 2026-12-21 (D20). Week-by-week tasks and owners live in `docs/plans/2026-11-30-end-to-end-plan.md`; current state in `docs/status.md`.
+The first cycle runs from the baseline (week of 2026-11-23) to the "after" run on 2026-12-21 (D20). Week-by-week tasks and owners live in `docs/plans/2026-11-30-end-to-end-plan.md` (December order from its "Independent mode" section, Johan 2026-11-30: Auckland moves to 14 Dec, row 3 to January); current state in `docs/status.md`.
 
 ## Scope
 
 In:
 - Answer pages from Ivan's answers (`/questions/` and the focused pages), the about page, Organization schema and `llms.txt`.
-- December's new pages, at most four (D30): blog post 2, the Auckland page (D56), backlog row 1 and row 4 (`docs/backlog.md`).
+- December's new pages, at most four (D30): blog post 2, the Auckland page (D56), backlog row 1 and row 4 (`docs/backlog.md`). Row 3 moves to January.
 - Site lines Ivan has cleared (D51, D54, D55).
 - Google Business Profile and LinkedIn page fixes (`docs/audits/`, `docs/content/profile-copy-google-linkedin.md`), paced as D31 proposes.
 - Bing and Google indexing for every sitemap URL; third-party listings and pitches (`docs/research/`, `docs/listings/`).
-- The 2026-12-21 "after" run, repeating `docs/baseline/protocol.md` exactly (D33, D37).
+- The 2026-12-21 "after" run, repeating `docs/baseline/protocol.md` exactly (D37; D33, proposed, adds an optional separate brand set).
 
 Out: what the brief lists under "Outside this brief"; plumbing and HVAC pages (D52); prices.
 
