@@ -2,7 +2,7 @@
 // each verified Netlify Forms submission (event-triggered function: the filename is
 // the event name, and Netlify signs the call, so it can't be triggered from outside).
 // The business quiz is saved as preparation notes; it never creates another lead
-// or sends another booking notification. Other forms are ignored.
+// or sends another booking notification. The site contact form only gets a CRM row. Other forms are ignored.
 //
 // The lead goes to Kit and the Notion CRM straight away, but the Telegram alert is
 // held for LEAD_ALERT_DELAY_SECONDS (default 120) so they can pick a Calendly time
@@ -80,6 +80,15 @@ export default async (req) => {
       }),
     ]);
     return new Response(linked ? 'answers linked' : 'answers saved in Netlify Forms', {status: 200});
+  }
+  // The site contact form: CRM row only. No Kit tag (it would start the makeover emails), no Meta
+  // event and no Telegram alert: Netlify already emails Ivan and Johan, and the message stays in Netlify Forms.
+  if (formName === 'contact') {
+    const email = cleanEmail(data.email);
+    const heard = clean(data.heard_from).slice(0, 100);
+    await safely('notion contact', () => crmLead({email, name: clean(data.name), phone: clean(data.phone),
+      source: `contact form${heard ? `, heard from: ${heard}` : ''}`}));
+    return new Response('contact saved to CRM', {status: 200});
   }
   if (!FORMS.includes(formName)) return new Response('ignored', {status: 200});
 
