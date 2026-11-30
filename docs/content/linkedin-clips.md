@@ -12,7 +12,7 @@ supersedes: none
 
 Plan and triage: `docs/plans/2026-11-27-linkedin-clips-plan.md`. Video files live on Drive ("LinkedIn ready"), never in this repo. Build notes, transcripts and QA live in Johan's local `flowstate-clips` folder (`notes/qa.md`, `notes/interview-notes.md`).
 
-Rules for every post (D06, D34, D42, D43): "Flow State", two words. No "$" or "%", no "best", "leading" or "#1", no dashes, NZ spelling. Jordan is "Partner, Business Strategy at Flow State" (D46); his electrical business is his own, never "a client". Every line traces to a D-row below it. What Jordan says in the clip itself is covered by the clearance row (proposed D57); the post text only repeats what a D-row backs.
+Rules for every post (D06, D34, D42, D43): "Flow State", two words. No "$" or "%", no "best", "leading" or "#1", no dashes, NZ spelling. Jordan is "Partner, Business Strategy at Flow State" (D46); his electrical business is his own, never "a client". Every line traces to a D-row below it. What Jordan says in the clip itself is covered by the clearance row D57 (settled 2026-11-30 for the eight picks only); the post text only repeats what a D-row backs.
 
 Link format (as in `profile-copy-google-linkedin.md`):
 `https://flowstate.net.nz/<page>/?utm_source=linkedin&utm_medium=social&utm_campaign=li-post&utm_content=li-vNN`
@@ -265,18 +265,18 @@ Held, built but not scheduled: interview 10 (same point as 17, which is the bett
 
 ## Tracker
 
-Johan's picks, 2026-11-30: eight clips, posted across two weeks in the order below (about four a week), starting once Ivan's text settles D57. Weeks count from that go-ahead, not fixed dates. The other 16 built clips are held and can be added later. On Drive, "LinkedIn ready" holds only the eight picks; everything else (the 16 held clips plus interviews 07, 10 and 11) sits in its subfolder "Held (not posting)".
+Johan's picks, 2026-11-30: eight clips, posted across two weeks in the order below (about four a week), Ivan cleared these eight on 2026-11-30 (D57), so they can go out now. Weeks count from the first post, not fixed dates. The other 16 built clips are held and need their own clearance from Ivan before they can be added. On Drive, "LinkedIn ready" holds only the eight picks; everything else (the 16 held clips plus interviews 07, 10 and 11) sits in its subfolder "Held (not posting)".
 
 | order | post id | clip | file | fixes | QA | status | aim | link | LinkedIn URL |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | li-v01 | Interview 01 Meet Jordan | interview-01-meet-jordan.mp4 | opening chatter cut, makeover card replaced | pass | picked | week 1 | `/about/` | |
-| 2 | li-v02 | Talk 17 Keep human checkpoints | talk-17-keep-human-checkpoints.mp4 | end card | pass | picked | week 1 | `/quote-and-lead-follow-up/` | |
-| 3 | li-v16 | Interview 03 AI can do more than write emails | interview-03-ai-can-do-more-than-write-emails.mp4 | "Flowstate" name card patched (D43), makeover card replaced | pass | picked | week 1 | `/questions/` | |
-| 4 | li-v05 | Talk 04 One brain connected to everything | talk-04-one-brain-connected-to-everything.mp4 | end card | pass | picked | week 1 | `/questions/` | |
-| 5 | li-v12 | Interview 06 150 more Google reviews | interview-06-150-more-google-reviews.mp4 | "Flowstate" name card patched (D43), ranking claim cut, makeover card replaced | pass | picked | week 2 | `/quote-and-lead-follow-up/` | |
-| 6 | li-v06 | Talk 06 Solar proposals in 20 minutes | talk-06-solar-proposals-in-20-minutes.mp4 | end card | pass | picked | week 2 | `/simpro-automation/` | |
-| 7 | li-v08 | Talk 20 Getting started with AI | talk-20-getting-started-with-ai.mp4 | end card | pass | picked | week 2 | `/fergus-automation/` | |
-| 8 | li-v17 | Interview 09 Advice on getting started | interview-09-advice-on-getting-started.mp4 | "Flowstate" name card patched (D43), makeover card replaced | pass | picked | week 2 | `/contact/` | |
+| 1 | li-v01 | Interview 01 Meet Jordan | interview-01-meet-jordan.mp4 | opening chatter cut, makeover card replaced | pass | cleared | week 1 | `/about/` | |
+| 2 | li-v02 | Talk 17 Keep human checkpoints | talk-17-keep-human-checkpoints.mp4 | end card | pass | cleared | week 1 | `/quote-and-lead-follow-up/` | |
+| 3 | li-v16 | Interview 03 AI can do more than write emails | interview-03-ai-can-do-more-than-write-emails.mp4 | "Flowstate" name card patched (D43), makeover card replaced | pass | cleared | week 1 | `/questions/` | |
+| 4 | li-v05 | Talk 04 One brain connected to everything | talk-04-one-brain-connected-to-everything.mp4 | end card | pass | cleared | week 1 | `/questions/` | |
+| 5 | li-v12 | Interview 06 150 more Google reviews | interview-06-150-more-google-reviews.mp4 | "Flowstate" name card patched (D43), ranking claim cut, makeover card replaced | pass | cleared | week 2 | `/quote-and-lead-follow-up/` | |
+| 6 | li-v06 | Talk 06 Solar proposals in 20 minutes | talk-06-solar-proposals-in-20-minutes.mp4 | end card | pass | cleared | week 2 | `/simpro-automation/` | |
+| 7 | li-v08 | Talk 20 Getting started with AI | talk-20-getting-started-with-ai.mp4 | end card | pass | cleared | week 2 | `/fergus-automation/` | |
+| 8 | li-v17 | Interview 09 Advice on getting started | interview-09-advice-on-getting-started.mp4 | "Flowstate" name card patched (D43), makeover card replaced | pass | cleared | week 2 | `/contact/` | |
 | | li-v03 | Talk 11 Quotes built from the inbox | talk-11-quotes-built-from-the-inbox.mp4 | end card | pass | held | | `/ai-quoting-for-electricians/` | |
 | | li-v04 | Talk 07 100 pre-builds from two prompts | talk-07-100-pre-builds-from-two-prompts.mp4 | end card | pass | held | | `/simpro-automation/` | |
 | | li-v07 | Talk 18 Systems before automation | talk-18-systems-before-automation.mp4 | end card | pass | held | | `/services/` | |
