@@ -101,7 +101,7 @@ The yes names the posts: "Publish now: <slug>, <slug>". Johan says it in the ses
 ## How many, how often
 
 - **Jordan can write as fast as he likes.** Approved drafts wait in their PR. Nothing is lost by queueing.
-- **Publishing: no more than 4 new pages a month (D30, proposed; Johan settles it under D03)** until the monthly sweep shows the last batch was indexed and is clean. Then up to 2 a week (proposed with D30, not yet a decision row). December's 4 go out in one or two weekly releases, so the 2026-12-21 run has indexed pages to find.
+- **Publishing: no more than 4 new pages a month (D30, settled by Johan under D03 on 2026-11-30)** until the monthly sweep shows the last batch was indexed and is clean. Then up to 2 a week (proposed with D30, not yet a decision row). December's 4 go out in one or two weekly releases, so the 2026-12-21 run has indexed pages to find.
 - Why not 2 to 4 a week from day one? Jordan's own playbook says publishing cadence is SEO-neutral ("Drip-feeding is better" is folklore, section 11, theme L). It also sets the cap of 4 a month until the sweep shows the batch was indexed and clean (12.5). On a new site, the risk is thin or near-duplicate pages (scaled content abuse), not too few posts. Weekly releases also keep Netlify production deploys to about four a month.
 
 ## Photos
