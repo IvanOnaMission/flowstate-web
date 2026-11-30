@@ -97,7 +97,7 @@ Score = D x G x F (maximum 125). Triage: Johan writes build, park or reject in t
 |---|---|---|---|---|---|---|---|---|
 | 1 | Which job software can you automate? (`/guides/automate-your-job-management-software/`) | 5 | 5 | 5 | 125 | 1 | sourced | build (14 Dec) |
 | 2 | AI phone answering for electricians (`/ai-answering-for-electricians/`) | 5 | 4 | 3 | 60 | 1 | sourced | park |
-| 3 | Fergus or Tradify: what you can automate (`/guides/fergus-or-tradify-automation/`) | 3 | 3 | 5 | 45 | 1 | sourced | build (January, after row 1, if similarity passes; moved from 28 Dec by the end-to-end plan, Independent mode) |
+| 3 | Fergus or Tradify: what you can automate (`/guides/fergus-or-tradify-automation/`) | 3 | 3 | 5 | 45 | 1 | sourced | build (January: December cap full, Johan 2026-12-01) |
 | 4 | Is AI worth it for a trade business? (`/guides/is-ai-worth-it-for-trades/`) | 3 | 3 | 5 | 45 | 2 | sourced | build (21 Dec) |
 | 5 | ServiceM8 vs Simpro: what you can automate (`/guides/servicem8-vs-simpro-automation/`) | 3 | 3 | 5 | 45 | 1 | pending | park |
 | 6 | Fergus vs Simpro: what you can automate (`/guides/fergus-vs-simpro-automation/`) | 2 | 3 | 5 | 30 | 1 | sourced | park |
@@ -245,12 +245,12 @@ None. Every candidate has sourced proof or proof Ivan can give in an interview, 
 
 ## Improvements to live pages (not new pages; outside the D30 cap)
 
-- **I1** `/simpro-automation/`: doesn't rank for Q6 or S2, while ez-ai's Simpro page is #4. Lead with D24 (Jordan's Simpro-run business) in the title area. Don't change the title, H1 or URL of a page that already ranks; this one doesn't rank yet.
+- **I1** Done 2026-12-01 (I3: PR 101; others: PR 114), live with the 7 Dec release. `/simpro-automation/`: doesn't rank for Q6 or S2, while ez-ai's Simpro page is #4. Lead with D24 (Jordan's Simpro-run business) in the title area. Don't change the title, H1 or URL of a page that already ranks; this one doesn't rank yet.
 - **I2** Done differently 2026-11-27: the page now 301s to Jordan's post `/blog/ai-receptionist-for-tradies/`, which answers "is it worth it", "AI vs a person" and cost (D44 to D46). Re-check Q4 and Q7 in the next sweep. Original note: `/ai-receptionist-for-tradies/`: #15 for Q7 and absent for S3. Answer "is it worth it" and "AI vs a person" from D25 (k) and (o), with no prices, and add an electricians section if row 2 isn't built.
-- **I3** `/guides/job-software-or-custom-ai/`: Q8 is answered by `/questions/` at #15, not by the guide. Link the guide from the Q8 answer on `/questions/`.
-- **I4** `/ai-for-electricians/`: 47 impressions at #8.3, but absent on Q12. Answer "who can automate admin for an electrician" in its first lines, and link `/guides/ai-quoting-for-electricians/` (today only `/guides/` links to it, and it sits at #20.7).
-- **I6** `/fergus-automation/` and `/simpro-automation/`: answer the prospect question "is it better than Fergus's (or Simpro's) own AI?" with D54 (b), worded as how the setup differs, not as a ranking. Add "how does it work, and which AI?" (D54 (a)) to `/questions/`. Source: Ivan, 2026-11-30.
-- **I5** `/ai-quoting-for-electricians/`: add the wordings "ai trade quote generator" and "ai quoting for tradies" where they fit naturally.
+- **I3** Done 2026-12-01 (I3: PR 101; others: PR 114), live with the 7 Dec release. `/guides/job-software-or-custom-ai/`: Q8 is answered by `/questions/` at #15, not by the guide. Link the guide from the Q8 answer on `/questions/`.
+- **I4** Done 2026-12-01 (I3: PR 101; others: PR 114), live with the 7 Dec release. `/ai-for-electricians/`: 47 impressions at #8.3, but absent on Q12. Answer "who can automate admin for an electrician" in its first lines, and link `/guides/ai-quoting-for-electricians/` (today only `/guides/` links to it, and it sits at #20.7).
+- **I6** Done 2026-12-01 (I3: PR 101; others: PR 114), live with the 7 Dec release. `/fergus-automation/` and `/simpro-automation/`: answer the prospect question "is it better than Fergus's (or Simpro's) own AI?" with D54 (b), worded as how the setup differs, not as a ranking. Add "how does it work, and which AI?" (D54 (a)) to `/questions/`. Source: Ivan, 2026-11-30.
+- **I5** Done 2026-12-01 (I3: PR 101; others: PR 114), live with the 7 Dec release. `/ai-quoting-for-electricians/`: add the wordings "ai trade quote generator" and "ai quoting for tradies" where they fit naturally.
 
 ## Customer-sourced questions (input 5)
 

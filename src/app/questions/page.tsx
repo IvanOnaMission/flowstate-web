@@ -8,7 +8,7 @@ import { site, callPromise } from "@/lib/site";
 // The FAQ hub: short answers to Ivan's batch 1 questions (docs/content/answers-batch-1.md, D25),
 // each linking to the page that answers it in full. Held: Q15 hosting, Q16 package terms, Q14 draft
 // checks and "Flow State fixes it", the D16 receptionist line. Added 2026-11-30: D51 (training wording,
-// keep it exact), D54 (b) and (c), D55 (live session).
+// keep it exact), D54 (b) and (c), D55 (live session). Added 2026-12-01: D54 (a) (how it works, which AI).
 type Item = { q: string; a: string; more?: { href: string; label: string } };
 
 const groups: { title: string; items: Item[] }[] = [
@@ -53,6 +53,7 @@ const groups: { title: string; items: Item[] }[] = [
     title: "Getting started",
     items: [
       { q: "Who can automate my trade business in NZ, and what makes Flow State different?", a: `${site.entity} It's trained and backed by a real electrical company that's been automating its own business for the last six years, and it has delivered for 10+ clients across different trades. Flow State builds on the software you already use, and if AI isn't the answer for something, it'll tell you straight. The goal is to be New Zealand's go-to for AI in trade businesses.`, more: { href: "/about/", label: "About Flow State" } },
+      { q: "How does it work, and which AI do you use?", a: "Flow State first works out what your business needs most and what your priorities are, then picks the AI that suits it.", more: { href: "/workflow-diagnostic/", label: "How getting started works" } },
       { q: "What does getting set up look like, and how long does it take?", a: "Flow State starts with a free 30-minute call to work out where the time's going. If it's a fit, Flow State builds a custom implementation plan. Then it builds the foundation: set up the accounts in your name, connect your job software and Xero and build the AI brain of your prices, rules and processes, which takes 2 to 3 days. It runs on your own accounts, so you own it. After that it builds helpers one at a time, each tested on real past jobs.", more: { href: "/workflow-diagnostic/", label: "How getting started works" } },
       { q: "Can I see what AI can do before I book a call?", a: "Yes. Flow State runs a free live session every week: one hour going through use cases, demos and how to get started, with Q&A at the end.", more: { href: "/live/", label: "Join the free live session" } },
       { q: "What do you need from me to get started?", a: "Flow State just needs 30 minutes to start. Once the build starts, it needs things like your price list, some past quotes and invoices, and access to your job software and Xero, which you log into yourself." },

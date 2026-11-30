@@ -2,7 +2,7 @@
 title: LinkedIn video clips, post texts and tracker
 purpose: Paste-ready post text for each of Jordan's clips, with sources, and one tracker row per clip
 read_when: posting a clip, checking which clips are ready, the monthly sweep
-updated: 2026-11-27
+updated: 2026-11-30
 audience: [Johan, Ivan, agents]
 status: draft
 stability: changing
@@ -12,7 +12,7 @@ supersedes: none
 
 Plan and triage: `docs/plans/2026-11-27-linkedin-clips-plan.md`. Video files live on Drive ("LinkedIn ready"), never in this repo. Build notes, transcripts and QA live in Johan's local `flowstate-clips` folder (`notes/qa.md`, `notes/interview-notes.md`).
 
-Rules for every post (D06, D34, D42, D43): "Flow State", two words. No "$" or "%", no "best", "leading" or "#1", no dashes, NZ spelling. Jordan is "Partner, Business Strategy at Flow State" (D46); his electrical business is his own, never "a client". Every line traces to a D-row below it. What Jordan says in the clip itself is covered by the clearance row (proposed D57); the post text only repeats what a D-row backs.
+Rules for every post (D06, D34, D42, D43): "Flow State", two words. No "$" or "%", no "best", "leading" or "#1", no dashes, NZ spelling. Jordan is "Partner, Business Strategy at Flow State" (D46); his electrical business is his own, never "a client". Every line traces to a D-row below it. What Jordan says in the clip itself is covered by the clearance row D57 (settled 2026-11-30 for the eight picks only); the post text only repeats what a D-row backs.
 
 Link format (as in `profile-copy-google-linkedin.md`):
 `https://flowstate.net.nz/<page>/?utm_source=linkedin&utm_medium=social&utm_campaign=li-post&utm_content=li-vNN`
@@ -23,23 +23,33 @@ Thumbnail: the headline card frame (about 1 s in). Upload natively, vertical, ca
 
 **li-v01: Interview 01, Meet Jordan** (link: `/about/`)
 ```
-Meet Jordan. He's a registered electrician and electrical inspector who runs his own Auckland electrical contracting business, and he's a partner at Flow State, looking after business strategy.
+Meet Jordan 👋
 
-Over the next few weeks we're sharing short clips of how he uses AI in his own business.
+Jordan's a registered electrician and electrical inspector. He runs his own Auckland electrical contracting business, and he's a partner at Flow State, looking after business strategy.
+
+He's been putting AI to work in his own business. Over the next two weeks we're sharing short clips of what he's learned:
+𝗕𝗲𝘆𝗼𝗻𝗱 𝗲𝗺𝗮𝗶𝗹𝘀: what else AI can do in a trade business
+𝗛𝘂𝗺𝗮𝗻 𝗰𝗵𝗲𝗰𝗸𝗽𝗼𝗶𝗻𝘁𝘀: where a person stays in the loop
+𝗚𝗲𝘁𝘁𝗶𝗻𝗴 𝘀𝘁𝗮𝗿𝘁𝗲𝗱: his advice for a first step
+
+Follow along 👇
 
 https://flowstate.net.nz/about/?utm_source=linkedin&utm_medium=social&utm_campaign=li-post&utm_content=li-v01
 ```
-Sources: D46 (Jordan's role and background), D42, D57 (clip content).
+Sources: D46 (Jordan's role and background), D42, D57 (clip content; the three bold lines are the topics of interview 03, talk 17 and interview 09). Posted 2026-11-30 as written here, in the Alloy style of li-01 (plain introduction with a stated goal, short bold list lines).
 
 **li-v02: Talk 17, Keep human checkpoints** (link: `/quote-and-lead-follow-up/`)
 ```
 AI does the tedious work. People still check it.
 
-That's how we set things up too: messages and documents are drafts you approve, until you choose to switch a follow-up on to send by itself.
+That's Jordan's rule, and it's how we set things up too:
+𝗗𝗿𝗮𝗳𝘁𝘀: messages and documents come to you to approve
+𝗬𝗼𝘂 𝗱𝗲𝗰𝗶𝗱𝗲: a follow-up only sends by itself once you switch it on
 
+How follow-up works 👇
 https://flowstate.net.nz/quote-and-lead-follow-up/?utm_source=linkedin&utm_medium=social&utm_campaign=li-post&utm_content=li-v02
 ```
-Sources: D25(a), D25(e), D57.
+Sources: D25(a), D25(e), D57. Scheduled 2026-12-02 7:30 am NZDT as written here, in the Alloy style of li-v01.
 
 **li-v03: Talk 11, Quotes built from the inbox** (link: `/ai-quoting-for-electricians/`)
 ```
@@ -65,21 +75,29 @@ Sources: D24, D42, D57 (what Jordan shows in the clip).
 ```
 Build one brain. Connect it to everything.
 
-Your prices, rules and processes in one place, connected to your job software and Xero, so the AI sees the whole business instead of one corner of it.
+𝗢𝗻𝗲 𝗽𝗹𝗮𝗰𝗲: your prices, rules and processes
+𝗖𝗼𝗻𝗻𝗲𝗰𝘁𝗲𝗱: to your job software and Xero
 
+So the AI sees the whole business, not one corner of it.
+
+More answers 👇
 https://flowstate.net.nz/questions/?utm_source=linkedin&utm_medium=social&utm_campaign=li-post&utm_content=li-v05
 ```
-Sources: D25(p), D57.
+Sources: D25(p), D57. Scheduled 2026-12-04 7:30 am NZDT as written here, in the Alloy style of li-v01.
 
 **li-v06: Talk 06, Solar proposals in 20 minutes** (link: `/simpro-automation/`)
 ```
-How Jordan builds a solar proposal now.
+How Jordan builds a solar proposal now:
+𝗥𝗲𝗰𝗼𝗿𝗱: the site visit
+𝗣𝗵𝗼𝘁𝗼𝘀: from the drone
+𝗗𝗮𝘁𝗮: from the meter
 
-He records the site visit, takes drone photos and gets the meter data, then hands all three to the AI. It builds three quote options to choose from.
+He hands all three to the AI, and it builds three quote options to choose from.
 
+AI on your job software 👇
 https://flowstate.net.nz/simpro-automation/?utm_source=linkedin&utm_medium=social&utm_campaign=li-post&utm_content=li-v06
 ```
-Sources: D57 (Jordan's process, as shown in the clip). The time saving stays on the clip's card only.
+Sources: D57 (Jordan's process, as shown in the clip). The time saving stays on the clip's card only. Scheduled 2026-12-09 7:30 am NZDT as written here, in the Alloy style of li-v01.
 
 **li-v07: Talk 18, Systems before automation** (link: `/services/`)
 ```
@@ -93,13 +111,14 @@ Sources: D57 (Jordan's own view, as said in the clip).
 
 **li-v08: Talk 20, Getting started with AI** (link: `/fergus-automation/`)
 ```
-Where do you start with AI? Jordan's answer: connect it to the software you already run, like Xero and Fergus.
+Where do you start with AI?
 
-That's where the useful work is.
+Jordan's answer: connect it to the software you already run, like Xero and Fergus. That's where the useful work is.
 
+AI with Fergus 👇
 https://flowstate.net.nz/fergus-automation/?utm_source=linkedin&utm_medium=social&utm_campaign=li-post&utm_content=li-v08
 ```
-Sources: D25(h), D25(q), D57.
+Sources: D25(h), D25(q), D57. Scheduled 2026-12-10 7:30 am NZDT as written here, in the Alloy style of li-v01.
 
 **li-v09: Talk 19, Go to Ivan** (link: `/contact/`)
 ```
@@ -135,11 +154,15 @@ Sources: D57 (Jordan's own experience, as said in the clip).
 ```
 150 more Google reviews in three months. That's Jordan's own electrical business, and it came from asking customers.
 
-We set up the same habit: a review request drafted when a job is paid, sent from your own phone or email, and never to anyone asked in the last year.
+We set up the same habit:
+𝗪𝗵𝗲𝗻: a review request drafted when a job's paid
+𝗙𝗿𝗼𝗺: your own phone or email
+𝗡𝗲𝘃𝗲𝗿: anyone asked in the last year
 
+See how 👇
 https://flowstate.net.nz/quote-and-lead-follow-up/?utm_source=linkedin&utm_medium=social&utm_campaign=li-post&utm_content=li-v12
 ```
-Sources: D12 with D42 (150 reviews in three months, Jordan's own business), D25(f), D57.
+Sources: D12 with D42 (150 reviews in three months, Jordan's own business), D25(f), D57. Scheduled 2026-12-07 7:30 am NZDT as written here, in the Alloy style of li-v01.
 
 **li-v13: Interview 17, Finding time to start** (link: `/contact/`)
 ```
@@ -175,21 +198,26 @@ Sources: D57 (Jordan's own experience, as said in the clip).
 ```
 Most people try AI once, ask it for an email, and leave it there.
 
-Jordan treats it like another worker in the team: give it a task and it goes and does it the way you want it done.
+Jordan treats it like another worker in the team:
+𝗚𝗶𝘃𝗲 𝗶𝘁 𝗮 𝘁𝗮𝘀𝗸: not just a question
+𝗟𝗲𝘁 𝗶𝘁 𝗱𝗼 𝘁𝗵𝗲 𝘄𝗼𝗿𝗸: the way you want it done
 
+Questions tradies ask us about AI 👇
 https://flowstate.net.nz/questions/?utm_source=linkedin&utm_medium=social&utm_campaign=li-post&utm_content=li-v16
 ```
-Sources: D57 (Jordan's own view, as said in the clip).
+Sources: D57 (Jordan's own view, as said in the clip). Scheduled 2026-12-03 7:30 am NZDT as written here, in the Alloy style of li-v01.
 
 **li-v17: Interview 09, Advice on getting started** (link: `/contact/`)
 ```
-Advice for getting started with AI from Jordan, a partner at Flow State looking after business strategy: get a paid subscription and use it every day.
+Advice for getting started with AI from Jordan, a partner at Flow State looking after business strategy:
+𝗦𝘁𝗲𝗽 𝟭: get a paid subscription
+𝗦𝘁𝗲𝗽 𝟮: use it every day
+𝗦𝘁𝗲𝗽 𝟯: if you'd rather skip the late nights working it out, get someone in to set up the foundation with you
 
-And if you'd rather skip the late nights working it out, get someone in to set up the foundation with you. That's what we do, starting with a free 30 minute call.
-
+That's what we do, starting with a free 30 minute call 👇
 https://flowstate.net.nz/contact/?utm_source=linkedin&utm_medium=social&utm_campaign=li-post&utm_content=li-v17
 ```
-Sources: D46 (Jordan's role), D25(p), D38, D57. Jordan recommends Flow State in the clip, so the post states his role (plan section 1).
+Sources: D46 (Jordan's role), D25(p), D38, D57. Jordan recommends Flow State in the clip, so the post states his role (plan section 1). Scheduled 2026-12-11 7:30 am NZDT as written here, in the Alloy style of li-v01.
 
 **li-v18: Interview 12, Small tasks, automated** (link: `/quote-and-lead-follow-up/`)
 ```
@@ -265,29 +293,31 @@ Held, built but not scheduled: interview 10 (same point as 17, which is the bett
 
 ## Tracker
 
-| post id | clip | file | fixes | QA | post date | link | LinkedIn URL |
-|---|---|---|---|---|---|---|---|
-| li-v01 | Interview 01 Meet Jordan | interview-01-meet-jordan.mp4 | opening chatter cut, makeover card replaced | pass | 8 Dec | `/about/` | |
-| li-v02 | Talk 17 Keep human checkpoints | talk-17-keep-human-checkpoints.mp4 | end card | pass | 15 Dec | `/quote-and-lead-follow-up/` | |
-| li-v03 | Talk 11 Quotes built from the inbox | talk-11-quotes-built-from-the-inbox.mp4 | end card | pass | 12 Jan | `/ai-quoting-for-electricians/` | |
-| li-v04 | Talk 07 100 pre-builds from two prompts | talk-07-100-pre-builds-from-two-prompts.mp4 | end card | pass | 26 Jan | `/simpro-automation/` | |
-| li-v05 | Talk 04 One brain connected to everything | talk-04-one-brain-connected-to-everything.mp4 | end card | pass | 2 Feb | `/questions/` | |
-| li-v06 | Talk 06 Solar proposals in 20 minutes | talk-06-solar-proposals-in-20-minutes.mp4 | end card | pass | 16 Feb | `/simpro-automation/` | |
-| li-v07 | Talk 18 Systems before automation | talk-18-systems-before-automation.mp4 | end card | pass | 23 Feb | `/services/` | |
-| li-v08 | Talk 20 Getting started with AI | talk-20-getting-started-with-ai.mp4 | end card | pass | 2 Mar | `/fergus-automation/` | |
-| li-v09 | Talk 19 Go to Ivan | talk-19-go-to-ivan.mp4 | end card | pass | 9 Mar | `/contact/` | |
-| li-v10 | Interview 08 Quotes built on the drive back | interview-08-quotes-built-on-the-drive-back.mp4 | "Flowstate" name card patched (D43), makeover card replaced, "95%" card covered | pass | 19 Jan | `/ai-quoting-for-electricians/` | |
-| li-v11 | Interview 19 Taking a week off | interview-19-taking-a-week-off.mp4 | "Flowstate" name card patched (D43), makeover card replaced | pass | 9 Feb | `/services/` | |
-| li-v12 | Interview 06 150 more Google reviews | interview-06-150-more-google-reviews.mp4 | "Flowstate" name card patched (D43), ranking claim cut, makeover card replaced | pass | 16 Mar | `/quote-and-lead-follow-up/` | |
-| li-v13 | Interview 17 Finding time to start | interview-17-finding-time-to-start.mp4 | "Flowstate" name card patched (D43), makeover card replaced | pass | 23 Mar | `/contact/` | |
-| li-v14 | Interview 14 Faster answers for customers | interview-14-faster-answers-for-customers.mp4 | "Flowstate" name card patched (D43), makeover card replaced | pass | 30 Mar | `/ai-quoting-for-electricians/` | |
-| li-v15 | Interview 18 Systems before scaling | interview-18-systems-before-scaling.mp4 | "Flowstate" name card patched (D43), makeover card replaced | pass | 6 Apr | `/services/` | |
-| li-v16 | Interview 03 AI can do more than write emails | interview-03-ai-can-do-more-than-write-emails.mp4 | "Flowstate" name card patched (D43), makeover card replaced | pass | 13 Apr | `/questions/` | |
-| li-v17 | Interview 09 Advice on getting started | interview-09-advice-on-getting-started.mp4 | "Flowstate" name card patched (D43), makeover card replaced | pass | 20 Apr | `/contact/` | |
-| li-v18 | Interview 12 Small tasks, automated | interview-12-process-for-customer-calls.mp4 | "Flowstate" name card patched (D43), opening cut, makeover card replaced | pass | 27 Apr | `/quote-and-lead-follow-up/` | |
-| li-v19 | Interview 04 Small efficiencies add up | interview-04-small-efficiencies-add-up.mp4 | opening cut, makeover card replaced | pass | 4 May | `/services/` | |
-| li-v20 | Talk 16 Admin staff don't need to learn AI | talk-16-admin-staff-dont-need-to-learn-ai.mp4 | opening line cut | pass | 11 May | `/services/` | |
-| li-v21 | Talk 05 The regulations agent | talk-05-the-regulations-agent.mp4 | one swear dipped | pass | 18 May | `/ai-for-electricians/` | |
-| li-v22 | Talk 03 From advisor to worker | talk-03-from-advisor-to-worker.mp4 | one swear dipped | pass | 25 May | `/questions/` | |
-| li-v23 | Talk 15 Overheads cut in one weekend | talk-15-overheads-cut-in-one-weekend.mp4 | one swear dipped, "$" card replaced | pass | 1 Jun | `/ai-automation-cost/` | |
-| li-v24 | Talk 02 AI is the new power drill | talk-02-ai-is-the-new-power-drill.mp4 | five swears dipped; Johan listens first | pass; listen to dips | 8 Jun | `/questions/` | |
+Johan's picks, 2026-11-30: eight clips, posted across two weeks in the order below (about four a week), Ivan cleared these eight on 2026-11-30 (D57), so they can go out now. Weeks count from the first post, not fixed dates. All eight are now posted or scheduled on the LinkedIn page (aim column), 7:30 am NZDT; fill the LinkedIn URL when each goes live. The other 16 built clips are held and need their own clearance from Ivan before they can be added. On Drive, "LinkedIn ready" holds only the eight picks; everything else (the 16 held clips plus interviews 07, 10 and 11) sits in its subfolder "Held (not posting)".
+
+| order | post id | clip | file | fixes | QA | status | aim | link | LinkedIn URL |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | li-v01 | Interview 01 Meet Jordan | interview-01-meet-jordan.mp4 | opening chatter cut, makeover card replaced | pass | posted | 2026-11-30 | `/about/` | https://www.linkedin.com/feed/update/urn:li:ugcPost:7533008778527440896/ |
+| 2 | li-v02 | Talk 17 Keep human checkpoints | talk-17-keep-human-checkpoints.mp4 | end card | pass | scheduled | 2026-12-02 | `/quote-and-lead-follow-up/` | |
+| 3 | li-v16 | Interview 03 AI can do more than write emails | interview-03-ai-can-do-more-than-write-emails.mp4 | "Flowstate" name card patched (D43), makeover card replaced | pass | scheduled | 2026-12-03 | `/questions/` | |
+| 4 | li-v05 | Talk 04 One brain connected to everything | talk-04-one-brain-connected-to-everything.mp4 | end card | pass | scheduled | 2026-12-04 | `/questions/` | |
+| 5 | li-v12 | Interview 06 150 more Google reviews | interview-06-150-more-google-reviews.mp4 | "Flowstate" name card patched (D43), ranking claim cut, makeover card replaced | pass | scheduled | 2026-12-07 | `/quote-and-lead-follow-up/` | |
+| 6 | li-v06 | Talk 06 Solar proposals in 20 minutes | talk-06-solar-proposals-in-20-minutes.mp4 | end card | pass | scheduled | 2026-12-09 | `/simpro-automation/` | |
+| 7 | li-v08 | Talk 20 Getting started with AI | talk-20-getting-started-with-ai.mp4 | end card | pass | scheduled | 2026-12-10 | `/fergus-automation/` | |
+| 8 | li-v17 | Interview 09 Advice on getting started | interview-09-advice-on-getting-started.mp4 | "Flowstate" name card patched (D43), makeover card replaced | pass | scheduled | 2026-12-11 | `/contact/` | |
+| | li-v03 | Talk 11 Quotes built from the inbox | talk-11-quotes-built-from-the-inbox.mp4 | end card | pass | held | | `/ai-quoting-for-electricians/` | |
+| | li-v04 | Talk 07 100 pre-builds from two prompts | talk-07-100-pre-builds-from-two-prompts.mp4 | end card | pass | held | | `/simpro-automation/` | |
+| | li-v07 | Talk 18 Systems before automation | talk-18-systems-before-automation.mp4 | end card | pass | held | | `/services/` | |
+| | li-v09 | Talk 19 Go to Ivan | talk-19-go-to-ivan.mp4 | end card | pass | held | | `/contact/` | |
+| | li-v10 | Interview 08 Quotes built on the drive back | interview-08-quotes-built-on-the-drive-back.mp4 | "Flowstate" name card patched (D43), makeover card replaced, "95%" card covered | pass | held | | `/ai-quoting-for-electricians/` | |
+| | li-v11 | Interview 19 Taking a week off | interview-19-taking-a-week-off.mp4 | "Flowstate" name card patched (D43), makeover card replaced | pass | held | | `/services/` | |
+| | li-v13 | Interview 17 Finding time to start | interview-17-finding-time-to-start.mp4 | "Flowstate" name card patched (D43), makeover card replaced | pass | held | | `/contact/` | |
+| | li-v14 | Interview 14 Faster answers for customers | interview-14-faster-answers-for-customers.mp4 | "Flowstate" name card patched (D43), makeover card replaced | pass | held | | `/ai-quoting-for-electricians/` | |
+| | li-v15 | Interview 18 Systems before scaling | interview-18-systems-before-scaling.mp4 | "Flowstate" name card patched (D43), makeover card replaced | pass | held | | `/services/` | |
+| | li-v18 | Interview 12 Small tasks, automated | interview-12-process-for-customer-calls.mp4 | "Flowstate" name card patched (D43), opening cut, makeover card replaced | pass | held | | `/quote-and-lead-follow-up/` | |
+| | li-v19 | Interview 04 Small efficiencies add up | interview-04-small-efficiencies-add-up.mp4 | opening cut, makeover card replaced | pass | held | | `/services/` | |
+| | li-v20 | Talk 16 Admin staff don't need to learn AI | talk-16-admin-staff-dont-need-to-learn-ai.mp4 | opening line cut | pass | held | | `/services/` | |
+| | li-v21 | Talk 05 The regulations agent | talk-05-the-regulations-agent.mp4 | one swear dipped | pass | held | | `/ai-for-electricians/` | |
+| | li-v22 | Talk 03 From advisor to worker | talk-03-from-advisor-to-worker.mp4 | one swear dipped | pass | held | | `/questions/` | |
+| | li-v23 | Talk 15 Overheads cut in one weekend | talk-15-overheads-cut-in-one-weekend.mp4 | one swear dipped, "$" card replaced | pass | held | | `/ai-automation-cost/` | |
+| | li-v24 | Talk 02 AI is the new power drill | talk-02-ai-is-the-new-power-drill.mp4 | five swears dipped; Johan listens first | pass; listen to dips | held | | `/questions/` | |

@@ -2,7 +2,7 @@
 title: Jordan clips on LinkedIn, end-to-end plan
 purpose: Pick, fix, clear and post Jordan's Mastercraft talk clips and September interview clips on the Flow State LinkedIn page
 read_when: preparing, clearing or scheduling a Jordan video post
-updated: 2026-11-27
+updated: 2026-11-30
 audience: [Johan, Ivan]
 status: proposed
 stability: changing
@@ -99,15 +99,19 @@ For every interview clip used:
 
 Johan reported on 2026-11-27 that all flagged items in `CLIPS.md` (claims, staff, call recording, EWRB, the Ivan endorsement, Mastercraft use) are resolved. That is proposed, not settled: public claims are Ivan's call, so the row below becomes settled only when its source quotes Ivan's email or reply, with its date. Ivan's text must also cover the September interview clips (their notes were written after his email), or they get their own row. No post goes live before that. The skips in section 2 are tone and copy-rule choices, not open questions.
 
-Proposed row (for `decisions.md`, after a judge review):
+**Settled 2026-11-30:** Ivan cleared the eight picked clips by Slack DM ("yep all 8 of Jordan's clips are good to go on the Flowstate LinkedIn page as edited"). D57 is in `decisions.md`, scoped to those eight; the other 19 clips still need his clearance. The row below is the earlier proposal, kept for the record.
+
+Proposed row (superseded by the settled D57 in `decisions.md`):
 
 | id | date | decision | why | decided by | status | source | replaces |
 |---|---|---|---|---|---|---|---|
 | D57 | 2026-11-27 | Jordan's Mastercraft talk clips and September interview clips may be posted on the Flow State LinkedIn page as edited (cuts, dips and cards as in `docs/content/linkedin-clips.md`). Cleared in the clip audio and pictures: the `CLIPS.md` flags (Jordan's reported results in his own business, staff references, call recording, the EWRB standards, the Ivan endorsement, use of the Mastercraft footage) and, in the interview clips, his own estimates of time saved and output, the review count (D12) and the "95% of jobs quoted" line (audio only). Post text repeats none of his figures or results unless another D-row backs them | Every `CLIPS.md` "needs care" flag needed an answer before posting | pending Ivan (public claims) | proposed | Johan, session 2026-11-27: "all issues are resolved"; to settle, quote Ivan's email or reply with its date | none |
 
-Judge review 2026-11-27: upheld with conditions (new id, Ivan's text as source, interview clips covered, no figures in post text, D46 role wording). All but the Ivan source are applied.
+Judge review 2026-11-27: upheld with conditions (new id, Ivan's text as source, interview clips covered, no figures in post text, D46 role wording). All but the Ivan source are applied. Judge review 2026-11-30 of the settled D57: upheld with conditions (tracker pointer fixed; Mastercraft footage use left to Johan to confirm).
 
 ## 6. Posting plan
+
+**Changed 2026-11-30 (Johan):** eight clips only, posted across two weeks; D57 settled for these eight on 2026-11-30: interview 01, talk 17, interview 03, talk 04, interview 06, talk 06, talk 20, interview 09. Order and status are in the tracker in `docs/content/linkedin-clips.md`. On Drive, "LinkedIn ready" holds only those eight; the rest are in its subfolder "Held (not posting)". The weekly cadence and dated order below are kept for the record only.
 
 - **Where:** Flow State company page, native video. Ivan and Johan reshare from their own profiles (D09); ask Jordan to reshare or comment from his.
 - **Cadence:** one video a week on Tuesday, alongside the weekly text post (li-03, li-04 and on). Pause for the trade shutdown, 21 Dec to 11 Jan.
