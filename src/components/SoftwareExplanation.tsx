@@ -15,8 +15,8 @@ export default function SoftwareExplanation({ layout = "diagram" }: { layout?: "
       {layout === "photo" ? (
         <div className="v4-software mt-7 grid items-center">
           <img
-            src="/assets/real/v4-software_jordan09-logo.jpg"
-            alt="Jordan at his desk with his computer screens"
+            src="/assets/real/v4-software_ivan-desk.jpg"
+            alt="Ivan at his desk reviewing work on screen"
             width={1024}
             height={1024}
           />
