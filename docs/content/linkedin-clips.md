@@ -42,11 +42,14 @@ Sources: D46 (Jordan's role and background), D42, D57 (clip content; the three b
 ```
 AI does the tedious work. People still check it.
 
-That's how we set things up too: messages and documents are drafts you approve, until you choose to switch a follow-up on to send by itself.
+That's Jordan's rule, and it's how we set things up too:
+𝗗𝗿𝗮𝗳𝘁𝘀: messages and documents come to you to approve
+𝗬𝗼𝘂 𝗱𝗲𝗰𝗶𝗱𝗲: a follow-up only sends by itself once you switch it on
 
+How follow-up works 👇
 https://flowstate.net.nz/quote-and-lead-follow-up/?utm_source=linkedin&utm_medium=social&utm_campaign=li-post&utm_content=li-v02
 ```
-Sources: D25(a), D25(e), D57.
+Sources: D25(a), D25(e), D57. Scheduled 2026-12-02 7:30 am NZDT as written here, in the Alloy style of li-v01.
 
 **li-v03: Talk 11, Quotes built from the inbox** (link: `/ai-quoting-for-electricians/`)
 ```
@@ -72,21 +75,29 @@ Sources: D24, D42, D57 (what Jordan shows in the clip).
 ```
 Build one brain. Connect it to everything.
 
-Your prices, rules and processes in one place, connected to your job software and Xero, so the AI sees the whole business instead of one corner of it.
+𝗢𝗻𝗲 𝗽𝗹𝗮𝗰𝗲: your prices, rules and processes
+𝗖𝗼𝗻𝗻𝗲𝗰𝘁𝗲𝗱: to your job software and Xero
 
+So the AI sees the whole business, not one corner of it.
+
+More answers 👇
 https://flowstate.net.nz/questions/?utm_source=linkedin&utm_medium=social&utm_campaign=li-post&utm_content=li-v05
 ```
-Sources: D25(p), D57.
+Sources: D25(p), D57. Scheduled 2026-12-04 7:30 am NZDT as written here, in the Alloy style of li-v01.
 
 **li-v06: Talk 06, Solar proposals in 20 minutes** (link: `/simpro-automation/`)
 ```
-How Jordan builds a solar proposal now.
+How Jordan builds a solar proposal now:
+𝗥𝗲𝗰𝗼𝗿𝗱: the site visit
+𝗣𝗵𝗼𝘁𝗼𝘀: from the drone
+𝗗𝗮𝘁𝗮: from the meter
 
-He records the site visit, takes drone photos and gets the meter data, then hands all three to the AI. It builds three quote options to choose from.
+He hands all three to the AI, and it builds three quote options to choose from.
 
+AI on your job software 👇
 https://flowstate.net.nz/simpro-automation/?utm_source=linkedin&utm_medium=social&utm_campaign=li-post&utm_content=li-v06
 ```
-Sources: D57 (Jordan's process, as shown in the clip). The time saving stays on the clip's card only.
+Sources: D57 (Jordan's process, as shown in the clip). The time saving stays on the clip's card only. Scheduled 2026-12-09 7:30 am NZDT as written here, in the Alloy style of li-v01.
 
 **li-v07: Talk 18, Systems before automation** (link: `/services/`)
 ```
@@ -100,13 +111,14 @@ Sources: D57 (Jordan's own view, as said in the clip).
 
 **li-v08: Talk 20, Getting started with AI** (link: `/fergus-automation/`)
 ```
-Where do you start with AI? Jordan's answer: connect it to the software you already run, like Xero and Fergus.
+Where do you start with AI?
 
-That's where the useful work is.
+Jordan's answer: connect it to the software you already run, like Xero and Fergus. That's where the useful work is.
 
+AI with Fergus 👇
 https://flowstate.net.nz/fergus-automation/?utm_source=linkedin&utm_medium=social&utm_campaign=li-post&utm_content=li-v08
 ```
-Sources: D25(h), D25(q), D57.
+Sources: D25(h), D25(q), D57. Scheduled 2026-12-10 7:30 am NZDT as written here, in the Alloy style of li-v01.
 
 **li-v09: Talk 19, Go to Ivan** (link: `/contact/`)
 ```
@@ -142,11 +154,15 @@ Sources: D57 (Jordan's own experience, as said in the clip).
 ```
 150 more Google reviews in three months. That's Jordan's own electrical business, and it came from asking customers.
 
-We set up the same habit: a review request drafted when a job is paid, sent from your own phone or email, and never to anyone asked in the last year.
+We set up the same habit:
+𝗪𝗵𝗲𝗻: a review request drafted when a job's paid
+𝗙𝗿𝗼𝗺: your own phone or email
+𝗡𝗲𝘃𝗲𝗿: anyone asked in the last year
 
+See how 👇
 https://flowstate.net.nz/quote-and-lead-follow-up/?utm_source=linkedin&utm_medium=social&utm_campaign=li-post&utm_content=li-v12
 ```
-Sources: D12 with D42 (150 reviews in three months, Jordan's own business), D25(f), D57.
+Sources: D12 with D42 (150 reviews in three months, Jordan's own business), D25(f), D57. Scheduled 2026-12-07 7:30 am NZDT as written here, in the Alloy style of li-v01.
 
 **li-v13: Interview 17, Finding time to start** (link: `/contact/`)
 ```
@@ -182,21 +198,26 @@ Sources: D57 (Jordan's own experience, as said in the clip).
 ```
 Most people try AI once, ask it for an email, and leave it there.
 
-Jordan treats it like another worker in the team: give it a task and it goes and does it the way you want it done.
+Jordan treats it like another worker in the team:
+𝗚𝗶𝘃𝗲 𝗶𝘁 𝗮 𝘁𝗮𝘀𝗸: not just a question
+𝗟𝗲𝘁 𝗶𝘁 𝗱𝗼 𝘁𝗵𝗲 𝘄𝗼𝗿𝗸: the way you want it done
 
+Questions tradies ask us about AI 👇
 https://flowstate.net.nz/questions/?utm_source=linkedin&utm_medium=social&utm_campaign=li-post&utm_content=li-v16
 ```
-Sources: D57 (Jordan's own view, as said in the clip).
+Sources: D57 (Jordan's own view, as said in the clip). Scheduled 2026-12-03 7:30 am NZDT as written here, in the Alloy style of li-v01.
 
 **li-v17: Interview 09, Advice on getting started** (link: `/contact/`)
 ```
-Advice for getting started with AI from Jordan, a partner at Flow State looking after business strategy: get a paid subscription and use it every day.
+Advice for getting started with AI from Jordan, a partner at Flow State looking after business strategy:
+𝗦𝘁𝗲𝗽 𝟭: get a paid subscription
+𝗦𝘁𝗲𝗽 𝟮: use it every day
+𝗦𝘁𝗲𝗽 𝟯: if you'd rather skip the late nights working it out, get someone in to set up the foundation with you
 
-And if you'd rather skip the late nights working it out, get someone in to set up the foundation with you. That's what we do, starting with a free 30 minute call.
-
+That's what we do, starting with a free 30 minute call 👇
 https://flowstate.net.nz/contact/?utm_source=linkedin&utm_medium=social&utm_campaign=li-post&utm_content=li-v17
 ```
-Sources: D46 (Jordan's role), D25(p), D38, D57. Jordan recommends Flow State in the clip, so the post states his role (plan section 1).
+Sources: D46 (Jordan's role), D25(p), D38, D57. Jordan recommends Flow State in the clip, so the post states his role (plan section 1). Scheduled 2026-12-11 7:30 am NZDT as written here, in the Alloy style of li-v01.
 
 **li-v18: Interview 12, Small tasks, automated** (link: `/quote-and-lead-follow-up/`)
 ```
@@ -272,18 +293,18 @@ Held, built but not scheduled: interview 10 (same point as 17, which is the bett
 
 ## Tracker
 
-Johan's picks, 2026-11-30: eight clips, posted across two weeks in the order below (about four a week), Ivan cleared these eight on 2026-11-30 (D57), so they can go out now. Weeks count from the first post, not fixed dates. The other 16 built clips are held and need their own clearance from Ivan before they can be added. On Drive, "LinkedIn ready" holds only the eight picks; everything else (the 16 held clips plus interviews 07, 10 and 11) sits in its subfolder "Held (not posting)".
+Johan's picks, 2026-11-30: eight clips, posted across two weeks in the order below (about four a week), Ivan cleared these eight on 2026-11-30 (D57), so they can go out now. Weeks count from the first post, not fixed dates. All eight are now posted or scheduled on the LinkedIn page (aim column), 7:30 am NZDT; fill the LinkedIn URL when each goes live. The other 16 built clips are held and need their own clearance from Ivan before they can be added. On Drive, "LinkedIn ready" holds only the eight picks; everything else (the 16 held clips plus interviews 07, 10 and 11) sits in its subfolder "Held (not posting)".
 
 | order | post id | clip | file | fixes | QA | status | aim | link | LinkedIn URL |
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | li-v01 | Interview 01 Meet Jordan | interview-01-meet-jordan.mp4 | opening chatter cut, makeover card replaced | pass | posted | 2026-11-30 | `/about/` | https://www.linkedin.com/feed/update/urn:li:ugcPost:7533008778527440896/ |
-| 2 | li-v02 | Talk 17 Keep human checkpoints | talk-17-keep-human-checkpoints.mp4 | end card | pass | cleared | week 1 | `/quote-and-lead-follow-up/` | |
-| 3 | li-v16 | Interview 03 AI can do more than write emails | interview-03-ai-can-do-more-than-write-emails.mp4 | "Flowstate" name card patched (D43), makeover card replaced | pass | cleared | week 1 | `/questions/` | |
-| 4 | li-v05 | Talk 04 One brain connected to everything | talk-04-one-brain-connected-to-everything.mp4 | end card | pass | cleared | week 1 | `/questions/` | |
-| 5 | li-v12 | Interview 06 150 more Google reviews | interview-06-150-more-google-reviews.mp4 | "Flowstate" name card patched (D43), ranking claim cut, makeover card replaced | pass | cleared | week 2 | `/quote-and-lead-follow-up/` | |
-| 6 | li-v06 | Talk 06 Solar proposals in 20 minutes | talk-06-solar-proposals-in-20-minutes.mp4 | end card | pass | cleared | week 2 | `/simpro-automation/` | |
-| 7 | li-v08 | Talk 20 Getting started with AI | talk-20-getting-started-with-ai.mp4 | end card | pass | cleared | week 2 | `/fergus-automation/` | |
-| 8 | li-v17 | Interview 09 Advice on getting started | interview-09-advice-on-getting-started.mp4 | "Flowstate" name card patched (D43), makeover card replaced | pass | cleared | week 2 | `/contact/` | |
+| 2 | li-v02 | Talk 17 Keep human checkpoints | talk-17-keep-human-checkpoints.mp4 | end card | pass | scheduled | 2026-12-02 | `/quote-and-lead-follow-up/` | |
+| 3 | li-v16 | Interview 03 AI can do more than write emails | interview-03-ai-can-do-more-than-write-emails.mp4 | "Flowstate" name card patched (D43), makeover card replaced | pass | scheduled | 2026-12-03 | `/questions/` | |
+| 4 | li-v05 | Talk 04 One brain connected to everything | talk-04-one-brain-connected-to-everything.mp4 | end card | pass | scheduled | 2026-12-04 | `/questions/` | |
+| 5 | li-v12 | Interview 06 150 more Google reviews | interview-06-150-more-google-reviews.mp4 | "Flowstate" name card patched (D43), ranking claim cut, makeover card replaced | pass | scheduled | 2026-12-07 | `/quote-and-lead-follow-up/` | |
+| 6 | li-v06 | Talk 06 Solar proposals in 20 minutes | talk-06-solar-proposals-in-20-minutes.mp4 | end card | pass | scheduled | 2026-12-09 | `/simpro-automation/` | |
+| 7 | li-v08 | Talk 20 Getting started with AI | talk-20-getting-started-with-ai.mp4 | end card | pass | scheduled | 2026-12-10 | `/fergus-automation/` | |
+| 8 | li-v17 | Interview 09 Advice on getting started | interview-09-advice-on-getting-started.mp4 | "Flowstate" name card patched (D43), makeover card replaced | pass | scheduled | 2026-12-11 | `/contact/` | |
 | | li-v03 | Talk 11 Quotes built from the inbox | talk-11-quotes-built-from-the-inbox.mp4 | end card | pass | held | | `/ai-quoting-for-electricians/` | |
 | | li-v04 | Talk 07 100 pre-builds from two prompts | talk-07-100-pre-builds-from-two-prompts.mp4 | end card | pass | held | | `/simpro-automation/` | |
 | | li-v07 | Talk 18 Systems before automation | talk-18-systems-before-automation.mp4 | end card | pass | held | | `/services/` | |
