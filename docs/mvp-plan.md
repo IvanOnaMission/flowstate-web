@@ -1,0 +1,41 @@
+---
+title: MVP plan
+purpose: Scope, timeline and success threshold of the first SEO and AI-visibility cycle
+read_when: planning, estimating
+updated: 2026-11-30
+audience: [Ivan, Johan, agents]
+status: active
+stability: stable
+owner: Johan
+supersedes: none
+---
+
+The first cycle runs from the baseline (week of 2026-11-23) to the "after" run on 2026-12-21 (D20). Week-by-week tasks and owners live in `docs/plans/2026-11-30-end-to-end-plan.md`; current state in `docs/status.md`.
+
+## Scope
+
+In:
+- Answer pages from Ivan's answers (`/questions/` and the focused pages), the about page, Organization schema and `llms.txt`.
+- December's new pages, at most four (D30): blog post 2, the Auckland page (D56), backlog row 1 and row 4 (`docs/backlog.md`).
+- Site lines Ivan has cleared (D51, D54, D55).
+- Google Business Profile and LinkedIn page fixes (`docs/audits/`, `docs/content/profile-copy-google-linkedin.md`), paced as D31 proposes.
+- Bing and Google indexing for every sitemap URL; third-party listings and pitches (`docs/research/`, `docs/listings/`).
+- The 2026-12-21 "after" run, repeating `docs/baseline/protocol.md` exactly (D33, D37).
+
+Out: what the brief lists under "Outside this brief"; plumbing and HVAC pages (D52); prices.
+
+## Timeline
+
+| date | milestone |
+|---|---|
+| 2026-11-23 to 27 | Baseline, decisions D01 to D47, answer pages live |
+| 2026-12-07 | Release: D51, D54, D55 site lines; blog post 2 |
+| 2026-12-14 | Release: Auckland page; backlog row 1 (or its fallback guide) |
+| 2026-12-21 | Release: backlog row 4. "After" run |
+| January | Read the results; backlog row 3 and the next pages |
+
+Releases go out on the Monday Weekly release (D47).
+
+## Success threshold
+
+Flow State named in at least 30 of 360 checks, on at least 3 of 6 engines, counting "named" as D23 defines it (D17). D32 (revisit that threshold before the run) is open; until it's settled, D17 stands.
