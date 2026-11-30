@@ -13,7 +13,7 @@ Copy for audit items 2 to 6 and 9 to 15 in `docs/audits/gbp-audit-2026-11-24.md`
 
 - "Flow State", two words, every time (D43, replacing D04's one-word "Flowstate"). The name comes paired with what we do (audit item 14).
 - No prices, no percentages, no "$" or "%" (D06, D12 without "95%").
-- Only claims cleared in D12 to D15, D24, D25, D28 and D38 to D42. Never used here: the AI receptionist offer (D16), a paid diagnostic (dropped, D38), any default hosting region such as Singapore (D40), training sessions (D41), and "client" or "we work with" for the Q20 business, which is Jordan's own (D42). Still held: the cheat sheet and 30 days of support (Q16), "a person checks every draft for the first month" and "Flow State fixes it" (Q14), and "business AI plans don't train on your data" (Q15). Cleared: the system runs on the client's own accounts (D39).
+- Only claims cleared in D12 to D15, D24, D25, D28 and D38 to D42. Never used here: the AI receptionist offer (D16), a paid diagnostic (dropped, D38), any default hosting region such as Singapore (D40), training sessions (D41), and "client" or "we work with" for the Q20 business, which is Jordan's own (D42). Off until Ivan says they're set (D50): the cheat sheet and 30 days of support (Q16) and "a person checks every draft for the first month" (Q14). Still held: "Flow State fixes it" (Q14). Cleared in this wording only (D51): "the business AI plans we set up don't train on your data by default". Never say or imply clients in plumbing or HVAC (D52). Cleared: the system runs on the client's own accounts (D39).
 - "Six years" belongs to the electrical company behind Flow State, never to Flow State (D13). No founding year or opening date.
 - Bold, but every line can be proven. No "best", "leading", "#1" or "hottest". The attention comes from concrete numbers that are true (10+ clients, 3 and 7 days, 2 to 3 days, 150 reviews in three months) and from Ivan's own straight talk.
 - Same facts and wording as the site, so Google, LinkedIn and AI assistants read one story.
@@ -352,4 +352,5 @@ Sources: D24, D25(i), Q11 (Jordan's role as on `/questions/`).
 ## Not covered here (held or needing Ivan)
 
 - Ivan's and Johan's personal LinkedIn headlines (D09): not drafted; ask if wanted.
-- Cheat sheet and 30 days of support (Q16), "business AI plans don't train on your data" (Q15), and "a person checks every draft" (Q14): add once Ivan clears them. Training sessions are out (D41).
+- Cheat sheet and 30 days of support (Q16) and "a person checks every draft" (Q14): off until Ivan says they're set (D50). Training sessions are out (D41).
+- "The business AI plans we set up don't train on your data by default" (D51): cleared in that wording; may go into a later post or the FAQ.

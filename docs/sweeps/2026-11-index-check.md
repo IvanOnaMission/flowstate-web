@@ -2,7 +2,7 @@
 title: Index check, November 2026
 purpose: Google and Bing index state of every sitemap URL (playbook-gaps step 1, issue 74)
 read_when: planning pages, the 7 Dec recheck, or the monthly sweep
-updated: 2026-11-26
+updated: 2026-11-30
 audience: [Ivan, Johan, agents]
 status: active
 stability: changing
@@ -53,8 +53,24 @@ Indexed 19 of 19 on Google and 12 of 19 on Bing (2026-11-26). The 7 not on Bing 
 - Google's Pages report (last updated 16 Nov) shows 15 indexed and 6 not indexed. The 6 are all intended: 3 redirects (`http://`, `www.`, a Scamadviser UTM URL), 2 noindex (`/contact/thanks/`, `/quoting-privacy/`), 1 canonical alternate (the HTTPS Scamadviser UTM URL).
 - Bing flags meta description length on 3 pages and title length on 1. These are small fixes for a later site PR, not indexing blockers.
 
+## Blog post 1, 2026-11-30
+
+Google URL Inspection of `/blog/ai-receptionist-for-tradies/` (live since 27 Nov), read in Johan's Chrome; Claude pressed nothing:
+
+- "URL is not on Google": URL is unknown to Google. No referring sitemap, no referring page, never crawled.
+- Search Console Sitemaps: `sitemap.xml` last submitted and read 25 Nov (19 pages), before the post existed. So SOP step 7.2 (resubmit) and 7.3 (Request indexing) have not been done.
+- The old `/ai-receptionist-for-tradies/` (indexed 25 Nov) now 301s to the post; Google will pick up the redirect when it recrawls it.
+
+- 2026-11-30: Claude resubmitted `sitemap.xml` in Google Search Console on Johan's go-ahead (Submitted now 30 Nov; Last read still 25 Nov until Google fetches it).
+- 2026-11-30, minutes later, on Johan's instruction ("do all of these"): Claude pressed Request indexing in Google for the post ("URL was added to a priority crawl queue"). URL Inspection by then showed "Discovered - currently not indexed", with `sitemap.xml` as the referring sitemap, so Google had read the resubmitted sitemap. Claude also resubmitted `sitemap.xml` in Bing Webmaster Tools (accepted, "Processing"; Bing had last crawled it 27 Nov and lists 20 URLs, so it already knew the post).
+
+Next: then URL Inspection again 3 to 7 days later (by 7 Dec, with the `site:` check).
+
 ## Actions
 
 - Google: nothing to request; all 19 indexed.
 - Bing: Johan presses "Request indexing" once for each of the 7 "Discovered, not crawled" URLs (Claude presses nothing). They were already sent through IndexNow on 25 Nov.
+- Done 2026-11-30 (Claude in Johan's logged-in Bing Webmaster Tools, on his instruction "finish this end to end"): URL Inspection on each of the 7, then Request indexing where needed (each confirmed by Bing's success message).
+  - Requested: `/questions/`, `/quote-and-lead-follow-up/`, `/fergus-automation/`, `/guides/ai-for-builders-nz/`, and `/blog/ai-receptionist-for-tradies/` in place of the old `/ai-receptionist-for-tradies/`, which now 301s to it (skipped).
+  - Already indexed by then: `/ai-automation-cost/` (Bing SEO/GEO: "Title too long", 1 instance; fix in the 7 Dec PR) and `/simpro-automation/`.
 - Recheck both engines on Mon 7 Dec with the `site:` check in `status.md`, then monthly the week before each sweep (next: week of 14 Dec).
