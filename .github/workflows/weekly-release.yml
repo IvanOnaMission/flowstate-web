@@ -5,6 +5,9 @@
 # Changes to .github/workflows/ go through a PR straight into `main` with "[skip netlify]" in the
 # squash title, never via `staging`: GITHUB_TOKEN can't push workflow-file changes, so this job would fail.
 # Merge conflict between staging and main: merge main into staging through a PR, then re-run this.
+# `main` only accepts changes through a pull request, so the release opens a PR from staging into
+# main and merges it with a merge commit. This needs the repo setting "Allow GitHub Actions to
+# create and approve pull requests" (Settings > Actions > General, admin only).
 name: Weekly release
 
 on:
@@ -14,6 +17,7 @@ on:
 
 permissions:
   contents: write
+  pull-requests: write
 
 concurrency:
   group: weekly-release
@@ -60,8 +64,30 @@ jobs:
           npm run check:posts
           npm run build
 
-      - name: Publish (push main) and keep staging level with main
+      # Publish through a pull request (main is protected), merging only the staging commit built above.
+      - name: Publish (merge a staging-to-main PR) and keep staging level with main
         if: steps.diff.outputs.release == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
-          git push origin HEAD:main
-          git push origin HEAD:staging
+          built=$(git rev-parse origin/staging)
+          title="Weekly release $(date -u +%F): merge staging into main"
+          pr=$(gh pr list --base main --head staging --state open --json url -q '.[0].url')
+          if [ -z "$pr" ]; then
+            pr=$(gh pr create --base main --head staging --title "$title" \
+              --body "Opened by the Weekly release workflow (D47). Merges staging into main.")
+          fi
+          echo "Release PR: $pr"
+          # Give Netlify's checks time to register, then wait for them so a required check can't block the merge.
+          sleep 60
+          gh pr checks "$pr" --watch --interval 30 || true
+          if gh pr checks "$pr" --json name,state -q '.[] | select(.bucket == "fail" or .bucket == "cancel") | .name' | grep .; then
+            echo "A check on the release PR failed (listed above); main is unchanged." && exit 1
+          fi
+          gh pr merge "$pr" --merge --subject "$title" --match-head-commit "$built"
+          # Production is published at this point, so a failed staging sync only warns. It fails when main
+          # has a workflow-file commit staging lacks (GITHUB_TOKEN can't push those): then merge main into
+          # staging through a PR by hand. Staging is an ancestor of main either way, so next week still works.
+          git fetch origin main
+          git push origin origin/main:refs/heads/staging \
+            || echo "::warning::Released, but staging could not be moved to main; merge main into staging through a PR."
