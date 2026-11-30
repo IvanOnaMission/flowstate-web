@@ -6,7 +6,8 @@ import AnswerPage, { answerMetadata } from "@/components/AnswerPage";
 // no "95%"), D54(a) how it works, D54(b) built-in AI, D25(a) drafts first, D39 own accounts, D51 training line.
 const page = {
   title: "AI automation for Auckland trade businesses",
-  description: "Flow State is an Auckland company that builds AI automation for trade businesses: what it builds, what is already running in one Auckland electrical business, and how it works out where to start.",
+  description: "What AI automation looks like for an Auckland trade business: who builds it, what is already running in one Auckland electrical business, and how to work out where to start.",
+  published: "2026-12-14",
   path: "/ai-automation-auckland/",
   sections: [
     {

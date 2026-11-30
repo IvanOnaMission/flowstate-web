@@ -12,6 +12,8 @@ type Props = {
   title: string;
   description: string;
   path: string;
+  /** First published date (yyyy-mm-dd) when it differs from the batch-1 date. */
+  published?: string;
   sections: readonly Answer[];
 };
 
@@ -27,13 +29,14 @@ export function answerMetadata({ title, description, path }: Pick<Props, "title"
   };
 }
 
-const date = new Date(`${answersPublished}T00:00:00+13:00`).toLocaleDateString("en-NZ", { day: "numeric", month: "long", year: "numeric" });
+// NZ time zone, or a UTC build shows the day before.
+const showDate = (d: string) => new Date(`${d}T12:00:00+13:00`).toLocaleDateString("en-NZ", { day: "numeric", month: "long", year: "numeric", timeZone: "Pacific/Auckland" });
 
 /**
  * A page that answers a few customer questions in Ivan's words. Each H2 is the question as a
  * customer (or an AI assistant) would ask it, so the answer under it can be quoted on its own.
  */
-export default function AnswerPage({ title, description, path, sections }: Props) {
+export default function AnswerPage({ title, description, path, sections, published = answersPublished }: Props) {
   const related = answerPages.filter((p) => p.href !== path);
   return (
     <>
@@ -44,7 +47,7 @@ export default function AnswerPage({ title, description, path, sections }: Props
         "@id": `${site.url}${path}#article`,
         headline: title,
         description,
-        datePublished: answersPublished,
+        datePublished: published,
         author: { "@type": "Person", name: "Ivan Barnett", url: `${site.url}/about/` },
         publisher: { "@id": `${site.url}/#organization` },
         mainEntityOfPage: `${site.url}${path}`,
@@ -53,7 +56,7 @@ export default function AnswerPage({ title, description, path, sections }: Props
       <main id="main" className="shell py-[clamp(3rem,6vw,5rem)]">
         <article className="max-w-[52rem]">
           <h1 className="h-hero max-w-[24ch] text-ink">{title}</h1>
-          <p className="mt-6 text-sm text-mute">By Ivan Barnett · {date}</p>
+          <p className="mt-6 text-sm text-mute">By Ivan Barnett · {showDate(published)}</p>
           <p className="mt-6 max-w-[65ch] text-[1.0625rem] font-semibold leading-relaxed text-ink">{site.entity}</p>
           <p className="mt-4 max-w-[65ch] text-[1.0625rem] leading-relaxed text-mute">{description}</p>
           {sections.map((s) => (
