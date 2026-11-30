@@ -23,13 +23,20 @@ Thumbnail: the headline card frame (about 1 s in). Upload natively, vertical, ca
 
 **li-v01: Interview 01, Meet Jordan** (link: `/about/`)
 ```
-Meet Jordan. He's a registered electrician and electrical inspector who runs his own Auckland electrical contracting business, and he's a partner at Flow State, looking after business strategy.
+Meet Jordan 👋
 
-Over the next two weeks we're sharing short clips of how he uses AI in his own business.
+Jordan's a registered electrician and electrical inspector. He runs his own Auckland electrical contracting business, and he's a partner at Flow State, looking after business strategy.
+
+He's been putting AI to work in his own business. Over the next two weeks we're sharing short clips of what he's learned:
+𝗕𝗲𝘆𝗼𝗻𝗱 𝗲𝗺𝗮𝗶𝗹𝘀: what else AI can do in a trade business
+𝗛𝘂𝗺𝗮𝗻 𝗰𝗵𝗲𝗰𝗸𝗽𝗼𝗶𝗻𝘁𝘀: where a person stays in the loop
+𝗚𝗲𝘁𝘁𝗶𝗻𝗴 𝘀𝘁𝗮𝗿𝘁𝗲𝗱: his advice for a first step
+
+Follow along 👇
 
 https://flowstate.net.nz/about/?utm_source=linkedin&utm_medium=social&utm_campaign=li-post&utm_content=li-v01
 ```
-Sources: D46 (Jordan's role and background), D42, D57 (clip content).
+Sources: D46 (Jordan's role and background), D42, D57 (clip content; the three bold lines are the topics of interview 03, talk 17 and interview 09). Posted 2026-11-30 as written here, in the Alloy style of li-01 (plain introduction with a stated goal, short bold list lines).
 
 **li-v02: Talk 17, Keep human checkpoints** (link: `/quote-and-lead-follow-up/`)
 ```
@@ -269,7 +276,7 @@ Johan's picks, 2026-11-30: eight clips, posted across two weeks in the order bel
 
 | order | post id | clip | file | fixes | QA | status | aim | link | LinkedIn URL |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | li-v01 | Interview 01 Meet Jordan | interview-01-meet-jordan.mp4 | opening chatter cut, makeover card replaced | pass | cleared | week 1 | `/about/` | |
+| 1 | li-v01 | Interview 01 Meet Jordan | interview-01-meet-jordan.mp4 | opening chatter cut, makeover card replaced | pass | posted | 2026-11-30 | `/about/` | https://www.linkedin.com/feed/update/urn:li:ugcPost:7533008778527440896/ |
 | 2 | li-v02 | Talk 17 Keep human checkpoints | talk-17-keep-human-checkpoints.mp4 | end card | pass | cleared | week 1 | `/quote-and-lead-follow-up/` | |
 | 3 | li-v16 | Interview 03 AI can do more than write emails | interview-03-ai-can-do-more-than-write-emails.mp4 | "Flowstate" name card patched (D43), makeover card replaced | pass | cleared | week 1 | `/questions/` | |
 | 4 | li-v05 | Talk 04 One brain connected to everything | talk-04-one-brain-connected-to-everything.mp4 | end card | pass | cleared | week 1 | `/questions/` | |
