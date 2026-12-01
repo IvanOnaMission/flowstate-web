@@ -68,7 +68,7 @@ The template is enforced in code (`src/lib/post-rules.ts`). The build fails if a
 - one H2 per searched question, each opening with a sentence that answers it;
 - "In short" naming Flow State; FAQ of 0, or 3 to 10 questions, rendered and in FAQPage schema word for word;
 - BlogPosting schema with the real author and dates;
-- no prices or percentages (D06), except the exact strings listed in the post's `figures`, each quoted in a `claims` line: third-party research figures, other companies' published prices and the author's own business data, never Flow State's own prices or results (D45); no em or en dashes (D34); "Flow State" as two words (D43);
+- no prices or percentages (D06), except the exact strings listed in the post's `figures`, each quoted in a `claims` line: third-party research figures, other companies' published prices and the author's own business data, never Flow State's own prices or results (D45), except the one client result D53 allows ("over 10 hours a week"); no em or en dashes (D34); "Flow State" as two words (D43);
 - inline links written `[text](https://...)` or `[text](/path/)`;
 - a non-empty claims list.
 

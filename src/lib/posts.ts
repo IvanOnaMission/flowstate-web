@@ -1,4 +1,5 @@
 import { assertPosts, type Post } from "@/lib/post-rules";
+import aiElectricalCertificatesAndTradePaperwork from "@/content/posts/ai-electrical-certificates-and-trade-paperwork";
 import aiReceptionistForTradies from "@/content/posts/ai-receptionist-for-tradies";
 import keyPersonRiskInAiAutomations from "@/content/posts/key-person-risk-in-ai-automations";
 
@@ -10,7 +11,7 @@ import keyPersonRiskInAiAutomations from "@/content/posts/key-person-risk-in-ai-
  * To add a post, follow docs/sops/blog-posts.md (or run /seo-draft): write
  * src/content/posts/<slug>.ts and import it here, at the top.
  */
-export const posts: readonly Post[] = [keyPersonRiskInAiAutomations, aiReceptionistForTradies];
+export const posts: readonly Post[] = [aiElectricalCertificatesAndTradePaperwork, keyPersonRiskInAiAutomations, aiReceptionistForTradies];
 
 /** The one place a post's URL is built. */
 export const postPath = (slug: string) => `/blog/${slug}/`;
