@@ -99,15 +99,15 @@ Score = D x G x F (maximum 125). Triage: Johan writes build, park or reject in t
 | 2 | AI phone answering for electricians (`/ai-answering-for-electricians/`) | 5 | 4 | 3 | 60 | 1 | sourced | park |
 | 3 | Fergus or Tradify: what you can automate (`/guides/fergus-or-tradify-automation/`) | 3 | 3 | 5 | 45 | 1 | sourced | build (January: December cap full, Johan 2026-12-01) |
 | 4 | Is AI worth it for a trade business? (`/guides/is-ai-worth-it-for-trades/`) | 3 | 3 | 5 | 45 | 2 | sourced | build (21 Dec) |
-| 5 | ServiceM8 vs Simpro: what you can automate (`/guides/servicem8-vs-simpro-automation/`) | 3 | 3 | 5 | 45 | 1 | pending | park |
+| 5 | ServiceM8 vs Simpro: what you can automate (`/guides/servicem8-vs-simpro-automation/`) | 3 | 3 | 5 | 45 | 1 | API facts only: no ServiceM8 build yet (D58) | park |
 | 6 | Fergus vs Simpro: what you can automate (`/guides/fergus-vs-simpro-automation/`) | 2 | 3 | 5 | 30 | 1 | sourced | park |
 | 7 | Tradify automation (`/tradify-automation-for-trades/`) | 3 | 3 | 3 | 27 | 1 | sourced | park |
-| 8 | Invoice follow-up automation (`/invoice-follow-up-automation/`) | 3 | 3 | 3 | 27 | 1 | partly sourced | park |
-| 9 | ServiceM8 automation (`/servicem8-automation-for-trades/`) | 3 | 3 | 3 | 27 | 1 | pending | park |
+| 8 | Invoice follow-up automation (`/invoice-follow-up-automation/`) | 3 | 3 | 3 | 27 | 1 | partly sourced: can chase overdue invoices (D58); how, and for whom, not answered | park |
+| 9 | ServiceM8 automation (`/servicem8-automation-for-trades/`) | 3 | 3 | 3 | 27 | 1 | API facts only: no ServiceM8 build yet (D58) | park |
 | 10 | AI for plumbers in NZ (`/ai-for-plumbers/`) | 3 | 3 | 3 | 27 | 1 | none yet: no plumbing clients (D52) | park |
-| 11 | AI automation for NZ trade businesses (`/ai-for-trades-businesses/`) | 2 | 4 | 3 | 24 | 1 | sourced (D12 part pending) | park |
+| 11 | AI automation for NZ trade businesses (`/ai-for-trades-businesses/`) | 2 | 4 | 3 | 24 | 1 | sourced (D12 part pending); trades so far electrical plus a welding company (D58) | park |
 | 12 | AI automation in Auckland (`/ai-automation-auckland/`) | 2 | 4 | 3 | 24 | 1 | pending (D12, D42 wording); Ivan approved the page (D56) | park |
-| 13 | AroFlo automation (`/aroflo-automation-for-trades/`) | 2 | 3 | 3 | 18 | 1 | sourced | park |
+| 13 | AroFlo automation (`/aroflo-automation-for-trades/`) | 2 | 3 | 3 | 18 | 1 | sourced (API facts only: no AroFlo build yet, D58) | park |
 | 14 | Automatic review requests for tradies (`/review-requests-for-tradies/`) | 2 (estimate) | 3 | 3 | 18 | 1 | sourced (D12 figure pending) | park |
 | 15 | AI for HVAC businesses in NZ (`/ai-for-hvac-businesses/`) | 2 (estimate) | 3 | 3 | 18 | 1 | none yet: no HVAC clients (D52) | park |
 
@@ -262,7 +262,7 @@ Received 2026-11-30 from Ivan, in prospects' words (`docs/interviews/ivan-answer
 | "How does it work? And what AI do you suggest?" | live `/questions/` and `/services/`; improvement I6 | D54 (a) |
 | "Does it only do quoting, or can it help with emails and invoicing too?" | row 8 (invoices); live `/services/` | Ivan didn't answer it; D25 covers drafted emails and invoices |
 | "Does it work with Fergus / Simpro? And is it better then there internal ai?" | row 6; live `/fergus-automation/`, `/simpro-automation/`; improvement I6 | D25 (h), (i); D54 (b) |
-| "Have you helped other electrical companies? Got an example you can show?" | live `/ai-for-electricians/`, row 12 | D53 (proposed, no names), D54 (c) |
+| "Have you helped other electrical companies? Got an example you can show?" | live `/ai-for-electricians/`, row 12 | D53 (settled: clients may be named, "over 10 hours a week" allowed), D54 (c) |
 
 Per the rule below, rows 6 and 8 each get +1 Demand at the January triage (re-ranked then, not now, so the December build order stands).
 
