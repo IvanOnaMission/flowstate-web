@@ -2,7 +2,7 @@
 title: Index check, November 2026
 purpose: Google and Bing index state of every sitemap URL (playbook-gaps step 1, issue 74)
 read_when: planning pages, the 7 Dec recheck, or the monthly sweep
-updated: 2026-11-30
+updated: 2026-12-01
 audience: [Ivan, Johan, agents]
 status: active
 stability: changing
@@ -65,6 +65,16 @@ Google URL Inspection of `/blog/ai-receptionist-for-tradies/` (live since 27 Nov
 - 2026-11-30, minutes later, on Johan's instruction ("do all of these"): Claude pressed Request indexing in Google for the post ("URL was added to a priority crawl queue"). URL Inspection by then showed "Discovered - currently not indexed", with `sitemap.xml` as the referring sitemap, so Google had read the resubmitted sitemap. Claude also resubmitted `sitemap.xml` in Bing Webmaster Tools (accepted, "Processing"; Bing had last crawled it 27 Nov and lists 20 URLs, so it already knew the post).
 
 Next: then URL Inspection again 3 to 7 days later (by 7 Dec, with the `site:` check).
+
+## Blog posts 3 and 4, 2026-12-01
+
+Released 1 Dec (D61, PR 123): `/blog/ai-electrical-certificates-and-trade-paperwork/` and `/blog/which-job-software-can-you-automate/`. Done by Claude in Johan's logged-in Chrome on his instruction ("do all these things"), the same evening:
+
+- Google URL Inspection, both: "URL is not on Google", unknown to Google, no referring sitemap. Request indexing pressed for both (post 4 "added to a priority crawl queue", post 3 "Indexing requested").
+- Google Search Console: `sitemap.xml` resubmitted ("Sitemap submitted successfully"; last read was 30 Nov, 20 pages).
+- Bing Webmaster Tools: `sitemap.xml` resubmitted (status Processing), and both URLs submitted through URL Submission ("2 URLs submitted").
+
+Next: URL Inspection again 7 to 10 Dec for posts 2, 3 and 4.
 
 ## Actions
 
