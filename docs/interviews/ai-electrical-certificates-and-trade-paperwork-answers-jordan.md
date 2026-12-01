@@ -265,3 +265,13 @@ Jordan Statham is Partner, Business Strategy at Flow State. He is a registered e
 ```
 
 ---
+
+2026-12-01 (15:05, Slack #mktg-seo), Jordan's reply to Johan's notes, word for word:
+
+> 1. "...their registration numbers" in the CoC list reads as if every worker's number goes on it; reg 67(2)(d) asks for the issuer's number only.
+> this is correct - we're meant to list the numbers of everyone who was on site.
+> 2. yep add if you want, thats all correct.
+>
+> image attached
+
+Note 2 referred to: the ESC has to be issued within 20 working days of connection (reg 74C), the Record of Inspection goes to the client within 20 working days and is kept 7 years (reg 72A), and WorkSafe lets an inspector hand data entry to a Delegated Authority. Image: P1555332_Web Size.jpg, now the post's hero.
