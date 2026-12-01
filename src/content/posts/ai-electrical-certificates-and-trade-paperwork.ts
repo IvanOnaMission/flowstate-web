@@ -92,7 +92,7 @@ const post: Post = {
             "Both together. The certificate is made at the moment you invoice, so the invoice and the certificate reach the client in the same email. Flow State finds that nice and clean. The client gets everything they need at once.",
           ],
         },
-        "Whichever you pick, watch the clock. The Electricity (Safety) Regulations give you 20 days after finishing the work to get a copy of the CoC to the client, and 20 working days after issuing an ESC. Flow State can set the workflow to whatever gets the paperwork into your clients' hands on time.",
+        "Whichever you pick, watch the clock. The Electricity (Safety) Regulations give you 20 days after finishing the work to get a copy of the CoC to the client, and 20 working days after issuing an ESC. The ESC itself has to be issued within 20 working days of the connection. Flow State can set the workflow to whatever gets the paperwork into your clients' hands on time.",
       ],
     },
     {
@@ -131,6 +131,7 @@ const post: Post = {
       q: "Can I lodge a Record of Inspection with WorkSafe without retyping the job?",
       a: [
         "Yes, with one rule that matters. The Electricity (Safety) Regulations say the details of high-risk electrical work must be lodged on WorkSafe's high-risk database by the person who inspected the work, within 20 working days of the Record of Inspection. WorkSafe decides what details go in and how, so check WorkSafe's own terms for the database as well.",
+        "The Record of Inspection has its own clock too: a copy goes to the client within 20 working days after it is issued, and you keep it for 7 years. WorkSafe also lets an inspector hand the data entry to a Delegated Authority.",
         "So Flow State keeps the inspector as the one who lodges it. Here's how the setup Flow State has built for inspectors works:",
         {
           list: [
@@ -212,18 +213,18 @@ const post: Post = {
     "If your paperwork is eating your evenings, [Flow State is happy to have a look](https://flowstate.net.nz/services/) at how much of it a system could draft for you. A quick chat, no pitch deck.",
   image: {
     src: "/assets/blog/ai-electrical-certificates-and-trade-paperwork/hero.jpg",
-    alt: "Ivan Barnett at a desk in a hi-vis top, working on a laptop, with a client standing beside the desk looking at the screen",
+    alt: "An electrician in an orange hi-vis vest and cap working at an open switchboard with numbered circuit labels",
     width: 1600,
-    height: 1001,
+    height: 1200,
   },
   claims: [
-    "Every line of the post: Jordan's copy, docs/interviews/ai-electrical-certificates-and-trade-paperwork-answers-jordan.md (sent 2026-12-01), published as written; only formatting changed: the Block, Chase and Both together paragraphs (bold in the copy) became a list, and in the WorkSafe section (L98 to L104) the sentence starting \"So yes, Flow State can set it up\" was split from its paragraph and moved first, as \"Yes, ...\", so the H2 opens with its answer",
+    "Every line of the post: Jordan's copy, docs/interviews/ai-electrical-certificates-and-trade-paperwork-answers-jordan.md (sent 2026-12-01), published as written; only formatting changed: the Block, Chase and Both together paragraphs (bold in the copy) became a list, and in the WorkSafe section (L98 to L104) the sentence starting \"So yes, Flow State can set it up\" was split from its paragraph and moved first, as \"Yes, ...\", so the H2 opens with its answer; three sentences added from Jordan's reply (Slack, 2026-12-01 15:05, saved at the end of the answers file): the ESC issued within 20 working days of connection (in the invoicing section), and the Record of Inspection copy to the client within 20 working days after it is issued, kept 7 years, and WorkSafe's Delegated Authority (in the lodging section)",
     "Byline, title and author bio: D46 (the bio in the copy, L203, matches it word for word)",
     "Flow State claims (how certificate systems are built, the inspector setup, the three invoice modes built for other businesses): Jordan as co-founder, D48 (settled by Ivan 2026-11-30)",
     "A person approves and signs every certificate (L26, L122, L141, L169, FAQ): how certificate systems are designed, not D50's held onboarding promise \"a person checks every draft for the first month\" (Johan, 2026-12-01)",
     "Jordan's own electrical business (doesn't block invoices, L84; the solar pack, L151): named as his own business, never a client (D42)",
-    "Electricity (Safety) Regulations 2010, regs 66, 67 (CoC contents), 74A (ESC contents), the 20-day and 20-working-day delivery limits, the 20-working-day lodging rule for a Record of Inspection and keeping copies 7 years: Jordan's summary (L53 to L78, L94, L126, L141, L191, L195), checked by an independent verifier against the current regulations on legislation.govt.nz (regs 66, 67, 74A, 74E, 74F, 74G) on 2026-12-01: all correct; the words their registration numbers (L59) slightly over-states reg 67(2)(d), left in and flagged to Jordan",
-    "Hero photo: Ivan's real photo (Ivan with a client, as on the homepage) already on the site (public/assets/real/hero-home_01_16x10.jpg), Johan's call 2026-12-01; Jordan's brief asked for a switchboard shot, to be swapped in when he sends one",
+    "Electricity (Safety) Regulations 2010, regs 66, 67 (CoC contents), 74A (ESC contents), the 20-day and 20-working-day delivery limits, the 20-working-day lodging rule for a Record of Inspection and keeping copies 7 years: Jordan's summary (L53 to L78, L94, L126, L141, L191, L195), checked by an independent verifier against the current regulations on legislation.govt.nz (regs 66, 67, 74A, 74E, 74F, 74G) on 2026-12-01: all correct; the words their registration numbers (L59) was flagged to Jordan as possibly over-stating reg 67(2)(d); Jordan replied (2026-12-01) that everyone on site is listed, so it stays as written. Additions from the verifier's notes, confirmed correct by Jordan: reg 74C (ESC within 20 working days of connection), reg 72A (Record of Inspection to the client within 20 working days after it is issued, kept 7 years), WorkSafe's Delegated Authority",
+    "Hero photo: Jordan's own switchboard photo (P1555332_Web Size.jpg, Slack 2026-12-01 15:05), resized to 1600 wide; the person is not named in the alt",
     "No prices or percentages; numbers on the page are legal time limits, regulation numbers and Jordan's worked example (red 27, 32 amp RCBO, 0.48), so no figures list (D45)",
   ],
 };
