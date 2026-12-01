@@ -1,6 +1,7 @@
 import AnswerPage, { answerMetadata } from "@/components/AnswerPage";
 
 // Ivan's answers Q1 to Q3 (docs/content/answers-batch-1.md). No prices or figures (D06).
+// Exception: the last line of "Is AI worth it for a business with 1 to 5 staff?" is an added referral to Jordan's post, not Ivan's answer (docs/plans/2026-12-02-blog-post-5.md).
 const page = {
   title: "How much does AI automation cost for a small trade business in NZ?",
   description: "Flow State has no set price list. The cost comes from what the problem is costing you, as a one-off fee or monthly retainer, and the build must pay for itself.",
@@ -27,6 +28,7 @@ const page = {
       a: [
         "Yes. AI is worth it for any size of business, from one person up to a big company. What it does is take the repetitive parts of someone's job off them, the stuff they don't need to be doing anymore, so they can spend that time on the higher-priority work that grows the business.",
         "In a 1 to 5 person business that's usually the owner doing the quoting, invoicing and chasing on top of the actual work, so that's where it helps the most. For a small team Flow State would start with the one or two jobs that eat the most time rather than building everything at once.",
+        "Jordan Statham, a Partner at Flow State, sets out [how to work out whether AI is worth it](/blog/is-ai-worth-it-for-trades/) on your own numbers.",
       ],
     },
   ],
