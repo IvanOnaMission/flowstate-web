@@ -10,7 +10,7 @@ owner: Johan
 supersedes: none
 ---
 
-Fifteen candidate pages, ranked. The top row scores 125 and the bottom three 18. No page gets written until Johan marks it "build" (D03), and December takes at most four (D30, proposed). Most demand evidence is autocomplete strings, because Search Console data is thin and mostly brand searches.
+Fifteen candidate pages, ranked. The top row scores 125 and the bottom three 18. No page gets written until Johan marks it "build" (D03), and December takes at most four (D30, settled 2026-11-30). Most demand evidence is autocomplete strings, because Search Console data is thin and mostly brand searches.
 
 ## Method and inputs
 
@@ -97,17 +97,17 @@ Score = D x G x F (maximum 125). Triage: Johan writes build, park or reject in t
 |---|---|---|---|---|---|---|---|---|
 | 1 | Which job software can you automate? (`/guides/automate-your-job-management-software/`) | 5 | 5 | 5 | 125 | 1 | sourced | build (14 Dec) |
 | 2 | AI phone answering for electricians (`/ai-answering-for-electricians/`) | 5 | 4 | 3 | 60 | 1 | sourced | park |
-| 3 | Fergus or Tradify: what you can automate (`/guides/fergus-or-tradify-automation/`) | 3 | 3 | 5 | 45 | 1 | sourced | build (28 Dec, if similarity passes) |
+| 3 | Fergus or Tradify: what you can automate (`/guides/fergus-or-tradify-automation/`) | 3 | 3 | 5 | 45 | 1 | sourced | build (January: December cap full, Johan 2026-12-01) |
 | 4 | Is AI worth it for a trade business? (`/guides/is-ai-worth-it-for-trades/`) | 3 | 3 | 5 | 45 | 2 | sourced | build (21 Dec) |
-| 5 | ServiceM8 vs Simpro: what you can automate (`/guides/servicem8-vs-simpro-automation/`) | 3 | 3 | 5 | 45 | 1 | pending | park |
+| 5 | ServiceM8 vs Simpro: what you can automate (`/guides/servicem8-vs-simpro-automation/`) | 3 | 3 | 5 | 45 | 1 | API facts only: no ServiceM8 build yet (D59) | park |
 | 6 | Fergus vs Simpro: what you can automate (`/guides/fergus-vs-simpro-automation/`) | 2 | 3 | 5 | 30 | 1 | sourced | park |
 | 7 | Tradify automation (`/tradify-automation-for-trades/`) | 3 | 3 | 3 | 27 | 1 | sourced | park |
-| 8 | Invoice follow-up automation (`/invoice-follow-up-automation/`) | 3 | 3 | 3 | 27 | 1 | partly sourced | park |
-| 9 | ServiceM8 automation (`/servicem8-automation-for-trades/`) | 3 | 3 | 3 | 27 | 1 | pending | park |
+| 8 | Invoice follow-up automation (`/invoice-follow-up-automation/`) | 3 | 3 | 3 | 27 | 1 | partly sourced: can chase overdue invoices (D59); how, and for whom, not answered | park |
+| 9 | ServiceM8 automation (`/servicem8-automation-for-trades/`) | 3 | 3 | 3 | 27 | 1 | API facts only: no ServiceM8 build yet (D59) | park |
 | 10 | AI for plumbers in NZ (`/ai-for-plumbers/`) | 3 | 3 | 3 | 27 | 1 | none yet: no plumbing clients (D52) | park |
-| 11 | AI automation for NZ trade businesses (`/ai-for-trades-businesses/`) | 2 | 4 | 3 | 24 | 1 | sourced (D12 part pending) | park |
+| 11 | AI automation for NZ trade businesses (`/ai-for-trades-businesses/`) | 2 | 4 | 3 | 24 | 1 | sourced (D12 part pending); trades so far electrical plus a welding company (D59) | park |
 | 12 | AI automation in Auckland (`/ai-automation-auckland/`) | 2 | 4 | 3 | 24 | 1 | sourced (D12, D42 wording, D54 c); Ivan approved the page (D56) | build (14 Dec) |
-| 13 | AroFlo automation (`/aroflo-automation-for-trades/`) | 2 | 3 | 3 | 18 | 1 | sourced | park |
+| 13 | AroFlo automation (`/aroflo-automation-for-trades/`) | 2 | 3 | 3 | 18 | 1 | sourced (API facts only: no AroFlo build yet, D59) | park |
 | 14 | Automatic review requests for tradies (`/review-requests-for-tradies/`) | 2 (estimate) | 3 | 3 | 18 | 1 | sourced (D12 figure pending) | park |
 | 15 | AI for HVAC businesses in NZ (`/ai-for-hvac-businesses/`) | 2 (estimate) | 3 | 3 | 18 | 1 | none yet: no HVAC clients (D52) | park |
 
@@ -245,12 +245,12 @@ None. Every candidate has sourced proof or proof Ivan can give in an interview, 
 
 ## Improvements to live pages (not new pages; outside the D30 cap)
 
-- **I1** `/simpro-automation/`: doesn't rank for Q6 or S2, while ez-ai's Simpro page is #4. Lead with D24 (Jordan's Simpro-run business) in the title area. Don't change the title, H1 or URL of a page that already ranks; this one doesn't rank yet.
+- **I1** Done 2026-12-01 (I3: PR 101; others: PR 114), live with the 7 Dec release. `/simpro-automation/`: doesn't rank for Q6 or S2, while ez-ai's Simpro page is #4. Lead with D24 (Jordan's Simpro-run business) in the title area. Don't change the title, H1 or URL of a page that already ranks; this one doesn't rank yet.
 - **I2** Done differently 2026-11-27: the page now 301s to Jordan's post `/blog/ai-receptionist-for-tradies/`, which answers "is it worth it", "AI vs a person" and cost (D44 to D46). Re-check Q4 and Q7 in the next sweep. Original note: `/ai-receptionist-for-tradies/`: #15 for Q7 and absent for S3. Answer "is it worth it" and "AI vs a person" from D25 (k) and (o), with no prices, and add an electricians section if row 2 isn't built.
-- **I3** `/guides/job-software-or-custom-ai/`: Q8 is answered by `/questions/` at #15, not by the guide. Link the guide from the Q8 answer on `/questions/`.
-- **I4** `/ai-for-electricians/`: 47 impressions at #8.3, but absent on Q12. Answer "who can automate admin for an electrician" in its first lines, and link `/guides/ai-quoting-for-electricians/` (today only `/guides/` links to it, and it sits at #20.7).
-- **I6** `/fergus-automation/` and `/simpro-automation/`: answer the prospect question "is it better than Fergus's (or Simpro's) own AI?" with D54 (b), worded as how the setup differs, not as a ranking. Add "how does it work, and which AI?" (D54 (a)) to `/questions/`. Source: Ivan, 2026-11-30.
-- **I5** `/ai-quoting-for-electricians/`: add the wordings "ai trade quote generator" and "ai quoting for tradies" where they fit naturally.
+- **I3** Done 2026-12-01 (I3: PR 101; others: PR 114), live with the 7 Dec release. `/guides/job-software-or-custom-ai/`: Q8 is answered by `/questions/` at #15, not by the guide. Link the guide from the Q8 answer on `/questions/`.
+- **I4** Done 2026-12-01 (I3: PR 101; others: PR 114), live with the 7 Dec release. `/ai-for-electricians/`: 47 impressions at #8.3, but absent on Q12. Answer "who can automate admin for an electrician" in its first lines, and link `/guides/ai-quoting-for-electricians/` (today only `/guides/` links to it, and it sits at #20.7).
+- **I6** Done 2026-12-01 (I3: PR 101; others: PR 114), live with the 7 Dec release. `/fergus-automation/` and `/simpro-automation/`: answer the prospect question "is it better than Fergus's (or Simpro's) own AI?" with D54 (b), worded as how the setup differs, not as a ranking. Add "how does it work, and which AI?" (D54 (a)) to `/questions/`. Source: Ivan, 2026-11-30.
+- **I5** Done 2026-12-01 (I3: PR 101; others: PR 114), live with the 7 Dec release. `/ai-quoting-for-electricians/`: add the wordings "ai trade quote generator" and "ai quoting for tradies" where they fit naturally.
 
 ## Customer-sourced questions (input 5)
 
@@ -262,7 +262,7 @@ Received 2026-11-30 from Ivan, in prospects' words (`docs/interviews/ivan-answer
 | "How does it work? And what AI do you suggest?" | live `/questions/` and `/services/`; improvement I6 | D54 (a) |
 | "Does it only do quoting, or can it help with emails and invoicing too?" | row 8 (invoices); live `/services/` | Ivan didn't answer it; D25 covers drafted emails and invoices |
 | "Does it work with Fergus / Simpro? And is it better then there internal ai?" | row 6; live `/fergus-automation/`, `/simpro-automation/`; improvement I6 | D25 (h), (i); D54 (b) |
-| "Have you helped other electrical companies? Got an example you can show?" | live `/ai-for-electricians/`, row 12 | D53 (proposed, no names), D54 (c) |
+| "Have you helped other electrical companies? Got an example you can show?" | live `/ai-for-electricians/`, row 12 | D53 (settled: clients may be named, "over 10 hours a week" allowed), D54 (c) |
 
 Per the rule below, rows 6 and 8 each get +1 Demand at the January triage (re-ranked then, not now, so the December build order stands).
 
@@ -272,7 +272,8 @@ Answers add 1 to Demand on matching rows and may add new rows.
 
 Questions a post author brought themselves (SOP step 1). Not scored; each is checked against live pages before drafting.
 
-- **J1** "What happens to your automations if the builder leaves?" (key-person risk), with Jordan's eight related questions (hit by a bus, away for a month, who did you make critical, handover pack, month seven, 4pm on a Friday...). Source: Jordan, Slack, 2026-11-30, as a finished post (`docs/interviews/key-person-risk-in-ai-automations-answers-jordan.md`). No live page answers it. Status: in staging, releases Mon 7 Dec (PR 94), plan `docs/plans/2026-11-30-blog-post-2.md`.
+- **J1** "What happens to your automations if the builder leaves?" (key-person risk), with Jordan's eight related questions (hit by a bus, away for a month, who did you make critical, handover pack, month seven, 4pm on a Friday...). Source: Jordan, Slack, 2026-11-30, as a finished post (`docs/interviews/key-person-risk-in-ai-automations-answers-jordan.md`). No live page answers it. Status: live since Mon 30 Nov (PR 94 into staging, weekly release PR 106), plan `docs/plans/2026-11-30-blog-post-2.md`.
+- **J2** "Can AI fill in electrical certificates and trade paperwork?" (CoC, ESC, Record of Inspection), with Jordan's eleven related questions (CoC from job notes, handwritten test results, missing-field check, invoice before certificate, WorkSafe layout, switchboard photo to circuit schedule, auto-send, lodging a Record of Inspection, safe to sign off, solar test sheet, solar handover pack) and six FAQ items. Source: Jordan, Slack, 2026-12-01, as a finished post (`docs/interviews/ai-electrical-certificates-and-trade-paperwork-answers-jordan.md`). No live page answers it. Status: in staging, releases Mon 7 Dec as a fifth December page (D58, PR 117), plan `docs/plans/2026-12-01-blog-post-3.md`.
 
 ## Adjacent issues
 

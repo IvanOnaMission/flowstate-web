@@ -37,6 +37,18 @@ Dated steps from 1 Dec on have one-time scheduled tasks in the Claude desktop ap
 
 Owner **J** = Johan, **A** = agent in a session with Johan, **Iv** = Ivan, **Jo** = Jordan.
 
+### Independent mode (Johan, 2026-11-30)
+
+Johan in session 2026-11-30: "I want to do as much as possible and be as independent as possible. I only want to contact Ivan or Jordan for absolutely necessary things." This overrides the steps below where they differ.
+
+- **Contact rule.** No chasers or new questions to Ivan or Jordan. The follow-up already sent to Ivan stays open; if he never answers, the fallback in "Blocked or not ours" applies. Jordan's three build rows stay with him, but nothing waits on him (next point). The photographer question is dropped (Ivan's spend, already asked by Jordan).
+- **December's four pages:** post 2 (7 Dec), the Auckland page (D56, 14 Dec, written by A from D42, D54 and D25 with no new input), row 1 (14 Dec if Jordan's answers arrive by Wed 9 Dec), row 4 (21 Dec). If Jordan hasn't sent row 1 by 9 Dec, A writes it as a Flow State guide under `/guides/` from the sourced Fergus, Simpro, AroFlo, Tradify and Xero facts (D25(h) to (j), D24, D54(b)), and his answers, when they come, go to a later post. Row 3 (Fergus or Tradify) moves to January.
+- **Site lines Ivan already cleared** go out in the 7 Dec release: the weekly live session (D55), the "don't train on your data by default" line (D51 wording), and the prospect-answer claims (D54).
+- **Contact form leads into the CRM:** add `contact` to the forwarded forms in `netlify/functions/submission-created.mjs` (Johan's call, site tooling).
+- **Docs:** `docs/brief.md` and `docs/mvp-plan.md` written from this plan, the status doc and Jordan's playbook, instead of waiting for his T-plan. D30 settled by Johan. The clips decision renumbered D57 (D49 is the held reviews).
+- **Release:** the 30 Nov scheduled weekly release did not run (no workflow runs listed on 2026-11-30 at 12:55 NZDT). Fix it before 7 Dec, or run it by hand.
+- **What still needs Johan's hands:** sending or posting anything (Google, LinkedIn, pitches, partner replies), logins and sign-ups (Fergus Partner Portal, Claude Team invite), photo uploads on Google, listening to the talk 02 dips, and Ivan's 27 Nov email text for D57.
+
 ### This week: Mon 30 Nov to Sun 6 Dec
 
 1. **Done 2026-11-30: send Jordan the build rows.** Sent in #mktg-seo.
