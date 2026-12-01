@@ -2,7 +2,7 @@
 title: Decision Log
 purpose: Single source of truth for settled, proposed and open decisions
 read_when: before any public change, pricing, naming or targeting work
-updated: 2026-11-30
+updated: 2026-12-01
 audience: [Ivan, Johan, agents]
 status: active
 stability: changing
@@ -14,6 +14,7 @@ Ivan answered ten setup questions (D01-D09). On 2026-11-23 Johan settled the doc
 
 | id | date | decision | why | decided by | status | source | replaces |
 |---|---|---|---|---|---|---|---|
+| D58 | 2026-12-01 | Jordan's third blog post (`/blog/ai-electrical-certificates-and-trade-paperwork/`) goes out in the 7 Dec weekly release as a fifth new page for December, over D30's cap of four. A one-off exception for this post; D30 itself is unchanged (settled) | The post is finished, first-hand and answers a question no live page covers; Johan chose not to hold it to January | Johan (content, D03) | settled | Johan in session 2026-12-01 ("Go over the cap in Dec", release "7 Dec") | none |
 | D57 | 2026-11-30 | Eight of Jordan's clips may be posted on the Flow State LinkedIn page as edited (cuts, dips and cards as in `docs/content/linkedin-clips.md`): interviews 01, 03, 06 and 09 and talks 04, 06, 17 and 20, the rows marked "cleared" in its tracker. Cleared in those clips' audio and pictures, as far as they appear there: the `CLIPS.md` flags (Jordan's reported results in his own business, staff references, call recording, the EWRB standards, the Ivan endorsement, use of the Mastercraft footage), his own estimates of time saved and output, and the review count (D12). Post text repeats none of his figures or results unless another D-row backs them. The other 19 clips are not covered and need their own clearance before posting | Every `CLIPS.md` "needs care" flag needed Ivan's answer before posting; Johan cut the list to eight (2026-11-30) | Ivan | settled | Ivan, Slack DM to Johan, 2026-11-30 15:57: "yep all 8 of Jordan's clips are good to go on the Flowstate LinkedIn page as edited" | none |
 | D56 | 2026-11-30 | Build a page aimed at Auckland businesses (backlog row 12, `/ai-automation-auckland/`). It counts toward D30's page cap and still needs proof of its own: the Auckland electrical business is Jordan's own (D42), so it's "one Auckland electrical business", never a client, and the "95%" figure stays off (D06) | A location page is a targeting choice; three baseline competitors have Auckland pages | Ivan | settled | Ivan, Slack DM to Johan, 2026-11-30 10:29 (`docs/interviews/ivan-answers-2026-11-30.md`, point 6: "Yes, go for an Auckland page for sure") | none |
 | D55 | 2026-11-30 | The site may mention the free live session Flow State runs every week: one hour, going through use cases, demos and how to get started, with Q&A at the end. The existing sign-up page `/live/` (Tuesday 10am NZ time, Google Meet, presented by Jordan; today an ad page set to noindex) holds the date and link. Where and how the site mentions it is Johan's call (D02, D03). Ivan's phrase "the best AI transformation agency for sparkies" describes the session's agenda; it is not a sourced claim and stays off the site | Ivan asked for it; it gives visitors a free next step besides the 30-minute call | Ivan (offer), Johan (placement) | settled | Ivan, Slack DM to Johan, 2026-11-30 10:29 (`docs/interviews/ivan-answers-2026-11-30.md`, the "Also" line) | none |
