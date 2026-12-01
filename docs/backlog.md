@@ -98,7 +98,7 @@ Score = D x G x F (maximum 125). Triage: Johan writes build, park or reject in t
 | 1 | Which job software can you automate? (built as Jordan's post `/blog/which-job-software-can-you-automate/`) | 5 | 5 | 5 | 125 | 1 | sourced | built, released 1 Dec (D61) |
 | 2 | AI phone answering for electricians (`/ai-answering-for-electricians/`) | 5 | 4 | 3 | 60 | 1 | sourced | park |
 | 3 | Fergus or Tradify: what you can automate (`/guides/fergus-or-tradify-automation/`) | 3 | 3 | 5 | 45 | 1 | sourced | build (January: December cap full, Johan 2026-12-01) |
-| 4 | Is AI worth it for a trade business? (built as Jordan's post `/blog/is-ai-worth-it-for-trades/`) | 3 | 3 | 5 | 45 | 2 | sourced | built, release 2 Dec by hand (D62) |
+| 4 | Is AI worth it for a trade business? (built as Jordan's post `/blog/is-ai-worth-it-for-trades/`) | 3 | 3 | 5 | 45 | 2 | sourced | live 2 Dec, released by hand (D62) |
 | 5 | ServiceM8 vs Simpro: what you can automate (`/guides/servicem8-vs-simpro-automation/`) | 3 | 3 | 5 | 45 | 1 | API facts only: no ServiceM8 build yet (D59) | park |
 | 6 | Fergus vs Simpro: what you can automate (`/guides/fergus-vs-simpro-automation/`) | 2 | 3 | 5 | 30 | 1 | sourced | park |
 | 7 | Tradify automation (`/tradify-automation-for-trades/`) | 3 | 3 | 3 | 27 | 1 | sourced | park |

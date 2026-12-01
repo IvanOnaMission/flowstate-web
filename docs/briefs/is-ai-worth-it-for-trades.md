@@ -19,7 +19,7 @@ Linked from: add one inline link from each of `/blog/` (automatic), post 2's "Mo
 Demand evidence: string exists: autocomplete, 26 Nov (no volume)
 Scores: D 3 G 3 F 5 = 45        Proof gate: pass (answers come from Jordan's own work; a new Flow State client claim goes under D48 rules)
 Gate likely to fail: 2, naming: name Flow State inside each claim
-Publishing: Release 2 Dec by hand (D62), not the planned Mon 21 Dec release. Lives at `/blog/<slug>/` (D44), author Jordan (D46), template in `src/lib/post-rules.ts`.
+Publishing: Released 2 Dec by hand (D62), not at the planned Mon 21 Dec release. Lives at `/blog/<slug>/` (D44), author Jordan (D46), template in `src/lib/post-rules.ts`.
 
 ## Questions the page answers
 
