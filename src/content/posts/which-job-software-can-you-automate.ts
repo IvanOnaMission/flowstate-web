@@ -3,7 +3,7 @@ import type { Post } from "@/lib/post-rules";
 /**
  * Jordan's fourth post, as he wrote it (docs/interviews/which-job-software-can-you-automate-answers-jordan.md).
  * Flow State lines rest on Jordan as co-founder (D48). Plan: docs/plans/2026-12-01-blog-post-4.md.
- * One sentence is not Jordan's: the referral disclosure after the Simpro pick (D60).
+ * One sentence is not Jordan's: the referral disclosure after the Simpro pick (D60; Fergus clause cut, D63).
  */
 const post: Post = {
   slug: "which-job-software-can-you-automate",
@@ -14,6 +14,7 @@ const post: Post = {
   card: "Which job management software trade businesses can connect AI and automations to, compared by API, instant alerts, and what each company's terms allow.",
   author: "jordan",
   published: "2026-12-01",
+  updated: "2026-12-02",
   intro:
     "Most trade businesses pick their job software on features and price. If you want AI and automation doing some of your admin, there's a better test: what can the software actually be connected to? Flow State read 14 of the pages that rank on Google in New Zealand for job software searches in December 2026, and none of them mentions an API, Zapier, webhooks, or n8n. So here's the answer, product by product.",
   directAnswer:
@@ -23,7 +24,7 @@ const post: Post = {
       q: "What is the best job management software in New Zealand?",
       a: [
         "For automation, Flow State's pick is Simpro. The reason is its API.",
-        "So you know: Flow State is a Fergus referral partner and has applied to Simpro's partner programme, and both pay a fee for referrals.",
+        "So you know: Flow State has applied to Simpro's partner programme, which pays a fee for referrals.",
         "An API is a published door that lets outside software read and write the data inside your job software. Inside any job system you've got quotes, invoices, jobs, the catalogue, pre-builds, and so on. Each of those areas that the outside can reach is called an endpoint. The more endpoints, and the more of them you can write to as well as read, the more an automation can do for you.",
         "Simpro has the widest API of any product Flow State looked at: customers, sites, leads, quotes, jobs, schedules, timesheets, the catalogue, pre-builds, stock, supplier orders, invoices, and payments. It has been building it for years, and it shows.",
         "The catch is its terms, the strictest Flow State found. Simpro now sells its own AI agents, and its API licence lets it cut off an outside tool it decides overlaps with its own products. It also bans using API data to train AI models. Read them before you build anything on it.",
@@ -230,7 +231,7 @@ const post: Post = {
   },
   claims: [
     "Every line of the post except one: Jordan's copy, docs/interviews/which-job-software-can-you-automate-answers-jordan.md (sent 2026-12-01), published as written apart from the cuts below; only formatting changed: the bold lead-ins in the choosing list (L60 to L63) and the bold labels of the comparison paragraphs (L71 to L79, made a list) and of the AI price list (L121 to L123) are plain text, since the renderer has no bold; cuts (Johan's rule: a wrong or unconfirmed minor line is cut, never rewritten, and listed for Jordan; details in docs/plans/2026-12-01-blog-post-4.md): (1) \"Its NZ pricing page lists the Open API as included\" (L34), as the page lists it among available integrations next to paid add-ons and never says included; (2) \"AroFlo's terms give you 180 days after you leave to export your data. Simpro's give you 30 days to get a backup.\" (L143), as AroFlo's 180 days is its help centre's data-retention period, not a terms export window, and the Simpro sentence can't stand without it; (3) the FAQ \"Does NextMinute have AI yet?\" (L221 to L223), as NextMinute's read-only AI-assistant connector is already live on its integrations page; (4) the words \"and Fergus AI\" from the Fergus FAQ answer (L231), as Fergus's help centre (help.fergus.com/en/articles/16935791, 13 Sept 2026) still lists Fergus AI as \"Coming soon\" and in beta; Fergus Assistant's September 2026 launch is in Fergus's 2026 release notes",
-    "The one sentence that isn't Jordan's: \"So you know: Flow State is a Fergus referral partner and has applied to Simpro's partner programme, and both pay a fee for referrals.\" Added by Johan's decision (D60, 2026-12-01). Facts: Fergus accepted Flow State as a Bronze referral partner on 2026-11-26; the Simpro partner application was submitted 2026-11-26 with no reply as at 2026-11-30, and Flow State chose Simpro's referral fee (D27) (docs/status.md, Focus 3)",
+    "The one sentence that isn't Jordan's: \"So you know: Flow State has applied to Simpro's partner programme, which pays a fee for referrals.\" Added by Johan's decision (D60, 2026-12-01); its Fergus clause (\"is a Fergus referral partner\") was cut on 2026-12-02 (D63) after Jordan said Flow State is a Service Ninja referral partner, not a Fergus one, pending Ivan's confirmation. Facts: the Simpro partner application was submitted 2026-11-26 with no reply as at 2026-11-30, and Flow State chose Simpro's referral fee (D27) (docs/status.md, Focus 3)",
     "Byline, title and author bio: D46 (the bio in the copy, L243, matches it word for word)",
     "Flow State claims (its pick and views, the research it did, browser automation, moving automations to new software, checking terms before building): Jordan as co-founder, D48 (settled by Ivan 2026-11-30); no ServiceM8 or AroFlo build is implied (D59)",
     "Vendor facts (APIs, instant alerts, connectors, MCP, terms, data export, company facts): Jordan's research as sent (L30 to L48, L69 to L81, L143, L151, L159, L169 to L199, FAQ L209 to L235), each checked by an independent verifier against the vendor's own pages on 2026-12-01 (results in docs/plans/2026-12-01-blog-post-4.md)",
