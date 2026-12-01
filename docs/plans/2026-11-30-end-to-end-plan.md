@@ -2,7 +2,7 @@
 title: End-to-end plan, SEO and AI visibility (Dec 2026 to Jan 2027)
 purpose: What is done against the goal, and the dated path for everything left, by owner
 read_when: planning the week, deciding what to do next, resuming after a break
-updated: 2026-11-30
+updated: 2026-12-02
 audience: [Johan, agents]
 status: active
 stability: changing
@@ -43,6 +43,7 @@ Johan in session 2026-11-30: "I want to do as much as possible and be as indepen
 
 - **Contact rule.** No chasers or new questions to Ivan or Jordan. The follow-up already sent to Ivan stays open; if he never answers, the fallback in "Blocked or not ours" applies. Jordan's three build rows stay with him, but nothing waits on him (next point). The photographer question is dropped (Ivan's spend, already asked by Jordan).
 - **December's four pages:** post 2 (7 Dec), the Auckland page (D56, 14 Dec, written by A from D42, D54 and D25 with no new input), row 1 (14 Dec if Jordan's answers arrive by Wed 9 Dec), row 4 (21 Dec). If Jordan hasn't sent row 1 by 9 Dec, A writes it as a Flow State guide under `/guides/` from the sourced Fergus, Simpro, AroFlo, Tradify and Xero facts (D25(h) to (j), D24, D54(b)), and his answers, when they come, go to a later post. Row 3 (Fergus or Tradify) moves to January.
+  Update 2026-12-02: row 4 went to release on 2 Dec instead (D62); the 21 Dec release carries no new page unless one is added.
 - **Site lines Ivan already cleared** go out in the 7 Dec release: the weekly live session (D55), the "don't train on your data by default" line (D51 wording), and the prospect-answer claims (D54).
 - **Contact form leads into the CRM:** add `contact` to the forwarded forms in `netlify/functions/submission-created.mjs` (Johan's call, site tooling).
 - **Docs:** `docs/brief.md` and `docs/mvp-plan.md` written from this plan, the status doc and Jordan's playbook, instead of waiting for his T-plan. D30 settled by Johan. The clips decision renumbered D57 (D49 is the held reviews).
