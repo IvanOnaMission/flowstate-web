@@ -7,7 +7,8 @@ import { site, callPromise } from "@/lib/site";
 
 // The FAQ hub: short answers to Ivan's batch 1 questions (docs/content/answers-batch-1.md, D25),
 // each linking to the page that answers it in full. Held: Q15 hosting, Q16 package terms, Q14 draft
-// checks and "Flow State fixes it", the D16 receptionist line.
+// checks and "Flow State fixes it", the D16 receptionist line. Added 2026-11-30: D51 (training wording,
+// keep it exact), D54 (b) and (c), D55 (live session). Added 2026-12-01: D54 (a) (how it works, which AI).
 type Item = { q: string; a: string; more?: { href: string; label: string } };
 
 const groups: { title: string; items: Item[] }[] = [
@@ -34,7 +35,8 @@ const groups: { title: string; items: Item[] }[] = [
     title: "Job software",
     items: [
       { q: "What can you automate in Fergus?", a: "Through Fergus's API, Flow State can create quotes from you talking into your phone, update jobs, schedule work and pull job and financial info together. Fergus's API doesn't do invoices or payments, so those run through Xero.", more: { href: "/fergus-automation/", label: "Fergus automation" } },
-      { q: "What can you automate in Simpro?", a: "Flow State can automate quotes, invoices, payments, suppliers, purchase orders and stock, on Simpro's Premium plan with Simpro's approval. Jordan, who looks after strategy at Flow State, runs his electrical business fully automated through Simpro.", more: { href: "/simpro-automation/", label: "Simpro automation" } },
+      { q: "What can you automate in Simpro?", a: "Flow State can automate quotes, invoices, payments, suppliers, purchase orders and stock, on Simpro's Premium plan with Simpro's approval. Jordan, who looks after strategy at Flow State, runs his electrical business fully automated through Simpro, and saves over 35 hours a week of manual admin.", more: { href: "/simpro-automation/", label: "Simpro automation" } },
+      { q: "How is Flow State different from the AI built into Fergus or Simpro?", a: "The AI inside Fergus or Simpro only works inside that job software. The system Flow State sets up gives the AI the context of your whole business: all the software you use, your emails, job management software, calendar, quoting platform and business knowledge. So it works like an employee who understands everything, not one who only sees the job software.", more: { href: "/guides/job-software-or-custom-ai/", label: "Job software or custom AI" } },
       { q: "Does it work with Tradify, ServiceM8, AroFlo or Xero?", a: "Yes, Flow State can work with any job management software. Xero and AroFlo have full API access. Tradify doesn't, so there the AI works through the browser, which is more fiddly and can break when the screens change.", more: { href: "/guides/job-software-or-custom-ai/", label: "Job software or custom AI" } },
     ],
   },
@@ -43,6 +45,7 @@ const groups: { title: string; items: Item[] }[] = [
     items: [
       { q: "Will AI sound robotic to my customers?", a: "Not if it's set up right. Flow State builds a voice profile from your meetings, emails and texts, so it writes the way you talk, with a different tone for a supplier than a new customer. You can tell it which words to use and never use. Everything goes out from your own email or phone, signed by you, and you see the draft first." },
       { q: "What happens if the AI makes a mistake with a customer?", a: "With Flow State, drafts come to you to approve by default. Anything it isn't sure about gets marked CHECK rather than guessed, and every helper is tested on real past jobs before it goes live. If something Flow State built isn't working right, fixes come within the support agreed for your business." },
+      { q: "Will the AI train on my business data?", a: "The business AI plans Flow State sets up don't train on your data by default. Everything runs on your own accounts, in your name, so you own it." },
       { q: "Do I need to be good with tech to use this?", a: "No. If you can use a phone and send an email you'll be fine. It runs in the background on the software you already use, and the drafts come to you to approve. Flow State does the setup, and support is agreed for your business." },
     ],
   },
@@ -50,7 +53,9 @@ const groups: { title: string; items: Item[] }[] = [
     title: "Getting started",
     items: [
       { q: "Who can automate my trade business in NZ, and what makes Flow State different?", a: `${site.entity} It's trained and backed by a real electrical company that's been automating its own business for the last six years, and it has delivered for 10+ clients across different trades. Flow State builds on the software you already use, and if AI isn't the answer for something, it'll tell you straight. The goal is to be New Zealand's go-to for AI in trade businesses.`, more: { href: "/about/", label: "About Flow State" } },
+      { q: "How does it work, and which AI do you use?", a: "Flow State first works out what your business needs most and what your priorities are, then picks the AI that suits it.", more: { href: "/workflow-diagnostic/", label: "How getting started works" } },
       { q: "What does getting set up look like, and how long does it take?", a: "Flow State starts with a free 30-minute call to work out where the time's going. If it's a fit, Flow State builds a custom implementation plan. Then it builds the foundation: set up the accounts in your name, connect your job software and Xero and build the AI brain of your prices, rules and processes, which takes 2 to 3 days. It runs on your own accounts, so you own it. After that it builds helpers one at a time, each tested on real past jobs.", more: { href: "/workflow-diagnostic/", label: "How getting started works" } },
+      { q: "Can I see what AI can do before I book a call?", a: "Yes. Flow State runs a free live session every week: one hour going through use cases, demos and how to get started, with Q&A at the end.", more: { href: "/live/", label: "Join the free live session" } },
       { q: "What do you need from me to get started?", a: "Flow State just needs 30 minutes to start. Once the build starts, it needs things like your price list, some past quotes and invoices, and access to your job software and Xero, which you log into yourself." },
     ],
   },

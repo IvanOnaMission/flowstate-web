@@ -68,7 +68,7 @@ The template is enforced in code (`src/lib/post-rules.ts`). The build fails if a
 - one H2 per searched question, each opening with a sentence that answers it;
 - "In short" naming Flow State; FAQ of 0, or 3 to 10 questions, rendered and in FAQPage schema word for word;
 - BlogPosting schema with the real author and dates;
-- no prices or percentages (D06), except the exact strings listed in the post's `figures`, each quoted in a `claims` line: third-party research figures, other companies' published prices and the author's own business data, never Flow State's own prices or results (D45); no em or en dashes (D34); "Flow State" as two words (D43);
+- no prices or percentages (D06), except the exact strings listed in the post's `figures`, each quoted in a `claims` line: third-party research figures, other companies' published prices and the author's own business data, never Flow State's own prices or results (D45), except the one client result D53 allows ("over 10 hours a week"); no em or en dashes (D34); "Flow State" as two words (D43);
 - inline links written `[text](https://...)` or `[text](/path/)`;
 - a non-empty claims list.
 
@@ -101,7 +101,7 @@ The yes names the posts: "Publish now: <slug>, <slug>". Johan says it in the ses
 ## How many, how often
 
 - **Jordan can write as fast as he likes.** Approved drafts wait in their PR. Nothing is lost by queueing.
-- **Publishing: no more than 4 new pages a month (D30, proposed; Johan settles it under D03)** until the monthly sweep shows the last batch was indexed and is clean. Then up to 2 a week (proposed with D30, not yet a decision row). December's 4 go out in one or two weekly releases, so the 2026-12-21 run has indexed pages to find.
+- **Publishing: no more than 4 new pages a month (D30, settled by Johan under D03 on 2026-11-30)** until the monthly sweep shows the last batch was indexed and is clean. Then up to 2 a week (proposed with D30, not yet a decision row). December's 4 go out in one or two weekly releases, so the 2026-12-21 run has indexed pages to find.
 - Why not 2 to 4 a week from day one? Jordan's own playbook says publishing cadence is SEO-neutral ("Drip-feeding is better" is folklore, section 11, theme L). It also sets the cap of 4 a month until the sweep shows the batch was indexed and clean (12.5). On a new site, the risk is thin or near-duplicate pages (scaled content abuse), not too few posts. Weekly releases also keep Netlify production deploys to about four a month.
 
 ## Photos
