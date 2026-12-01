@@ -1,11 +1,11 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import type { ReactNode } from "react";
 import SiteNav from "@/components/SiteNav";
 import CallButton from "@/components/CallButton";
 import StructuredData from "@/components/StructuredData";
+import Rich from "@/components/Rich";
 import { site, callPromise } from "@/lib/site";
-import { authors, linkPattern, plain, type Author, type Block, type Post } from "@/lib/post-rules";
+import { authors, plain, type Author, type Block, type Post } from "@/lib/post-rules";
 import { posts, postPath } from "@/lib/posts";
 
 const fallbackImage = "/assets/hero/workshop-hook.jpg";
@@ -35,28 +35,6 @@ export function postMetadata(post: Post): Metadata {
       authors: [authors[post.author].name],
     },
   };
-}
-
-/** Renders [text](href) links inside a string. Links to our own domain become site paths. */
-function Rich({ text }: { text: string }) {
-  const out: ReactNode[] = [];
-  let last = 0;
-  for (const m of text.matchAll(new RegExp(linkPattern.source, "g"))) {
-    const [all, label, raw] = m;
-    const i = m.index ?? 0;
-    if (i > last) out.push(text.slice(last, i));
-    const href = raw.startsWith(site.url) ? raw.slice(site.url.length) || "/" : raw;
-    out.push(
-      href.startsWith("/") ? (
-        <Link key={i} className={a} href={href}>{label}</Link>
-      ) : (
-        <a key={i} className={a} href={href} rel="noopener">{label}</a>
-      ),
-    );
-    last = i + all.length;
-  }
-  if (last < text.length) out.push(text.slice(last));
-  return <>{out}</>;
 }
 
 function Blocks({ blocks }: { blocks: readonly Block[] }) {

@@ -3,9 +3,11 @@ import Link from "next/link";
 import SiteNav from "@/components/SiteNav";
 import CallButton from "@/components/CallButton";
 import StructuredData from "@/components/StructuredData";
+import Rich from "@/components/Rich";
 import { site, callPromise } from "@/lib/site";
 import { answerPages, answersPublished } from "@/lib/answers";
 
+/** An answer paragraph may hold [text](href) links. */
 export type Answer = { q: string; a: readonly string[] };
 
 type Props = {
@@ -60,7 +62,7 @@ export default function AnswerPage({ title, description, path, sections }: Props
             <section key={s.q}>
               <h2 className="h-sec mb-3 mt-14 max-w-[30ch] border-t border-hair pt-9 text-ink">{s.q}</h2>
               {s.a.map((p) => (
-                <p key={p} className="mt-5 max-w-[65ch] text-[1.0625rem] leading-relaxed text-mute">{p}</p>
+                <p key={p} className="mt-5 max-w-[65ch] text-[1.0625rem] leading-relaxed text-mute"><Rich text={p} /></p>
               ))}
             </section>
           ))}
