@@ -1,6 +1,6 @@
 ---
 title: Ivan's answers to the follow-up questions of 2026-11-30, as sent
-purpose: Source for D53 (settled) and D58, and for the page claims they allow
+purpose: Source for D53 (settled) and D59, and for the page claims they allow
 read_when: checking where a client-example, "10 hours a week", scope, invoice-chasing or trades claim came from
 updated: 2026-12-01
 audience: [Johan, agents]

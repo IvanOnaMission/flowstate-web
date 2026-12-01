@@ -99,15 +99,15 @@ Score = D x G x F (maximum 125). Triage: Johan writes build, park or reject in t
 | 2 | AI phone answering for electricians (`/ai-answering-for-electricians/`) | 5 | 4 | 3 | 60 | 1 | sourced | park |
 | 3 | Fergus or Tradify: what you can automate (`/guides/fergus-or-tradify-automation/`) | 3 | 3 | 5 | 45 | 1 | sourced | build (January: December cap full, Johan 2026-12-01) |
 | 4 | Is AI worth it for a trade business? (`/guides/is-ai-worth-it-for-trades/`) | 3 | 3 | 5 | 45 | 2 | sourced | build (21 Dec) |
-| 5 | ServiceM8 vs Simpro: what you can automate (`/guides/servicem8-vs-simpro-automation/`) | 3 | 3 | 5 | 45 | 1 | API facts only: no ServiceM8 build yet (D58) | park |
+| 5 | ServiceM8 vs Simpro: what you can automate (`/guides/servicem8-vs-simpro-automation/`) | 3 | 3 | 5 | 45 | 1 | API facts only: no ServiceM8 build yet (D59) | park |
 | 6 | Fergus vs Simpro: what you can automate (`/guides/fergus-vs-simpro-automation/`) | 2 | 3 | 5 | 30 | 1 | sourced | park |
 | 7 | Tradify automation (`/tradify-automation-for-trades/`) | 3 | 3 | 3 | 27 | 1 | sourced | park |
-| 8 | Invoice follow-up automation (`/invoice-follow-up-automation/`) | 3 | 3 | 3 | 27 | 1 | partly sourced: can chase overdue invoices (D58); how, and for whom, not answered | park |
-| 9 | ServiceM8 automation (`/servicem8-automation-for-trades/`) | 3 | 3 | 3 | 27 | 1 | API facts only: no ServiceM8 build yet (D58) | park |
+| 8 | Invoice follow-up automation (`/invoice-follow-up-automation/`) | 3 | 3 | 3 | 27 | 1 | partly sourced: can chase overdue invoices (D59); how, and for whom, not answered | park |
+| 9 | ServiceM8 automation (`/servicem8-automation-for-trades/`) | 3 | 3 | 3 | 27 | 1 | API facts only: no ServiceM8 build yet (D59) | park |
 | 10 | AI for plumbers in NZ (`/ai-for-plumbers/`) | 3 | 3 | 3 | 27 | 1 | none yet: no plumbing clients (D52) | park |
-| 11 | AI automation for NZ trade businesses (`/ai-for-trades-businesses/`) | 2 | 4 | 3 | 24 | 1 | sourced (D12 part pending); trades so far electrical plus a welding company (D58) | park |
+| 11 | AI automation for NZ trade businesses (`/ai-for-trades-businesses/`) | 2 | 4 | 3 | 24 | 1 | sourced (D12 part pending); trades so far electrical plus a welding company (D59) | park |
 | 12 | AI automation in Auckland (`/ai-automation-auckland/`) | 2 | 4 | 3 | 24 | 1 | pending (D12, D42 wording); Ivan approved the page (D56) | park |
-| 13 | AroFlo automation (`/aroflo-automation-for-trades/`) | 2 | 3 | 3 | 18 | 1 | sourced (API facts only: no AroFlo build yet, D58) | park |
+| 13 | AroFlo automation (`/aroflo-automation-for-trades/`) | 2 | 3 | 3 | 18 | 1 | sourced (API facts only: no AroFlo build yet, D59) | park |
 | 14 | Automatic review requests for tradies (`/review-requests-for-tradies/`) | 2 (estimate) | 3 | 3 | 18 | 1 | sourced (D12 figure pending) | park |
 | 15 | AI for HVAC businesses in NZ (`/ai-for-hvac-businesses/`) | 2 (estimate) | 3 | 3 | 18 | 1 | none yet: no HVAC clients (D52) | park |
 
@@ -273,6 +273,7 @@ Answers add 1 to Demand on matching rows and may add new rows.
 Questions a post author brought themselves (SOP step 1). Not scored; each is checked against live pages before drafting.
 
 - **J1** "What happens to your automations if the builder leaves?" (key-person risk), with Jordan's eight related questions (hit by a bus, away for a month, who did you make critical, handover pack, month seven, 4pm on a Friday...). Source: Jordan, Slack, 2026-11-30, as a finished post (`docs/interviews/key-person-risk-in-ai-automations-answers-jordan.md`). No live page answers it. Status: in staging, releases Mon 7 Dec (PR 94), plan `docs/plans/2026-11-30-blog-post-2.md`.
+- **J2** "Can AI fill in electrical certificates and trade paperwork?" (CoC, ESC, Record of Inspection), with Jordan's eleven related questions (CoC from job notes, handwritten test results, missing-field check, invoice before certificate, WorkSafe layout, switchboard photo to circuit schedule, auto-send, lodging a Record of Inspection, safe to sign off, solar test sheet, solar handover pack) and six FAQ items. Source: Jordan, Slack, 2026-12-01, as a finished post (`docs/interviews/ai-electrical-certificates-and-trade-paperwork-answers-jordan.md`). No live page answers it. Status: in staging, releases Mon 7 Dec as a fifth December page (D58, PR 117), plan `docs/plans/2026-12-01-blog-post-3.md`.
 
 ## Adjacent issues
 
