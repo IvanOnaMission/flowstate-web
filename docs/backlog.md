@@ -95,7 +95,7 @@ Score = D x G x F (maximum 125). Triage: Johan writes build, park or reject in t
 
 | # | page (proposed slug) | D | G | F | score | gate | proof | triage |
 |---|---|---|---|---|---|---|---|---|
-| 1 | Which job software can you automate? (`/guides/automate-your-job-management-software/`) | 5 | 5 | 5 | 125 | 1 | sourced | build (14 Dec) |
+| 1 | Which job software can you automate? (`/blog/which-job-software-can-you-automate/`, Jordan's post 4; was `/guides/automate-your-job-management-software/`) | 5 | 5 | 5 | 125 | 1 | sourced | build (14 Dec): drafted 2026-12-01, plan `docs/plans/2026-12-01-blog-post-4.md` |
 | 2 | AI phone answering for electricians (`/ai-answering-for-electricians/`) | 5 | 4 | 3 | 60 | 1 | sourced | park |
 | 3 | Fergus or Tradify: what you can automate (`/guides/fergus-or-tradify-automation/`) | 3 | 3 | 5 | 45 | 1 | sourced | build (January: December cap full, Johan 2026-12-01) |
 | 4 | Is AI worth it for a trade business? (`/guides/is-ai-worth-it-for-trades/`) | 3 | 3 | 5 | 45 | 2 | sourced | build (21 Dec) |
@@ -117,7 +117,7 @@ Ties are ordered by the rule above. Rows 3, 5 and 6 overlap each other and row 1
 
 ### Row details
 
-**1. Which job software can you automate?** Money page: `/services/`. Linked from `/guides/job-software-or-custom-ai/`, `/fergus-automation/`, `/simpro-automation/`.
+**1. Which job software can you automate?** Status 2026-12-01: Jordan sent it as a finished post (Slack, #mktg-seo, 15:22; `docs/interviews/which-job-software-can-you-automate-answers-jordan.md`), drafted as `/blog/which-job-software-can-you-automate/` for the 14 Dec release, so the 9 Dec fallback isn't needed; plan `docs/plans/2026-12-01-blog-post-4.md`. Money page: `/services/`. Linked from `/guides/job-software-or-custom-ai/`, `/fergus-automation/`, `/simpro-automation/`.
 - Wordings: GSC "job management systems" and "job management"; "best job management software for electricians nz"; "What is the best job management software for tradies?" (People also ask); "fergus integration" (the product strings "tradify integrations", "servicem8 automations" and "aroflo automation" are listed under rows 7, 9 and 13). The two GSC strings count because they are the head terms of this page's subject (job management software), and Google already shows Flow State for them.
 - Evidence: GSC "job management systems" 2 impressions at #3 and "job management" 1 impression at #26 (measured, 7 Sep to 24 Nov; the export doesn't show the landing page). Autocomplete and People also ask, 26 Nov (measured).
 - Scores: D 5 (GSC impressions for the wording "job management"), G 5 (#26 is inside 11 to 30), F 5 (comparison, feeds `/services/`). If Johan doesn't accept the two GSC strings as this page's wordings, it is D 2, G 4, so 40.
