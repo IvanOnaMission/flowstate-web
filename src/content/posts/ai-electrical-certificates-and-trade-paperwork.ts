@@ -12,7 +12,7 @@ const post: Post = {
     "Jordan Statham on how AI drafts and checks electrical certificates and trade paperwork from job notes and photos, and why Flow State keeps a person signing.",
   card: "How AI drafts, checks, and sends compliance certificates for a trade business from job notes, test results, and photos, and why a person still reads and signs every one.",
   author: "jordan",
-  published: "2026-12-07",
+  published: "2026-12-01",
   intro:
     "Paperwork is the job after the job in any trade, and certificates are the part you can't skip. I'm a registered electrician and inspector, so the examples here are electrical: the Certificate of Compliance (CoC), the Electrical Safety Certificate (ESC), and the Record of Inspection. If your trade has its own sign-off paperwork, the same approach is worth a look.",
   directAnswer:
