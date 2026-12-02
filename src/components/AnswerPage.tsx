@@ -74,9 +74,9 @@ export default function AnswerPage({ title, description, path, sections }: Props
           <p className="mt-3 text-sm text-mute">{callPromise}</p>
           <h2 className="mt-14 border-t border-hair pt-9 text-xl font-bold text-ink">More answers</h2>
           <ul className="mt-5 grid gap-3 sm:grid-cols-2">
-            <li><Link className="font-semibold text-atlantic underline underline-offset-4" href="/questions/">All questions tradies ask about AI →</Link></li>
+            <li><Link className="flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href="/questions/">All questions tradies ask about AI →</Link></li>
             {related.map((p) => (
-              <li key={p.href}><Link className="font-semibold text-atlantic underline underline-offset-4" href={p.href}>{p.label} →</Link></li>
+              <li key={p.href}><Link className="flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href={p.href}>{p.label} →</Link></li>
             ))}
           </ul>
         </article>

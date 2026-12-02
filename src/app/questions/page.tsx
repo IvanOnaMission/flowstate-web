@@ -107,7 +107,7 @@ export default function QuestionsPage() {
                   <h3 className="max-w-[40ch] text-lg font-bold text-ink">{i.q}</h3>
                   <p className="mt-3 max-w-[65ch] text-[1.0625rem] leading-relaxed text-mute">{i.a}</p>
                   {i.more && (
-                    <p className="mt-2"><Link className="font-semibold text-atlantic underline underline-offset-4" href={i.more.href}>{i.more.label} →</Link></p>
+                    <p className="mt-2"><Link className="inline-flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href={i.more.href}>{i.more.label} →</Link></p>
                   )}
                 </div>
               ))}

@@ -112,7 +112,7 @@ export default function BlogPost({ post }: { post: Post }) {
       )}
       <main id="main" className="shell py-[clamp(3rem,6vw,5rem)]">
         <article className="max-w-[52rem]">
-          <p className="text-sm font-semibold text-atlantic"><Link href="/blog/">Blog</Link></p>
+          <p className="text-sm font-semibold text-atlantic"><Link className="inline-flex min-h-11 items-center" href="/blog/">Blog</Link></p>
           <h1 className="h-hero mt-3 max-w-[24ch] text-ink">{post.h1}</h1>
           <p className="mt-6 text-sm text-mute">
             By <Link className="font-semibold text-ink" href={author.url}>{author.name}</Link>, {author.title} at Flow State
@@ -166,10 +166,10 @@ export default function BlogPost({ post }: { post: Post }) {
           <AuthorBox author={author} />
           <h2 className="mt-14 border-t border-hair pt-9 text-xl font-bold text-ink">More from the blog</h2>
           <ul className="mt-5 grid gap-3 sm:grid-cols-2">
-            <li><Link className={`font-semibold ${a}`} href="/blog/">All posts →</Link></li>
-            <li><Link className={`font-semibold ${a}`} href="/questions/">Questions tradies ask about AI →</Link></li>
+            <li><Link className={`flex min-h-11 items-center font-semibold ${a}`} href="/blog/">All posts →</Link></li>
+            <li><Link className={`flex min-h-11 items-center font-semibold ${a}`} href="/questions/">Questions tradies ask about AI →</Link></li>
             {related.map((r) => (
-              <li key={r.slug}><Link className={`font-semibold ${a}`} href={postPath(r.slug)}>{r.h1} →</Link></li>
+              <li key={r.slug}><Link className={`flex min-h-11 items-center font-semibold ${a}`} href={postPath(r.slug)}>{r.h1} →</Link></li>
             ))}
           </ul>
         </article>

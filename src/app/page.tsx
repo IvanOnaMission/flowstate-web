@@ -259,7 +259,7 @@ export default function Home() {
               <p className="!mt-6">
                 <Link
                   href="/about/"
-                  className="text-[1rem] font-semibold text-ink underline decoration-hair underline-offset-4 transition-colors duration-200 hover:decoration-atlantic"
+                  className="inline-flex min-h-11 items-center text-[1rem] font-semibold text-ink underline decoration-hair underline-offset-4 transition-colors duration-200 hover:decoration-atlantic"
                 >
                   More about who you&apos;d be working with
                 </Link>
