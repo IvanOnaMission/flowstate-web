@@ -445,7 +445,7 @@ export default function EssentialsQuiz() {
             />
             <p className={styles.small}>
               I&apos;ll use your details to contact you about the call.{" "}
-              <Link href="/quoting-privacy/">Privacy notice</Link>. Or call Ivan on{" "}
+              <a href="/quoting-privacy/">Privacy notice</a>. Or call Ivan on{" "}
               <a href={site.phoneHref}>{site.phone}</a>.
             </p>
           </form>

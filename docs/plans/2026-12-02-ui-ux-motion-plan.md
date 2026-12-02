@@ -81,7 +81,7 @@ An independent verifier subagent, given only this spec, the diff and the preview
 
 ## 7. Out of scope (recorded, not done)
 
-New copy, new pages, a hamburger menu, page-transition animations between routes (cost to LCP/SEO outweighs the gain), dark mode, sound (except the existing quiz `SoundButton`). The hand-written static pages under `public/` (/workflow-diagnostic/, /quoting-privacy/) are outside the Next app and this pass; verifier round 5 found tap targets under 44 px there (wordmark 87×27, FAQ summaries 27 px, footer links 16 px), recorded as a follow-up.
+New copy, new pages, a hamburger menu, page-transition animations between routes (cost to LCP/SEO outweighs the gain), dark mode, sound (except the existing quiz `SoundButton`). The hand-written static pages under `public/` (/workflow-diagnostic/, /quoting-privacy/) are outside the Next app and this pass; verifier round 5 found tap targets under 44 px there (wordmark 87×27, FAQ summaries 27 px, footer links 16 px), recorded as a follow-up; fixed in PR #137 (2026-12-02), along with removing `motion`, the RSC prefetch 404s and the unused preloads.
 
 ## 7a. Amendments after verifier round 1 (2026-12-02)
 

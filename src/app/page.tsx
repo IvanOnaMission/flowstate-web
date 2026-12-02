@@ -187,6 +187,8 @@ export default function Home() {
           <img
             src="/assets/real/v4-context_ai-brain.jpg"
             alt="Ivan mapping out how a business runs on a whiteboard"
+            loading="lazy"
+            decoding="async"
           />
         </figure>
         <div className="shell">
@@ -300,6 +302,8 @@ export default function Home() {
             <img
               src="/assets/real/v4-cta_04.jpg"
               alt="Ivan talking through a business with its owner"
+              loading="lazy"
+              decoding="async"
             />
           </figure>
         </div>

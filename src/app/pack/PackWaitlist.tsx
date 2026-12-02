@@ -450,7 +450,7 @@ export default function PackWaitlist() {
               />
               <p className={styles.status} role="status">{status}</p>
               <p className={styles.small}>
-                {PACK.consent} <Link href="/quoting-privacy/">Privacy notice</Link>.
+                {PACK.consent} <a href="/quoting-privacy/">Privacy notice</a>.
               </p>
             </form>
           </div>
