@@ -42,7 +42,7 @@ export default function Contact() {
           <Reveal delay={160}>
             <div className="mt-9 flex flex-wrap items-center gap-4">
               <CallButton tone="atlantic" />
-              <span className="text-[0.85rem] text-mute">{callPromise}</span>
+              <span className="text-small text-mute">{callPromise}</span>
             </div>
           </Reveal>
         </section>
@@ -86,7 +86,7 @@ export default function Contact() {
                     {item.href ? (
                       <a
                         href={item.href}
-                        className="mt-2 inline-block text-[1.0625rem] font-semibold text-ink underline decoration-hair underline-offset-4 transition-colors duration-200 hover:decoration-atlantic"
+                        className="mt-0.5 inline-flex min-h-11 items-center text-[1.0625rem] font-semibold text-ink underline decoration-hair underline-offset-4 transition-colors duration-200 hover:decoration-atlantic"
                       >
                         {item.value}
                       </a>

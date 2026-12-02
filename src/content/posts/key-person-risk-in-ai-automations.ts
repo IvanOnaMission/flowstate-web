@@ -12,7 +12,7 @@ const post: Post = {
     "Jordan Statham on what happens to a trade business's automations when the builder leaves, and how Flow State's records keep them running without them.",
   card: "What happens to your automations when the person who built them leaves, and the records, backup person, and handover that keep them running.",
   author: "jordan",
-  published: "2026-12-07",
+  published: "2026-11-30",
   intro:
     "If you run a trade business and someone has built automations for you, this is the question to ask before you need the answer. At Flow State we build automations for trade businesses, and here's what keeps them alive when the builder isn't around.",
   directAnswer:

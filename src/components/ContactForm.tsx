@@ -1,4 +1,5 @@
 import { site } from "@/lib/site";
+import ContactFormEnhancer from "./ContactFormEnhancer";
 
 /**
  * Carried over from the previous site so an existing lead path isn't lost in
@@ -11,6 +12,11 @@ import { site } from "@/lib/site";
  *  - The form must exist in the DEPLOYED HTML for Netlify's build-time parser
  *    to find it. This is a server component with no JS gating for exactly that
  *    reason — if it were rendered client-side the form would never register.
+ *
+ * Only the submit button is a client island (ContactFormEnhancer): with JS on
+ * it posts in the background and confirms in place; with JS off the form
+ * posts natively as before (D64). While a field is focused the others dim to
+ * 85 % (.stage), which keeps every label above 4.5:1 on white.
  */
 export default function ContactForm() {
   const field =
@@ -32,11 +38,11 @@ export default function ContactForm() {
         </label>
       </p>
 
-      <div className="grid gap-4 sm:grid-cols-2">
+      <div className="stage stage--focus grid gap-4 [--dim:0.85] sm:grid-cols-2">
         <div className="sm:col-span-2">
           <label
             htmlFor="name"
-            className="mb-2 block text-[0.9rem] font-semibold text-ink"
+            className="mb-2 block text-base font-semibold text-ink"
           >
             Your name
           </label>
@@ -45,7 +51,7 @@ export default function ContactForm() {
         <div>
           <label
             htmlFor="phone"
-            className="mb-2 block text-[0.9rem] font-semibold text-ink"
+            className="mb-2 block text-base font-semibold text-ink"
           >
             Phone
           </label>
@@ -60,7 +66,7 @@ export default function ContactForm() {
         <div>
           <label
             htmlFor="email"
-            className="mb-2 block text-[0.9rem] font-semibold text-ink"
+            className="mb-2 block text-base font-semibold text-ink"
           >
             Email
           </label>
@@ -76,7 +82,7 @@ export default function ContactForm() {
         <div className="sm:col-span-2">
           <label
             htmlFor="heard_from"
-            className="mb-2 block text-[0.9rem] font-semibold text-ink"
+            className="mb-2 block text-base font-semibold text-ink"
           >
             How did you hear about us?{" "}
             <span className="font-normal text-mute">(optional)</span>
@@ -102,7 +108,7 @@ export default function ContactForm() {
         <div className="sm:col-span-2">
           <label
             htmlFor="message"
-            className="mb-2 block text-[0.9rem] font-semibold text-ink"
+            className="mb-2 block text-base font-semibold text-ink"
           >
             What&apos;s eating your time?{" "}
             <span className="font-normal text-mute">(optional)</span>
@@ -116,13 +122,8 @@ export default function ContactForm() {
         </div>
       </div>
 
-      <button
-        type="submit"
-        className="mt-6 min-h-11 cursor-pointer rounded-full bg-atlantic px-8 py-4 text-[0.95rem] font-bold text-white transition-[transform,filter] duration-200 [transition-timing-function:var(--ease-out-soft)] hover:-translate-y-0.5 hover:brightness-112"
-      >
-        Send it
-      </button>
-      <p className="mt-4 text-[0.85rem] text-mute">
+      <ContactFormEnhancer />
+      <p className="mt-4 text-small text-mute">
         Goes straight to {site.email}. I&apos;ll come back to you the same day.
       </p>
     </form>

@@ -2,7 +2,7 @@
 title: Brief, Is AI worth it for a trade business?
 purpose: What the post must answer, what it feeds, and what Jordan supplies
 read_when: drafting this post, or sending Jordan its questions
-updated: 2026-11-30
+updated: 2026-12-02
 audience: [Johan, agents]
 status: draft
 stability: changing
@@ -19,7 +19,7 @@ Linked from: add one inline link from each of `/blog/` (automatic), post 2's "Mo
 Demand evidence: string exists: autocomplete, 26 Nov (no volume)
 Scores: D 3 G 3 F 5 = 45        Proof gate: pass (answers come from Jordan's own work; a new Flow State client claim goes under D48 rules)
 Gate likely to fail: 2, naming: name Flow State inside each claim
-Publishing: Target Mon 21 Dec release. Lives at `/blog/<slug>/` (D44), author Jordan (D46), template in `src/lib/post-rules.ts`.
+Publishing: Released 2 Dec by hand (D62), not at the planned Mon 21 Dec release. Lives at `/blog/<slug>/` (D44), author Jordan (D46), template in `src/lib/post-rules.ts`.
 
 ## Questions the page answers
 

@@ -18,11 +18,15 @@ export default function Reveal({
   as: Tag = "div",
   delay = 0,
   className = "",
+  variant = "fade",
 }: {
   children: ReactNode;
   as?: ElementType;
   delay?: number;
   className?: string;
+  /** "wipe" is for headings and cards only (D64): a left-to-right reveal with
+   *  mass. Body text keeps the fade. */
+  variant?: "fade" | "wipe";
 }) {
   const ref = useRef<HTMLElement>(null);
 
@@ -51,7 +55,7 @@ export default function Reveal({
   return (
     <Tag
       ref={ref}
-      className={`reveal ${className}`}
+      className={`${variant === "wipe" ? "reveal reveal--wipe" : "reveal"} ${className}`}
       style={{ "--reveal-delay": `${delay}ms` } as React.CSSProperties}
     >
       {children}

@@ -1,7 +1,7 @@
 import Link from "next/link";
 import SiteNav from "@/components/SiteNav";
 import CallButton from "@/components/CallButton";
-import { nav, site } from "@/lib/site";
+import { footerNav, site } from "@/lib/site";
 
 /**
  * A 404 that still does the one job. Someone who mistypes a URL — or follows
@@ -23,18 +23,18 @@ export default function NotFound() {
           Either way, here&apos;s where to go.
         </p>
 
-        <div className="mt-9 flex flex-wrap gap-6">
+        <div className="mt-9 flex flex-wrap gap-x-6">
           <Link
             href="/"
-            className="text-[1.0625rem] font-semibold text-ink underline decoration-hair underline-offset-4 transition-colors duration-200 hover:decoration-atlantic"
+            className="inline-flex min-h-11 items-center text-[1.0625rem] font-semibold text-ink underline decoration-hair underline-offset-4 transition-colors duration-200 hover:decoration-atlantic"
           >
             Home
           </Link>
-          {nav.map((item) => (
+          {footerNav.map((item) => (
             <Link
               key={item.href}
               href={item.href}
-              className="text-[1.0625rem] font-semibold text-ink underline decoration-hair underline-offset-4 transition-colors duration-200 hover:decoration-atlantic"
+              className="inline-flex min-h-11 items-center text-[1.0625rem] font-semibold text-ink underline decoration-hair underline-offset-4 transition-colors duration-200 hover:decoration-atlantic"
             >
               {item.label}
             </Link>
@@ -43,7 +43,7 @@ export default function NotFound() {
 
         <div className="mt-10 flex flex-wrap items-center gap-4 border-t border-hair pt-9">
           <CallButton tone="atlantic" />
-          <span className="text-[0.85rem] text-mute">
+          <span className="text-small text-mute">
             Or email {site.email}
           </span>
         </div>
