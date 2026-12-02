@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Plus_Jakarta_Sans } from "next/font/google";
 import { site } from "@/lib/site";
 import SiteFooter from "@/components/SiteFooter";
+import StickyCall from "@/components/StickyCall";
 import WorkshopBar from "@/components/WorkshopBar";
 import "./globals.css";
 import StructuredData from "@/components/StructuredData";
@@ -49,7 +50,15 @@ export default function RootLayout({
         */}
         <script
           dangerouslySetInnerHTML={{
-            __html: "document.documentElement.classList.add('js')",
+            // Also sets the visit tier (D64, frequency of use): first visit
+            // gets the full entrance, visits 2-4 fades only, 5+ no entrances.
+            // Counted once per browser session. Storage blocked -> "calm".
+            // The hero entrance plays once per page load: data-hero-done lands
+            // when it ends, on the first tap, key, click or history step, or after
+            // 1.2 s, whichever is
+            // first, so navigating back never replays it.
+            __html:
+              "(function(d){d.classList.add('js');var t='calm';try{var s=sessionStorage,l=localStorage,n=+(l.getItem('fs-visits')||0);if(!s.getItem('fs-counted')){n++;l.setItem('fs-visits',n);s.setItem('fs-counted','1')}t=n<=1?'first':n<=4?'calm':'still'}catch(e){}d.setAttribute('data-tier',t);function h(){d.setAttribute('data-hero-done','')}addEventListener('animationend',function(e){var c=e.target.classList;if(c&&c.contains('hero-in--cta'))h()});['pointerdown','keydown','click','popstate'].forEach(function(n){addEventListener(n,h,{once:true,capture:true})});setTimeout(h,1200)})(document.documentElement)",
           }}
         />
       </head>
@@ -79,6 +88,7 @@ export default function RootLayout({
         <WorkshopBar />
         {children}
         <SiteFooter />
+        <StickyCall />
       </body>
     </html>
   );

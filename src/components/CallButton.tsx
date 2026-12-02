@@ -17,10 +17,13 @@ export default function CallButton({
   children?: React.ReactNode;
   className?: string;
 }) {
+  // `.press` (globals.css) scales on :active inside one frame and sets the
+  // micro duration and easing; it is unlayered, so the property list is
+  // re-stated as important to keep the hover lift, shadow and colour easing.
   const base =
-    "inline-flex items-center justify-center rounded-full font-bold text-[0.95rem] " +
-    "px-8 py-[1.0625rem] min-h-11 cursor-pointer transition-[transform,box-shadow,filter,background] " +
-    "duration-200 [transition-timing-function:var(--ease-out-soft)] hover:-translate-y-0.5";
+    "press inline-flex items-center justify-center rounded-full font-bold text-base " +
+    "px-8 py-[1.0625rem] min-h-11 min-w-11 cursor-pointer " +
+    "![transition-property:transform,translate,box-shadow,filter,background] hover:-translate-y-0.5";
 
   const tones = {
     sky: "bg-sky text-atlantic hover:brightness-107 hover:shadow-[0_16px_34px_-14px_rgba(196,248,255,.6)]",
@@ -33,6 +36,7 @@ export default function CallButton({
   return (
     <a
       href={site.booking}
+      data-call=""
       className={`${base} ${tones[tone]} ${className}`}
     >
       {children}

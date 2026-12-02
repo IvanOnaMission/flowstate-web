@@ -18,7 +18,7 @@ export default function WorkshopBar() {
     <aside className="bg-atlantic on-dark">
       <a
         href={workshop.url}
-        className="shell flex items-center justify-center gap-x-3 gap-y-1 py-[0.6875rem] text-center text-[0.8125rem] leading-tight text-white/95 transition-colors hover:text-white max-sm:flex-col sm:text-[0.875rem]"
+        className="shell flex items-center justify-center gap-x-3 gap-y-1 py-[0.6875rem] text-center text-small leading-tight text-white/95 transition-colors hover:text-white max-sm:flex-col sm:text-[0.875rem]"
       >
         <span>
           <span className="font-[750] text-sky">Live workshop</span>

@@ -21,3 +21,7 @@
 #new-enquiry{display:block;margin-top:15px}.honeypot{position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden}
 header>.booking-link{font-size:13px;font-weight:650;text-decoration:none}footer{display:flex;gap:20px;justify-content:space-between;flex-wrap:wrap;font-size:12px}
 @media(max-width:520px){header{padding:18px 20px;gap:12px}.brand{font-size:16px;letter-spacing:1px}.brand:before{width:24px;height:24px;margin-right:7px}header>.booking-link{font-size:12px}.audit-main{padding:14px 14px 44px}.audit-card{border-radius:14px}.audit-card h1{font-size:30px}.question-actions{gap:8px}}
+
+/* 44px tap targets (D64) */
+.booking-link{position:relative}.booking-link::after{content:"";position:absolute;left:50%;top:50%;width:max(100%,44px);height:max(100%,44px);transform:translate(-50%,-50%)}
+footer a{padding-block:0;min-width:0;position:relative}footer a::after{content:"";position:absolute;left:50%;top:50%;width:max(100%,44px);height:max(100%,44px);transform:translate(-50%,-50%)}

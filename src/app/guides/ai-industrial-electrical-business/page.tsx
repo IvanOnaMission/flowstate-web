@@ -34,8 +34,8 @@ export default function Page() {
       <main id="main" className="shell py-[clamp(3rem,6vw,5rem)]">
         <article>
           <h1 className="max-w-[30ch] text-[clamp(2.25rem,5vw,4rem)] font-bold leading-[1.1] tracking-tight text-ink">{title}</h1>
-          <p className="mt-6 text-sm text-mute">By Ivan Barnett · 9 September 2026</p>
-          <p className="mt-7 max-w-[65ch] text-xl leading-relaxed text-mute">Flow State builds AI for the repetitive processes around your team&apos;s technical work:</p>
+          <p className="mt-6 text-small text-mute">By Ivan Barnett · 9 September 2026</p>
+          <p className="mt-7 max-w-measure text-xl leading-relaxed text-mute">Flow State builds AI for the repetitive processes around your team&apos;s technical work:</p>
           <ul className="mt-9 grid gap-4 sm:grid-cols-2">
             {[
               ["Project updates", "Turn job notes into clear progress summaries."],
@@ -53,10 +53,10 @@ export default function Page() {
             <Image src="/assets/guides/industrial-handover.webp" alt="Illustrative workflow: scattered site photos, notes and project documents become an organised handover pack for review." width={1774} height={887} sizes="100vw" className="h-auto w-full" />
           </figure>
           <h2 className="mt-10 max-w-[35ch] text-2xl font-bold text-ink">Start with whatever takes the most time in your business.</h2>
-          <p className="mt-6 max-w-[65ch] text-xl leading-relaxed text-mute">{description}</p>
+          <p className="mt-6 max-w-measure text-xl leading-relaxed text-mute">{description}</p>
           <div className="mt-8 flex flex-wrap items-center gap-6">
             <CallButton tone="atlantic" />
-            <a className="font-semibold text-atlantic underline underline-offset-4" href="/workflow-diagnostic/">See how getting started works</a>
+            <a className="inline-flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href="/workflow-diagnostic/">See how getting started works</a>
           </div>
         </article>
       </main>

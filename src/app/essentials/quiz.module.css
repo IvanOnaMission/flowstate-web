@@ -51,7 +51,7 @@
 }
 .top { display: grid; gap: 10px; }
 .topRow { display: flex; align-items: center; justify-content: space-between; min-height: 36px; }
-.wordmark { color: var(--text); font-weight: 800; font-size: 1.0625rem; letter-spacing: -0.015em; text-decoration: none; }
+.wordmark { position: relative; color: var(--text); font-weight: 800; font-size: 1.0625rem; letter-spacing: -0.015em; text-decoration: none; }
 .wordmark span { color: var(--gold); }
 .count { font-size: 0.8125rem; font-weight: 600; color: var(--mute); font-variant-numeric: tabular-nums; }
 .bar { height: 5px; border-radius: 99px; background: var(--line); overflow: hidden; transition: opacity 0.3s var(--ease); }
@@ -98,14 +98,31 @@
   cursor: pointer;
   color: var(--mute);
   font: 600 0.875rem var(--font-sans);
-  transition: color 0.15s;
+  transition: color 0.15s, transform 150ms var(--ease);
 }
 .back:hover { color: var(--text); }
+.back:active { transform: scale(0.97); }
 .spacer { visibility: hidden; }
 .srOnly { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
 .back:focus-visible,
 .btn:focus-visible,
 .wordmark:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; border-radius: 8px; }
+
+/* Every tap target at least 44 x 44 px (D64) without moving anything: an invisible
+   hit area centred on the visible control. */
+.back,
+.wordmark { position: relative; }
+.back::after,
+.wordmark::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: max(100%, 44px);
+  height: max(100%, 44px);
+  transform: translate(-50%, -50%);
+}
+.spacer::after { content: none; }
 
 /* Answer cards */
 .opts { display: grid; gap: 10px; margin-top: 28px; }
@@ -152,6 +169,14 @@
 .instant,
 .instant::before { transition: none; }
 .locked .opt:not(.chosen) { opacity: 0.38; }
+/* The answer just picked pulses once with a ring (D64, P1). Only while locked, so an
+   answer that is already chosen when they come Back doesn't pulse again. */
+.locked .chosen { animation: pick 320ms var(--ease) 1, pickRing 700ms var(--ease) 1; }
+@keyframes pick { 0% { transform: scale(1); } 40% { transform: scale(1.04); } 100% { transform: scale(1); } }
+@keyframes pickRing {
+  from { box-shadow: 0 0 0 0 color-mix(in srgb, var(--sky) 55%, transparent); }
+  to { box-shadow: 0 0 0 12px transparent; }
+}
 .key {
   flex: none;
   display: grid;
@@ -215,6 +240,32 @@
 .arrow { transition: transform 0.2s var(--ease); }
 .btn:hover .arrow { transform: translateX(3px); }
 .wide { width: 100%; margin-top: 24px; }
+
+/* The main button that grows into its own confirmation (MorphSubmit, D64). The shell
+   keeps the button's place; the panel takes the button's width, or the whole row when
+   it sat in a row of buttons. */
+.morph { display: block; }
+.morph.morphDone { flex: 1 1 100%; }
+.morphBtn { width: 100%; }
+.morphBtn:disabled { opacity: 0.85; }
+.morphDone {
+  border-radius: 16px;
+  background: var(--sky);
+  color: var(--ink);
+}
+/* Grow first, then the one pulse (the pulse and the grow both use transform). */
+.morphDone:global(.pulse-ok) { animation-delay: 320ms; }
+.morphPanel {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 16px 18px;
+  font: 650 1.0625rem/1.45 var(--font-sans);
+  text-align: left;
+  outline: none;
+}
+.morphPanel:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; border-radius: 16px; }
+.morphIcon { margin-top: 3px; }
 
 .ctaRow { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 18px; margin-top: 30px; }
 

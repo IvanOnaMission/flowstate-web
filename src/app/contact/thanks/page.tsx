@@ -39,7 +39,7 @@ export default function Thanks() {
 
         <div className="mt-10 flex flex-wrap items-center gap-4 border-t border-hair pt-9">
           <CallButton tone="atlantic">Book the call anyway</CallButton>
-          <span className="text-[0.85rem] text-mute">{callPromise}</span>
+          <span className="text-small text-mute">{callPromise}</span>
         </div>
 
         <p className="mt-8">

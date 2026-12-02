@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { site } from "@/lib/site";
+import MorphButton, { type MorphState } from "./MorphButton";
 
 /**
  * Email capture straight into Ivan's Kit list (account `flow-state-3`,
@@ -17,11 +18,15 @@ import { site } from "@/lib/site";
  * The fetch path is fire-and-assume-success: Kit doesn't return a CORS-
  * readable response, so a network-level failure falls back to a native submit
  * rather than silently swallowing the address.
+ *
+ * On success the Send button grows into the confirmation in place (D64,
+ * MorphButton): the email field collapses away and the button's own shell
+ * widens to the form and pulses once.
  */
 const KIT_ENDPOINT = "https://app.kit.com/forms/9735445/subscriptions";
 
 export default function EmailSignup() {
-  const [state, setState] = useState<"idle" | "sending" | "done">("idle");
+  const [state, setState] = useState<MorphState>("idle");
 
   async function onSubmit(e: React.FormEvent<HTMLFormElement>) {
     const form = e.currentTarget;
@@ -29,6 +34,7 @@ export default function EmailSignup() {
     if (!email) return; // let the browser's own validation handle it
 
     e.preventDefault();
+    if (state !== "idle") return;
     setState("sending");
 
     try {
@@ -46,17 +52,7 @@ export default function EmailSignup() {
     }
   }
 
-  if (state === "done") {
-    return (
-      <p
-        role="status"
-        className="max-w-[34ch] text-[0.95rem] leading-relaxed text-ink"
-      >
-        You&apos;re on the list. Check your inbox to confirm it.
-        Occasionally it lands in spam.
-      </p>
-    );
-  }
+  const done = state === "done";
 
   return (
     <form
@@ -65,25 +61,33 @@ export default function EmailSignup() {
       onSubmit={onSubmit}
       className="flex max-w-[26rem] flex-col gap-3 sm:flex-row"
     >
-      <label htmlFor="email_address" className="sr-only">
-        Your email address
-      </label>
-      <input
-        id="email_address"
-        name="email_address"
-        type="email"
-        required
-        autoComplete="email"
-        placeholder="you@yourbusiness.co.nz"
-        className="min-h-11 flex-1 rounded-full border border-hair bg-white px-5 py-3 text-[0.95rem] text-ink placeholder:text-mute/70 focus:border-atlantic focus:outline-none"
+      {done ? null : (
+        <>
+          <label htmlFor="email_address" className="sr-only">
+            Your email address
+          </label>
+          <input
+            id="email_address"
+            name="email_address"
+            type="email"
+            required
+            autoComplete="email"
+            placeholder="you@yourbusiness.co.nz"
+            className="min-h-11 flex-1 rounded-full border border-hair bg-white px-5 py-3 text-base text-ink placeholder:text-mute/70 focus:border-atlantic focus:outline-none"
+          />
+        </>
+      )}
+      <MorphButton
+        state={state}
+        label="Send it"
+        className="shrink-0"
+        done={
+          <>
+            You&apos;re on the list. Check your inbox to confirm it.
+            Occasionally it lands in spam.
+          </>
+        }
       />
-      <button
-        type="submit"
-        disabled={state === "sending"}
-        className="min-h-11 cursor-pointer rounded-full bg-atlantic px-7 py-3 text-[0.9rem] font-bold text-white transition-[transform,filter] duration-200 [transition-timing-function:var(--ease-out-soft)] hover:-translate-y-0.5 hover:brightness-112 disabled:cursor-wait disabled:opacity-70"
-      >
-        {state === "sending" ? "Sending…" : "Send it"}
-      </button>
       {/* Kit needs this when the form posts natively, i.e. JS off. */}
       <input type="hidden" name="utf8" value="✓" />
       <p className="sr-only">
