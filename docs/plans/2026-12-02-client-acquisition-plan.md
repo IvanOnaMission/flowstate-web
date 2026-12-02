@@ -147,12 +147,12 @@ Review it every Monday after the Weekly release. After 6 weeks of data, Ivan set
 
 ## 5. For Ivan (one message, drafted for Johan to send)
 
-> Hi Ivan, a few quick ones so we can turn the site traffic into calls:
-> 1. Which referral partnerships do we actually hold right now: Fergus, Simpro, Service Ninja, others? (Post 4 discloses them, so it needs to be right.)
-> 2. Can you introduce me to the three clients you named, so I can do a 15-minute story with each? They approve their own write-up before it goes live.
-> 3. Are you happy to send our existing clients a personal Google review request? I'll draft it.
-> 4. Would you offer a thank-you for referrals (for example a free month of support)? Your call what.
-> 5. From mid-January, OK to contact NZ electrical businesses directly (about 20 a week, from your or Jordan's name)? I'll draft everything for your OK first.
+Trimmed on 2026-12-02 at Johan's request: only what Johan can't decide or do without Ivan. Everything else in this plan Johan runs himself.
+
+> Hi Ivan, I'm also looking into more acquisitions and need answers on the following:
+> 1. Which referral partnerships do we hold right now: Fergus, Simpro, Service Ninja, others? Post 4 discloses them, so it needs to be right.
+> 2. Can I contact the three clients you named and our other clients directly, for a short story each and a Google review? If you'd rather introduce me, just send their contact details or a quick intro. They approve their own write-up before it goes live.
+> 3. From mid-January, OK to contact NZ electrical businesses directly? And how many new clients a month can you take on?
 
 Not sent. Johan sends it, or edits it first.
 
