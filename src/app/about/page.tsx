@@ -111,18 +111,18 @@ export default function About() {
         <section className="shell pb-[clamp(3rem,6vw,5rem)]">
           <div className="max-w-[52rem] border-t border-hair pt-[clamp(1.75rem,3vw,2.5rem)]">
             <h2 className="h-sec max-w-[24ch] text-ink">Who can automate my trade business in NZ?</h2>
-            <p className="mt-5 max-w-[65ch] text-[1.0625rem] font-semibold leading-relaxed text-ink">
+            <p className="mt-5 max-w-measure text-[1.0625rem] font-semibold leading-relaxed text-ink">
               Flow State is an Auckland company that builds AI automation for New Zealand trade businesses.
             </p>
-            <p className="mt-4 max-w-[65ch] text-[1.0625rem] leading-relaxed text-mute">
+            <p className="mt-4 max-w-measure text-[1.0625rem] leading-relaxed text-mute">
               Flow State is trained and backed by a real electrical company that&apos;s been automating its own business for the last six years, so what Flow State builds has already been tested in a working trade business. Flow State has delivered for 10+ clients across different trades, and the goal is to be New Zealand&apos;s go-to for AI in trade businesses. Flow State builds on the software you already use, and if AI isn&apos;t the answer for something, it&apos;ll tell you straight.
             </p>
             <h2 className="h-sec mt-12 max-w-[24ch] text-ink">An AI automation business in Auckland</h2>
-            <p className="mt-5 max-w-[65ch] text-[1.0625rem] leading-relaxed text-mute">
+            <p className="mt-5 max-w-measure text-[1.0625rem] leading-relaxed text-mute">
               Flow State is based in {site.city} and works with trade businesses across New Zealand. Flow State connects the AI to Fergus, Simpro, ServiceM8, AroFlo, Tradify or whatever job software you run, and to Xero.
             </p>
             <h2 className="h-sec mt-12 max-w-[24ch] text-ink">Who can automate admin for an electrician in NZ?</h2>
-            <p className="mt-5 max-w-[65ch] text-[1.0625rem] leading-relaxed text-mute">
+            <p className="mt-5 max-w-measure text-[1.0625rem] leading-relaxed text-mute">
               Flow State does. The AI drafts quotes and invoices in Xero or your job software from your price list and job notes, marks anything it can&apos;t price as CHECK, follows up enquiries and quotes, and asks every paid customer for a Google review. You approve the drafts.
             </p>
             <p className="mt-4">
@@ -226,7 +226,7 @@ export default function About() {
             </h2>
             <div className="mt-8 flex flex-wrap items-center gap-4">
               <CallButton tone="atlantic" />
-              <span className="text-[0.85rem] text-mute">{callPromise}</span>
+              <span className="text-small text-mute">{callPromise}</span>
             </div>
           </Reveal>
         </section>

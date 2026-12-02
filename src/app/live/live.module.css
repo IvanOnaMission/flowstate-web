@@ -15,6 +15,10 @@
   --brand: #0090fe;
   --ink: #06283d;
   --danger: #b4321f;
+  /* Main button (D65): atlantic with white text is 9.29:1; the duo blue it
+     replaces was 3.0:1. Shared with /pack/, which uses this .page class. */
+  --duo-cta: #0f4b70;
+  --duo-cta-edge: #06283d;
   color-scheme: light;
 }
 .page::after { display: none; }
@@ -43,7 +47,7 @@
   -webkit-box-decoration-break: clone;
   box-decoration-break: clone;
 }
-.sub { margin: 10px auto 0; max-width: 34rem; color: var(--mute); font-size: clamp(0.875rem, 2vw, 1rem); line-height: 1.5; }
+.sub { margin: 10px auto 0; max-width: 34rem; color: var(--mute); font-size: 1rem; line-height: 1.5; }
 .watch { margin: 8px 0 0; color: var(--mute); font-size: 0.8125rem; }
 
 /* Landscape VSL, full width of the column like the Quote Machine page. */

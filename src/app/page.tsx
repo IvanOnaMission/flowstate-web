@@ -64,7 +64,7 @@ export default function Home() {
                   80ms and settles by ~500ms. Calm and still tiers, and reduced motion, show it as is. */}
               <div className="hero-stage flex max-w-[70rem] flex-col gap-6">
                 <div className="hero-in" style={{ "--i": 0 } as React.CSSProperties}>
-                  <p className="eyebrow text-sky/90">AI help for New Zealand electrical businesses</p>
+                  <p className="text-base font-semibold text-sky/90">AI help for New Zealand electrical businesses</p>
                 </div>
                 <div className="hero-in" style={{ "--i": 1 } as React.CSSProperties}>
                   <h1 className="home-hero-title max-w-[21ch] text-white">
@@ -82,7 +82,7 @@ export default function Home() {
                     <CallButton tone="sky" className="!px-6 !py-4">Book a free call</CallButton>
                     <Link href="/services/" className="inline-flex min-h-11 items-center font-semibold text-white underline decoration-white/40 underline-offset-4 hover:decoration-white">See how it works →</Link>
                   </div>
-                  <p className="mt-4 max-w-[52ch] text-[0.8rem] text-white/75">Free introductory call · about 30 minutes · then a plan if it&apos;s a fit</p>
+                  <p className="mt-4 max-w-[52ch] text-small text-white/75">Free introductory call · about 30 minutes · then a plan if it&apos;s a fit</p>
                 </div>
               </div>
             </div>
@@ -105,7 +105,7 @@ export default function Home() {
       <section id="how-it-fits" className="shell scroll-mt-8 py-[clamp(3.25rem,7vw,5.75rem)]">
         <Reveal>
           <SoftwareExplanation layout="photo" />
-          <div className="mt-5 flex flex-wrap gap-x-6 text-sm font-semibold text-atlantic [&>a]:inline-flex [&>a]:min-h-11 [&>a]:items-center">
+          <div className="mt-5 flex flex-wrap gap-x-6 text-base font-semibold text-atlantic [&>a]:inline-flex [&>a]:min-h-11 [&>a]:items-center">
             <Link href="/ai-for-electricians/">AI for electrical businesses →</Link>
             <Link href="/questions/">Questions tradies ask about AI →</Link>
             <Link href="/ai-automation-cost/">What AI automation costs →</Link>
@@ -147,7 +147,7 @@ export default function Home() {
                   <h3 className="text-[1.18rem] font-[750] leading-tight tracking-[-0.02em] text-white">
                     {r.title}
                   </h3>
-                  <p className="text-[0.95rem] leading-relaxed text-[rgba(226,238,246,.86)]">
+                  <p className="text-base leading-relaxed text-[rgba(226,238,246,.86)]">
                     {r.body}
                   </p>
                 </div>
@@ -158,7 +158,7 @@ export default function Home() {
 
         {/* Expansion follows demonstrated value, not an automatic progression. */}
         <Reveal delay={120}>
-          <p className="mt-[clamp(1.5rem,3vw,2.25rem)] max-w-[60ch] border-l-2 border-gold/70 pl-4 text-[0.93rem] text-[rgba(226,238,246,.86)]">
+          <p className="mt-[clamp(1.5rem,3vw,2.25rem)] max-w-[60ch] border-l-2 border-gold/70 pl-4 text-base text-[rgba(226,238,246,.86)]">
             Start with one useful workflow. Expand as it proves its value.
           </p>
         </Reveal>
@@ -295,7 +295,7 @@ export default function Home() {
           <Reveal delay={180}>
             <div className="mt-10 flex flex-wrap items-center gap-4">
               <CallButton tone="atlantic" />
-              <span className="text-[0.85rem] text-[rgba(6,40,61,.75)]">{callPromise}</span>
+              <span className="text-small text-[rgba(6,40,61,.75)]">{callPromise}</span>
             </div>
           </Reveal>
           <figure className="v4-gold__card">

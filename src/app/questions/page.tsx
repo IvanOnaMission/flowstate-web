@@ -97,15 +97,15 @@ export default function QuestionsPage() {
       <main id="main" className="shell py-[clamp(3rem,6vw,5rem)]">
         <article className="max-w-[52rem]">
           <h1 className="h-hero max-w-[24ch] text-ink">{title}</h1>
-          <p className="mt-6 max-w-[65ch] text-[1.0625rem] font-semibold leading-relaxed text-ink">{site.entity}</p>
-          <p className="mt-4 max-w-[65ch] text-[1.0625rem] leading-relaxed text-mute">Answers from Ivan Barnett, Flow State&apos;s founder, to the questions trade business owners ask most. Each one links to a page with the full answer.</p>
+          <p className="mt-6 max-w-measure text-[1.0625rem] font-semibold leading-relaxed text-ink">{site.entity}</p>
+          <p className="mt-4 max-w-measure text-[1.0625rem] leading-relaxed text-mute">Answers from Ivan Barnett, Flow State&apos;s founder, to the questions trade business owners ask most. Each one links to a page with the full answer.</p>
           {groups.map((g) => (
             <section key={g.title}>
               <Reveal as="h2" variant="wipe" className="h-sec mt-14 border-t border-hair pt-9 text-ink">{g.title}</Reveal>
               {g.items.map((i) => (
                 <div key={i.q} className="mt-8">
                   <h3 className="max-w-[40ch] text-lg font-bold text-ink">{i.q}</h3>
-                  <p className="mt-3 max-w-[65ch] text-[1.0625rem] leading-relaxed text-mute">{i.a}</p>
+                  <p className="mt-3 max-w-measure text-[1.0625rem] leading-relaxed text-mute">{i.a}</p>
                   {i.more && (
                     <p className="mt-2">{(() => {
                       // Hand-written pages in public/ have no RSC payload, so a
@@ -122,7 +122,7 @@ export default function QuestionsPage() {
             <CallButton tone="atlantic" />
             <a className="inline-flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href="/workflow-diagnostic/">See how getting started works</a>
           </div>
-          <p className="mt-3 text-sm text-mute">{callPromise}</p>
+          <p className="mt-3 text-small text-mute">{callPromise}</p>
         </article>
       </main>
     </>

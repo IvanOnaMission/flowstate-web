@@ -2,7 +2,7 @@ import Image from "next/image";
 
 export default function SoftwareExplanation({ layout = "diagram" }: { layout?: "diagram" | "photo" }) {
   const copy = (
-    <div className="max-w-[65ch] space-y-5 text-[1.0625rem] leading-relaxed text-mute">
+    <div className="max-w-measure space-y-5 text-[1.0625rem] leading-relaxed text-mute">
       <p>{"Your team’s knowledge, instructions and information don’t all live in your job management software. They’re also in emails, documents, site notes and people’s heads."}</p>
       <p>{"Flow State builds AI around that wider picture, giving it the relevant business knowledge and instructions to help carry out your processes across the tools you use."}</p>
       <p>{"If your existing software already handles something well, Flow State uses it and focuses on the gaps that still take your team’s time and attention."}</p>

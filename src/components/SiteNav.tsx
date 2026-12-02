@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { nav, site } from "@/lib/site";
+import { footerNav, nav, site } from "@/lib/site";
 import CallButton from "./CallButton";
 
 /**
@@ -21,7 +21,7 @@ export default function SiteNav({ ground = "light" }: { ground?: "light" | "dark
           : "relative z-20 border-b border-hair bg-white"
       }
     >
-      <div className="shell flex items-center justify-between gap-6 pb-3 pt-[1.375rem] lg:pb-[1.375rem]">
+      <div className="shell flex items-center justify-between gap-3 py-3 lg:gap-6 lg:py-[1.375rem]">
         <Link
           href="/"
           className={`inline-flex min-h-11 items-center text-[1.0625rem] font-[750] tracking-[-0.015em] ${
@@ -32,7 +32,7 @@ export default function SiteNav({ ground = "light" }: { ground?: "light" | "dark
         </Link>
 
         {/* Desktop: links sit between the wordmark and the button. */}
-        <nav aria-label="Main" className="hidden gap-7 text-[0.89rem] lg:flex">
+        <nav aria-label="Main" className="hidden gap-7 text-base lg:flex">
           {nav.map((item) => (
             <Link key={item.href} href={item.href} className={link(dark)}>
               {item.label}
@@ -40,35 +40,59 @@ export default function SiteNav({ ground = "light" }: { ground?: "light" | "dark
           ))}
         </nav>
 
-        <CallButton
-          tone={dark ? "sky" : "atlantic"}
-          className="!px-[1.375rem] !py-3 !text-[0.85rem]"
-        />
+        <div className="ml-auto flex items-center gap-1 lg:ml-0">
+          <CallButton
+            tone={dark ? "sky" : "atlantic"}
+            className="!px-[1.125rem] !py-2.5 !text-small lg:!px-[1.375rem] lg:!py-3"
+          />
+          {/* Room for the phone Menu toggle, which lives in <details> below
+              and is positioned onto this row. */}
+          <span aria-hidden="true" className="w-[4.5rem] shrink-0 lg:hidden" />
+        </div>
       </div>
 
       {/*
-        Mobile: the same links on their own row, always visible.
-
-        Deliberately not a hamburger. There are four links (D64) — hiding them
-        behind a tap costs a discovery step and buys back a bit of tidiness,
-        and it needs JS, focus management and a scroll lock to do properly.
-        This works with JS off and nothing can get stuck open. One row at
-        375 px: spread edge to edge, each link a 44 px tap target.
+        Phone menu (D65). One header row: wordmark, Book a call, Menu. Menu
+        drops down every page (the four top links plus Questions, About and
+        Contact), which is why the footer's page list hides on phones. A
+        native <details>: it opens and closes with JS off, from the keyboard
+        (Tab to Menu, Enter), and can't get stuck open, because every page
+        renders its own SiteNav, so navigating closes it. The <summary> is
+        lifted onto the header row; on phones the shell's side padding is the
+        whole gutter, so right-aligning to it lines up with the row.
       */}
-      <nav
-        aria-label="Main"
-        className="shell flex justify-between gap-x-3 pb-1 text-[0.85rem] lg:hidden"
-      >
-        {nav.map((item) => (
-          <Link
-            key={item.href}
-            href={item.href}
-            className={`${link(dark)} first:justify-start last:justify-end`}
+      <details className="group lg:hidden">
+        <summary
+          className={`${link(dark)} absolute right-[clamp(1.25rem,4vw,2.75rem)] top-3 cursor-pointer list-none gap-1.5 text-base font-semibold [&::-webkit-details-marker]:hidden`}
+        >
+          Menu
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 12 12"
+            className="size-3 transition-transform duration-200 group-open:rotate-180"
           >
-            {item.label}
-          </Link>
-        ))}
-      </nav>
+            <path d="M2 4.5 6 8.5 10 4.5" fill="none" stroke="currentColor" strokeWidth="1.6" />
+          </svg>
+        </summary>
+        <nav
+          aria-label="Main"
+          className={`shell flex flex-col pb-3 text-base ${
+            dark ? "" : "border-t border-hair"
+          }`}
+        >
+          {footerNav.map((item) => (
+            <Link
+              key={item.href}
+              href={item.href}
+              className={`${link(dark)} !justify-start border-b ${
+                dark ? "border-white/10" : "border-hair"
+              } last:border-b-0`}
+            >
+              {item.label}
+            </Link>
+          ))}
+        </nav>
+      </details>
     </header>
   );
 }

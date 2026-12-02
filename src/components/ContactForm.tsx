@@ -42,7 +42,7 @@ export default function ContactForm() {
         <div className="sm:col-span-2">
           <label
             htmlFor="name"
-            className="mb-2 block text-[0.9rem] font-semibold text-ink"
+            className="mb-2 block text-base font-semibold text-ink"
           >
             Your name
           </label>
@@ -51,7 +51,7 @@ export default function ContactForm() {
         <div>
           <label
             htmlFor="phone"
-            className="mb-2 block text-[0.9rem] font-semibold text-ink"
+            className="mb-2 block text-base font-semibold text-ink"
           >
             Phone
           </label>
@@ -66,7 +66,7 @@ export default function ContactForm() {
         <div>
           <label
             htmlFor="email"
-            className="mb-2 block text-[0.9rem] font-semibold text-ink"
+            className="mb-2 block text-base font-semibold text-ink"
           >
             Email
           </label>
@@ -82,7 +82,7 @@ export default function ContactForm() {
         <div className="sm:col-span-2">
           <label
             htmlFor="heard_from"
-            className="mb-2 block text-[0.9rem] font-semibold text-ink"
+            className="mb-2 block text-base font-semibold text-ink"
           >
             How did you hear about us?{" "}
             <span className="font-normal text-mute">(optional)</span>
@@ -108,7 +108,7 @@ export default function ContactForm() {
         <div className="sm:col-span-2">
           <label
             htmlFor="message"
-            className="mb-2 block text-[0.9rem] font-semibold text-ink"
+            className="mb-2 block text-base font-semibold text-ink"
           >
             What&apos;s eating your time?{" "}
             <span className="font-normal text-mute">(optional)</span>
@@ -123,7 +123,7 @@ export default function ContactForm() {
       </div>
 
       <ContactFormEnhancer />
-      <p className="mt-4 text-[0.85rem] text-mute">
+      <p className="mt-4 text-small text-mute">
         Goes straight to {site.email}. I&apos;ll come back to you the same day.
       </p>
     </form>

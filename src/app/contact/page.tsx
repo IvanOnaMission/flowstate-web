@@ -42,7 +42,7 @@ export default function Contact() {
           <Reveal delay={160}>
             <div className="mt-9 flex flex-wrap items-center gap-4">
               <CallButton tone="atlantic" />
-              <span className="text-[0.85rem] text-mute">{callPromise}</span>
+              <span className="text-small text-mute">{callPromise}</span>
             </div>
           </Reveal>
         </section>

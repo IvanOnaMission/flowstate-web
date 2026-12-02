@@ -43,7 +43,7 @@ export default function NotFound() {
 
         <div className="mt-10 flex flex-wrap items-center gap-4 border-t border-hair pt-9">
           <CallButton tone="atlantic" />
-          <span className="text-[0.85rem] text-mute">
+          <span className="text-small text-mute">
             Or email {site.email}
           </span>
         </div>

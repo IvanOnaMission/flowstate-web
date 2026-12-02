@@ -63,7 +63,7 @@ export default function MorphButton({
             type="submit"
             disabled={sending}
             aria-busy={sending}
-            className="press inline-flex min-h-11 w-full cursor-pointer items-center justify-center gap-2.5 rounded-full px-7 py-3 text-[0.9rem] font-bold hover:brightness-112 disabled:cursor-wait"
+            className="press inline-flex min-h-11 w-full cursor-pointer items-center justify-center gap-2.5 rounded-full px-7 py-3 text-base font-bold hover:brightness-112 disabled:cursor-wait"
           >
             <span className="grid">
               <span className={`[grid-area:1/1] ${sending ? "invisible" : ""}`}>{label}</span>
@@ -77,7 +77,7 @@ export default function MorphButton({
         )}
       </div>
       {state === "error" && error ? (
-        <p role="alert" className="mt-3 text-[0.9rem] text-ink">
+        <p role="alert" className="mt-3 text-base text-ink">
           {error}
         </p>
       ) : null}
@@ -96,7 +96,7 @@ function DonePanel({ children }: { children: ReactNode }) {
       ref={panel}
       tabIndex={-1}
       role="status"
-      className="flex items-start gap-3 px-5 py-4 text-left text-[0.95rem] leading-relaxed outline-none"
+      className="flex items-start gap-3 px-5 py-4 text-left text-base leading-relaxed outline-none"
     >
       <span className="mt-[3px]">
         <IconSwap active={icon} icons={{ spinner: icons.spinner, check: icons.check }} />
