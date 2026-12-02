@@ -1,7 +1,7 @@
 import Link from "next/link";
 import SiteNav from "@/components/SiteNav";
 import CallButton from "@/components/CallButton";
-import { nav, site } from "@/lib/site";
+import { footerNav, site } from "@/lib/site";
 
 /**
  * A 404 that still does the one job. Someone who mistypes a URL — or follows
@@ -30,7 +30,7 @@ export default function NotFound() {
           >
             Home
           </Link>
-          {nav.map((item) => (
+          {footerNav.map((item) => (
             <Link
               key={item.href}
               href={item.href}

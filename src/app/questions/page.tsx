@@ -3,6 +3,7 @@ import Link from "next/link";
 import SiteNav from "@/components/SiteNav";
 import CallButton from "@/components/CallButton";
 import StructuredData from "@/components/StructuredData";
+import Reveal from "@/components/Reveal";
 import { site, callPromise } from "@/lib/site";
 
 // The FAQ hub: short answers to Ivan's batch 1 questions (docs/content/answers-batch-1.md, D25),
@@ -100,7 +101,7 @@ export default function QuestionsPage() {
           <p className="mt-4 max-w-[65ch] text-[1.0625rem] leading-relaxed text-mute">Answers from Ivan Barnett, Flow State&apos;s founder, to the questions trade business owners ask most. Each one links to a page with the full answer.</p>
           {groups.map((g) => (
             <section key={g.title}>
-              <h2 className="h-sec mt-14 border-t border-hair pt-9 text-ink">{g.title}</h2>
+              <Reveal as="h2" variant="wipe" className="h-sec mt-14 border-t border-hair pt-9 text-ink">{g.title}</Reveal>
               {g.items.map((i) => (
                 <div key={i.q} className="mt-8">
                   <h3 className="max-w-[40ch] text-lg font-bold text-ink">{i.q}</h3>

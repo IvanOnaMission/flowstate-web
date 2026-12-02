@@ -187,6 +187,7 @@
   animation:
     pulse-ok var(--dur-feedback) var(--ease-spring) 1,
     pulse-ring 700ms var(--ease-out-soft) 1;
+  animation-delay: var(--pulse-delay, 0ms);
 }
 .on-dark .pulse-ok {
   --pulse-ring: rgba(196, 248, 255, 0.55);
@@ -223,7 +224,7 @@
   transition: opacity var(--dur-base) var(--ease-out-soft);
 }
 @media (hover: hover) {
-  .stage:has(> :hover) > :not(:hover) {
+  .stage:not(.stage--focus):has(> :hover) > :not(:hover) {
     opacity: var(--dim, 0.7);
   }
 }
@@ -615,4 +616,107 @@
   letter-spacing: -0.035em;
   font-weight: 800;
   text-wrap: balance;
+}
+
+/* Phase 4-5: staging and rails (D64) */
+
+/* Hero staged entrance (P6). First visit only: eyebrow, H1, sub, then the CTA
+   last and loudest, 80ms apart. The H1 is the LCP element, so nothing here
+   starts at opacity 0 (0.01 still paints in the first frame) and the H1 is
+   settled by ~500ms. Calm and still tiers, reduced motion and JS off match
+   none of this and show the hero as it is. Transforms only: no layout shift. */
+@keyframes hero-in {
+  from {
+    opacity: 0.01;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes hero-in-cta {
+  0% {
+    opacity: 0.01;
+    transform: translateY(16px) scale(0.96);
+  }
+  60% {
+    opacity: 1;
+    transform: translateY(0) scale(1.02);
+  }
+  100% {
+    opacity: 1;
+    transform: none;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  html.js[data-tier="first"]:not([data-hero-done]) .hero-in {
+    animation: hero-in 420ms var(--ease-out-soft) both;
+    animation-delay: calc(var(--i, 0) * 80ms);
+  }
+  html.js[data-tier="first"]:not([data-hero-done]) .hero-in--cta {
+    animation-name: hero-in-cta;
+    animation-duration: 520ms;
+  }
+
+  /* Wipes clip to the box by default, which would cut the ladder cards'
+     drop shadow once revealed; let the finished clip reach past it. */
+  html.js .ladder-stage .reveal--wipe.in {
+    clip-path: inset(-3rem -3rem -4rem -3rem);
+  }
+}
+
+/* Ladder cards: stage the focus (P6). The text inside the other cards dims,
+   not the card itself, so the frosted ground (backdrop-filter) stays intact.
+   At 0.72, body text rgba(226,238,246,.86) on the card ground #06283d is
+   about 6:1 and the gold eyebrow about 5.4:1 (≥ 4.5:1). Cards stay clickable. */
+.ladder-stage {
+  --dim: 0.72;
+}
+.ladder-stage article > div {
+  transition: opacity var(--dur-base) var(--ease-out-soft);
+}
+@media (hover: hover) {
+  .ladder-stage:has(article:hover) article:not(:hover) > div {
+    opacity: var(--dim);
+  }
+}
+.ladder-stage:has(article:focus-within) article:not(:focus-within) > div {
+  opacity: var(--dim);
+}
+
+/* Rubber band rail (P4, src/components/Rail.tsx). Below 768px a native
+   scroll-snap rail, bled to the screen edges; works with JS off. At 768px and
+   up nothing here applies and the list keeps its grid. */
+@media (max-width: 767px) {
+  .rail {
+    --rail-gutter: clamp(1.25rem, 4vw, 2.75rem);
+    display: flex;
+    overflow-x: auto;
+    overscroll-behavior-x: none;
+    scroll-snap-type: x mandatory;
+    scroll-padding-inline: var(--rail-gutter);
+    margin-inline: calc(var(--rail-gutter) * -1);
+    padding: 0.25rem var(--rail-gutter) 2rem;
+    margin-bottom: -1.75rem;
+    scrollbar-width: none;
+    list-style: none;
+  }
+  .rail::-webkit-scrollbar {
+    display: none;
+  }
+  .rail > * {
+    flex: 0 0 min(86%, 22rem);
+    scroll-snap-align: start;
+  }
+  .rail:focus-visible {
+    outline-offset: -3px;
+  }
+  .rail--drag {
+    cursor: grabbing;
+    user-select: none;
+  }
+  .v4-ladder ol.rail {
+    max-width: none;
+  }
 }

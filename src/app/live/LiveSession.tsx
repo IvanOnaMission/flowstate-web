@@ -19,6 +19,7 @@ import live from "./live.module.css";
 import duo from "../essentials/duo.module.css";
 import { CHEERS, useQuizSound } from "../essentials/duo";
 import SoundButton from "../essentials/SoundButton";
+import MorphSubmit from "../essentials/MorphSubmit";
 import { ANSWERS_FORM, CAMPAIGN, FORM_NAME, OFFER, SESSION, VIDEO, VIDEO_POSTER } from "./session";
 
 type Screen = "signup" | "done" | `q${number}`;
@@ -28,6 +29,9 @@ type MetaClick = { fbclid?: string; fbc?: string; fbp?: string };
 
 const TRACKED = ["utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term"] as const;
 const EMPTY: Details = { name: "", email: "", phone: "" };
+
+/** How long the button's confirmation stays in place before the questions (D64). */
+const HOLD = 900;
 
 const production = () => ["flowstate.net.nz", "www.flowstate.net.nz"].includes(location.hostname);
 
@@ -139,6 +143,8 @@ export default function LiveSession() {
   const [errors, setErrors] = useState<Errors>({});
   const [sending, setSending] = useState(false);
   const [status, setStatus] = useState("");
+  /** The confirmation the Save button has grown into, until the next screen. */
+  const [doneText, setDoneText] = useState<string | null>(null);
 
   const [soundOn, setSoundOn] = useState(false);
   const { soundOn: quizSound, toggle: toggleQuizSound, ding, fanfare } = useQuizSound();
@@ -188,6 +194,7 @@ export default function LiveSession() {
       setFromLeft(back);
       setLeaving(false);
       setJustChose(null);
+      setDoneText(null);
       setScreen(next);
       root.current?.scrollIntoView({ block: "start" });
     };
@@ -226,6 +233,15 @@ export default function LiveSession() {
     window.addEventListener("pagehide", leave);
     return () => window.removeEventListener("pagehide", leave);
   }, [sendAnswers]);
+
+  /** The button grows into what just happened, then the questions follow. */
+  const confirmThen = useCallback(
+    (text: string, next: Screen) => {
+      setDoneText(text);
+      window.setTimeout(() => go(next), HOLD);
+    },
+    [go],
+  );
 
   const finish = useCallback(() => {
     sendAnswers();
@@ -329,7 +345,7 @@ export default function LiveSession() {
 
   async function submit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
-    if (sending) return;
+    if (sending || doneText) return;
     const v: Details = { name: details.name.trim(), email: details.email.trim(), phone: details.phone.trim() };
     const errs = validate(v);
     setErrors(errs);
@@ -343,8 +359,7 @@ export default function LiveSession() {
     if (sent.current) return go("q0");
     if (!production()) {
       sent.current = true;
-      setStatus("Preview only. Your details haven't been sent.");
-      return go("q0");
+      return confirmThen("Preview only. Your details haven't been sent.", "q0");
     }
 
     setSending(true);
@@ -370,7 +385,7 @@ export default function LiveSession() {
       sent.current = true;
       const id = typeof window.crypto?.randomUUID === "function" ? crypto.randomUUID() : String(Date.now());
       fbq("track", "Lead", { content_name: OFFER }, { eventID: `lead-${id}` });
-      go("q0");
+      confirmThen("You're in. Your spot is saved.", "q0");
     } catch {
       setStatus(`That didn't go through. Try again, or text Ivan on ${site.phone}.`);
     } finally {
@@ -447,9 +462,15 @@ export default function LiveSession() {
               {field("email", "Email", { type: "email", inputMode: "email", autoComplete: "email", maxLength: 200, placeholder: "you@yourbusiness.co.nz" })}
               {field("phone", "Mobile", { type: "tel", inputMode: "tel", autoComplete: "tel", maxLength: 40, placeholder: "021 123 4567" })}
             </div>
-            <button type="submit" className={`${styles.btn} ${styles.wide} ${duo.chunky}`} disabled={sending}>
-              {sending ? "Saving…" : "Save my spot"} <span className={styles.arrow} aria-hidden="true">→</span>
-            </button>
+            <MorphSubmit
+              state={doneText ? "done" : sending ? "sending" : "idle"}
+              label="Save my spot"
+              sendingLabel="Saving…"
+              done={doneText}
+              wide
+              buttonClass={duo.chunky}
+              doneClass={duo.done}
+            />
             <p className={styles.status} role="status">{status}</p>
             <p className={live.price}>{SESSION.priceNote}</p>
             <p className={styles.small}>

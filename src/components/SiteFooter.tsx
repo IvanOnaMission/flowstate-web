@@ -1,7 +1,12 @@
 import Link from "next/link";
-import { nav, site } from "@/lib/site";
+import { footerNav, site } from "@/lib/site";
 import { answerPages } from "@/lib/answers";
 import EmailSignup from "./EmailSignup";
+
+/** Each link is a 44 x 44 px tap target (D64, Fitts's law): the height
+ *  replaces the old 12 px gap between rows, so the rhythm barely moves. */
+const footerLink =
+  "inline-flex min-h-11 min-w-11 items-center text-mute transition-colors duration-200 hover:text-ink";
 
 export default function SiteFooter() {
   return (
@@ -35,43 +40,43 @@ export default function SiteFooter() {
           </p>
         </div>
 
-        <div className="flex flex-col gap-3 text-[0.95rem]">
-          <p className="eyebrow text-mute">Pages</p>
-          {nav.map((item) => (
+        <div className="flex flex-col items-start text-[0.95rem]">
+          <p className="eyebrow mb-1 text-mute">Pages</p>
+          {footerNav.map((item) => (
             <Link
               key={item.href}
               href={item.href}
-              className="text-mute transition-colors duration-200 hover:text-ink"
+              className={footerLink}
             >
               {item.label}
             </Link>
           ))}
         </div>
 
-        <div className="flex flex-col gap-3 text-[0.95rem]">
-          <p className="eyebrow text-mute">Questions</p>
+        <div className="flex flex-col items-start text-[0.95rem]">
+          <p className="eyebrow mb-1 text-mute">Questions</p>
           {answerPages.map((item) => (
             <Link
               key={item.href}
               href={item.href}
-              className="text-mute transition-colors duration-200 hover:text-ink"
+              className={footerLink}
             >
               {item.label}
             </Link>
           ))}
         </div>
 
-        <div className="flex flex-col gap-3 text-[0.95rem]">
-          <p className="eyebrow text-mute">Get hold of me</p>
+        <div className="flex flex-col items-start text-[0.95rem]">
+          <p className="eyebrow mb-1 text-mute">Get hold of me</p>
           <a
             href={`mailto:${site.email}`}
-            className="text-mute transition-colors duration-200 hover:text-ink"
+            className={footerLink}
           >
             {site.email}
           </a>
           <a
             href={site.phoneHref}
-            className="text-mute transition-colors duration-200 hover:text-ink"
+            className={footerLink}
           >
             {site.phone}
           </a>

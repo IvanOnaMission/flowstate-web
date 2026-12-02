@@ -4,6 +4,7 @@ import SiteNav from "@/components/SiteNav";
 import CallButton from "@/components/CallButton";
 import StructuredData from "@/components/StructuredData";
 import Rich from "@/components/Rich";
+import Reveal from "@/components/Reveal";
 import { site, callPromise } from "@/lib/site";
 import { answerPages, answersPublished } from "@/lib/answers";
 
@@ -60,7 +61,7 @@ export default function AnswerPage({ title, description, path, sections }: Props
           <p className="mt-4 max-w-[65ch] text-[1.0625rem] leading-relaxed text-mute">{description}</p>
           {sections.map((s) => (
             <section key={s.q}>
-              <h2 className="h-sec mb-3 mt-14 max-w-[30ch] border-t border-hair pt-9 text-ink">{s.q}</h2>
+              <Reveal as="h2" variant="wipe" className="h-sec mb-3 mt-14 max-w-[30ch] border-t border-hair pt-9 text-ink">{s.q}</Reveal>
               {s.a.map((p) => (
                 <p key={p} className="mt-5 max-w-[65ch] text-[1.0625rem] leading-relaxed text-mute"><Rich text={p} /></p>
               ))}

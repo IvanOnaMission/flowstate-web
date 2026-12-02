@@ -4,6 +4,7 @@ import SiteNav from "@/components/SiteNav";
 import CallButton from "@/components/CallButton";
 import StructuredData from "@/components/StructuredData";
 import Rich from "@/components/Rich";
+import Reveal from "@/components/Reveal";
 import { site, callPromise } from "@/lib/site";
 import { authors, plain, type Author, type Block, type Post } from "@/lib/post-rules";
 import { posts, postPath } from "@/lib/posts";
@@ -127,17 +128,17 @@ export default function BlogPost({ post }: { post: Post }) {
           )}
           {post.sections.map((s) => (
             <section key={s.q}>
-              <h2 className="h-sec mb-3 mt-14 max-w-[30ch] border-t border-hair pt-9 text-ink">{s.q}</h2>
+              <Reveal as="h2" variant="wipe" className="h-sec mb-3 mt-14 max-w-[30ch] border-t border-hair pt-9 text-ink">{s.q}</Reveal>
               <Blocks blocks={s.a} />
             </section>
           ))}
           <section>
-            <h2 className="h-sec mb-3 mt-14 max-w-[30ch] border-t border-hair pt-9 text-ink">In short</h2>
+            <Reveal as="h2" variant="wipe" className="h-sec mb-3 mt-14 max-w-[30ch] border-t border-hair pt-9 text-ink">In short</Reveal>
             <p className={p}><Rich text={post.inShort} /></p>
           </section>
           {post.faq.length > 0 && (
             <section>
-              <h2 className="h-sec mb-3 mt-14 max-w-[30ch] border-t border-hair pt-9 text-ink">FAQ</h2>
+              <Reveal as="h2" variant="wipe" className="h-sec mb-3 mt-14 max-w-[30ch] border-t border-hair pt-9 text-ink">FAQ</Reveal>
               {post.faq.map((f) => (
                 <div key={f.q}>
                   <h3 className="mt-8 text-lg font-bold text-ink">{f.q}</h3>

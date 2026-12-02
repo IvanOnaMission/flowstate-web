@@ -58,7 +58,7 @@ export default function MorphButton({
         layout={!reduce}
         transition={{ type: "spring", stiffness: 420, damping: 34 }}
         style={{ borderRadius: isDone ? 16 : 999 }}
-        className={`${colours} ${isDone ? "w-full pulse-ok" : ""} ${className}`}
+        className={`${colours} ${isDone ? "w-full pulse-ok [--pulse-delay:320ms]" : ""} ${className}`}
       >
         {isDone ? (
           <motion.div
