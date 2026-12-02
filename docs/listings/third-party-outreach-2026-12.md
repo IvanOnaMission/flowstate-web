@@ -3,11 +3,11 @@ title: Third-party outreach, round 2 (agencies.nz, Levy Street, TradeFlow, Fergu
 purpose: Paste-ready text for the four targets Johan picked on 2026-12-02, checked against the live forms and contact routes
 read_when: submitting or sending any of these, or checking what was sent where
 updated: 2026-12-02
-status: drafted, nothing sent or submitted
+status: all four sent or submitted 2026-12-02 (see Log)
 owner: Johan
 ---
 
-Picked from `docs/research/third-party-sources-2026-11.md` ("Do next") on 2026-12-02 (Claude, at Johan's request). cofounderbase.com is rechecked in the week of 14 Dec and acted on only if free. Johan sends or submits everything himself.
+Picked from `docs/research/third-party-sources-2026-11.md` ("Do next") on 2026-12-02 (Claude, at Johan's request). cofounderbase.com is rechecked in the week of 14 Dec and acted on only if free. Johan's go on 2026-12-02 ("do all these"); Claude sent and submitted them from Johan's Gmail and browser the same day.
 
 This replaces the drafts in `docs/listings/third-party-pitches-2026-11.md` (2026-11-30). It was rewritten because of four things in the record since then or missed there:
 
@@ -34,7 +34,7 @@ Required per the page: name, category, location, region, description, year found
 | Region (dropdown) | Auckland |
 | Price level (optional) | Leave unset (D06). The options are `$` to `$$$$`, which would be a price signal |
 | Description (max 1200 characters, this is 860) | see below |
-| Year founded (YYYY) | **Johan fills in.** No source in the repo (the Google profile copy also leaves it blank). Required, so check the Companies Office record first |
+| Year founded (YYYY) | 2026 (Johan, 2026-12-02: "flowstate was founded this year") |
 | Website | https://flowstate.net.nz/ |
 | Public email | ivan@flowstate.net.nz |
 | LinkedIn | https://www.linkedin.com/company/146714299/ |
@@ -56,8 +56,8 @@ Sources: starting with electrical businesses (D59); works out needs first (D54a)
 | field | text |
 |---|---|
 | Your relationship to the agency (dropdown) | Agency owner or team member |
-| Your name | Johan (add surname as he wants it shown) |
-| Your email | The address Johan wants the replies on |
+| Your name | Johan |
+| Your email | Johan's own Gmail (his pick, 2026-12-02; not stored here, public repo) |
 | What should change? (required, max 2000) | see below |
 | Where did you hear about agencies.nz? (optional) | Johan answers truthfully. Not drafted: the record doesn't say how it was found, only that it ranks on Bing for Q2, Q10 and S4 |
 | "Company" (hidden spam trap) | Leave empty |
@@ -110,7 +110,7 @@ Route, checked live 2026-12-02: no editorial, press or contact page (`/contact` 
 
 The three guides (all live, 200): https://tradeflow.org.nz/guides/best-ai-tools-for-tradies-nz (last checked 11 Oct 2026), https://tradeflow.org.nz/guides/ai-for-electricians-nz (published 1 Jul 2026), and the receptionist guide, which we don't pitch (D16).
 
-**Ivan's byline.** The email offers a guest piece, but no record says Ivan has agreed to write one. Before Johan sends, ask Ivan. If he says no, delete the last line of the email, which leaves a sourced entry only.
+**Ivan's byline.** No record says Ivan agreed to write a guest piece, so the sent email left out the last sentence ("Ivan, the owner, can also write a short piece under his own name."), Johan's call on 2026-12-02.
 
 Send to: support@tradeflow.org.nz
 
@@ -139,7 +139,7 @@ Route: reply to Ethan Mardle's welcome email (Fergus accepted the application on
 
 Do not describe Flow State as a Fergus referral partner in this email or on the Fergus onboarding form. D63 (2026-12-02) records that this is contested, and Ivan hasn't confirmed it. Johan was to ask Ivan which referral partnerships Flow State holds.
 
-Subject: Re: Welcome to the Fergus partner programme
+Subject: Re: Welcome to the Fergus Partner Program – Let’s Get Started! (sent as a reply in Ethan's thread, to the PartnerStack relay address the email says you can reply to)
 
 > Hi Ethan,
 >
@@ -158,3 +158,7 @@ Sources: no new claim. "Builds AI automation for NZ trade businesses" (D59, D43)
 | date | target | what | by |
 |---|---|---|---|
 | 2026-12-02 | agencies.nz, Levy Street, TradeFlow, Fergus | drafted, routes checked live, nothing sent or submitted | Claude, at Johan's request |
+| 2026-12-02 | agencies.nz | submitted ("Send for review"), founded 2026, "where heard" left blank; confirmation: sent to the agencies.nz review inbox | Claude, Johan's go |
+| 2026-12-02 | Levy Street | emailed hello@levystreet.com as drafted (4:41 pm) | Claude, Johan's go |
+| 2026-12-02 | TradeFlow | emailed support@tradeflow.org.nz as drafted, without the guest-piece sentence (4:42 pm) | Claude, Johan's go |
+| 2026-12-02 | Fergus | replied to Ethan Mardle's welcome email as drafted (4:47 pm) | Claude, Johan's go |
