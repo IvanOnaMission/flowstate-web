@@ -24,3 +24,4 @@ header>.booking-link{font-size:13px;font-weight:650;text-decoration:none}footer{
 
 /* 44px tap targets (D64) */
 .booking-link{position:relative}.booking-link::after{content:"";position:absolute;left:50%;top:50%;width:max(100%,44px);height:max(100%,44px);transform:translate(-50%,-50%)}
+footer a{padding-block:0;min-width:0;position:relative}footer a::after{content:"";position:absolute;left:50%;top:50%;width:max(100%,44px);height:max(100%,44px);transform:translate(-50%,-50%)}
