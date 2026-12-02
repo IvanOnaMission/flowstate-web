@@ -137,7 +137,12 @@ details p{color:var(--muted);max-width:740px;margin:12px 0 0;font-size:16px}
 <script src="/assets/quoting/meta-click.js?v=1" defer></script>
 <script src="/assets/quoting/makeover.js?v=6" defer></script>
 <script src="/assets/quoting/booking.js?v=3" defer></script>
-<style>/* 44px tap targets (D64) */.wordmark,footer a{position:relative}.wordmark::after,footer a::after{content:"";position:absolute;left:50%;top:50%;width:max(100%,44px);height:max(100%,44px);transform:translate(-50%,-50%)}details{padding-block:8px}summary{padding-block:9px}</style>
+<style>/* 44px tap targets (D64) */.wordmark,footer a{position:relative}.wordmark::after,footer a::after{content:"";position:absolute;left:50%;top:50%;width:max(100%,44px);height:max(100%,44px);transform:translate(-50%,-50%)}details{padding-block:8px}summary{padding-block:9px}/* Readability (D65): small notes 13 to 14px, supporting text 15 to 16px, and on
+   phones the intro reads left-aligned. The form itself is unchanged. */
+.small,footer,.video-caption{font-size:14px}
+.card>p,.vs li,.steps span,.day>p,.day li span,.wins span,.promise p,.support-note{font-size:16px}
+@media(max-width:700px){.hero{text-align:left}.hero h1,.hero .lead,.hero .cta,.hero .call-benefit{margin-left:0;margin-right:0}}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>

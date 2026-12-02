@@ -10,7 +10,7 @@ import { authors, plain, type Author, type Block, type Post } from "@/lib/post-r
 import { posts, postPath } from "@/lib/posts";
 
 const fallbackImage = "/assets/hero/workshop-hook.jpg";
-const p = "mt-5 max-w-[65ch] text-[1.0625rem] leading-relaxed text-mute";
+const p = "mt-5 max-w-measure text-[1.0625rem] leading-relaxed text-mute";
 const a = "text-atlantic underline underline-offset-4";
 
 /** "2026-06-15" -> "15 June 2026". Read as a calendar date in UTC, so the day never shifts with the NZ daylight-saving offset. */
@@ -43,7 +43,7 @@ function Blocks({ blocks }: { blocks: readonly Block[] }) {
     typeof b === "string" ? (
       <p key={i} className={p}><Rich text={b} /></p>
     ) : "list" in b ? (
-      <ul key={i} className="mt-5 max-w-[65ch] list-disc space-y-3 pl-6 text-[1.0625rem] leading-relaxed text-mute">
+      <ul key={i} className="mt-5 max-w-measure list-disc space-y-3 pl-6 text-[1.0625rem] leading-relaxed text-mute">
         {b.list.map((li) => <li key={li}><Rich text={li} /></li>)}
       </ul>
     ) : (
@@ -112,16 +112,16 @@ export default function BlogPost({ post }: { post: Post }) {
       )}
       <main id="main" className="shell py-[clamp(3rem,6vw,5rem)]">
         <article className="max-w-[52rem]">
-          <p className="text-sm font-semibold text-atlantic"><Link className="inline-flex min-h-11 items-center" href="/blog/">Blog</Link></p>
+          <p className="text-base font-semibold text-atlantic"><Link className="inline-flex min-h-11 min-w-11 items-center" href="/blog/">Blog</Link></p>
           <h1 className="h-hero mt-3 max-w-[24ch] text-ink">{post.h1}</h1>
-          <p className="mt-6 text-sm text-mute">
+          <p className="mt-6 text-small text-mute">
             By <Link className="font-semibold text-ink" href={author.url}>{author.name}</Link>, {author.title} at Flow State
             <br />
             Published <time dateTime={post.published}>{nzDate(post.published)}</time>
             {post.updated && <> · Updated <time dateTime={post.updated}>{nzDate(post.updated)}</time></>}
           </p>
           {post.intro && <p className={p}><Rich text={post.intro} /></p>}
-          <p className="mt-6 max-w-[65ch] border-l-4 border-atlantic pl-5 text-[1.125rem] font-semibold leading-relaxed text-ink"><Rich text={post.directAnswer} /></p>
+          <p className="mt-6 max-w-measure border-l-4 border-atlantic pl-5 text-[1.125rem] font-semibold leading-relaxed text-ink"><Rich text={post.directAnswer} /></p>
           {post.image && (
             // eslint-disable-next-line @next/next/no-img-element -- static export, images are unoptimized
             <img className="mt-10 w-full rounded-lg" src={post.image.src} alt={post.image.alt} width={post.image.width} height={post.image.height} />
@@ -162,7 +162,7 @@ export default function BlogPost({ post }: { post: Post }) {
             <CallButton tone="atlantic" />
             <a className={`inline-flex min-h-11 items-center font-semibold ${a}`} href="/workflow-diagnostic/">See how getting started works</a>
           </div>
-          <p className="mt-3 text-sm text-mute">{callPromise}</p>
+          <p className="mt-3 text-small text-mute">{callPromise}</p>
           <AuthorBox author={author} />
           <h2 className="mt-14 border-t border-hair pt-9 text-xl font-bold text-ink">More from the blog</h2>
           <ul className="mt-5 grid gap-3 sm:grid-cols-2">

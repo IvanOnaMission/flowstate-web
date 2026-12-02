@@ -21,7 +21,7 @@ export default function CallButton({
   // micro duration and easing; it is unlayered, so the property list is
   // re-stated as important to keep the hover lift, shadow and colour easing.
   const base =
-    "press inline-flex items-center justify-center rounded-full font-bold text-[0.95rem] " +
+    "press inline-flex items-center justify-center rounded-full font-bold text-base " +
     "px-8 py-[1.0625rem] min-h-11 min-w-11 cursor-pointer " +
     "![transition-property:transform,translate,box-shadow,filter,background] hover:-translate-y-0.5";
 

@@ -56,14 +56,14 @@ export default function AnswerPage({ title, description, path, sections }: Props
       <main id="main" className="shell py-[clamp(3rem,6vw,5rem)]">
         <article className="max-w-[52rem]">
           <h1 className="h-hero max-w-[24ch] text-ink">{title}</h1>
-          <p className="mt-6 text-sm text-mute">By Ivan Barnett · {date}</p>
-          <p className="mt-6 max-w-[65ch] text-[1.0625rem] font-semibold leading-relaxed text-ink">{site.entity}</p>
-          <p className="mt-4 max-w-[65ch] text-[1.0625rem] leading-relaxed text-mute">{description}</p>
+          <p className="mt-6 text-small text-mute">By Ivan Barnett · {date}</p>
+          <p className="mt-6 max-w-measure text-[1.0625rem] font-semibold leading-relaxed text-ink">{site.entity}</p>
+          <p className="mt-4 max-w-measure text-[1.0625rem] leading-relaxed text-mute">{description}</p>
           {sections.map((s) => (
             <section key={s.q}>
               <Reveal as="h2" variant="wipe" className="h-sec mb-3 mt-14 max-w-[30ch] border-t border-hair pt-9 text-ink">{s.q}</Reveal>
               {s.a.map((p) => (
-                <p key={p} className="mt-5 max-w-[65ch] text-[1.0625rem] leading-relaxed text-mute"><Rich text={p} /></p>
+                <p key={p} className="mt-5 max-w-measure text-[1.0625rem] leading-relaxed text-mute"><Rich text={p} /></p>
               ))}
             </section>
           ))}
@@ -71,7 +71,7 @@ export default function AnswerPage({ title, description, path, sections }: Props
             <CallButton tone="atlantic" />
             <a className="inline-flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href="/workflow-diagnostic/">See how getting started works</a>
           </div>
-          <p className="mt-3 text-sm text-mute">{callPromise}</p>
+          <p className="mt-3 text-small text-mute">{callPromise}</p>
           <h2 className="mt-14 border-t border-hair pt-9 text-xl font-bold text-ink">More answers</h2>
           <ul className="mt-5 grid gap-3 sm:grid-cols-2">
             <li><Link className="flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href="/questions/">All questions tradies ask about AI →</Link></li>

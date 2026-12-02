@@ -51,18 +51,19 @@
   --pulse-ring: rgba(24, 153, 255, 0.45);
 }
 
-/* Big chunky main buttons. */
+/* Big chunky main buttons. A page can recolour just these through --duo-cta and
+   --duo-cta-edge (/live/ and /pack/ do, D65) without touching the quiz tiles. */
 .duo .chunky {
   border-radius: 16px !important;
-  background: var(--duo-blue) !important;
+  background: var(--duo-cta, var(--duo-blue)) !important;
   color: #fff !important;
   font-weight: 800;
   letter-spacing: 0.01em;
-  box-shadow: 0 5px 0 var(--duo-blue-edge) !important;
+  box-shadow: 0 5px 0 var(--duo-cta-edge, var(--duo-blue-edge)) !important;
   transition: transform 90ms ease, box-shadow 90ms ease, filter 0.15s;
 }
 .duo .chunky:hover { transform: none; filter: brightness(1.06); }
-.duo .chunky:active { transform: translateY(5px); box-shadow: 0 0 0 var(--duo-blue-edge) !important; }
+.duo .chunky:active { transform: translateY(5px); box-shadow: 0 0 0 var(--duo-cta-edge, var(--duo-blue-edge)) !important; }
 
 /* Thick progress bar with a highlight strip. */
 .duo .bar { height: 16px; background: #e3edf3; }

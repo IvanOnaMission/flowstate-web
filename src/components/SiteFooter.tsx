@@ -34,13 +34,15 @@ export default function SiteFooter() {
           <p className="text-[1.0625rem] font-[750] tracking-[-0.015em] text-ink">
             {site.name}
           </p>
-          <p className="mt-2 max-w-[34ch] text-[0.95rem] leading-relaxed text-mute">
+          <p className="mt-2 max-w-[34ch] text-base leading-relaxed text-mute">
             {site.tagline}. Based in {site.city}, working with trade businesses
             across New Zealand.
           </p>
         </div>
 
-        <div className="flex flex-col items-start text-[0.95rem]">
+        {/* Phones: hidden, because the header's Menu already lists every
+            page (D65). Desktop keeps it, since its top nav shows only four. */}
+        <div className="hidden flex-col items-start text-base md:flex">
           <p className="eyebrow mb-1 text-mute">Pages</p>
           {footerNav.map((item) => (
             <Link
@@ -53,7 +55,7 @@ export default function SiteFooter() {
           ))}
         </div>
 
-        <div className="flex flex-col items-start text-[0.95rem]">
+        <div className="flex flex-col items-start text-base">
           <p className="eyebrow mb-1 text-mute">Questions</p>
           {answerPages.map((item) => (
             <Link
@@ -66,7 +68,7 @@ export default function SiteFooter() {
           ))}
         </div>
 
-        <div className="flex flex-col items-start text-[0.95rem]">
+        <div className="flex flex-col items-start text-base">
           <p className="eyebrow mb-1 text-mute">Get hold of me</p>
           <a
             href={`mailto:${site.email}`}
@@ -84,7 +86,7 @@ export default function SiteFooter() {
       </div>
 
       <div className="shell border-t border-hair py-6">
-        <p className="text-[0.82rem] text-mute">
+        <p className="text-small text-mute">
           &copy; {new Date().getFullYear()} {site.name}. Built in {site.city}.
         </p>
       </div>

@@ -73,7 +73,7 @@ export default function EmailSignup() {
             required
             autoComplete="email"
             placeholder="you@yourbusiness.co.nz"
-            className="min-h-11 flex-1 rounded-full border border-hair bg-white px-5 py-3 text-[0.95rem] text-ink placeholder:text-mute/70 focus:border-atlantic focus:outline-none"
+            className="min-h-11 flex-1 rounded-full border border-hair bg-white px-5 py-3 text-base text-ink placeholder:text-mute/70 focus:border-atlantic focus:outline-none"
           />
         </>
       )}
