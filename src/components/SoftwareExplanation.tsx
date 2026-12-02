@@ -17,6 +17,8 @@ export default function SoftwareExplanation({ layout = "diagram" }: { layout?: "
           <img
             src="/assets/real/v4-software_ivan-desk.jpg"
             alt="Ivan at his desk reviewing work on screen"
+            loading="lazy"
+            decoding="async"
             width={1024}
             height={1024}
           />

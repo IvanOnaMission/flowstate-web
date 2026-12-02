@@ -475,7 +475,7 @@ export default function LiveSession() {
             <p className={live.price}>{SESSION.priceNote}</p>
             <p className={styles.small}>
               We&apos;ll use your details to send you the session link and reminders.{" "}
-              <Link href="/quoting-privacy/">Privacy notice</Link>.
+              <a href="/quoting-privacy/">Privacy notice</a>.
             </p>
           </form>
           <div className={live.faq}>
