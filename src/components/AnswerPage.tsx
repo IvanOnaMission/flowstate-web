@@ -4,6 +4,7 @@ import SiteNav from "@/components/SiteNav";
 import CallButton from "@/components/CallButton";
 import StructuredData from "@/components/StructuredData";
 import Rich from "@/components/Rich";
+import Reveal from "@/components/Reveal";
 import { site, callPromise } from "@/lib/site";
 import { answerPages, answersPublished } from "@/lib/answers";
 
@@ -60,7 +61,7 @@ export default function AnswerPage({ title, description, path, sections }: Props
           <p className="mt-4 max-w-[65ch] text-[1.0625rem] leading-relaxed text-mute">{description}</p>
           {sections.map((s) => (
             <section key={s.q}>
-              <h2 className="h-sec mb-3 mt-14 max-w-[30ch] border-t border-hair pt-9 text-ink">{s.q}</h2>
+              <Reveal as="h2" variant="wipe" className="h-sec mb-3 mt-14 max-w-[30ch] border-t border-hair pt-9 text-ink">{s.q}</Reveal>
               {s.a.map((p) => (
                 <p key={p} className="mt-5 max-w-[65ch] text-[1.0625rem] leading-relaxed text-mute"><Rich text={p} /></p>
               ))}
@@ -68,14 +69,14 @@ export default function AnswerPage({ title, description, path, sections }: Props
           ))}
           <div className="mt-12 flex flex-wrap items-center gap-6">
             <CallButton tone="atlantic" />
-            <a className="font-semibold text-atlantic underline underline-offset-4" href="/workflow-diagnostic/">See how getting started works</a>
+            <a className="inline-flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href="/workflow-diagnostic/">See how getting started works</a>
           </div>
           <p className="mt-3 text-sm text-mute">{callPromise}</p>
           <h2 className="mt-14 border-t border-hair pt-9 text-xl font-bold text-ink">More answers</h2>
           <ul className="mt-5 grid gap-3 sm:grid-cols-2">
-            <li><Link className="font-semibold text-atlantic underline underline-offset-4" href="/questions/">All questions tradies ask about AI →</Link></li>
+            <li><Link className="flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href="/questions/">All questions tradies ask about AI →</Link></li>
             {related.map((p) => (
-              <li key={p.href}><Link className="font-semibold text-atlantic underline underline-offset-4" href={p.href}>{p.label} →</Link></li>
+              <li key={p.href}><Link className="flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href={p.href}>{p.label} →</Link></li>
             ))}
           </ul>
         </article>

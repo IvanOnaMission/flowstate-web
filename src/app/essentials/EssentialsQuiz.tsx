@@ -13,6 +13,7 @@ import Link from "next/link";
 import { site } from "@/lib/site";
 import { EMPLOYEE, questions } from "./questions";
 import styles from "./quiz.module.css";
+import MorphSubmit from "./MorphSubmit";
 
 type Screen = "details" | "calendar" | "done" | "exit" | `q${number}`;
 type Details = { name: string; business: string; phone: string; email: string };
@@ -27,6 +28,9 @@ const CALENDLY =
 const TRACKED = ["utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term"] as const;
 const STEPS = questions.length + 2;
 const ORDER: Screen[] = [...questions.map((_, i) => `q${i}` as Screen), "details", "calendar", "done"];
+/** How long the button's confirmation stays in place before the calendar (D64). */
+const HOLD = 900;
+
 const EMPTY: Details = { name: "", business: "", phone: "", email: "" };
 
 const production = () => ["flowstate.net.nz", "www.flowstate.net.nz"].includes(location.hostname);
@@ -100,6 +104,8 @@ export default function EssentialsQuiz() {
   const [errors, setErrors] = useState<Errors>({});
   const [sending, setSending] = useState(false);
   const [status, setStatus] = useState("");
+  /** The confirmation the Pick a time button has grown into, until the calendar. */
+  const [doneText, setDoneText] = useState<string | null>(null);
   const [copied, setCopied] = useState("");
 
   const root = useRef<HTMLElement>(null);
@@ -124,6 +130,7 @@ export default function EssentialsQuiz() {
       setLeaving(false);
       setJustChose(null);
       setBump(false);
+      setDoneText(null);
       setScreen(next);
       root.current?.scrollIntoView({ block: "start" });
     };
@@ -260,7 +267,7 @@ export default function EssentialsQuiz() {
 
   async function submitDetails(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
-    if (sending) return;
+    if (sending || doneText) return;
     const v: Details = {
       name: details.name.trim(),
       business: details.business.trim(),
@@ -282,11 +289,13 @@ export default function EssentialsQuiz() {
     if (!production()) {
       sent.current = true;
       setStatus("Preview only. Your details haven't been sent.");
-      openCalendar(v);
+      setDoneText("Preview only. Your details haven't been sent.");
+      window.setTimeout(() => openCalendar(v), HOLD);
       return;
     }
 
     setSending(true);
+    let ok = false;
     const click = metaClick();
     const body = new URLSearchParams({
       "form-name": FORM_NAME,
@@ -310,12 +319,19 @@ export default function EssentialsQuiz() {
       setStatus("");
       const id = typeof window.crypto?.randomUUID === "function" ? crypto.randomUUID() : String(Date.now());
       fbq("track", "Lead", { content_name: OFFER }, { eventID: `lead-${id}` });
+      ok = true;
     } catch {
       setStatus(`That didn't send. Pick a time below, or call Ivan on ${site.phone}.`);
     } finally {
       setSending(false);
     }
-    openCalendar(v);
+    if (!ok) {
+      openCalendar(v);
+      return;
+    }
+    // The button grows into what just happened, then the calendar follows.
+    setDoneText("Sent to Ivan. Now pick a time.");
+    window.setTimeout(() => openCalendar(v), HOLD);
   }
 
   async function copyLink() {
@@ -421,9 +437,12 @@ export default function EssentialsQuiz() {
               {field("phone", "Mobile", { type: "tel", inputMode: "tel", autoComplete: "tel", maxLength: 40, placeholder: "021 123 4567" })}
               {field("email", "Email", { type: "email", inputMode: "email", autoComplete: "email", maxLength: 200, placeholder: "you@yourbusiness.co.nz" })}
             </div>
-            <button type="submit" className={`${styles.btn} ${styles.wide}`} disabled={sending}>
-              {sending ? "Sending…" : "Pick a time"} <span className={styles.arrow} aria-hidden="true">→</span>
-            </button>
+            <MorphSubmit
+              state={doneText ? "done" : sending ? "sending" : "idle"}
+              label="Pick a time"
+              done={doneText}
+              wide
+            />
             <p className={styles.small}>
               I&apos;ll use your details to contact you about the call.{" "}
               <Link href="/quoting-privacy/">Privacy notice</Link>. Or call Ivan on{" "}

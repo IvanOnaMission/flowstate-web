@@ -86,7 +86,7 @@ export default function Contact() {
                     {item.href ? (
                       <a
                         href={item.href}
-                        className="mt-2 inline-block text-[1.0625rem] font-semibold text-ink underline decoration-hair underline-offset-4 transition-colors duration-200 hover:decoration-atlantic"
+                        className="mt-0.5 inline-flex min-h-11 items-center text-[1.0625rem] font-semibold text-ink underline decoration-hair underline-offset-4 transition-colors duration-200 hover:decoration-atlantic"
                       >
                         {item.value}
                       </a>

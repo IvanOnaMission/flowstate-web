@@ -24,13 +24,13 @@ export default function Page() {
           {posts.map((p) => (
             <article key={p.slug}>
               <h2 className="mt-10 text-2xl font-bold text-ink">
-                <Link className="hover:text-atlantic" href={postPath(p.slug)}>{p.h1}</Link>
+                <Link className="flex min-h-11 items-center hover:text-atlantic" href={postPath(p.slug)}>{p.h1}</Link>
               </h2>
               <p className="mt-2 text-sm text-mute">
                 {authors[p.author].name} · <time dateTime={p.published}>{nzDate(p.published)}</time>
               </p>
               <p className="mt-4 max-w-[65ch] text-[1.0625rem] leading-relaxed text-mute">{p.card}</p>
-              <p className="mt-5"><Link className="font-semibold text-atlantic underline underline-offset-4" href={postPath(p.slug)}>{"Read the post →"}</Link></p>
+              <p className="mt-5"><Link className="inline-flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href={postPath(p.slug)}>{"Read the post →"}</Link></p>
             </article>
           ))}
           <p className="mt-12 max-w-[65ch] text-[1.0625rem] leading-relaxed text-mute">

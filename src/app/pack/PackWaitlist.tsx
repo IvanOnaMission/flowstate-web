@@ -21,6 +21,7 @@ import own from "./pack.module.css";
 import duo from "../essentials/duo.module.css";
 import { CHEERS, useQuizSound } from "../essentials/duo";
 import SoundButton from "../essentials/SoundButton";
+import MorphSubmit from "../essentials/MorphSubmit";
 import { ANSWERS_FORM, CAMPAIGN, COVER, FORM_NAME, OFFER, PACK } from "./pack";
 import { FORM_NAME as LIVE_FORM, SESSION, VIDEO as LIVE_VIDEO, VIDEO_POSTER as LIVE_POSTER } from "../live/session";
 
@@ -99,6 +100,10 @@ function bookingLink(d: Details) {
   return url.toString();
 }
 
+/** How long a button's confirmation stays in place before the next screen (D64). */
+const HOLD = 900;
+const PREVIEW = "Preview only. Your details haven't been sent.";
+
 const Check = () => (
   <svg viewBox="0 0 16 16" aria-hidden="true">
     <path d="M3.5 8.5l3 3 6-7" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" />
@@ -117,6 +122,8 @@ export default function PackWaitlist() {
   const [status, setStatus] = useState("");
   const [joinedLive, setJoinedLive] = useState(false);
   const [joining, setJoining] = useState(false);
+  /** The confirmation the pressed button has grown into, until the next screen. */
+  const [doneText, setDoneText] = useState<string | null>(null);
   const { soundOn, toggle: toggleSound, ding, fanfare } = useQuizSound();
 
   const root = useRef<HTMLElement>(null);
@@ -154,6 +161,7 @@ export default function PackWaitlist() {
       setFromLeft(back);
       setLeaving(false);
       setJustChose(null);
+      setDoneText(null);
       setScreen(next);
       root.current?.scrollIntoView({ block: "start" });
     };
@@ -192,6 +200,15 @@ export default function PackWaitlist() {
     window.addEventListener("pagehide", leave);
     return () => window.removeEventListener("pagehide", leave);
   }, [sendAnswers]);
+
+  /** The button grows into what just happened, then the next screen follows. */
+  const confirmThen = useCallback(
+    (text: string, next: Screen) => {
+      setDoneText(text);
+      window.setTimeout(() => go(next), HOLD);
+    },
+    [go],
+  );
 
   const finish = useCallback(() => {
     sendAnswers();
@@ -296,7 +313,7 @@ export default function PackWaitlist() {
 
   async function submit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
-    if (sending) return;
+    if (sending || doneText) return;
     const v: Details = { name: details.name.trim(), email: details.email.trim(), phone: details.phone.trim() };
     const errs = validate(v);
     setErrors(errs);
@@ -311,8 +328,7 @@ export default function PackWaitlist() {
     if (sent.current) return go(next);
     if (!production()) {
       sent.current = true;
-      setStatus("Preview only. Your details haven't been sent.");
-      return go(next);
+      return confirmThen(PREVIEW, next);
     }
     setSending(true);
     setStatus("");
@@ -337,7 +353,7 @@ export default function PackWaitlist() {
       sent.current = true;
       const id = typeof window.crypto?.randomUUID === "function" ? crypto.randomUUID() : String(Date.now());
       fbq("track", "Lead", { content_name: OFFER }, { eventID: `lead-${id}` });
-      go(next);
+      confirmThen("You're on the list.", next);
     } catch {
       setStatus(`That didn't go through. Try again, or text Ivan on ${site.phone}.`);
     } finally {
@@ -351,10 +367,10 @@ export default function PackWaitlist() {
    * the live-session alert. Not a second Meta Lead.
    */
   async function joinLive() {
-    if (joining) return;
+    if (joining || doneText) return;
     if (!production()) {
       setJoinedLive(true);
-      return go("done");
+      return confirmThen(PREVIEW, "done");
     }
     setJoining(true);
     const body = new URLSearchParams({
@@ -373,7 +389,7 @@ export default function PackWaitlist() {
       if (!res.ok) throw new Error(String(res.status));
       setJoinedLive(true);
       fbq("trackCustom", "PackLiveSessionJoin", { content_name: OFFER });
-      go("done");
+      confirmThen(PACK.liveOffer.done, "done");
     } catch {
       setStatus(`That didn't go through. Try again, or text Ivan on ${site.phone}.`);
     } finally {
@@ -423,9 +439,15 @@ export default function PackWaitlist() {
                 {field("email", "Email", { type: "email", inputMode: "email", autoComplete: "email", maxLength: 200, placeholder: "you@yourbusiness.co.nz" })}
                 {field("phone", <>Mobile <span className={own.optional}>(optional)</span></>, { type: "tel", inputMode: "tel", autoComplete: "tel", maxLength: 40, placeholder: "021 123 4567" })}
               </div>
-              <button type="submit" className={`${styles.btn} ${styles.wide} ${duo.chunky}`} disabled={sending}>
-                {sending ? "Saving…" : PACK.button} <span className={styles.arrow} aria-hidden="true">→</span>
-              </button>
+              <MorphSubmit
+                state={doneText ? "done" : sending ? "sending" : "idle"}
+                label={PACK.button}
+                sendingLabel="Saving…"
+                done={doneText}
+                wide
+                buttonClass={duo.chunky}
+                doneClass={duo.done}
+              />
               <p className={styles.status} role="status">{status}</p>
               <p className={styles.small}>
                 {PACK.consent} <Link href="/quoting-privacy/">Privacy notice</Link>.
@@ -475,12 +497,21 @@ export default function PackWaitlist() {
             <li>{SESSION.where}</li>
           </ul>
           <div className={`${styles.ctaRow} ${live.doneCta}`}>
-            <button type="button" className={`${styles.btn} ${duo.chunky}`} onClick={joinLive} disabled={joining}>
-              {joining ? "Saving…" : PACK.liveOffer.yes}
-            </button>
-            <button type="button" className={live.skip} onClick={() => go("done")}>
-              {PACK.liveOffer.no}
-            </button>
+            <MorphSubmit
+              type="button"
+              onClick={joinLive}
+              state={doneText ? "done" : joining ? "sending" : "idle"}
+              label={PACK.liveOffer.yes}
+              sendingLabel="Saving…"
+              done={doneText}
+              buttonClass={duo.chunky}
+              doneClass={duo.done}
+            />
+            {doneText ? null : (
+              <button type="button" className={live.skip} onClick={() => go("done")}>
+                {PACK.liveOffer.no}
+              </button>
+            )}
           </div>
           <p className={styles.status} role="status">{status}</p>
         </div>

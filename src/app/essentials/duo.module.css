@@ -30,12 +30,26 @@
   background: var(--duo-blue-tint) !important;
   border-color: var(--duo-blue) !important;
   box-shadow: 0 4px 0 var(--duo-blue-edge);
-  animation: bounce 0.36s cubic-bezier(0.34, 1.56, 0.64, 1);
 }
+/* Pulse once with a ring when picked (D64, P1); not again when they come Back to it. */
+.duo .locked .chosen { animation: bounce 0.32s cubic-bezier(0.34, 1.56, 0.64, 1), duoRing 700ms cubic-bezier(0.16, 0.84, 0.3, 1); }
 .duo .key { border: 2px solid var(--line); border-radius: 10px; font-weight: 800; }
 .duo .chosen .key { background: var(--duo-blue); border-color: var(--duo-blue); color: #fff; }
 .duo .tick { background: var(--duo-blue); color: #fff; }
-@keyframes bounce { 0% { scale: 1; } 40% { scale: 1.035; } 100% { scale: 1; } }
+@keyframes bounce { 0% { scale: 1; } 40% { scale: 1.04; } 100% { scale: 1; } }
+@keyframes duoRing {
+  from { box-shadow: 0 4px 0 var(--duo-blue-edge), 0 0 0 0 rgba(24, 153, 255, 0.45); }
+  to { box-shadow: 0 4px 0 var(--duo-blue-edge), 0 0 0 12px rgba(24, 153, 255, 0); }
+}
+
+/* The confirmation a main button grows into (MorphSubmit): the picked-answer look. */
+.duo .done {
+  background: var(--duo-blue-tint);
+  border: 2px solid var(--duo-blue);
+  box-shadow: 0 4px 0 var(--duo-blue-edge);
+  color: var(--text);
+  --pulse-ring: rgba(24, 153, 255, 0.45);
+}
 
 /* Big chunky main buttons. */
 .duo .chunky {
@@ -97,7 +111,10 @@
   color: var(--mute);
   cursor: pointer;
   box-shadow: 0 3px 0 var(--duo-card-edge);
+  position: relative;
 }
+/* 36 px to look at, 46 px to tap (D64). */
+.sound::after { content: ""; position: absolute; inset: -5px; }
 .sound:active { transform: translateY(3px); box-shadow: none; }
 .sound svg { width: 18px; height: 18px; }
 .sound:focus-visible { outline: 2px solid var(--duo-blue); outline-offset: 2px; }
@@ -127,5 +144,5 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .duo .chosen, .cheer { animation: none; }
+  .duo .locked .chosen, .cheer { animation: none; }
 }

@@ -35,5 +35,5 @@
   .liveScreen h2 { font-size: 1.55rem !important; }
   .liveScreen ul { gap: 6px; }
   .liveScreen ul li { padding: 5px 10px; font-size: 0.8125rem; }
-  .liveScreen button[type="button"]:first-child { flex: 1 1 auto; }
+  .liveScreen [data-morph]:first-child { flex: 1 1 auto; }
 }

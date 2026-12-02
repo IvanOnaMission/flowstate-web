@@ -4,6 +4,7 @@ import SiteNav from "@/components/SiteNav";
 import CallButton from "@/components/CallButton";
 import StructuredData from "@/components/StructuredData";
 import Rich from "@/components/Rich";
+import Reveal from "@/components/Reveal";
 import { site, callPromise } from "@/lib/site";
 import { authors, plain, type Author, type Block, type Post } from "@/lib/post-rules";
 import { posts, postPath } from "@/lib/posts";
@@ -111,7 +112,7 @@ export default function BlogPost({ post }: { post: Post }) {
       )}
       <main id="main" className="shell py-[clamp(3rem,6vw,5rem)]">
         <article className="max-w-[52rem]">
-          <p className="text-sm font-semibold text-atlantic"><Link href="/blog/">Blog</Link></p>
+          <p className="text-sm font-semibold text-atlantic"><Link className="inline-flex min-h-11 items-center" href="/blog/">Blog</Link></p>
           <h1 className="h-hero mt-3 max-w-[24ch] text-ink">{post.h1}</h1>
           <p className="mt-6 text-sm text-mute">
             By <Link className="font-semibold text-ink" href={author.url}>{author.name}</Link>, {author.title} at Flow State
@@ -127,17 +128,17 @@ export default function BlogPost({ post }: { post: Post }) {
           )}
           {post.sections.map((s) => (
             <section key={s.q}>
-              <h2 className="h-sec mb-3 mt-14 max-w-[30ch] border-t border-hair pt-9 text-ink">{s.q}</h2>
+              <Reveal as="h2" variant="wipe" className="h-sec mb-3 mt-14 max-w-[30ch] border-t border-hair pt-9 text-ink">{s.q}</Reveal>
               <Blocks blocks={s.a} />
             </section>
           ))}
           <section>
-            <h2 className="h-sec mb-3 mt-14 max-w-[30ch] border-t border-hair pt-9 text-ink">In short</h2>
+            <Reveal as="h2" variant="wipe" className="h-sec mb-3 mt-14 max-w-[30ch] border-t border-hair pt-9 text-ink">In short</Reveal>
             <p className={p}><Rich text={post.inShort} /></p>
           </section>
           {post.faq.length > 0 && (
             <section>
-              <h2 className="h-sec mb-3 mt-14 max-w-[30ch] border-t border-hair pt-9 text-ink">FAQ</h2>
+              <Reveal as="h2" variant="wipe" className="h-sec mb-3 mt-14 max-w-[30ch] border-t border-hair pt-9 text-ink">FAQ</Reveal>
               {post.faq.map((f) => (
                 <div key={f.q}>
                   <h3 className="mt-8 text-lg font-bold text-ink">{f.q}</h3>
@@ -159,16 +160,16 @@ export default function BlogPost({ post }: { post: Post }) {
           {post.closing && <p className={`${p} mt-12`}><Rich text={post.closing} /></p>}
           <div className={`${post.closing ? "mt-7" : "mt-12"} flex flex-wrap items-center gap-6`}>
             <CallButton tone="atlantic" />
-            <a className={`font-semibold ${a}`} href="/workflow-diagnostic/">See how getting started works</a>
+            <a className={`inline-flex min-h-11 items-center font-semibold ${a}`} href="/workflow-diagnostic/">See how getting started works</a>
           </div>
           <p className="mt-3 text-sm text-mute">{callPromise}</p>
           <AuthorBox author={author} />
           <h2 className="mt-14 border-t border-hair pt-9 text-xl font-bold text-ink">More from the blog</h2>
           <ul className="mt-5 grid gap-3 sm:grid-cols-2">
-            <li><Link className={`font-semibold ${a}`} href="/blog/">All posts →</Link></li>
-            <li><Link className={`font-semibold ${a}`} href="/questions/">Questions tradies ask about AI →</Link></li>
+            <li><Link className={`flex min-h-11 items-center font-semibold ${a}`} href="/blog/">All posts →</Link></li>
+            <li><Link className={`flex min-h-11 items-center font-semibold ${a}`} href="/questions/">Questions tradies ask about AI →</Link></li>
             {related.map((r) => (
-              <li key={r.slug}><Link className={`font-semibold ${a}`} href={postPath(r.slug)}>{r.h1} →</Link></li>
+              <li key={r.slug}><Link className={`flex min-h-11 items-center font-semibold ${a}`} href={postPath(r.slug)}>{r.h1} →</Link></li>
             ))}
           </ul>
         </article>

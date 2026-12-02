@@ -126,7 +126,25 @@
   text-underline-offset: 3px;
   cursor: pointer;
 }
+.skip { position: relative; transition: color 0.15s, transform 150ms cubic-bezier(0.16, 0.84, 0.3, 1); }
 .skip:hover { color: var(--text); }
+.skip:active,
+.ghost:active { transform: scale(0.97); }
+/* Every tap target at least 44 x 44 px (D64) without moving anything: an invisible
+   hit area centred on the visible control. */
+.skip::after,
+.ghost::after,
+.logo::after,
+.faq summary::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: max(100%, 44px);
+  height: max(100%, 44px);
+  transform: translate(-50%, -50%);
+}
+.faq summary { position: relative; }
 .skip:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; border-radius: 6px; }
 
 .saved {
@@ -144,7 +162,7 @@
 }
 .saved svg { flex: none; width: 18px; height: 18px; margin-top: 2px; color: #8a6d00; }
 
-.ghost { color: var(--link); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+.ghost { position: relative; display: inline-block; transition: transform 150ms cubic-bezier(0.16, 0.84, 0.3, 1); color: var(--link); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
 
 /* Text that the dark quiz colours with --sky needs the darker link blue on paper. */
 .page [role="status"],
@@ -173,6 +191,6 @@
 .callCard p { margin: 0 0 16px; color: var(--mute); }
 .callCard a { text-decoration: none; }
 
-.logo { display: inline-flex; align-items: center; }
+.logo { position: relative; z-index: 1; display: inline-flex; align-items: center; }
 .logo img { display: block; height: 40px; width: auto; }
 @media (min-width: 700px) { .logo img { height: 46px; } }

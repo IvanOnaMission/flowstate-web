@@ -44,11 +44,18 @@ export const workshop = {
   url: "https://ai-for-sparkies-nz.netlify.app/",
 } as const;
 
+/** The top nav: four links plus the Book button (D64, Hick's law). */
 export const nav = [
   { href: "/ai-for-electricians/", label: "AI for electricians" },
   { href: "/services/", label: "How it works" },
   { href: "/guides/", label: "Guides" },
   { href: "/blog/", label: "Blog" },
+] as const;
+
+/** The footer's page list: the top nav plus the pages cut from it (D64), so
+ *  every page that was in the top nav stays linked from every page. */
+export const footerNav = [
+  ...nav,
   { href: "/questions/", label: "Questions" },
   { href: "/about/", label: "About" },
   { href: "/contact/", label: "Contact" },

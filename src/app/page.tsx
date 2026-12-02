@@ -5,6 +5,7 @@ import Image from "next/image";
 import SiteNav from "@/components/SiteNav";
 import CallButton from "@/components/CallButton";
 import Reveal from "@/components/Reveal";
+import Rail from "@/components/Rail";
 import { callPromise, rungs } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -57,28 +58,32 @@ export default function Home() {
             className="flex flex-1 items-center py-[clamp(3.5rem,7vw,6rem)]"
           >
             <div className="shell w-full">
-              <div className="flex max-w-[70rem] flex-col gap-6">
-                <Reveal>
+              {/* Staged entrance (D64, P6): CSS only, first visit only. Never a
+                  Reveal here: the H1 is the LCP element, so it is painted from
+                  the first frame (opacity starts at 0.01), starts moving at
+                  80ms and settles by ~500ms. Calm and still tiers, and reduced motion, show it as is. */}
+              <div className="hero-stage flex max-w-[70rem] flex-col gap-6">
+                <div className="hero-in" style={{ "--i": 0 } as React.CSSProperties}>
                   <p className="eyebrow text-sky/90">AI help for New Zealand electrical businesses</p>
-                </Reveal>
-                <Reveal delay={90}>
+                </div>
+                <div className="hero-in" style={{ "--i": 1 } as React.CSSProperties}>
                   <h1 className="home-hero-title max-w-[21ch] text-white">
                     <span className="block">Less admin.</span>
                     <span className="block text-sky">More time to run your business.</span>
                   </h1>
-                </Reveal>
+                </div>
                 {/* Plan 4.1 / rule 3: the first sentence says who Flow State is and who it's for,
                     with the name in it. The H1 above stays as it is (rule 5). Trades: D05. */}
-                <Reveal delay={160}>
+                <div className="hero-in" style={{ "--i": 2 } as React.CSSProperties}>
                   <p className="max-w-[46ch] text-[clamp(1.0625rem,1.6vw,1.25rem)] leading-relaxed text-white/90">Flow State builds AI automation for New Zealand trade businesses, mainly electricians.</p>
-                </Reveal>
-                <Reveal delay={240}>
+                </div>
+                <div className="hero-in hero-in--cta" style={{ "--i": 3 } as React.CSSProperties}>
                   <div className="flex flex-wrap items-center gap-x-7 gap-y-4">
                     <CallButton tone="sky" className="!px-6 !py-4">Book a free call</CallButton>
                     <Link href="/services/" className="inline-flex min-h-11 items-center font-semibold text-white underline decoration-white/40 underline-offset-4 hover:decoration-white">See how it works →</Link>
                   </div>
                   <p className="mt-4 max-w-[52ch] text-[0.8rem] text-white/75">Free introductory call · about 30 minutes · then a plan if it&apos;s a fit</p>
-                </Reveal>
+                </div>
               </div>
             </div>
           </div>
@@ -100,7 +105,7 @@ export default function Home() {
       <section id="how-it-fits" className="shell scroll-mt-8 py-[clamp(3.25rem,7vw,5.75rem)]">
         <Reveal>
           <SoftwareExplanation layout="photo" />
-          <div className="mt-7 flex flex-wrap gap-x-6 gap-y-3 text-sm font-semibold text-atlantic">
+          <div className="mt-5 flex flex-wrap gap-x-6 text-sm font-semibold text-atlantic [&>a]:inline-flex [&>a]:min-h-11 [&>a]:items-center">
             <Link href="/ai-for-electricians/">AI for electrical businesses →</Link>
             <Link href="/questions/">Questions tradies ask about AI →</Link>
             <Link href="/ai-automation-cost/">What AI automation costs →</Link>
@@ -124,10 +129,14 @@ export default function Home() {
           </h2>
         </Reveal>
 
-        <ol className="mt-[clamp(1.875rem,4vw,2.875rem)] grid gap-[clamp(1rem,2vw,1.625rem)] md:grid-cols-3">
+        {/* Below 768px a rubber band rail (P4); at 768px and up the same grid.
+            The cards are this section's one wipe (P5), cascading 140ms apart;
+            the heading above keeps the fade so only one wipe runs at a time.
+            Hovering a card dims the others' text (P6, .ladder-stage). */}
+        <Rail as="ol" className="ladder-stage mt-[clamp(1.875rem,4vw,2.875rem)] grid gap-[clamp(1rem,2vw,1.625rem)] md:grid-cols-3">
           {rungs.map((r, i) => (
-            <Reveal as="li" key={r.n} delay={i * 90}>
-              <article className="flex h-full flex-col rounded-2xl border border-white/15 border-t-[3px] border-t-gold bg-[rgba(6,40,61,.84)] p-[clamp(1.5rem,2.4vw,2rem)] shadow-[0_24px_50px_-30px_rgba(0,0,0,.6)] backdrop-blur-[14px]">
+            <li key={r.n}>
+              <Reveal as="article" variant="wipe" delay={i * 140} className="flex h-full flex-col rounded-2xl border border-white/15 border-t-[3px] border-t-gold bg-[rgba(6,40,61,.84)] p-[clamp(1.5rem,2.4vw,2rem)] shadow-[0_24px_50px_-30px_rgba(0,0,0,.6)] backdrop-blur-[14px]">
                 <div className="flex flex-1 flex-col gap-2.5">
                   <div className="flex items-baseline gap-3">
                     <span className="text-[2.2rem] font-extrabold leading-none tracking-[-0.04em] text-gold">
@@ -142,10 +151,10 @@ export default function Home() {
                     {r.body}
                   </p>
                 </div>
-              </article>
-            </Reveal>
+              </Reveal>
+            </li>
           ))}
-        </ol>
+        </Rail>
 
         {/* Expansion follows demonstrated value, not an automatic progression. */}
         <Reveal delay={120}>
@@ -158,6 +167,7 @@ export default function Home() {
 
       <section id="roadmap" className="scroll-mt-8 border-y border-hair bg-white">
         <div className="shell py-[clamp(3.25rem,7vw,5.75rem)]">
+          <Reveal variant="wipe">
           <section aria-labelledby="plan-heading" className="grid gap-6 rounded-2xl border border-atlantic/15 border-l-4 border-l-atlantic bg-[#EBFDFF] p-[clamp(1.5rem,4vw,3rem)] md:grid-cols-[1fr_1.2fr] md:gap-12">
             <h2 id="plan-heading" className="h-sec max-w-[18ch] text-atlantic">A clear plan. An AI partner to help you act on it.</h2>
             <div>
@@ -167,6 +177,7 @@ export default function Home() {
               <a href="/workflow-diagnostic/" className="mt-6 inline-flex min-h-11 items-center gap-3 font-semibold text-atlantic underline decoration-atlantic/30 underline-offset-4 transition-colors hover:decoration-atlantic">See how getting started works →</a>
             </div>
           </section>
+          </Reveal>
         </div>
       </section>
 
@@ -179,7 +190,7 @@ export default function Home() {
           />
         </figure>
         <div className="shell">
-          <Reveal>
+          <Reveal variant="wipe">
             <p className="eyebrow mb-4 text-atlantic">The part everyone skips</p>
             <h2 className="h-sec max-w-[20ch] text-ink">
               AI needs to know how your business works.
@@ -248,7 +259,7 @@ export default function Home() {
               <p className="!mt-6">
                 <Link
                   href="/about/"
-                  className="text-[1rem] font-semibold text-ink underline decoration-hair underline-offset-4 transition-colors duration-200 hover:decoration-atlantic"
+                  className="inline-flex min-h-11 items-center text-[1rem] font-semibold text-ink underline decoration-hair underline-offset-4 transition-colors duration-200 hover:decoration-atlantic"
                 >
                   More about who you&apos;d be working with
                 </Link>
@@ -261,7 +272,7 @@ export default function Home() {
       {/* ── What happens on the call ───────────────────────────── */}
       <section className="v4-gold">
         <div className="shell">
-          <Reveal>
+          <Reveal variant="wipe">
             <p className="eyebrow mb-4 text-ink">
               What happens on the call
             </p>
