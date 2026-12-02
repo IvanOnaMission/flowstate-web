@@ -110,7 +110,7 @@ export default function QuestionsPage() {
                     <p className="mt-2">{(() => {
                       // Hand-written pages in public/ have no RSC payload, so a
                       // Next <Link> to one prefetches a missing file (404).
-                      const Tag = /^/(workflow-diagnostic|quoting-privacy|data-deletion|audit|audit-full|audit-enquiry|quote-machine|transformation-partner)//.test(i.more.href) ? "a" : Link;
+                      const Tag = /^\/(workflow-diagnostic|quoting-privacy|data-deletion|audit|audit-full|audit-enquiry|quote-machine|transformation-partner)\//.test(i.more.href) ? "a" : Link;
                       return <Tag className="inline-flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href={i.more.href}>{i.more.label} →</Tag>;
                     })()}</p>
                   )}
