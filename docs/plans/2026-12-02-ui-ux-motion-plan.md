@@ -4,7 +4,7 @@ purpose: End-to-end plan to apply Johan's 12 interaction principles to the publi
 read_when: building or reviewing the UI/motion work
 updated: 2026-12-02
 owner: Johan
-status: approved (Johan's answers in section 8, recorded as D64); in progress
+status: done 2026-12-02 (D64): verifier green on round 6, merged into staging; follow-ups in section 7
 ---
 
 # UI/UX and motion plan
