@@ -23,10 +23,10 @@ export default function NotFound() {
           Either way, here&apos;s where to go.
         </p>
 
-        <div className="mt-9 flex flex-wrap gap-6">
+        <div className="mt-9 flex flex-wrap gap-x-6">
           <Link
             href="/"
-            className="text-[1.0625rem] font-semibold text-ink underline decoration-hair underline-offset-4 transition-colors duration-200 hover:decoration-atlantic"
+            className="inline-flex min-h-11 items-center text-[1.0625rem] font-semibold text-ink underline decoration-hair underline-offset-4 transition-colors duration-200 hover:decoration-atlantic"
           >
             Home
           </Link>
@@ -34,7 +34,7 @@ export default function NotFound() {
             <Link
               key={item.href}
               href={item.href}
-              className="text-[1.0625rem] font-semibold text-ink underline decoration-hair underline-offset-4 transition-colors duration-200 hover:decoration-atlantic"
+              className="inline-flex min-h-11 items-center text-[1.0625rem] font-semibold text-ink underline decoration-hair underline-offset-4 transition-colors duration-200 hover:decoration-atlantic"
             >
               {item.label}
             </Link>
