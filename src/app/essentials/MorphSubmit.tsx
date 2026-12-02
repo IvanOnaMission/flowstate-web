@@ -1,21 +1,21 @@
 "use client";
 
-import { motion, useReducedMotion } from "motion/react";
 import { useEffect, useRef, type ReactNode } from "react";
 import IconSwap, { icons } from "@/components/IconSwap";
 import type { MorphState } from "@/components/MorphButton";
+import { useMorphFlip, useSettledIcon } from "@/components/useMorph";
 import styles from "./quiz.module.css";
 
 /**
  * The funnel pages' main button (/essentials/, /pack/, /live/), built on the
  * same pattern as the site's MorphButton (D64) but in the quiz styles: the
  * arrow crossfades to a spinner with a blur the moment it's tapped, and on
- * success the button's own shell grows into the confirmation in place, pulses
- * once and takes focus as a role="status" panel. Under reduced motion there is
- * no grow or pulse; the same states and text still show and are announced.
+ * success the button's own shell grows into the confirmation in place (FLIP,
+ * useMorphFlip), pulses once and takes focus as a role="status" panel. Under
+ * reduced motion there is no grow or pulse; the same states and text still
+ * show and are announced. Both labels share one grid cell, so "Sending…"
+ * never changes the button's width.
  *
- * The shell carries the confirmation's background, so the grow is visible; the
- * text inside only moves (layout="position") and never stretches.
  * `buttonClass` and `doneClass` carry the page's look (duo.chunky, duo.done).
  */
 export default function MorphSubmit({
@@ -40,49 +40,55 @@ export default function MorphSubmit({
   buttonClass?: string;
   doneClass?: string;
 }) {
-  const reduce = useReducedMotion();
-  const panel = useRef<HTMLDivElement>(null);
   const isDone = state === "done";
-
-  useEffect(() => {
-    if (isDone) panel.current?.focus({ preventScroll: true });
-  }, [isDone]);
+  const sending = state === "sending";
+  const shell = useMorphFlip<HTMLDivElement>(isDone);
 
   return (
-    <motion.div
-      layout={!reduce}
-      transition={{ type: "spring", stiffness: 420, damping: 34 }}
-      style={{ borderRadius: 16 }}
+    <div
+      ref={shell}
       data-morph=""
       className={`${styles.morph} ${wide ? styles.wide : ""} ${isDone ? `${styles.morphDone} ${doneClass} pulse-ok` : ""}`}
     >
       {isDone ? (
-        <motion.div
-          ref={panel}
-          tabIndex={-1}
-          role="status"
-          layout={!reduce ? "position" : false}
-          className={styles.morphPanel}
-        >
-          <IconSwap active="check" icons={{ check: icons.check }} className={styles.morphIcon} />
-          <span>{done}</span>
-        </motion.div>
+        <DonePanel>{done}</DonePanel>
       ) : (
         <button
           type={type}
           onClick={onClick}
-          disabled={state === "sending"}
-          aria-busy={state === "sending"}
+          disabled={sending}
+          aria-busy={sending}
           className={`${styles.btn} ${styles.morphBtn} ${buttonClass}`}
         >
-          <span>{state === "sending" ? sendingLabel : label}</span>
+          <span style={{ display: "grid" }}>
+            <span style={{ gridArea: "1 / 1", visibility: sending ? "hidden" : undefined }}>{label}</span>
+            <span style={{ gridArea: "1 / 1", visibility: sending ? undefined : "hidden" }}>{sendingLabel}</span>
+          </span>
           <IconSwap
-            active={state === "sending" ? "spinner" : "arrow"}
+            active={sending ? "spinner" : "arrow"}
             icons={{ arrow: icons.arrow, spinner: icons.spinner }}
             className={styles.arrow}
           />
         </button>
       )}
-    </motion.div>
+    </div>
+  );
+}
+
+function DonePanel({ children }: { children: ReactNode }) {
+  const panel = useRef<HTMLDivElement>(null);
+  const icon = useSettledIcon();
+  useEffect(() => {
+    panel.current?.focus({ preventScroll: true });
+  }, []);
+  return (
+    <div ref={panel} tabIndex={-1} role="status" className={styles.morphPanel}>
+      <IconSwap
+        active={icon}
+        icons={{ spinner: icons.spinner, check: icons.check }}
+        className={styles.morphIcon}
+      />
+      <span>{children}</span>
+    </div>
   );
 }

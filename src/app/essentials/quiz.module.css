@@ -254,7 +254,7 @@
   color: var(--ink);
 }
 /* Grow first, then the one pulse (the pulse and the grow both use transform). */
-.morphDone:global(.pulse-ok) { animation-delay: 260ms; }
+.morphDone:global(.pulse-ok) { animation-delay: 320ms; }
 .morphPanel {
   display: flex;
   align-items: flex-start;

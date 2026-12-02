@@ -83,6 +83,17 @@ An independent verifier subagent, given only this spec, the diff and the preview
 
 New copy, new pages, a hamburger menu, page-transition animations between routes (cost to LCP/SEO outweighs the gain), dark mode, sound (except the existing quiz `SoundButton`).
 
+## 7a. Amendments after verifier round 1 (2026-12-02)
+
+What the site turned out not to have, or what changed in how a criterion is met. The acceptance criteria above still apply to everything that exists.
+
+- **No `motion` in the bundle.** Loading `motion/react` in the footer sign-up put about 40 KB gzip on every route, five times the budget. P2 is met with a FLIP on the Web Animations API (`src/components/useMorph.ts`): same shell node, width, height, radius and position animate from the button's box to the panel's over 320 ms, then the pulse. The `motion` package stays installed but unused, as it was on `staging` before this work.
+- **No `src/lib/motion.ts`.** The visit tier (P7) is set by the inline head script as `data-tier` on `<html>`, and the CSS reads it; a hook would only re-read the same value after hydration.
+- **No accordions exist.** `/questions/` and the answer pages show every answer open, so the FAQ parts of P3 (`+` → `−`) and P6 (dim the siblings of the open item) have nothing to apply to. Not built; adding accordions would hide answer text, against the SEO guardrail.
+- **No nav arrow.** The Book button has no arrow icon, and adding one is a design change outside this plan; the nav part of P3 is dropped. P3 applies to the submit icons (arrow → spinner, spinner → check on the panel) and the quiz sound button.
+- **No rails on `/blog/` and `/guides/`.** Both lists are single reading columns on phones, not horizontal card rows; turning them into rails would hide items off screen. P4 applies to the home page ladder.
+- **Wipe pre-state.** The hidden state before a wipe is opacity 0, not a full clip: a fully clipped box has no visible area and IntersectionObserver never reports it. The clip runs only as the entrance keyframe.
+
 ## 8. Decisions needed before running autonomously
 
 Answered by Johan in session 2026-12-02 (recorded as D64):

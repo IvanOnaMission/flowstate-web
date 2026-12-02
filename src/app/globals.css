@@ -132,19 +132,20 @@
 /* Wipe reveal (reveal with mass): headings and cards only. Text stays in the
    DOM, and with JS off the .js class never lands, so nothing is clipped. */
 @media (prefers-reduced-motion: no-preference) {
+  /* Pre-reveal state is opacity, never a clip: a fully clipped box has zero
+     visible area, and IntersectionObserver would never report it. The clip
+     only runs as a keyframe once .in lands, filled backwards (so it covers the
+     stagger delay) and dropped at the end (so nothing stays clipped). */
   html.js .reveal--wipe {
-    opacity: 1;
+    opacity: 0;
     transform: translateY(8px);
-    clip-path: inset(0 100% 0 0);
   }
 
   html.js .reveal--wipe.in {
+    opacity: 1;
     transform: none;
-    clip-path: inset(0 0 0 0);
-    transition:
-      clip-path var(--dur-entrance) var(--ease-out-soft),
-      transform var(--dur-entrance) var(--ease-out-soft);
-    transition-delay: var(--reveal-delay, 0ms);
+    transition: none;
+    animation: wipe-in var(--dur-entrance) var(--ease-out-soft) var(--reveal-delay, 0ms) backwards;
   }
 
   /* Frequency of use: returning visitors get plain fades, frequent ones none. */
@@ -154,6 +155,7 @@
   }
   html.js[data-tier="calm"] .reveal--wipe.in {
     opacity: 1;
+    animation: none;
     transition: opacity 0.45s var(--ease-out-soft), transform 0.45s var(--ease-out-soft);
   }
   html.js[data-tier="still"] .reveal,
@@ -162,6 +164,30 @@
     transform: none;
     clip-path: none;
     transition: none;
+    animation: none;
+  }
+}
+
+@keyframes wipe-in {
+  from {
+    clip-path: inset(0 100% 0 0);
+    transform: translateY(8px);
+  }
+  to {
+    clip-path: inset(0 0 0 0);
+    transform: none;
+  }
+}
+
+/* Ladder cards carry a drop shadow; wipe a box that reaches past it. */
+@keyframes wipe-in-wide {
+  from {
+    clip-path: inset(-3rem 100% -4rem -3rem);
+    transform: translateY(8px);
+  }
+  to {
+    clip-path: inset(-3rem -3rem -4rem -3rem);
+    transform: none;
   }
 }
 
@@ -659,10 +685,8 @@
     animation-duration: 520ms;
   }
 
-  /* Wipes clip to the box by default, which would cut the ladder cards'
-     drop shadow once revealed; let the finished clip reach past it. */
-  html.js .ladder-stage .reveal--wipe.in {
-    clip-path: inset(-3rem -3rem -4rem -3rem);
+  html.js[data-tier="first"] .ladder-stage .reveal--wipe.in {
+    animation-name: wipe-in-wide;
   }
 }
 

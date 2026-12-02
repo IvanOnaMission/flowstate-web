@@ -53,8 +53,11 @@ export default function RootLayout({
             // Also sets the visit tier (D64, frequency of use): first visit
             // gets the full entrance, visits 2-4 fades only, 5+ no entrances.
             // Counted once per browser session. Storage blocked -> "calm".
+            // The hero entrance plays once per page load: data-hero-done lands
+            // when it ends, on the first tap, or after 1.2 s, whichever is
+            // first, so navigating back never replays it.
             __html:
-              "(function(d){d.classList.add('js');var t='calm';try{var s=sessionStorage,l=localStorage,n=+(l.getItem('fs-visits')||0);if(!s.getItem('fs-counted')){n++;l.setItem('fs-visits',n);s.setItem('fs-counted','1')}t=n<=1?'first':n<=4?'calm':'still'}catch(e){}d.setAttribute('data-tier',t);addEventListener('animationend',function(e){var c=e.target.classList;if(c&&c.contains('hero-in--cta'))d.setAttribute('data-hero-done','')})})(document.documentElement)",
+              "(function(d){d.classList.add('js');var t='calm';try{var s=sessionStorage,l=localStorage,n=+(l.getItem('fs-visits')||0);if(!s.getItem('fs-counted')){n++;l.setItem('fs-visits',n);s.setItem('fs-counted','1')}t=n<=1?'first':n<=4?'calm':'still'}catch(e){}d.setAttribute('data-tier',t);function h(){d.setAttribute('data-hero-done','')}addEventListener('animationend',function(e){var c=e.target.classList;if(c&&c.contains('hero-in--cta'))h()});addEventListener('pointerdown',h,{once:true});setTimeout(h,1200)})(document.documentElement)",
           }}
         />
       </head>

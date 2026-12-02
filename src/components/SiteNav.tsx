@@ -24,7 +24,7 @@ export default function SiteNav({ ground = "light" }: { ground?: "light" | "dark
       <div className="shell flex items-center justify-between gap-6 pb-3 pt-[1.375rem] lg:pb-[1.375rem]">
         <Link
           href="/"
-          className={`text-[1.0625rem] font-[750] tracking-[-0.015em] ${
+          className={`inline-flex min-h-11 items-center text-[1.0625rem] font-[750] tracking-[-0.015em] ${
             dark ? "text-white" : "text-ink"
           }`}
         >

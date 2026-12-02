@@ -15,6 +15,8 @@ const HIDDEN_ON = ["/contact", "/contact/thanks"];
  * screen, so the hero's where there is one, else the nav's) has scrolled up
  * out of view, and steps aside while a form field has focus or the footer is
  * coming into view, so it never covers a field or the footer's own options.
+ * It also steps aside while any later call button on the page is on screen,
+ * so there are never two of the same button in view.
  * The footer check reaches one bar-height below the screen, so the bar is gone
  * before the last lines above the footer could sit under it, and no spacer is
  * needed.
@@ -31,6 +33,7 @@ export default function StickyCall() {
 
   const [pastHero, setPastHero] = useState(false);
   const [nearFooter, setNearFooter] = useState(false);
+  const [otherCall, setOtherCall] = useState(false);
   const [typing, setTyping] = useState(false);
 
   useEffect(() => {
@@ -52,6 +55,17 @@ export default function StickyCall() {
         setPastHero(!e.isIntersecting && e.boundingClientRect.top < 0);
       });
       io.observe(target);
+      observers.push(io);
+    }
+
+    const later = buttons.filter((el) => el !== target && !firstScreen.includes(el));
+    if (later.length) {
+      const seen = new Set<Element>();
+      const io = new IntersectionObserver((entries) => {
+        entries.forEach((e) => (e.isIntersecting ? seen.add(e.target) : seen.delete(e.target)));
+        setOtherCall(seen.size > 0);
+      });
+      later.forEach((el) => io.observe(el));
       observers.push(io);
     }
 
@@ -85,7 +99,7 @@ export default function StickyCall() {
 
   if (off) return null;
 
-  const show = pastHero && !nearFooter && !typing;
+  const show = pastHero && !nearFooter && !otherCall && !typing;
 
   return (
     <div
