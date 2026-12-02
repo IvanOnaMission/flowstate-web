@@ -49,7 +49,11 @@ export default function RootLayout({
         */}
         <script
           dangerouslySetInnerHTML={{
-            __html: "document.documentElement.classList.add('js')",
+            // Also sets the visit tier (D64, frequency of use): first visit
+            // gets the full entrance, visits 2-4 fades only, 5+ no entrances.
+            // Counted once per browser session. Storage blocked -> "calm".
+            __html:
+              "(function(d){d.classList.add('js');var t='calm';try{var s=sessionStorage,l=localStorage,n=+(l.getItem('fs-visits')||0);if(!s.getItem('fs-counted')){n++;l.setItem('fs-visits',n);s.setItem('fs-counted','1')}t=n<=1?'first':n<=4?'calm':'still'}catch(e){}d.setAttribute('data-tier',t)})(document.documentElement)",
           }}
         />
       </head>

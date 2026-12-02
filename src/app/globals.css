@@ -21,6 +21,15 @@
   --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
 
   --ease-out-soft: cubic-bezier(0.16, 0.84, 0.3, 1);
+
+  /* Motion tokens (D64, docs/plans/2026-12-02-ui-ux-motion-plan.md).
+     Components use these, never their own numbers. */
+  --dur-micro: 150ms; /* press, hover */
+  --dur-base: 220ms; /* icon swaps, dimming */
+  --dur-feedback: 320ms; /* success pulse, morphs */
+  --dur-entrance: 560ms; /* wipes */
+  /* Spring-ish overshoot as a CSS linear() curve, for pulses. */
+  --ease-spring: linear(0, 0.35 12%, 0.82 26%, 1.04 40%, 1.06 48%, 1.01 62%, 0.995 78%, 1);
 }
 
 @layer base {
@@ -113,6 +122,114 @@
       transform 0.7s var(--ease-out-soft);
     transition-delay: var(--reveal-delay, 0ms);
   }
+}
+
+/*
+ * Motion system (D64). Every rule here is decoration on top of a page that is
+ * complete without it; the reduced-motion block below flattens all of it.
+ */
+
+/* Wipe reveal (reveal with mass): headings and cards only. Text stays in the
+   DOM, and with JS off the .js class never lands, so nothing is clipped. */
+@media (prefers-reduced-motion: no-preference) {
+  html.js .reveal--wipe {
+    opacity: 1;
+    transform: translateY(8px);
+    clip-path: inset(0 100% 0 0);
+  }
+
+  html.js .reveal--wipe.in {
+    transform: none;
+    clip-path: inset(0 0 0 0);
+    transition:
+      clip-path var(--dur-entrance) var(--ease-out-soft),
+      transform var(--dur-entrance) var(--ease-out-soft);
+    transition-delay: var(--reveal-delay, 0ms);
+  }
+
+  /* Frequency of use: returning visitors get plain fades, frequent ones none. */
+  html.js[data-tier="calm"] .reveal--wipe {
+    clip-path: none;
+    opacity: 0;
+  }
+  html.js[data-tier="calm"] .reveal--wipe.in {
+    opacity: 1;
+    transition: opacity 0.45s var(--ease-out-soft), transform 0.45s var(--ease-out-soft);
+  }
+  html.js[data-tier="still"] .reveal,
+  html.js[data-tier="still"] .reveal--wipe {
+    opacity: 1;
+    transform: none;
+    clip-path: none;
+    transition: none;
+  }
+}
+
+/* Press: visible response inside one frame (Doherty). */
+.press {
+  transition: transform var(--dur-micro) var(--ease-out-soft);
+}
+.press:active {
+  transform: scale(0.97);
+}
+
+/* Success pulse: one beat plus an expanding ring. Never loops. */
+@keyframes pulse-ok {
+  0% { transform: scale(1); }
+  40% { transform: scale(1.04); }
+  100% { transform: scale(1); }
+}
+@keyframes pulse-ring {
+  0% { box-shadow: 0 0 0 0 var(--pulse-ring, rgba(26, 111, 163, 0.45)); }
+  100% { box-shadow: 0 0 0 14px transparent; }
+}
+.pulse-ok {
+  animation:
+    pulse-ok var(--dur-feedback) var(--ease-spring) 1,
+    pulse-ring 700ms var(--ease-out-soft) 1;
+}
+.on-dark .pulse-ok {
+  --pulse-ring: rgba(196, 248, 255, 0.55);
+}
+
+/* Icon crossfade with blur: two stacked icons in a fixed box. */
+.icon-swap {
+  display: inline-grid;
+  place-items: center;
+  flex: none;
+}
+.icon-swap > * {
+  grid-area: 1 / 1;
+  transition:
+    opacity var(--dur-base) var(--ease-out-soft),
+    filter var(--dur-base) var(--ease-out-soft),
+    transform var(--dur-base) var(--ease-out-soft);
+}
+.icon-swap > [data-on="false"] {
+  opacity: 0;
+  filter: blur(4px);
+  transform: scale(0.8);
+}
+.icon-swap > [data-on="true"] {
+  opacity: 1;
+  filter: blur(0);
+  transform: scale(1);
+}
+
+/* Stage the focus: inside a .stage group, once one child is active (hover,
+   focus or open), the others dim. Dimmed text stays above 4.5:1 because the
+   opacity floor is set per group by --dim. */
+.stage > * {
+  transition: opacity var(--dur-base) var(--ease-out-soft);
+}
+@media (hover: hover) {
+  .stage:has(> :hover) > :not(:hover) {
+    opacity: var(--dim, 0.7);
+  }
+}
+.stage:has(> :focus-within) > :not(:focus-within),
+.stage:has(> [data-active="true"]) > :not([data-active="true"]) {
+  opacity: var(--dim, 0.7);
 }
 
 /* The hero scroll cue. Pure decoration — the reduced-motion block below
