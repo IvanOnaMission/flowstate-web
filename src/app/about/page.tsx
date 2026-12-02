@@ -126,7 +126,7 @@ export default function About() {
               Flow State does. The AI drafts quotes and invoices in Xero or your job software from your price list and job notes, marks anything it can&apos;t price as CHECK, follows up enquiries and quotes, and asks every paid customer for a Google review. You approve the drafts.
             </p>
             <p className="mt-4">
-              <a className="font-semibold text-atlantic underline underline-offset-4" href="/questions/">Questions tradies ask about AI →</a>
+              <a className="inline-flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href="/questions/">Questions tradies ask about AI →</a>
             </p>
           </div>
         </section>

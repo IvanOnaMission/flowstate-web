@@ -191,6 +191,6 @@
 .callCard p { margin: 0 0 16px; color: var(--mute); }
 .callCard a { text-decoration: none; }
 
-.logo { position: relative; display: inline-flex; align-items: center; }
+.logo { position: relative; z-index: 1; display: inline-flex; align-items: center; }
 .logo img { display: block; height: 40px; width: auto; }
 @media (min-width: 700px) { .logo img { height: 46px; } }
