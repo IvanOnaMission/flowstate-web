@@ -20,4 +20,4 @@ button:disabled{opacity:.48;cursor:not-allowed;transform:none!important;box-shad
 @media(max-width:800px){.calendly-inline-widget{height:1000px;margin:12px -18px 0}}
 
 /* 44px tap targets (D64) */
-.brand{position:relative}.brand::after{content:"";position:absolute;left:50%;top:50%;width:max(100%,44px);height:max(100%,44px);transform:translate(-50%,-50%)}footer a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px}
+.brand{position:relative}.brand::after{content:"";position:absolute;left:50%;top:50%;width:max(100%,44px);height:max(100%,44px);transform:translate(-50%,-50%)}footer a{padding-block:12px;min-width:44px}
