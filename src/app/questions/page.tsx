@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { Metadata } from "next";
 import SiteNav from "@/components/SiteNav";
 import CallButton from "@/components/CallButton";
@@ -106,7 +107,12 @@ export default function QuestionsPage() {
                   <h3 className="max-w-[40ch] text-lg font-bold text-ink">{i.q}</h3>
                   <p className="mt-3 max-w-[65ch] text-[1.0625rem] leading-relaxed text-mute">{i.a}</p>
                   {i.more && (
-                    <p className="mt-2"><a className="inline-flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href={i.more.href}>{i.more.label} →</a></p>
+                    <p className="mt-2">{(() => {
+                      // Hand-written pages in public/ have no RSC payload, so a
+                      // Next <Link> to one prefetches a missing file (404).
+                      const Tag = i.more.href.startsWith("/workflow-diagnostic/") ? "a" : Link;
+                      return <Tag className="inline-flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href={i.more.href}>{i.more.label} →</Tag>;
+                    })()}</p>
                   )}
                 </div>
               ))}
