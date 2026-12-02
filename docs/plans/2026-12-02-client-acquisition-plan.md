@@ -153,7 +153,7 @@ Trimmed on 2026-12-02 at Johan's request: only what Johan can't decide or do wit
 > 1. Which referral partnerships do we hold right now: Fergus, Simpro, Service Ninja, others? Post 4 discloses them, so it needs to be right.
 > 2. From mid-January, OK to contact NZ electrical businesses directly? And how many new clients a month can you take on?
 
-Not sent. Johan sends it, or edits it first.
+Sent to Ivan by Slack DM on 2026-12-02 as written above, Johan's go. Waiting on his answers.
 
 ## 6. Risks
 
