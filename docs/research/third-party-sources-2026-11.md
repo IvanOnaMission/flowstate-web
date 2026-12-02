@@ -109,10 +109,10 @@ Not third-party, but larger than any target: getting the 7 uncrawled pages onto 
 
 ## Do next (Johan picks 3 to 5)
 
-- [ ] agencies.nz: Claude drafts the form text from sourced facts; Johan submits it.
-- [ ] levystreet.com: Claude drafts one "tell us" note covering both pages; Johan sends it.
-- [ ] tradeflow.org.nz: Claude drafts one editorial email; Johan sends it, or skips it.
-- [ ] T17: keep going; ask Fergus about the Certified requirement for the directory.
+- [x] agencies.nz: Claude drafts the form text from sourced facts; Johan submits it. (picked 2026-12-02 (Claude, at Johan's request); drafts in `docs/listings/third-party-outreach-2026-12.md`, nothing sent)
+- [x] levystreet.com: Claude drafts one "tell us" note covering both pages; Johan sends it. (picked 2026-12-02 (Claude, at Johan's request); drafts in `docs/listings/third-party-outreach-2026-12.md`, nothing sent)
+- [x] tradeflow.org.nz: Claude drafts one editorial email; Johan sends it, or skips it. (picked 2026-12-02 (Claude, at Johan's request); drafts in `docs/listings/third-party-outreach-2026-12.md`, nothing sent)
+- [x] T17: keep going; ask Fergus about the Certified requirement for the directory. (picked 2026-12-02 (Claude, at Johan's request); drafts in `docs/listings/third-party-outreach-2026-12.md`, nothing sent)
 - [ ] cofounderbase.com: recheck in the week of 14 Dec; act only if free.
 
 Decision C (directory pause): new sign-ups were paused until this list existed. It exists now, so once Johan picks, the pause lifts for the picked items only.
