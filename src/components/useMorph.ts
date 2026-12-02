@@ -6,58 +6,50 @@ import { useEffect, useLayoutEffect, useRef, useState } from "react";
 export const MORPH_MS = 320;
 
 /**
- * Grows one element from its old box into its new box (FLIP, D64 P2).
+ * Grows one element from its old box into its new box (D64 P2).
  *
  * While not done, every render records the shell's box and corner radius.
- * When `done` turns true the shell has already re-laid out as the panel, so
- * this animates width, height, radius and position from the recorded box to
- * the new one with the Web Animations API. No animation library: the site
- * bundle stays within the D64 budget. Reduced motion: no animation at all.
+ * When `done` turns true the shell has already laid out as the panel. Rather
+ * than animating width and height (which reflows the parent: an auto-width
+ * grid column collapses with it and the end box moves), the shell keeps its
+ * final layout and a clip-path animates from the old button's box, inset
+ * into the new one, out to the full panel. The visible shape is the same node
+ * growing continuously from where the button was; nothing around it moves.
+ * Web Animations API only, no library. Reduced motion: no animation at all.
  */
 export function useMorphFlip<T extends HTMLElement>(done: boolean) {
   const ref = useRef<T>(null);
   // Page coordinates, so a scroll between "sending" and "done" can't skew it.
-  const last = useRef<{ x: number; y: number; w: number; h: number; radius: string } | null>(null);
+  const last = useRef<{ x: number; y: number; w: number; h: number; radius: number } | null>(null);
 
   useLayoutEffect(() => {
     const el = ref.current;
     if (!el) return;
+    const r = el.getBoundingClientRect();
+    const radius = parseFloat(getComputedStyle(el).borderTopLeftRadius) || 0;
     if (!done) {
-      const r = el.getBoundingClientRect();
-      last.current = {
-        x: r.left + scrollX,
-        y: r.top + scrollY,
-        w: r.width,
-        h: r.height,
-        radius: getComputedStyle(el).borderRadius,
-      };
+      last.current = { x: r.left + scrollX, y: r.top + scrollY, w: r.width, h: r.height, radius };
       return;
     }
     const from = last.current;
     last.current = null;
     if (!from || typeof el.animate !== "function") return;
     if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-    const to = el.getBoundingClientRect();
-    const radius = getComputedStyle(el).borderRadius;
-    const overflow = el.style.overflow;
-    el.style.overflow = "hidden";
-    const anim = el.animate(
+    const x = r.left + scrollX;
+    const y = r.top + scrollY;
+    const top = from.y - y;
+    const left = from.x - x;
+    const right = x + r.width - (from.x + from.w);
+    const bottom = y + r.height - (from.y + from.h);
+    const fromRadius = Math.min(from.radius, from.h / 2, from.w / 2);
+    const toRadius = Math.min(radius, r.height / 2, r.width / 2);
+    el.animate(
       [
-        {
-          width: `${from.w}px`,
-          height: `${from.h}px`,
-          borderRadius: from.radius,
-          transform: `translate(${from.x - (to.left + scrollX)}px, ${from.y - (to.top + scrollY)}px)`,
-        },
-        { width: `${to.width}px`, height: `${to.height}px`, borderRadius: radius, transform: "none" },
+        { clipPath: `inset(${top}px ${right}px ${bottom}px ${left}px round ${fromRadius}px)` },
+        { clipPath: `inset(0px 0px 0px 0px round ${toRadius}px)` },
       ],
       { duration: MORPH_MS, easing: "cubic-bezier(0.22, 1, 0.36, 1)" },
     );
-    const restore = () => {
-      el.style.overflow = overflow;
-    };
-    anim.onfinish = restore;
-    anim.oncancel = restore;
   });
 
   return ref;

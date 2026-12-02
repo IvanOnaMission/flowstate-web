@@ -54,7 +54,7 @@ export default function Page() {
           <p className="mt-4 max-w-[65ch] text-[1.0625rem] leading-relaxed text-mute">For the detail on the two most common ones, see <a className="font-semibold text-atlantic underline underline-offset-4" href="/fergus-automation/">Fergus automation</a> and <a className="font-semibold text-atlantic underline underline-offset-4" href="/simpro-automation/">Simpro automation</a>. For the rest, Jordan Statham, a Partner at Flow State, compares <Link className="font-semibold text-atlantic underline underline-offset-4" href="/blog/which-job-software-can-you-automate/">what each job software lets us automate</Link>.</p>
           <div className="mt-8 flex flex-wrap items-center gap-6">
             <CallButton tone="atlantic" />
-            <a className="font-semibold text-atlantic underline underline-offset-4" href="/workflow-diagnostic/">See how getting started works</a>
+            <a className="inline-flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href="/workflow-diagnostic/">See how getting started works</a>
           </div>
         </article>
       </main>

@@ -105,7 +105,7 @@ export default function Home() {
       <section id="how-it-fits" className="shell scroll-mt-8 py-[clamp(3.25rem,7vw,5.75rem)]">
         <Reveal>
           <SoftwareExplanation layout="photo" />
-          <div className="mt-7 flex flex-wrap gap-x-6 gap-y-3 text-sm font-semibold text-atlantic">
+          <div className="mt-5 flex flex-wrap gap-x-6 text-sm font-semibold text-atlantic [&>a]:inline-flex [&>a]:min-h-11 [&>a]:items-center">
             <Link href="/ai-for-electricians/">AI for electrical businesses →</Link>
             <Link href="/questions/">Questions tradies ask about AI →</Link>
             <Link href="/ai-automation-cost/">What AI automation costs →</Link>

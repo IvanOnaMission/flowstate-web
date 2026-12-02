@@ -160,7 +160,7 @@ export default function BlogPost({ post }: { post: Post }) {
           {post.closing && <p className={`${p} mt-12`}><Rich text={post.closing} /></p>}
           <div className={`${post.closing ? "mt-7" : "mt-12"} flex flex-wrap items-center gap-6`}>
             <CallButton tone="atlantic" />
-            <a className={`font-semibold ${a}`} href="/workflow-diagnostic/">See how getting started works</a>
+            <a className={`inline-flex min-h-11 items-center font-semibold ${a}`} href="/workflow-diagnostic/">See how getting started works</a>
           </div>
           <p className="mt-3 text-sm text-mute">{callPromise}</p>
           <AuthorBox author={author} />
