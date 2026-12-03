@@ -2,8 +2,8 @@
 title: Google and LinkedIn Profile Copy
 purpose: Paste-ready copy for the Google Business Profile and the LinkedIn company page, built from Ivan's answers (batch 1)
 read_when: editing the Google profile or LinkedIn page, writing their posts, replying to reviews
-updated: 2026-11-25
-status: Google profile fields pasted 2026-11-25 (categories, description, website, LinkedIn link, services); Google posts, review replies and photos not done
+updated: 2026-12-04
+status: Google profile fields pasted 2026-11-25 (categories, description, website, LinkedIn link, services); Google posts gbp-01 and gbp-02 and all three review replies done; logo, cover and team photo added 2026-12-04; work screenshots not done
 owner: Johan
 ---
 
@@ -203,9 +203,9 @@ Ideas for after gbp-09, with the same checks: the voice profile (D25 g) and test
 
 | photo | Google | LinkedIn |
 |---|---|---|
-| Logo | Square, at least 250 × 250 px (720 × 720 works well) | 400 × 400 px |
-| Cover | 16:9, 1080 × 608 px | 1128 × 191 px |
-| Team | Ivan and Jordan photo from PR 45, once it's merged | same |
+| Logo | Square, at least 250 × 250 px (720 × 720 works well). Added to Google 2026-12-04: the circle mark from `public/assets/makeover/flowstate-logo.svg` on ink `#06283d`, 720 × 720, no wordmark | 400 × 400 px |
+| Cover | 16:9, 1080 × 608 px. Added to Google 2026-12-04: `public/assets/real/hero-home_01_16x10.jpg` (Ivan and Jordan at the desk, as on the home page) cropped to 1080 × 608 | 1128 × 191 px |
+| Team | Ivan and Jordan photo from PR 45, once it's merged. Added to Google 2026-12-04 (`public/assets/team/together.jpg`) | same |
 | Work | 3 to 5 screenshots of real builds: a drafted quote with a CHECK line, a follow-up draft, a review request. Remove every client name, address, phone number, price and email | same, for posts |
 
 Photos must be real. No stock shots of tradies, and no screenshots with client details left in.
@@ -347,7 +347,7 @@ Simpro's API covers quotes, invoices, payments, suppliers, purchase orders and s
 
 The real gain comes when it's connected to everything else, so the AI sees the whole business.
 ```
-Sources: D24, D25(i), Q11 (Jordan's role as on `/questions/`).
+Sources: D24, D25(i), Q11 (Jordan's role as on `/questions/`). Scheduled 2026-12-08 7:30 am NZDT as written here, with the UTM link (`utm_content=li-04`) on its own last line, as li-03.
 
 ## Not covered here (held or needing Ivan)
 
