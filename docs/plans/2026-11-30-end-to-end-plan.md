@@ -63,7 +63,7 @@ Johan in session 2026-11-30: "I want to do as much as possible and be as indepen
    - What: the list is in `docs/sweeps/2026-11-index-check.md`, Actions.
    - Why it matters: Bing feeds ChatGPT search and Copilot. It's the cheapest lever before 21 Dec.
    - Done when: A notes it in the sweep file.
-4. **Under way: Google profile fixes. One change a day, spot-checked the next day (D31).** Scheduled tasks remind Johan on 1, 2 and 3 Dec.
+4. **Done 2026-12-03: Google profile fixes. One change a day, spot-checked the next day (D31).** Scheduled tasks reminded Johan on 1, 2 and 3 Dec. gbp-01 edited and gbp-02 posted 2 Dec; day 4 reminder given 3 Dec, the logo, cover and team photo upload is Johan's (status, 3 Dec).
    - Day 1 (done 2026-11-30, pending Google review): replace the two "Flowstate" in the description.
    - Day 2: paste the new service 5 text from the profile copy doc.
    - Day 3: add the photo to gbp-01 and post it.
