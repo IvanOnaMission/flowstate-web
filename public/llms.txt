@@ -13,6 +13,7 @@ Flow State was written as one word, "Flowstate", until November 2026. It is not 
 - [Simpro automation for NZ electrical contractors](https://flowstate.net.nz/simpro-automation/)
 - [Fergus automation for NZ trade businesses](https://flowstate.net.nz/fergus-automation/)
 - [AI quote and lead follow-up for NZ tradies](https://flowstate.net.nz/quote-and-lead-follow-up/)
+- [AI automation for Auckland trade businesses](https://flowstate.net.nz/ai-automation-auckland/): Flow State is based in Auckland; one Auckland electrical business (Jordan Statham's own) runs fully automated through Simpro
 - [AI implementation for electricians in New Zealand](https://flowstate.net.nz/ai-for-electricians/)
 - [AI quote preparation for electrical businesses](https://flowstate.net.nz/ai-quoting-for-electricians/)
 
