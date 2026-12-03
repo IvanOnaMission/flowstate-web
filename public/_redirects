@@ -1,8 +1,5 @@
-# The live Meta ad (IV1) links to /ai-makeover/. Since 12 Nov 2026 that traffic goes to the
-# Business Essentials quiz instead of the video. Netlify keeps the UTM and fbclid query string.
-/ai-makeover/                  /essentials/  302!
-/ai-makeover                   /essentials/  302!
-/ai-makeover/index.html        /essentials/  302!
+# /ai-makeover/ serves public/ai-makeover/index.html (the original VSL).
+# Ivan, 3 Dec 2026: the Meta ad (IV1) lands here again. Do not send it to /essentials/.
 # Retired quoting offers point to the diagnostic.
 # Netlify preserves campaign query strings. Historical private offers and audits remain intact.
 /quoting-help/                 /workflow-diagnostic/  301
