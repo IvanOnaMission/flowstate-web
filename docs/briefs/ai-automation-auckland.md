@@ -10,7 +10,7 @@ owner: Johan
 supersedes: none
 ---
 
-Backlog row: 12, score 24, approved by Ivan 2026-11-30 (D56), marked build for the 14 Dec release (end-to-end plan, Independent mode)
+Backlog row: 12, score 24, approved by Ivan 2026-11-30 (D56), marked build for the 14 Dec release (end-to-end plan, Independent mode); moved to the 7 Dec release by Johan on 2026-12-04 (D67)
 Main searched question (exact words): "AI automation agency Auckland" (baseline Q10)
 Slug: `/ai-automation-auckland/`        H1: "AI automation for Auckland trade businesses" (43 characters)
 Money page: `/services/`                  Secondary: `/simpro-automation/`, `/questions/`
