@@ -26,6 +26,11 @@ export default function Page() {
           <SoftwareExplanation />
           <div className="mt-7"><CallButton tone="atlantic" /></div>
           <p className="mt-3 text-small text-mute">{"Free · about 30 minutes · no pitch deck"}</p>
+          {/* Client examples and "over 10 hours a week": D53 (Ivan, 2026-11-30). Names only on pages, never in docs. */}
+          <h2 className="h-sec mb-3 mt-14 max-w-[30ch] border-t border-hair pt-9 text-ink">{"Electrical businesses Flow State has helped"}</h2>
+          <p className="mt-5 max-w-measure text-[1.0625rem] leading-relaxed text-mute">{"Terry runs a one-man electrical business. Flow State has helped him save over 10 hours a week of admin."}</p>
+          <p className="mt-5 max-w-measure text-[1.0625rem] leading-relaxed text-mute">{"Flow State helped Dry Electrical automate its specialised job management. That reduces manual admin and gives a full overview of which jobs are in progress and what the next stages are."}</p>
+          <p className="mt-5 max-w-measure text-[1.0625rem] leading-relaxed text-mute">{"Leck Electricals is set up with Flow State's AI foundation, and its owner now uses AI every day, most of all for quoting."}</p>
           <h2 className="h-sec mb-3 mt-14 max-w-[30ch] border-t border-hair pt-9 text-ink">{"Start with a free 30-minute call"}</h2>
           <p className="mt-5 max-w-measure text-[1.0625rem] leading-relaxed text-mute">{"You and Flow State work out where the time's going and where AI could make a useful difference in your business."}</p>
           <p className="mt-5 max-w-measure text-[1.0625rem] leading-relaxed text-mute">{"If it's a fit, Flow State builds a custom implementation plan, and you agree the scope and rate before any build starts. Flow State builds the foundation in 2 to 3 days, then adds helpers one at a time, with an ongoing AI partnership covering implementation and support."}</p>

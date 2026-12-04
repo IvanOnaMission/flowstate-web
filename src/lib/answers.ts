@@ -15,6 +15,7 @@ export const answerPages = [
   { href: "/fergus-automation/", label: "Fergus automation" },
   { href: "/quote-and-lead-follow-up/", label: "Quote and lead follow-up" },
   { href: "/guides/ai-for-builders-nz/", label: "AI for NZ builders" },
+  { href: "/ai-automation-auckland/", label: "AI automation in Auckland" },
 ] as const;
 
 /** First published date for the answer pages. */

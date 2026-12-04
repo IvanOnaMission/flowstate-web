@@ -10,7 +10,7 @@ owner: Johan
 supersedes: none
 ---
 
-Fifteen candidate pages, ranked. The top row scores 125 and the bottom three 18. No page gets written until Johan marks it "build" (D03), and December takes at most four (D30, settled 2026-11-30). Most demand evidence is autocomplete strings, because Search Console data is thin and mostly brand searches.
+Fifteen candidate pages, ranked. The top row scores 125 and the bottom three 18. No page gets written until Johan marks it "build" (D03), and December takes at most four (D30, settled 2026-11-30), except the Auckland page as a fifth on 7 Dec (D67). Most demand evidence is autocomplete strings, because Search Console data is thin and mostly brand searches.
 
 ## Method and inputs
 
@@ -106,7 +106,7 @@ Score = D x G x F (maximum 125). Triage: Johan writes build, park or reject in t
 | 9 | ServiceM8 automation (`/servicem8-automation-for-trades/`) | 3 | 3 | 3 | 27 | 1 | API facts only: no ServiceM8 build yet (D59) | park |
 | 10 | AI for plumbers in NZ (`/ai-for-plumbers/`) | 3 | 3 | 3 | 27 | 1 | none yet: no plumbing clients (D52) | park |
 | 11 | AI automation for NZ trade businesses (`/ai-for-trades-businesses/`) | 2 | 4 | 3 | 24 | 1 | sourced (D12 part pending); trades so far electrical plus a welding company (D59) | park |
-| 12 | AI automation in Auckland (`/ai-automation-auckland/`) | 2 | 4 | 3 | 24 | 1 | pending (D12, D42 wording); Ivan approved the page (D56) | park |
+| 12 | AI automation in Auckland (`/ai-automation-auckland/`) | 2 | 4 | 3 | 24 | 1 | sourced (D12, D42 wording, D54 c); Ivan approved the page (D56) | build (7 Dec, D67) |
 | 13 | AroFlo automation (`/aroflo-automation-for-trades/`) | 2 | 3 | 3 | 18 | 1 | sourced (API facts only: no AroFlo build yet, D59) | park |
 | 14 | Automatic review requests for tradies (`/review-requests-for-tradies/`) | 2 (estimate) | 3 | 3 | 18 | 1 | sourced (D12 figure pending) | park |
 | 15 | AI for HVAC businesses in NZ (`/ai-for-hvac-businesses/`) | 2 (estimate) | 3 | 3 | 18 | 1 | none yet: no HVAC clients (D52) | park |
@@ -252,6 +252,8 @@ None. Every candidate has sourced proof or proof Ivan can give in an interview, 
 - **I6** Done 2026-12-01 (I3: PR 101; others: PR 114), live with the 7 Dec release. `/fergus-automation/` and `/simpro-automation/`: answer the prospect question "is it better than Fergus's (or Simpro's) own AI?" with D54 (b), worded as how the setup differs, not as a ranking. Add "how does it work, and which AI?" (D54 (a)) to `/questions/`. Source: Ivan, 2026-11-30.
 - **I5** Done 2026-12-01 (I3: PR 101; others: PR 114), live with the 7 Dec release. `/ai-quoting-for-electricians/`: add the wordings "ai trade quote generator" and "ai quoting for tradies" where they fit naturally.
 
+- **I7** Built 2026-12-04 (Johan: "Yes, start that"), for the 14 Dec release. The three client examples cleared by D53, named on `/ai-for-electricians/` (new section "Electrical businesses Flow State has helped"), `/about/` (under "Who can automate admin for an electrician in NZ?"), `/questions/` (the prospect question "Has Flow State helped other electrical businesses? Got an example?", D54, also in the FAQPage schema) and `llms.txt`, including "over 10 hours a week" for the one-man business. Not on the Simpro or Fergus pages: Ivan didn't say which job software the job-management client runs. Not on `/ai-quoting-for-electricians/`: the quoting client uses AI in his own daily work, which isn't the quoting workflow that page describes as in development. Independent claims check: no blocking findings; three rewordings applied (no "after a day on the tools" on the one-man business, "reduces" not "cuts", the quoting client's own use of AI). Judge review 2026-12-04: UPHELD; its optional wording notes applied ("helped ... automate", "its owner"). Names stay out of docs (D53).
+
 ## Customer-sourced questions (input 5)
 
 Received 2026-11-30 from Ivan, in prospects' words (`docs/interviews/ivan-answers-2026-11-30.md`, question 5). The message was sent; the draft is no longer needed.
@@ -262,7 +264,7 @@ Received 2026-11-30 from Ivan, in prospects' words (`docs/interviews/ivan-answer
 | "How does it work? And what AI do you suggest?" | live `/questions/` and `/services/`; improvement I6 | D54 (a) |
 | "Does it only do quoting, or can it help with emails and invoicing too?" | row 8 (invoices); live `/services/` | Ivan didn't answer it; D25 covers drafted emails and invoices |
 | "Does it work with Fergus / Simpro? And is it better then there internal ai?" | row 6; live `/fergus-automation/`, `/simpro-automation/`; improvement I6 | D25 (h), (i); D54 (b) |
-| "Have you helped other electrical companies? Got an example you can show?" | live `/ai-for-electricians/`, row 12 | D53 (settled: clients may be named, "over 10 hours a week" allowed), D54 (c) |
+| "Have you helped other electrical companies? Got an example you can show?" | live `/ai-for-electricians/` and `/questions/` (answered with the D53 examples, I7, 2026-12-04), row 12 | D53 (settled: clients may be named, "over 10 hours a week" allowed), D54 (c) |
 
 Per the rule below, rows 6 and 8 each get +1 Demand at the January triage (re-ranked then, not now, so the December build order stands).
 
@@ -274,7 +276,7 @@ Questions a post author brought themselves (SOP step 1). Not scored; each is che
 
 - **J1** "What happens to your automations if the builder leaves?" (key-person risk), with Jordan's eight related questions (hit by a bus, away for a month, who did you make critical, handover pack, month seven, 4pm on a Friday...). Source: Jordan, Slack, 2026-11-30, as a finished post (`docs/interviews/key-person-risk-in-ai-automations-answers-jordan.md`). No live page answers it. Status: live since Mon 30 Nov (PR 94 into staging, weekly release PR 106), plan `docs/plans/2026-11-30-blog-post-2.md`.
 - **J2** "Can AI fill in electrical certificates and trade paperwork?" (CoC, ESC, Record of Inspection), with Jordan's eleven related questions (CoC from job notes, handwritten test results, missing-field check, invoice before certificate, WorkSafe layout, switchboard photo to circuit schedule, auto-send, lodging a Record of Inspection, safe to sign off, solar test sheet, solar handover pack) and six FAQ items. Source: Jordan, Slack, 2026-12-01, as a finished post (`docs/interviews/ai-electrical-certificates-and-trade-paperwork-answers-jordan.md`). No live page answers it. Status: live since 1 Dec (PR 117, released early under D61), plan `docs/plans/2026-12-01-blog-post-3.md`.
-- **J3** "How do you know an automation has quietly stopped working?" (silent failures), with Jordan's twelve related questions (fail silently, who noticed first, first five weeks, what it cost, nothing happened or dead, runs but does nothing, owner checks, what to monitor, who gets the alert overnight, expiring logins, errors across 20 automations, breaks last month) and six FAQ items. Source: Jordan, Slack, 2026-12-03, as a finished post (`docs/interviews/when-automations-break-silently-answers-jordan.md`). No live page answers it. Status: releases 3 Dec by hand, December's fourth new page, reaching D30's cap; the Auckland page (PR 103, 14 Dec) would be a fifth, Johan to decide (D66), plan `docs/plans/2026-12-03-blog-post-6.md`.
+- **J3** "How do you know an automation has quietly stopped working?" (silent failures), with Jordan's twelve related questions (fail silently, who noticed first, first five weeks, what it cost, nothing happened or dead, runs but does nothing, owner checks, what to monitor, who gets the alert overnight, expiring logins, errors across 20 automations, breaks last month) and six FAQ items. Source: Jordan, Slack, 2026-12-03, as a finished post (`docs/interviews/when-automations-break-silently-answers-jordan.md`). No live page answers it. Status: live 3 Dec, released by hand (PR 145, release PR 146), December's fourth new page, reaching D30's cap; the Auckland page (PR 103, 14 Dec) would be a fifth, Johan to decide (D66), plan `docs/plans/2026-12-03-blog-post-6.md`.
 
 ## Adjacent issues
 

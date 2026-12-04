@@ -2,7 +2,7 @@
 title: LinkedIn video clips, post texts and tracker
 purpose: Paste-ready post text for each of Jordan's clips, with sources, and one tracker row per clip
 read_when: posting a clip, checking which clips are ready, the monthly sweep
-updated: 2026-11-30
+updated: 2026-12-04
 audience: [Johan, Ivan, agents]
 status: draft
 stability: changing
@@ -293,14 +293,14 @@ Held, built but not scheduled: interview 10 (same point as 17, which is the bett
 
 ## Tracker
 
-Johan's picks, 2026-11-30: eight clips, posted across two weeks in the order below (about four a week), Ivan cleared these eight on 2026-11-30 (D57), so they can go out now. Weeks count from the first post, not fixed dates. All eight are now posted or scheduled on the LinkedIn page (aim column), 7:30 am NZDT; fill the LinkedIn URL when each goes live. The other 16 built clips are held and need their own clearance from Ivan before they can be added. On Drive, "LinkedIn ready" holds only the eight picks; everything else (the 16 held clips plus interviews 07, 10 and 11) sits in its subfolder "Held (not posting)".
+Johan's picks, 2026-11-30: eight clips, posted across two weeks in the order below (about four a week), Ivan cleared these eight on 2026-11-30 (D57), so they can go out now. Weeks count from the first post, not fixed dates. All eight are now posted or scheduled on the LinkedIn page (aim column), 7:30 am NZDT; fill the LinkedIn URL when each goes live. Checked 2026-12-04: li-v01, li-v02, li-v16 and li-v05 are live; li-v12, li-v06, li-v08 and li-v17 are in LinkedIn's scheduled list for 7, 9, 10 and 11 Dec, with li-04 (text post) on 8 Dec. The other 16 built clips are held and need their own clearance from Ivan before they can be added. On Drive, "LinkedIn ready" holds only the eight picks; everything else (the 16 held clips plus interviews 07, 10 and 11) sits in its subfolder "Held (not posting)".
 
 | order | post id | clip | file | fixes | QA | status | aim | link | LinkedIn URL |
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | li-v01 | Interview 01 Meet Jordan | interview-01-meet-jordan.mp4 | opening chatter cut, makeover card replaced | pass | posted | 2026-11-30 | `/about/` | https://www.linkedin.com/feed/update/urn:li:ugcPost:7533008778527440896/ |
-| 2 | li-v02 | Talk 17 Keep human checkpoints | talk-17-keep-human-checkpoints.mp4 | end card | pass | scheduled | 2026-12-02 | `/quote-and-lead-follow-up/` | |
-| 3 | li-v16 | Interview 03 AI can do more than write emails | interview-03-ai-can-do-more-than-write-emails.mp4 | "Flowstate" name card patched (D43), makeover card replaced | pass | scheduled | 2026-12-03 | `/questions/` | |
-| 4 | li-v05 | Talk 04 One brain connected to everything | talk-04-one-brain-connected-to-everything.mp4 | end card | pass | scheduled | 2026-12-04 | `/questions/` | |
+| 2 | li-v02 | Talk 17 Keep human checkpoints | talk-17-keep-human-checkpoints.mp4 | end card | pass | posted | 2026-12-02 | `/quote-and-lead-follow-up/` | https://www.linkedin.com/feed/update/urn:li:activity:7533598341335621633/ |
+| 3 | li-v16 | Interview 03 AI can do more than write emails | interview-03-ai-can-do-more-than-write-emails.mp4 | "Flowstate" name card patched (D43), makeover card replaced | pass | posted | 2026-12-03 | `/questions/` | https://www.linkedin.com/feed/update/urn:li:activity:7533960708976476160/ |
+| 4 | li-v05 | Talk 04 One brain connected to everything | talk-04-one-brain-connected-to-everything.mp4 | end card | pass | posted | 2026-12-04 | `/questions/` | https://www.linkedin.com/feed/update/urn:li:activity:7534323103204716545/ |
 | 5 | li-v12 | Interview 06 150 more Google reviews | interview-06-150-more-google-reviews.mp4 | "Flowstate" name card patched (D43), ranking claim cut, makeover card replaced | pass | scheduled | 2026-12-07 | `/quote-and-lead-follow-up/` | |
 | 6 | li-v06 | Talk 06 Solar proposals in 20 minutes | talk-06-solar-proposals-in-20-minutes.mp4 | end card | pass | scheduled | 2026-12-09 | `/simpro-automation/` | |
 | 7 | li-v08 | Talk 20 Getting started with AI | talk-20-getting-started-with-ai.mp4 | end card | pass | scheduled | 2026-12-10 | `/fergus-automation/` | |
