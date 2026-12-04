@@ -93,10 +93,11 @@
     padding-inline: clamp(1.25rem, 4vw, 2.75rem);
   }
 
+  /* DESIGN.md: 12px, 0.12em. The only label size under 14px on the site. */
   .eyebrow {
     font-size: var(--text-label);
     font-weight: 650;
-    letter-spacing: 0.2em;
+    letter-spacing: 0.12em;
     text-transform: uppercase;
   }
 
