@@ -127,7 +127,7 @@ export default function About() {
             </p>
             {/* Client examples: D53 (Ivan, 2026-11-30). */}
             <p className="mt-4 max-w-measure text-[1.0625rem] leading-relaxed text-mute">
-              Terry runs a one-man electrical business. Flow State has helped him save over 10 hours a week of admin. For Dry Electrical, Flow State automated its specialised job management. That reduces manual admin and gives a full overview of which jobs are in progress and what the next stages are. Leck Electricals is set up with Flow State&apos;s AI foundation and now uses AI in his own daily work, most of all for quoting.
+              Terry runs a one-man electrical business. Flow State has helped him save over 10 hours a week of admin. Flow State helped Dry Electrical automate its specialised job management. That reduces manual admin and gives a full overview of which jobs are in progress and what the next stages are. Leck Electricals is set up with Flow State&apos;s AI foundation, and its owner now uses AI every day, most of all for quoting.
             </p>
             <p className="mt-4">
               <a className="inline-flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href="/questions/">Questions tradies ask about AI →</a>
