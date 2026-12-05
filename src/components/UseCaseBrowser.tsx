@@ -1,7 +1,7 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import { useCases, type Audience, type Priority, type UseCase } from "@/lib/use-cases";
+import { isAlreadyRunning, useCases, type Audience, type Priority, type UseCase } from "@/lib/use-cases";
 
 const priorityLabel: Record<Priority, string> = {
   high: "Do first",
@@ -24,6 +24,9 @@ function Card({ item }: { item: UseCase }) {
         </span>
         {item.audience === "electrical" ? (
           <span className="rounded-full bg-sky-50 px-2.5 py-1 text-xs font-bold text-ink">Electrical</span>
+        ) : null}
+        {isAlreadyRunning(item.title) ? (
+          <span className="rounded-full border border-hair bg-white px-2.5 py-1 text-xs font-bold text-ink">Already running</span>
         ) : null}
       </div>
       <h2 className="mt-3 text-lg font-bold leading-snug text-ink">{item.title}</h2>

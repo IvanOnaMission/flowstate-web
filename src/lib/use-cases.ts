@@ -14,6 +14,31 @@ export type UseCase = {
   difficultyNote: string;
 };
 
+/** New ideas, or not live in a trades business yet. Every other card is already running. */
+const notRunning = new Set([
+  "Reply to new enquiries straight away, even after hours",
+  "Reminder when certificate paperwork is still outstanding",
+  "Weekly numbers email for the owner",
+  "Regular emails to your customer list",
+  "Ask happy customers for referrals",
+  "Quick feedback check after each job",
+  "Write job ads and shortlist applicants",
+  "Onboarding checklist and welcome pack for new staff",
+  "Compare supplier quotes side by side",
+  "Send quotes from your phone with an accept button",
+  "Quote from a voice note and photos",
+  "Offers and reminders that bring past customers back",
+  "A first-draft quote on every new lead",
+  "Count fittings off electrical drawings for a tender",
+  "Solar and battery handover pack",
+  "Scheduling suggestions for the crew",
+  "Van stock that reorders itself when it runs low",
+]);
+
+export function isAlreadyRunning(title: string) {
+  return !notRunning.has(title);
+}
+
 export const useCases: UseCase[] = [
   {
     title: "Get a text the second a new enquiry arrives",
@@ -1076,3 +1101,8 @@ export const useCases: UseCase[] = [
     difficultyNote: "Technical set-up needed.",
   },
 ];
+
+const knownTitles = new Set(useCases.map((item) => item.title));
+for (const title of notRunning) {
+  if (!knownTitles.has(title)) throw new Error(`Unknown use case, so the running tag cannot be applied: ${title}`);
+}

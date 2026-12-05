@@ -31,6 +31,9 @@ export default function Page() {
           <p className="eyebrow mb-5 text-atlantic">Use cases</p>
           <h1 className="h-hero max-w-[18ch] text-ink">AI use cases for trades businesses</h1>
           <p className="mt-6 text-[1.125rem] leading-relaxed text-ink">
+            Most of these are already built and running inside real New Zealand trades businesses.
+          </p>
+          <p className="mt-4 text-[1.0625rem] leading-relaxed text-mute">
             A list of automations Flow State can set up, with the most useful and easiest ones first. Each card says what it does, how effective it is, and how hard it is to build.
           </p>
           <p className="mt-4 text-[1.0625rem] leading-relaxed text-mute">
@@ -43,6 +46,10 @@ export default function Page() {
                 <span className="text-sm text-mute">{note}</span>
               </li>
             ))}
+            <li className="flex items-center gap-2 rounded-full border border-hair bg-white py-1 pl-1 pr-3">
+              <span className="rounded-full border border-hair bg-white px-2.5 py-1 text-xs font-bold text-ink">Already running</span>
+              <span className="text-sm text-mute">In use in a real trades business. No tag means it is a new idea, or not live yet.</span>
+            </li>
           </ul>
           <UseCaseBrowser />
           <div className="mt-12 border-t border-hair pt-9">
