@@ -31,7 +31,7 @@ Where: https://agencies.nz/agencies/new (free, no account, checked against publi
 
 **Description:**
 
-Flow State is an Auckland company that builds AI automation for New Zealand trade businesses. Electricians first, plus plumbing and HVAC businesses. We take the admin off the owner: AI drafts quotes and invoices from your price list and job notes, drafts replies to new enquiries within minutes, follows up quotes nobody answered, and writes emails in your own voice. You approve the drafts. It runs on the software you already use, like Xero, Fergus, Simpro, AroFlo, Tradify and ServiceM8, and on your own accounts, so you own the system. Flow State has delivered for 10+ clients across different trades and is backed by an electrical company that has been automating its own business for six years.
+Flow State is an Auckland company that builds AI automation for New Zealand trade businesses. Electricians first, plus plumbing and HVAC businesses. We take the admin off the owner: AI drafts quotes and invoices from your price list and job notes, drafts replies to new enquiries within minutes, follows up quotes nobody answered, and writes emails in your own voice. You approve the drafts. It runs on the software you already use, like Xero, Fergus, Simpro, AroFlo, Tradify and ServiceM8, and on your own accounts, so you own the system. Flow State has delivered for 10+ clients across different trades and is backed by an electrical company that has been automating its own business for five years.
 
 Sources: the Google profile description (D13, D25, D39, D43).
 
@@ -58,7 +58,7 @@ Where: the corrections link on https://levystreet.com/compare/ai-automation-agen
 >
 > Your NZ AI automation agencies comparison doesn't include Flow State, and we'd like to be considered.
 >
-> Flow State is an Auckland company that builds AI automation for New Zealand trade businesses (electricians first, plus plumbing and HVAC). The AI drafts quotes, invoices, enquiry replies and quote follow-ups for the owner to approve, on the software they already use (Xero, Fergus, Simpro, AroFlo, Tradify, ServiceM8) and on their own accounts. We've delivered for 10+ clients across different trades, and we're backed by an electrical company that has been automating its own business for six years. Pricing is quoted after a free 30-minute call.
+> Flow State is an Auckland company that builds AI automation for New Zealand trade businesses (electricians first, plus plumbing and HVAC). The AI drafts quotes, invoices, enquiry replies and quote follow-ups for the owner to approve, on the software they already use (Xero, Fergus, Simpro, AroFlo, Tradify, ServiceM8) and on their own accounts. We've delivered for 10+ clients across different trades, and we're backed by an electrical company that has been automating its own business for five years. Pricing is quoted after a free 30-minute call.
 >
 > Website: https://flowstate.net.nz/
 >
