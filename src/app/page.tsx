@@ -6,11 +6,11 @@ import SiteNav from "@/components/SiteNav";
 import CallButton from "@/components/CallButton";
 import Reveal from "@/components/Reveal";
 import Rail from "@/components/Rail";
-import { callPromise, rungs } from "@/lib/site";
+import { callPromise, rungs, site } from "@/lib/site";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/" },
-  title: "AI Automation & Admin Helpers for NZ Electricians",
+  title: { absolute: `AI Automation & Admin Helpers for NZ Electricians | ${site.name}` },
   description: "AI automation for NZ electricians. Flowstate builds admin helpers around the tools you already use. Free 30-minute call, then a plan if it's a fit.",
 };
 
