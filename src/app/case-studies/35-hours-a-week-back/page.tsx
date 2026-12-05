@@ -39,6 +39,7 @@ export default function Page() {
           body: "The owner is shown how it fits together, and which decisions come back to a person. Support is agreed before any build starts.",
         },
       ]}
+      close="This is what it looks like when the AI is connected around the job software, not only inside it. Book a call if you want the same kind of foundation in your business's name."
     />
   );
 }

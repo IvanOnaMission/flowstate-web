@@ -10,7 +10,8 @@ export default function Page() {
   return (
     <CaseStudy
       title={title}
-      lede={description}
+      lede="Terry runs a one-man electrical business. In a business that size, the owner is usually also the person quoting, invoicing and chasing, on top of the work itself."
+      outcomes={["Over 10 hours a week of admin back"]}
       how={[
         {
           title: "Start where the time goes",
@@ -29,6 +30,7 @@ export default function Page() {
           body: "The owner is shown how it fits together, and which decisions come back to a person. You do not need to be technical. Support is agreed before the build starts.",
         },
       ]}
+      close="If those hours are sitting with the owner, Flow State starts with the one job that takes the most of them. The result here is over 10 hours a week of admin back. Book a call and bring one recent example of work that gets held up."
     />
   );
 }

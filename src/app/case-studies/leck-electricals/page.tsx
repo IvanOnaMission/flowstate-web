@@ -10,7 +10,7 @@ export default function Page() {
   return (
     <CaseStudy
       title={title}
-      lede={description}
+      lede="Leck Electricals came to Flow State for the AI foundation. The owner now uses AI every day, most of all for quoting, and he still approves what a customer sees."
       outcomes={[
         "Set up with the AI foundation",
         "The owner uses AI every day",
@@ -31,6 +31,7 @@ export default function Page() {
           body: "He is shown how it fits into the day's work, and which decisions come back to him. Support is agreed before the build starts.",
         },
       ]}
+      close="The useful test is whether the owner actually uses it in the day. At Leck Electricals he does, most of all for quoting, and he still approves anything a customer sees. Book a call if quoting is the job you want drafted first."
     />
   );
 }

@@ -25,6 +25,7 @@ export default function CaseStudy({
   outcomes,
   after,
   how,
+  close,
 }: {
   eyebrow?: string;
   title: string;
@@ -32,6 +33,7 @@ export default function CaseStudy({
   outcomes?: readonly string[];
   after?: readonly string[];
   how?: readonly HowStep[];
+  close?: string;
 }) {
   return (
     <>
@@ -63,6 +65,12 @@ export default function CaseStudy({
                   </li>
                 ))}
               </ol>
+            </>
+          ) : null}
+          {close ? (
+            <>
+              <h2 className="h-sec mb-3 mt-14 max-w-[24ch] border-t border-hair pt-9 text-ink">What this means for your business</h2>
+              <p className="mt-5 max-w-measure text-[1.0625rem] leading-relaxed text-mute">{close}</p>
             </>
           ) : null}
           <p className="mt-8 flex flex-wrap gap-x-6 gap-y-3">

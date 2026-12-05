@@ -101,6 +101,24 @@ export default function Home() {
         </div>
       </section>
 
+      <section className="border-b border-hair">
+        <div className="shell py-8">
+          <p className="eyebrow mb-4 text-atlantic">Results</p>
+          <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+            {[
+              ["/case-studies/35-hours-a-week-back/", "35 hours a week back"],
+              ["/case-studies/terry-admin-hours/", "10 hours a week back"],
+              ["/case-studies/dry-electrical/", "Jobs in progress, in one view"],
+              ["/case-studies/leck-electricals/", "AI in daily use, mostly quoting"],
+            ].map(([href, label]) => (
+              <li key={href}>
+                <Link className="flex min-h-11 items-center rounded-2xl border border-hair bg-white px-4 py-3 text-[1rem] font-semibold leading-snug text-ink underline decoration-atlantic/30 underline-offset-4 hover:decoration-atlantic" href={href}>{label}</Link>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
       <JordanDifferentiator />
 
       <section id="how-it-fits" className="shell scroll-mt-8 py-[clamp(3.25rem,7vw,5.75rem)]">

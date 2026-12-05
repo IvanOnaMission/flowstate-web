@@ -10,7 +10,7 @@ export default function Page() {
   return (
     <CaseStudy
       title={title}
-      lede="Flow State helped Dry Electrical automate its specialised job management. That reduces manual admin and gives a full overview of which jobs are in progress and what the next stages are."
+      lede="Dry Electrical's jobs are specialised. The manual admin around that job management was the gap, including a clear view of which jobs were in progress and what the next stage was."
       outcomes={[
         "Specialised job management automated",
         "Less manual admin",
@@ -35,6 +35,7 @@ export default function Page() {
           body: "The team is shown how the overview fits into the day, and which decisions still come back to a person. Support is agreed before the build starts.",
         },
       ]}
+      close="A business does not have to replace its job software to see the work. Flow State helped Dry Electrical automate the specialised job management, and the team can now see which jobs are in progress and what comes next. Book a call if that view is the gap."
     />
   );
 }
