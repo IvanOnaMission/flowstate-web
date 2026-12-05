@@ -107,6 +107,85 @@ const products: {
   },
 ];
 
+type Voice = { text: string; meta: string; href: string };
+
+const notes: Record<string, { suggest: string; voices: Voice[]; empty?: string; clients?: string }> = {
+  "Fergus Assistant and Fergus AI": {
+    suggest: "Use Fergus Assistant when the job, the price and the customer are already in Fergus. It can draft the quote or the invoice, and you still check it before anything is sent. It does not read a supplier price list kept in another folder, or an email thread, unless you hand it a file. When a quote needs last year's similar job, the inbox and that supplier file together, that is the work a connected external AI set up by Flow State is for.",
+    voices: [],
+    empty: "Not much public feedback yet. Capterra's Fergus reviews, updated 22 November 2026, and the Reddit threads checked talk about the job software. They do not discuss Fergus Assistant.",
+  },
+  "Simpro JustDo": {
+    suggest: "Use JustDo to turn one email, photo or Drive file into a draft job or quote inside Simpro, then approve it. Public comments on Lightning's AI, which JustDo belongs to, say basic questions have come back wrong and the extra cost has not paid off for some businesses. A connected setup can use the inbox, the files, the supplier prices and how you run the job, and it is not tied to Simpro credits. Keep Simpro as the job record.",
+    voices: [
+      { text: "Asking the AI how much the business had invoiced that month \"produces wildly inaccurate answers\". After a price rise of about 30% for Lightning, this owner built a connection to Claude and says it is well ahead of what they are now paying for.", meta: "Phi Stevenson, Trustpilot, 3 November 2026", href: "https://au.trustpilot.com/review/simprogroup.com" },
+      { text: "\"AI and the lightning upgrade has been worthless to my company.\"", meta: "Jake B, managing director, G2, 2 November 2026", href: "https://www.g2.com/products/simpro/reviews" },
+      { text: "\"Simpro lightning / just ask has yet to prove useful for the money being charged. Poor, Just ask has been a failure to date.\" The same review says the AI-generated notes work ok.", meta: "G2 review, submitted 30 August 2026. Simpro's reply names the reviewer Kon.", href: "https://www.g2.com/products/simpro/reviews" },
+    ],
+  },
+  "AroFlo JustDo, JustAsk and JobScribe": {
+    suggest: "Use JustDo for the job in front of you: a work order, the parts, or a purchase order, and tap yes before it saves. Public comments like the bill scanner. It still works one AroFlo record at a time, and JustAsk is limited to three users. When the office also needs the inbox, the files and the books in one go, Flow State connects those around AroFlo.",
+    voices: [
+      { text: "\"AI bill scanner is my new favourite toy, saves me so much time, better than email to import function by far.\"", meta: "Ausure A, bookkeeper, Capterra, 16 November 2026", href: "https://www.capterra.com/p/166811/AroFlo/reviews/" },
+      { text: "\"Very simple to use, reliable & like the direction aroflo is heading with AI.\"", meta: "Jordan C, maintenance manager, Capterra, 12 November 2026", href: "https://www.capterra.com/p/166811/AroFlo/reviews/" },
+      { text: "\"I like that you're adding AI; I just wish it were available for desktop users too.\"", meta: "Admin review, Capterra, 16 November 2026", href: "https://www.capterra.com/p/166811/AroFlo/reviews/" },
+    ],
+  },
+  "ServiceM8 Office Agent": {
+    suggest: "Use Office Agent to summarise a job, draft a quote or a payment reminder, and approve it before it sends. It sees the ServiceM8 inbox, not Gmail, Drive or a supplier file kept outside the app. The public comments found are about earlier ServiceM8 AI, not Office Agent. When the phone, the email outside ServiceM8 and the supplier prices all matter on the same job, that is the connected setup Flow State does.",
+    voices: [
+      { text: "\"The AI is constantly improving and the transcription were decent enough but it didn't had mind-blowing features which made the workflow easier just basic AI put in there.\" The writer also said they had not used ServiceM8 for about a year, so this is earlier than Office Agent.", meta: "Veliko D, G2, 7 May 2026", href: "https://www.g2.com/products/servicem8/reviews" },
+      { text: "A 2026 roundup quotes an Australian App Store review from February 2026: \"AI agent has been a positive step forward too. Great help and time saver.\" That date is before ServiceM8's September 2026 Office Agent update. The original App Store review was not opened for this page.", meta: "Cited by FieldCamp, 14 October 2026", href: "https://fieldcamp.ai/uk/reviews/servicem8/" },
+    ],
+  },
+  "Tradify SmartTools": {
+    suggest: "Use SmartRead to photograph a supplier bill into a draft, then check every line before you approve it. Tradify says the lines can disagree with the bill, and they are added as miscellaneous items even when a price-list item matches. SmartWrite tidies the words you are already writing. Neither tool sees the inbox, the rest of the job, or Xero. Flow State is for the work that crosses those.",
+    voices: [
+      { text: "Tradify's own page quotes Cailin Westcott, Electrical Maintenance and Construction: \"LOVE LOVE LOOOVE the new SmartRead for Bills. Making life so much easier!\"", meta: "Tradify SmartTools page", href: "https://www.tradifyhq.com/features/smarttools" },
+      { text: "A setup guide says SmartRead is not perfect: the writer has seen it misread handwritten notes on a receipt, and the draft still needs a check. Time-saved figures on that page are the writer's own estimate, not a measured result.", meta: "TrainAR, Tradify setup guide", href: "https://academy.trainar.ai/how-to-set-up-tradify-in-a-weekend-complete-uk-trades-walkthrough-2026/" },
+    ],
+  },
+  "Xero JAX": {
+    suggest: "Use JAX for a question about the books, or to draft an invoice or a quote, then check the numbers. A published test, and an accountant quoted in the same piece, found it slow or unable to answer a straightforward income question. It does not see the job card, the photos or the inbox. The job context stays with the connected AI Flow State sets up. The books stay in Xero.",
+    voices: [
+      { text: "A test asking for paid invoices over $1,000 in the past 12 months returned a list that included an invoice for $550, and showed only the first five of 18, with no link to the full list. The same article says JAX often sits on \"generating response\" while a person could have clicked to the answer.", meta: "Sholto Macpherson, Public Accountant, 11 September 2025", href: "https://publicaccountant.com.au/features/ai-assistants-accounting-software/" },
+      { text: "\"I asked JAX what the income from a particular contact was each year (for 13 years)... That's what it should be able to do, but it couldn't.\" She pulled a report and edited it in Excel.", meta: "Kylie Parker, Lotus Accountants, quoted in the same article", href: "https://publicaccountant.com.au/features/ai-assistants-accounting-software/" },
+    ],
+  },
+};
+
+function ProductNote({ suggest, voices, empty, clients }: { suggest: string; voices: Voice[]; empty?: string; clients?: string }) {
+  return (
+    <div className="mt-6 grid overflow-hidden rounded-2xl border border-hair md:grid-cols-2">
+      <div className="bg-[#EBFDFF] p-5">
+        <h4 className="text-sm font-bold uppercase tracking-[0.08em] text-atlantic">What Flow State suggests</h4>
+        <p className="mt-3 text-[1.02rem] leading-relaxed text-ink">{suggest}</p>
+      </div>
+      <div className="border-t border-hair p-5 md:border-l md:border-t-0">
+        <h4 className="text-sm font-bold uppercase tracking-[0.08em] text-ink">What users are saying</h4>
+        {voices.length === 0 ? (
+          <p className="mt-3 text-[1.02rem] leading-relaxed text-mute">{empty ?? "Not much public feedback yet."}</p>
+        ) : (
+          <ul className="mt-3 grid gap-4">
+            {voices.map((voice) => (
+              <li key={voice.meta} className="text-[1.02rem] leading-relaxed text-mute">
+                <p>{voice.text}</p>
+                <a className="mt-1 inline-flex min-h-11 items-center text-sm font-semibold text-atlantic underline underline-offset-4" href={voice.href}>{voice.meta}</a>
+              </li>
+            ))}
+          </ul>
+        )}
+        {clients ? (
+          <p className="mt-4 border-t border-hair pt-4 text-[1.02rem] leading-relaxed text-mute">
+            <span className="font-bold text-ink">What our clients have told us. </span>
+            {clients}
+          </p>
+        ) : null}
+      </div>
+    </div>
+  );
+}
+
 const examples = [
   {
     title: "A quote that needs more than the job card",
@@ -266,6 +345,7 @@ export default function Page() {
                     </div>
                   ))}
                 </dl>
+                {notes[p.name] ? <ProductNote {...notes[p.name]} /> : null}
               </article>
             ))}
           </div>
