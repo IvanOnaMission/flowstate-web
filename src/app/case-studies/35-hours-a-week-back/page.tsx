@@ -1,6 +1,6 @@
 import CaseStudy, { caseMetadata } from "@/components/CaseStudy";
 
-const title = "Over 35 hours a week of admin automated with Flow State";
+const title = "Over 35 hours a week of admin automated";
 const description = "Over 35 hours a week of admin back in a real NZ electrical business. Quotes come back almost fully built, with an AI assistant and 150 reviews in three months.";
 const path = "/case-studies/35-hours-a-week-back/";
 

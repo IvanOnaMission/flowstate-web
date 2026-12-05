@@ -8,7 +8,7 @@ import { FreeAssetCards, FreeQuizLink } from "@/components/JordanDifferentiator"
 import { callPromise, site } from "@/lib/site";
 
 const path = "/jordan-statham/";
-const title = "Over 35 hours a week back with Flow State";
+const title = "Jordan Statham: 5 years automating an NZ electrical business";
 const description = "Over 35 hours a week of admin back in Jordan Statham's electrical business. Quotes come back almost fully built, and new tools are tested there first.";
 
 const faqs = [

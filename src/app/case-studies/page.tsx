@@ -9,7 +9,7 @@ const description = "Outcomes from Flow State: hours back, jobs in view, and quo
 const studies = [
   {
     href: "/case-studies/35-hours-a-week-back/",
-    title: "Over 35 hours a week of admin automated with Flow State",
+    title: "Over 35 hours a week of admin automated",
     body: "Jordan Statham's own electrical business, not a client. Quotes almost fully built, plus 150 reviews in three months.",
   },
   {
