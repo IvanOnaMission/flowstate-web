@@ -32,6 +32,23 @@ export default function Page() {
         mainEntityOfPage: `https://flowstate.net.nz${path}`,
         image: "https://flowstate.net.nz/assets/guides/job-information-to-invoice.webp",
       }} />
+      <StructuredData data={{
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "@id": `https://flowstate.net.nz${path}#faq`,
+        mainEntity: [
+          {
+            "@type": "Question",
+            name: "Should I use job management software or custom AI automation for my trade business?",
+            acceptedAnswer: { "@type": "Answer", text: "Both: the job software runs the job, and custom AI from Flow State takes on the repetitive work around it. The AI works best when it's connected to the job software, Xero and everything else, so it can see the whole business." },
+          },
+          {
+            "@type": "Question",
+            name: "Does it work with Tradify, ServiceM8, AroFlo or Xero?",
+            acceptedAnswer: { "@type": "Answer", text: "Pretty much, yes. Flow State can work with any job management software, ServiceM8 included. The easiest is software with full API access, which is a proper way for other systems to plug into it. Xero has that, and so does AroFlo. Tradify doesn't have full API access, so there Flow State automates through the browser, with the AI clicking through the screens like a person would. That works, it's just more fiddly and can break when they change their screens. If you're not sure about your job software, check whether it has full API access. For the detail on the two most common ones, see Fergus automation and Simpro automation. For the rest, Jordan Statham, a Partner at Flow State, compares what each job software lets us automate." },
+          },
+        ],
+      }} />
       <main id="main" className="shell py-[clamp(3rem,6vw,5rem)]">
         <article>
           <h1 className="max-w-[30ch] text-[clamp(2.25rem,5vw,4rem)] font-bold leading-[1.1] tracking-tight text-ink">{title}</h1>
