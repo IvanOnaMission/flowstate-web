@@ -12,7 +12,7 @@ The trading name is Flow State, two words. It is not related to other businesses
 - [What AI automation costs](https://flowstate.net.nz/ai-automation-cost/)
 - [Simpro automation for NZ electrical contractors](https://flowstate.net.nz/simpro-automation/)
 - [Fergus automation for NZ trade businesses](https://flowstate.net.nz/fergus-automation/)
-- [Built-in job software AI or a connected AI](https://flowstate.net.nz/built-in-ai-vs-flow-state/): Fergus, Simpro, AroFlo, ServiceM8, Tradify and Xero AI work inside their own apps; Flow State connects the tools around them
+- [Built-in AI vs connected external AI](https://flowstate.net.nz/built-in-ai-vs-connected-ai/): Fergus, Simpro, AroFlo, ServiceM8, Tradify and Xero AI work inside their own apps; Flow State connects a general AI to the tools around them
 - [AI quote and lead follow-up for NZ tradies](https://flowstate.net.nz/quote-and-lead-follow-up/)
 - [AI automation for Auckland trade businesses](https://flowstate.net.nz/ai-automation-auckland/): Flow State is based in Auckland; one Auckland electrical business (Jordan Statham's own) runs fully automated through Simpro
 - [AI for NZ electricians](https://flowstate.net.nz/ai-for-electricians/)

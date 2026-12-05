@@ -6,9 +6,9 @@ import StructuredData from "@/components/StructuredData";
 import { FreeQuizLink } from "@/components/JordanDifferentiator";
 import { callPromise, site } from "@/lib/site";
 
-const path = "/built-in-ai-vs-flow-state/";
-const title = "Built-in job software AI, or a connected AI";
-const description = "What Fergus, Simpro, AroFlo, ServiceM8, Tradify and Xero AI can see, and where Flow State connects the rest of the business. Sources are linked. Gaps are marked unverified.";
+const path = "/built-in-ai-vs-connected-ai/";
+const title = "Built-in AI vs connected external AI";
+const description = "Built-in AI is the assistant inside one app, such as Fergus or Simpro. Connected external AI is a general AI that Flow State connects to your software, email, files and know-how.";
 
 type Fact = { label: string; text: string; unverified?: boolean };
 
@@ -122,6 +122,17 @@ const examples = [
   },
 ];
 
+const basics = [
+  {
+    q: "What is built-in AI?",
+    a: "Built-in AI is the assistant inside one app, such as Fergus or Simpro. It only sees that app's data. Ask it for a quote and it can use the job already on the card. It cannot see the supplier price list in another folder, or the email where the customer changed the job.",
+  },
+  {
+    q: "What is connected external AI?",
+    a: "Connected external AI is a general AI, like Claude or ChatGPT, that Flow State connects to all your software, email, files and your business know-how. It has the full context of a job, so it works like an employee. The same quote can use the supplier prices, a similar job from last year and that email, then leave a draft for you to check.",
+  },
+] as const;
+
 const faqs = [
   {
     q: "Does built-in AI replace Flow State?",
@@ -160,7 +171,7 @@ export default function Page() {
         "@context": "https://schema.org",
         "@type": "FAQPage",
         "@id": `${site.url}${path}#faq`,
-        mainEntity: faqs.map((f) => ({
+        mainEntity: [...basics, ...faqs].map((f) => ({
           "@type": "Question",
           name: f.q,
           acceptedAnswer: { "@type": "Answer", text: f.a },
@@ -169,13 +180,18 @@ export default function Page() {
       <main id="main" className="shell py-[clamp(3rem,6vw,5rem)]">
         <article className="max-w-[76rem]">
           <p className="eyebrow mb-5 text-atlantic">A fair comparison</p>
-          <h1 className="h-hero max-w-[20ch] text-ink">Built-in AI sees one app. A connected AI sees the job.</h1>
+          <h1 className="h-hero max-w-[20ch] text-ink">Built-in AI vs connected external AI</h1>
           <p className="mt-6 max-w-[68ch] text-[1.125rem] leading-relaxed text-ink">
-            Fergus, Simpro, AroFlo, ServiceM8, Tradify and Xero now ship AI inside the product you already pay for. That is a real gain. It is also bounded by what that product stores.
+            Fergus, Simpro, AroFlo, ServiceM8, Tradify and Xero now ship AI inside the product you already pay for. The notes below come from each vendor&apos;s own pages. Where a page did not say, it is marked unverified. Nothing here is a client result.
           </p>
-          <p className="mt-4 max-w-[68ch] text-[1.0625rem] leading-relaxed text-mute">
-            An AI connected to the job software, the email, the files and the way you run things has the context of the job. It can work more like an employee than a feature. Flow State sets that connection up. The notes below come from each vendor&apos;s own pages. Where a page did not say, it is marked unverified. Nothing here is a client result.
-          </p>
+          <div className="mt-10 grid gap-4 md:grid-cols-2">
+            {basics.map((item) => (
+              <section key={item.q} className="rounded-2xl border border-hair bg-sky-50 p-[clamp(1.25rem,2vw,1.75rem)]">
+                <h2 className="text-xl font-bold text-ink">{item.q}</h2>
+                <p className="mt-3 text-[1.0625rem] leading-relaxed text-mute">{item.a}</p>
+              </section>
+            ))}
+          </div>
 
           <h2 className="h-sec mb-3 mt-14 max-w-[24ch] border-t border-hair pt-9 text-ink">At a glance</h2>
           <div className="mt-6 grid gap-3 md:hidden">
