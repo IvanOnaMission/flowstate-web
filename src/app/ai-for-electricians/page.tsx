@@ -4,6 +4,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import SiteNav from "@/components/SiteNav";
 import CallButton from "@/components/CallButton";
+import JordanDifferentiator from "@/components/JordanDifferentiator";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/ai-for-electricians/" },
@@ -23,6 +24,7 @@ export default function Page() {
           <p className="mt-5 max-w-measure text-[1.0625rem] font-semibold leading-relaxed text-ink">{"Flow State automates admin for New Zealand electricians. It's based in Auckland, Ivan builds the systems himself after working as an electrical apprentice, and Jordan, who looks after strategy at Flow State, runs his own electrical business fully automated through Simpro."}</p>
           <p className="mt-5 max-w-measure text-[1.0625rem] leading-relaxed text-mute">{"Flow State builds and configures AI around your team’s processes, business knowledge and existing tools. That helps reduce repetitive work, bring information together and keep work moving between people and systems."}</p>
           <p className="mt-5 max-w-measure text-[1.0625rem] leading-relaxed text-mute">{"Flow State starts by finding where AI could make the biggest difference, whether you work in industrial, commercial or residential electrical."}</p>
+          <JordanDifferentiator embedded />
           <SoftwareExplanation />
           <div className="mt-7"><CallButton tone="atlantic" /></div>
           <p className="mt-3 text-small text-mute">{"Free · about 30 minutes · no pitch deck"}</p>
@@ -31,6 +33,10 @@ export default function Page() {
           <p className="mt-5 max-w-measure text-[1.0625rem] leading-relaxed text-mute"><Link className="font-semibold text-atlantic underline underline-offset-4" href="/case-studies/terry-admin-hours/">Terry</Link>{" runs a one-man electrical business. Flow State has helped him save over 10 hours a week of admin."}</p>
           <p className="mt-5 max-w-measure text-[1.0625rem] leading-relaxed text-mute">{"Flow State helped "}<Link className="font-semibold text-atlantic underline underline-offset-4" href="/case-studies/dry-electrical/">Dry Electrical</Link>{" automate its specialised job management. That reduces manual admin and gives a full overview of which jobs are in progress and what the next stages are."}</p>
           <p className="mt-5 max-w-measure text-[1.0625rem] leading-relaxed text-mute"><Link className="font-semibold text-atlantic underline underline-offset-4" href="/case-studies/leck-electricals/">Leck Electricals</Link>{" is set up with Flow State's AI foundation, and its owner now uses AI every day, most of all for quoting."}</p>
+          <p className="mt-5 flex flex-wrap gap-x-6 gap-y-3">
+            <Link className="inline-flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href="/case-studies/35-hours-a-week-back/">Over 35 hours a week back →</Link>
+            <Link className="inline-flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href="/case-studies/">All case studies →</Link>
+          </p>
           <h2 className="h-sec mb-3 mt-14 max-w-[30ch] border-t border-hair pt-9 text-ink">{"Start with a free 30-minute call"}</h2>
           <p className="mt-5 max-w-measure text-[1.0625rem] leading-relaxed text-mute">{"You and Flow State work out where the time's going and where AI could make a useful difference in your business."}</p>
           <p className="mt-5 max-w-measure text-[1.0625rem] leading-relaxed text-mute">{"If it's a fit, Flow State builds a custom implementation plan, and you agree the scope and rate before any build starts. Flow State builds the foundation in 2 to 3 days, then adds helpers one at a time, with an ongoing AI partnership covering implementation and support."}</p>

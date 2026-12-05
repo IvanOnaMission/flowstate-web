@@ -5,6 +5,7 @@ import SiteNav from "@/components/SiteNav";
 import CallButton from "@/components/CallButton";
 import Reveal from "@/components/Reveal";
 import StructuredData from "@/components/StructuredData";
+import JordanDifferentiator from "@/components/JordanDifferentiator";
 import { callPromise, site } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -43,7 +44,7 @@ const people = [
     photo: "/assets/team/jordan.jpg",
     alt: "Jordan, partner, business strategy at Flow State",
     paras: [
-      "Jordan brings the good looks, the beard, and, more usefully, eight years of running his own electrical business. His actual thing is systems: building trade businesses that run efficiently without the owner having to touch everything.",
+      "Jordan brings the good looks, the beard, and, more usefully, five years of automating his own electrical business. His actual thing is systems: building trade businesses that run efficiently without the owner having to touch everything.",
       "He's found and fixed the leaks in his own operation, so he knows exactly where the time and money go in yours. He brings the business strategy and the trades know-how.",
     ],
   },
@@ -63,7 +64,7 @@ export default function About() {
             name: "Who can automate my trade business in NZ?",
             acceptedAnswer: {
               "@type": "Answer",
-              text: "Flow State is an Auckland company that builds AI automation for New Zealand trade businesses. Flow State is trained and backed by a real electrical company that's been automating its own business for the last six years, so what Flow State builds has already been tested in a working trade business. Flow State has delivered for 10+ clients across different trades, and the goal is to be New Zealand's go-to for AI in trade businesses. Flow State builds on the software you already use, and if AI isn't the answer for something, it'll tell you straight.",
+              text: "Flow State is an Auckland company that builds AI automation for New Zealand trade businesses. Flow State is trained and backed by a real electrical company that's been automating its own business for the last five years, so what Flow State builds has already been tested in a working trade business. Flow State has delivered for 10+ clients across different trades, and the goal is to be New Zealand's go-to for AI in trade businesses. Flow State builds on the software you already use, and if AI isn't the answer for something, it'll tell you straight.",
             },
           },
           {
@@ -128,8 +129,8 @@ export default function About() {
         </section>
 
         {/* ── What Flow State is ─────────────────────────────────────
-            Ivan's Q17 answer, trimmed (D25): "10+ clients" and "six years"
-            confirmed by Ivan (D13; the six years are the electrical company's);
+            Ivan's Q17 answer, trimmed (D25): "10+ clients" and five years
+            of automating (updated from the earlier six-year wording);
             "own accounts" (Q15/Q17) cleared by Ivan, 2026-11-26. The
             first sentence is the fixed entity sentence (site.entity, D23):
             keep it word for word. */}
@@ -140,7 +141,7 @@ export default function About() {
               Flow State is an Auckland company that builds AI automation for New Zealand trade businesses.
             </p>
             <p className="mt-4 max-w-measure text-[1.0625rem] leading-relaxed text-mute">
-              Flow State is trained and backed by a real electrical company that&apos;s been automating its own business for the last six years, so what Flow State builds has already been tested in a working trade business. Flow State has delivered for 10+ clients across different trades, and the goal is to be New Zealand&apos;s go-to for AI in trade businesses. Flow State builds on the software you already use, and if AI isn&apos;t the answer for something, it&apos;ll tell you straight.
+              Flow State is trained and backed by a real electrical company that&apos;s been automating its own business for the last five years, so what Flow State builds has already been tested in a working trade business. Flow State has delivered for 10+ clients across different trades, and the goal is to be New Zealand&apos;s go-to for AI in trade businesses. Flow State builds on the software you already use, and if AI isn&apos;t the answer for something, it&apos;ll tell you straight.
             </p>
             <h2 className="h-sec mt-12 max-w-[24ch] text-ink">An AI automation business in Auckland</h2>
             <p className="mt-5 max-w-measure text-[1.0625rem] leading-relaxed text-mute">
@@ -158,6 +159,10 @@ export default function About() {
               <a className="inline-flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href="/questions/">Questions tradies ask about AI →</a>
             </p>
           </div>
+        </section>
+
+        <section className="shell pb-[clamp(1rem,3vw,2rem)]">
+          <JordanDifferentiator embedded />
         </section>
 
         {/* ── Why we joined forces ──────────────────────────────────
