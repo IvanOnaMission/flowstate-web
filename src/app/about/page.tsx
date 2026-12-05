@@ -1,8 +1,10 @@
 import type { Metadata } from "next";
 import Image from "next/image";
+import Link from "next/link";
 import SiteNav from "@/components/SiteNav";
 import CallButton from "@/components/CallButton";
 import Reveal from "@/components/Reveal";
+import StructuredData from "@/components/StructuredData";
 import { callPromise, site } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -51,6 +53,29 @@ export default function About() {
   return (
     <>
       <SiteNav />
+      <StructuredData data={{
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "@id": `${site.url}/about/#faq`,
+        mainEntity: [
+          {
+            "@type": "Question",
+            name: "Who can automate my trade business in NZ?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "Flow State is an Auckland company that builds AI automation for New Zealand trade businesses. Flow State is trained and backed by a real electrical company that's been automating its own business for the last six years, so what Flow State builds has already been tested in a working trade business. Flow State has delivered for 10+ clients across different trades, and the goal is to be New Zealand's go-to for AI in trade businesses. Flow State builds on the software you already use, and if AI isn't the answer for something, it'll tell you straight.",
+            },
+          },
+          {
+            "@type": "Question",
+            name: "Who can automate admin for an electrician in NZ?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "Flow State does. The AI drafts quotes and invoices in Xero or your job software from your price list and job notes, marks anything it can't price as CHECK, follows up enquiries and quotes, and asks every paid customer for a Google review. You approve the drafts. Terry runs a one-man electrical business. Flow State has helped him save over 10 hours a week of admin. Flow State helped Dry Electrical automate its specialised job management. That reduces manual admin and gives a full overview of which jobs are in progress and what the next stages are. Leck Electricals is set up with Flow State's AI foundation, and its owner now uses AI every day, most of all for quoting.",
+            },
+          },
+        ],
+      }} />
 
       <main id="main">
         <section className="shell pb-[clamp(2rem,4vw,3rem)] pt-[clamp(3rem,6vw,4.5rem)]">
@@ -119,7 +144,7 @@ export default function About() {
             </p>
             <h2 className="h-sec mt-12 max-w-[24ch] text-ink">An AI automation business in Auckland</h2>
             <p className="mt-5 max-w-measure text-[1.0625rem] leading-relaxed text-mute">
-              Flow State is based in {site.city} and works with trade businesses across New Zealand. Flow State connects the AI to Fergus, Simpro, ServiceM8, AroFlo, Tradify or whatever job software you run, and to Xero.
+              Flow State is based in {site.city} and works with trade businesses across New Zealand. It builds on the job software you already use, and connects Xero.
             </p>
             <h2 className="h-sec mt-12 max-w-[24ch] text-ink">Who can automate admin for an electrician in NZ?</h2>
             <p className="mt-5 max-w-measure text-[1.0625rem] leading-relaxed text-mute">
@@ -127,7 +152,7 @@ export default function About() {
             </p>
             {/* Client examples: D53 (Ivan, 2026-11-30). */}
             <p className="mt-4 max-w-measure text-[1.0625rem] leading-relaxed text-mute">
-              Terry runs a one-man electrical business. Flow State has helped him save over 10 hours a week of admin. Flow State helped Dry Electrical automate its specialised job management. That reduces manual admin and gives a full overview of which jobs are in progress and what the next stages are. Leck Electricals is set up with Flow State&apos;s AI foundation, and its owner now uses AI every day, most of all for quoting.
+              <Link className="font-semibold text-atlantic underline underline-offset-4" href="/case-studies/terry-admin-hours/">Terry</Link> runs a one-man electrical business. Flow State has helped him save over 10 hours a week of admin. Flow State helped <Link className="font-semibold text-atlantic underline underline-offset-4" href="/case-studies/dry-electrical/">Dry Electrical</Link> automate its specialised job management. That reduces manual admin and gives a full overview of which jobs are in progress and what the next stages are. <Link className="font-semibold text-atlantic underline underline-offset-4" href="/case-studies/leck-electricals/">Leck Electricals</Link> is set up with Flow State&apos;s AI foundation, and its owner now uses AI every day, most of all for quoting.
             </p>
             <p className="mt-4">
               <a className="inline-flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href="/questions/">Questions tradies ask about AI →</a>

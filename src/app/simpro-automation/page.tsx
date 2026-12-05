@@ -28,6 +28,7 @@ const page = {
       a: [
         "It does a different job. The AI inside Simpro only works inside Simpro. The system Flow State sets up gives the AI the context of your whole business: all the software you use, your emails, your job management software, calendar, quoting platform and business knowledge.",
         "So it works like an employee who understands everything, not one who only works inside the job software.",
+        "More on [AI for NZ electricians](/ai-for-electricians/) and [Business Essentials](/services/#business-essentials).",
       ],
     },
   ],
