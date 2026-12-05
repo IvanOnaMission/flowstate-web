@@ -6,6 +6,7 @@ import SiteNav from "@/components/SiteNav";
 import CallButton from "@/components/CallButton";
 import Reveal from "@/components/Reveal";
 import Rail from "@/components/Rail";
+import JordanDifferentiator from "@/components/JordanDifferentiator";
 import { callPromise, rungs, site } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -99,6 +100,8 @@ export default function Home() {
           </a>
         </div>
       </section>
+
+      <JordanDifferentiator />
 
       <section id="how-it-fits" className="shell scroll-mt-8 py-[clamp(3.25rem,7vw,5.75rem)]">
         <Reveal>

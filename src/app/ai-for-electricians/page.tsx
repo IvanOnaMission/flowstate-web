@@ -4,6 +4,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import SiteNav from "@/components/SiteNav";
 import CallButton from "@/components/CallButton";
+import JordanDifferentiator from "@/components/JordanDifferentiator";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/ai-for-electricians/" },
@@ -23,6 +24,7 @@ export default function Page() {
           <p className="mt-5 max-w-measure text-[1.0625rem] font-semibold leading-relaxed text-ink">{"Flow State automates admin for New Zealand electricians. It's based in Auckland, Ivan builds the systems himself after working as an electrical apprentice, and Jordan, who looks after strategy at Flow State, runs his own electrical business fully automated through Simpro."}</p>
           <p className="mt-5 max-w-measure text-[1.0625rem] leading-relaxed text-mute">{"Flow State builds and configures AI around your team’s processes, business knowledge and existing tools. That helps reduce repetitive work, bring information together and keep work moving between people and systems."}</p>
           <p className="mt-5 max-w-measure text-[1.0625rem] leading-relaxed text-mute">{"Flow State starts by finding where AI could make the biggest difference, whether you work in industrial, commercial or residential electrical."}</p>
+          <JordanDifferentiator embedded />
           <SoftwareExplanation />
           <div className="mt-7"><CallButton tone="atlantic" /></div>
           <p className="mt-3 text-small text-mute">{"Free · about 30 minutes · no pitch deck"}</p>

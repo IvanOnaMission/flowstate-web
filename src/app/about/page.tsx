@@ -5,6 +5,7 @@ import SiteNav from "@/components/SiteNav";
 import CallButton from "@/components/CallButton";
 import Reveal from "@/components/Reveal";
 import StructuredData from "@/components/StructuredData";
+import JordanDifferentiator from "@/components/JordanDifferentiator";
 import { callPromise, site } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -158,6 +159,10 @@ export default function About() {
               <a className="inline-flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href="/questions/">Questions tradies ask about AI →</a>
             </p>
           </div>
+        </section>
+
+        <section className="shell pb-[clamp(1rem,3vw,2rem)]">
+          <JordanDifferentiator embedded />
         </section>
 
         {/* ── Why we joined forces ──────────────────────────────────

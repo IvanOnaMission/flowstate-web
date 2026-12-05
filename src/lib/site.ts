@@ -58,6 +58,8 @@ export const footerNav = [
   ...nav,
   { href: "/questions/", label: "Questions" },
   { href: "/about/", label: "About" },
+  { href: "/jordan-statham/", label: "Jordan Statham" },
+  { href: "/case-studies/", label: "Case studies" },
   { href: "/contact/", label: "Contact" },
 ] as const;
 
