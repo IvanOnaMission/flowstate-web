@@ -6,12 +6,12 @@ import SiteNav from "@/components/SiteNav";
 import CallButton from "@/components/CallButton";
 import Reveal from "@/components/Reveal";
 import Rail from "@/components/Rail";
-import { callPromise, rungs } from "@/lib/site";
+import { callPromise, rungs, site } from "@/lib/site";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/" },
-  title: "AI partner for NZ electrical businesses",
-  description: "Flow State builds AI automation for New Zealand trade businesses, mainly electricians. Start with a free 30-minute call, then a custom plan.",
+  title: { absolute: `AI Automation & Admin Helpers for NZ Electricians | ${site.name}` },
+  description: "AI automation for NZ electricians. Flow State builds admin helpers around the tools you already use. Free 30-minute call, then a plan if it's a fit.",
 };
 
 /**
@@ -63,11 +63,9 @@ export default function Home() {
                   the first frame (opacity starts at 0.01), starts moving at
                   80ms and settles by ~500ms. Calm and still tiers, and reduced motion, show it as is. */}
               <div className="hero-stage flex max-w-[70rem] flex-col gap-6">
-                <div className="hero-in" style={{ "--i": 0 } as React.CSSProperties}>
-                  <p className="text-base font-semibold text-sky/90">AI help for New Zealand electrical businesses</p>
-                </div>
                 <div className="hero-in" style={{ "--i": 1 } as React.CSSProperties}>
                   <h1 className="home-hero-title max-w-[21ch] text-white">
+                    <span className="mb-6 block text-base font-semibold tracking-normal text-sky/90">AI for NZ electricians</span>
                     <span className="block">Less admin.</span>
                     <span className="block text-sky">More time to run your business.</span>
                   </h1>

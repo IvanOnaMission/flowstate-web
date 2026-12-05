@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
 import Script from "next/script";
 import PackWaitlist from "./PackWaitlist";
-import { ANSWERS_FORM, COVER, FORM_NAME } from "./pack";
+import StructuredData from "@/components/StructuredData";
+import { site } from "@/lib/site";
+import { ANSWERS_FORM, COVER, FORM_NAME, PACK } from "./pack";
 import { formFields } from "../essentials/questions";
 
 const path = "/pack/";
@@ -37,6 +39,16 @@ function HiddenForm({ name, fields }: { name: string; fields: string[] }) {
 export default function Page() {
   return (
     <main id="main">
+      <StructuredData data={{
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "@id": `${site.url}${path}#faq`,
+        mainEntity: PACK.faq.map((f) => ({
+          "@type": "Question",
+          name: f.q,
+          acceptedAnswer: { "@type": "Answer", text: f.a },
+        })),
+      }} />
       <PackWaitlist />
       <HiddenForm name={FORM_NAME} fields={["name", "email", "phone", ...tracking]} />
       <HiddenForm name={ANSWERS_FORM} fields={["name", "email", "phone", ...answerFields]} />

@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
 import Script from "next/script";
 import LiveSession from "./LiveSession";
-import { ANSWERS_FORM, FORM_NAME, VIDEO_POSTER } from "./session";
+import StructuredData from "@/components/StructuredData";
+import { site } from "@/lib/site";
+import { ANSWERS_FORM, FORM_NAME, SESSION, VIDEO_POSTER } from "./session";
 import { formFields } from "../essentials/questions";
 
 const path = "/live/";
@@ -37,6 +39,16 @@ function HiddenForm({ name, fields }: { name: string; fields: string[] }) {
 export default function Page() {
   return (
     <main id="main">
+      <StructuredData data={{
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "@id": `${site.url}${path}#faq`,
+        mainEntity: SESSION.faq.map((f) => ({
+          "@type": "Question",
+          name: f.q,
+          acceptedAnswer: { "@type": "Answer", text: f.a },
+        })),
+      }} />
       <LiveSession />
       <HiddenForm name={FORM_NAME} fields={["name", "email", "phone", ...tracking]} />
       <HiddenForm name={ANSWERS_FORM} fields={["name", "email", "phone", ...answerFields]} />
