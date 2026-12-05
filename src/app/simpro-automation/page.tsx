@@ -35,7 +35,7 @@ const page = {
       q: "Simpro has AI now. Do I still need Flow State?",
       a: [
         "Simpro introduced [JustDo](https://www.simprogroup.com/features/justdo-ai-office-assistant-field-service) in November 2026. It is an AI office assistant in Simpro Lightning. You tell it what needs doing in plain language, or hand it an email, a photo, a PDF or a spreadsheet, and it drafts the job, the customer or the quote. Your team checks the draft and approves it before anything is saved. Simpro's [write-up](https://www.simprogroup.com/blog/manual-data-entry-rekeying-jobs-field-service) is dated 17 November 2026.",
-        "JustDo works inside Simpro. Flow State connects across email, the phone, quoting and the other tools a business uses. Flow State sets up the AI foundation in the owner's name, and trains the team. Many electrical businesses keep Simpro and add Flow State around it.",
+        "JustDo works inside Simpro. Flow State connects across email, the phone, quoting and the other tools a business uses. Flow State sets up the AI foundation in the owner's name, and trains the team. Many electrical businesses keep Simpro and add Flow State around it. See [built-in AI or a connected AI](/built-in-ai-vs-flow-state/).",
       ],
     },
   ],
