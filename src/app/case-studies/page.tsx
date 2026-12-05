@@ -4,13 +4,13 @@ import SiteNav from "@/components/SiteNav";
 
 const path = "/case-studies/";
 const title = "Case studies";
-const description = "What Flow State has already done for electrical businesses, plus Conduction Company, Jordan Statham's own business and the proving ground.";
+const description = "Outcomes from Flow State: hours back, jobs in view, and quoting in daily use, including Jordan Statham's own electrical business.";
 
 const studies = [
   {
-    href: "/case-studies/conduction-company/",
-    title: "Conduction Company: almost 700 Google reviews",
-    body: "Jordan Statham's own electrical business, not a client. About 5 years of automation, on Simpro.",
+    href: "/case-studies/35-hours-a-week-back/",
+    title: "Over 35 hours a week of admin automated with Flow State",
+    body: "Jordan Statham's own electrical business, not a client. Quotes almost fully built, plus 150 reviews in three months.",
   },
   {
     href: "/case-studies/terry-admin-hours/",
@@ -19,12 +19,12 @@ const studies = [
   },
   {
     href: "/case-studies/dry-electrical/",
-    title: "Dry Electrical: a full overview of jobs in progress",
+    title: "A full overview of jobs in progress",
     body: "Flow State helped Dry Electrical automate its specialised job management.",
   },
   {
     href: "/case-studies/leck-electricals/",
-    title: "Leck Electricals uses AI every day, most of all for quoting",
+    title: "Using AI every day, most of all for quoting",
     body: "Leck Electricals is set up with Flow State's AI foundation.",
   },
 ] as const;
@@ -45,7 +45,7 @@ export default function Page() {
           <p className="eyebrow mb-5 text-atlantic">Proof</p>
           <h1 className="h-hero max-w-[16ch] text-ink">Case studies</h1>
           <p className="mt-6 max-w-measure text-[1.0625rem] leading-relaxed text-mute">
-            Three client businesses, and Conduction Company, which is Jordan&apos;s own. The difference matters, so it is labelled on the page.
+            Hours back, jobs in view, and quoting in daily use. One of them is Jordan Statham&apos;s own business, and the page says so.
           </p>
           <ul className="mt-10 grid gap-4">
             {studies.map((s) => (

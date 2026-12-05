@@ -7,5 +7,28 @@ const path = "/case-studies/terry-admin-hours/";
 export const metadata = caseMetadata(title, description, path);
 
 export default function Page() {
-  return <CaseStudy title={title} lede={description} />;
+  return (
+    <CaseStudy
+      title={title}
+      lede={description}
+      how={[
+        {
+          title: "Start where the time goes",
+          body: "A free call looks at how the business runs, the software it uses, and one example of work that gets held up. The first helper is the job eating the most hours.",
+        },
+        {
+          title: "Build the foundation",
+          body: "Accounts are set up in the owner's name. The job software and Xero are connected, and the AI is given the prices, rules and processes. That takes 2 to 3 days.",
+        },
+        {
+          title: "Add helpers one at a time",
+          body: "Each helper is tested on real past jobs before it goes live. Anything a customer would see stays a draft until the owner approves it.",
+        },
+        {
+          title: "Hand it over",
+          body: "The owner is shown how it fits together, and which decisions come back to a person. You do not need to be technical. Support is agreed before the build starts.",
+        },
+      ]}
+    />
+  );
 }

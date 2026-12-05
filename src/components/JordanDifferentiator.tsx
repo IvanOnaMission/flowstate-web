@@ -42,9 +42,14 @@ export default function JordanDifferentiator({ embedded = false }: { embedded?: 
   const body = (
     <>
       <p className="eyebrow mb-4 text-atlantic">Why Flow State</p>
-      <h2 className="h-sec max-w-[28ch] text-ink">Built on 5 years of automating a real electrical business.</h2>
+      <h2 className="h-sec max-w-[28ch] text-ink">Over 35 hours a week back with Flow State.</h2>
+      <ul className="mt-6 grid gap-3 sm:grid-cols-2">
+        {["Over 35 hours a week of manual admin back", "Quotes come back almost fully built", "An AI assistant with its own email and phone", "150 reviews added in three months"].map((item) => (
+          <li key={item} className="rounded-2xl border border-hair bg-white px-5 py-4 text-[1.0625rem] font-semibold leading-snug text-ink">{item}</li>
+        ))}
+      </ul>
       <p className="mt-5 max-w-measure text-[1.0625rem] leading-relaxed text-mute">
-        Jordan Statham runs Conduction Company, an Auckland electrical business, and has been automating it for about 5 years. It has almost 700 Google reviews. New AI tools get tested there first, not inside a client&apos;s business.{" "}
+        That is Jordan Statham&apos;s own electrical business, Conduction Company, in Auckland. He has been automating it for about 5 years. New tools are tested there first, not inside a client&apos;s business.{" "}
         <Link className="font-semibold text-atlantic underline underline-offset-4" href="/jordan-statham/">About Jordan</Link>
       </p>
       <p className="mt-4 max-w-measure text-[1.0625rem] leading-relaxed text-mute">

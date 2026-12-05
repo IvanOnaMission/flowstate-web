@@ -34,7 +34,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/questions/",
     "/jordan-statham/",
     "/case-studies/",
-    "/case-studies/conduction-company/",
+    "/case-studies/35-hours-a-week-back/",
     "/case-studies/terry-admin-hours/",
     "/case-studies/dry-electrical/",
     "/case-studies/leck-electricals/",
