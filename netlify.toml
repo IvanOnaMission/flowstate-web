@@ -9,6 +9,11 @@
   command = "npm run build"
   publish = "out"
 
+# After a production deploy, tell IndexNow about every sitemap URL.
+# Preview and branch deploys skip the ping. The key file is public by design.
+[[plugins]]
+  package = "./netlify/plugins/indexnow"
+
 [build.environment]
   NODE_VERSION = "22"
 
