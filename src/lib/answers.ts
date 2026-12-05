@@ -5,7 +5,7 @@
  *
  * Every claim on these pages needs a source in docs/decisions.md (D06, D12, D14, D15,
  * D24, D25, plus D13 "10+ clients" / "six years", D39 own accounts). Do not add: that
- * Flow State doesn't sell an AI receptionist (D16), any hosting region (D40), Q16 package
+ * Flowstate doesn't sell an AI receptionist (D16), any hosting region (D40), Q16 package
  * terms or "first month" checks (off until Ivan says they're set, D50), any percentage.
  * The training-on-data line only as D51 words it.
  */

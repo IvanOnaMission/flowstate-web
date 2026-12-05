@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     template: `%s | ${site.name}`,
   },
   description:
-    "Flow State builds AI automation for New Zealand trade businesses. It finds the repetitive steps AI could take on, builds around your processes and information, and keeps your judgement where it matters.",
+    "Flowstate builds AI automation for New Zealand trade businesses. It finds the repetitive steps AI could take on, builds around your processes and information, and keeps your judgement where it matters.",
   openGraph: {
     type: "website",
     locale: "en_NZ",
@@ -65,18 +65,37 @@ export default function RootLayout({
       <body>
         <StructuredData data={{
           "@context": "https://schema.org",
-          "@type": "Organization",
-          "@id": `${site.url}/#organization`,
-          name: site.name,
-          alternateName: site.alternateName,
-          url: site.url,
-          email: site.email,
-          telephone: site.phone,
-          description: site.entity,
-          address: { "@type": "PostalAddress", addressLocality: site.city, addressCountry: "NZ" },
-          areaServed: { "@type": "Country", name: "New Zealand" },
-          knowsAbout: ["AI automation for trade businesses", "Simpro", "Fergus", "ServiceM8", "Xero", "AroFlo", "Tradify"],
-          ...(site.sameAs.length > 0 && { sameAs: site.sameAs }),
+          "@graph": [
+            {
+              "@type": "Organization",
+              "@id": `${site.url}/#organization`,
+              name: site.name,
+              alternateName: site.alternateName,
+              url: site.url,
+              email: site.email,
+              telephone: site.phone,
+              description: site.entity,
+              address: { "@type": "PostalAddress", addressLocality: site.city, addressCountry: "NZ" },
+              areaServed: { "@type": "Country", name: "New Zealand" },
+              knowsAbout: ["AI automation for trade businesses", "Simpro", "Fergus", "Xero"],
+              ...(site.sameAs.length > 0 && { sameAs: site.sameAs }),
+            },
+            {
+              "@type": ["LocalBusiness", "ProfessionalService"],
+              "@id": `${site.url}/#localbusiness`,
+              name: site.name,
+              url: site.url,
+              email: site.email,
+              telephone: site.phone,
+              description: site.entity,
+              parentOrganization: { "@id": `${site.url}/#organization` },
+              address: { "@type": "PostalAddress", addressLocality: site.city, addressCountry: "NZ" },
+              areaServed: [
+                { "@type": "City", name: site.city },
+                { "@type": "Country", name: "New Zealand" },
+              ],
+            },
+          ],
         }} />
         {/* Keyboard users land here first. Hidden until focused. */}
         <a

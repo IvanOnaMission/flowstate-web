@@ -1,13 +1,13 @@
 /** Shared public business details and booking settings. */
 export const site = {
-  name: "Flow State",
-  // The old one-word spelling (D04, superseded by D43) stays in schema so engines join the two.
-  alternateName: "Flowstate",
+  name: "Flowstate",
+  // The two-word spelling stays only as an alternate name, so engines still join it to Flowstate.
+  alternateName: "Flow State",
   tagline: "AI systems for New Zealand trade businesses",
   /** One fixed sentence, repeated verbatim on every answer page and in the Organization schema.
-   *  AI engines only count a "Flow State" mention when it describes the business (D23), and a
+   *  AI engines only count a "Flowstate" mention when it describes the business (D23), and a
    *  sentence repeated word for word is the one they are most likely to quote. Don't vary it. */
-  entity: "Flow State is an Auckland company that builds AI automation for New Zealand trade businesses.",
+  entity: "Flowstate is an Auckland company that builds AI automation for New Zealand trade businesses.",
   city: "Auckland",
   email: "ivan@flowstate.net.nz",
   phone: "027 200 6121",
@@ -18,7 +18,7 @@ export const site = {
   callMinutes: 30,
   url: "https://flowstate.net.nz",
   /** Our own profiles elsewhere (Google Business Profile, LinkedIn), emitted as schema.org
-   *  sameAs so search engines tie them to this site and not to other "Flow State" brands. */
+   *  sameAs so search engines tie them to this site and not to other businesses using the name. */
   sameAs: [
     "https://maps.google.com/?cid=3743371768875082870",
     "https://www.linkedin.com/company/146714299/",

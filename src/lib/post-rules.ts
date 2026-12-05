@@ -20,7 +20,7 @@ export type Post = {
   slug: string;
   /** H1: the main searched question in its own words, 60 characters or fewer. */
   h1: string;
-  /** Meta title: 50 to 60 characters, the H1's words. Rendered as the whole <title>, with no " | Flow State" suffix added. */
+  /** Meta title: 50 to 60 characters, the H1's words. Rendered as the whole <title>, with no " | Flowstate" suffix added. */
   metaTitle: string;
   /** Meta description: 150 to 160 characters. */
   description: string;
@@ -34,11 +34,11 @@ export type Post = {
   updated?: string;
   /** Optional opening paragraph, shown between the byline and the direct answer. */
   intro?: string;
-  /** 40 to 55 words, at most 320 characters, names Flow State. */
+  /** 40 to 55 words, at most 320 characters, names Flowstate. */
   directAnswer: string;
   /** H2 = the exact searched question; its first block answers it outright. */
   sections: readonly { q: string; a: readonly Block[] }[];
-  /** 3 to 5 sentences; restates, adds nothing new; names Flow State once. */
+  /** 3 to 5 sentences; restates, adds nothing new; names Flowstate once. */
   inShort: string;
   /** 0, or 3 to 10 follow-up questions in the searched words. Rendered and put in FAQPage schema word for word. */
   faq: readonly { q: string; a: string }[];
@@ -47,7 +47,7 @@ export type Post = {
   /**
    * Prices and percentages the post may show (D45): third-party research figures, other companies'
    * published prices, and the author's own business data. Each exact string, e.g. "57%", must also
-   * appear in a `claims` line, so it has a source. Never Flow State's own prices or results (D06).
+   * appear in a `claims` line, so it has a source. Never Flowstate's own prices or results (D06).
    */
   figures?: readonly string[];
   /** Official or vendor pages named in the text, when they aren't already linked inline. */
@@ -60,7 +60,7 @@ export type Post = {
 
 /**
  * Real people only (playbook 5.4: no invented author or persona byline). Add a person only with their yes.
- * `title` is the job title alone; the byline adds " at Flow State". Jordan's name, title and bio are the
+ * `title` is the job title alone; the byline adds " at Flowstate". Jordan's name, title and bio are the
  * ones he wrote in his first post (2026-11-27), approved by Ivan (D46).
  */
 export type Author = {
@@ -77,7 +77,7 @@ export const authors = {
     name: "Jordan Statham",
     title: "Partner, Business Strategy",
     url: "/about/",
-    bio: "Jordan Statham is Partner, Business Strategy at Flow State. He is a registered electrician and electrical inspector who runs an Auckland electrical contracting business, and he built its office automations himself.",
+    bio: "Jordan Statham is Partner, Business Strategy at Flowstate. He is a registered electrician and electrical inspector who runs an Auckland electrical contracting business, and he built its office automations himself.",
     photo: { src: "/assets/team/jordan.jpg", alt: "Jordan Statham", width: 900, height: 1200 },
   },
 } as const satisfies Record<string, Author>;
@@ -129,8 +129,8 @@ export function postProblems(p: Post): string[] {
   const da = words(plain(p.directAnswer));
   if (da < 40 || da > 55) e.push(`direct answer is ${da} words; needs 40 to 55`);
   if (plain(p.directAnswer).length > 320) e.push(`direct answer is ${plain(p.directAnswer).length} characters; needs 320 or fewer`);
-  if (!p.directAnswer.includes("Flow State")) e.push("direct answer must name Flow State");
-  if (!p.inShort.includes("Flow State")) e.push("\"In short\" must name Flow State");
+  if (!p.directAnswer.includes("Flowstate")) e.push("direct answer must name Flowstate");
+  if (!p.inShort.includes("Flowstate")) e.push("\"In short\" must name Flowstate");
   if (p.sections.length < 1) e.push("needs at least one section");
   for (const s of p.sections) if (s.a.length === 0 || typeof s.a[0] !== "string") e.push(`section "${s.q}" must open with a sentence that answers it`);
   if (p.faq.length !== 0 && (p.faq.length < 3 || p.faq.length > 10)) e.push(`FAQ has ${p.faq.length} items; needs 0, or 3 to 10`);
@@ -150,7 +150,7 @@ export function postProblems(p: Post): string[] {
     const u = figures.reduce((acc, f) => acc.replace(new RegExp(`(?<![\\d.,])${esc(f)}`, "g"), " "), t);
     if (/\d\s*%|\bper ?cent\b/i.test(u)) e.push(`percentage (D06): "${t.slice(0, 60)}"`);
     if (/(\$|NZD|NZ\$)\s*\d|\b\d[\d,.]*\s*k?\s*(dollars|bucks)\b/i.test(u)) e.push(`price (D06): "${t.slice(0, 60)}"`);
-    if (/Flowstate|FlowState|FLOWSTATE/.test(t)) e.push(`name must be "Flow State", two words (D43): "${t.slice(0, 60)}"`);
+    if (/\bFlow State\b/.test(t)) e.push(`name must be "Flowstate", one word: "${t.slice(0, 60)}"`);
   }
   return e;
 }

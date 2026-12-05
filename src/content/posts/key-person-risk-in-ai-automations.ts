@@ -2,27 +2,27 @@ import type { Post } from "@/lib/post-rules";
 
 /**
  * Jordan's second post, as he wrote it (docs/interviews/key-person-risk-in-ai-automations-answers-jordan.md).
- * Flow State lines rest on Jordan as co-founder (D48, settled 2026-11-30); training lines cut for D41: docs/plans/2026-11-30-blog-post-2.md.
+ * Flowstate lines rest on Jordan as co-founder (D48, settled 2026-11-30); training lines cut for D41: docs/plans/2026-11-30-blog-post-2.md.
  */
 const post: Post = {
   slug: "key-person-risk-in-ai-automations",
   h1: "What happens to your automations if the builder leaves?",
   metaTitle: "What Happens to Your Automations if the Builder Leaves?",
   description:
-    "Jordan Statham on what happens to a trade business's automations when the builder leaves, and how Flow State's records keep them running without them.",
+    "Jordan Statham on what happens to a trade business's automations when the builder leaves, and how Flowstate's own records keep them running without them.",
   card: "What happens to your automations when the person who built them leaves, and the records, backup person, and handover that keep them running.",
   author: "jordan",
   published: "2026-11-30",
   intro:
-    "If you run a trade business and someone has built automations for you, this is the question to ask before you need the answer. At Flow State we build automations for trade businesses, and here's what keeps them alive when the builder isn't around.",
+    "If you run a trade business and someone has built automations for you, this is the question to ask before you need the answer. At Flowstate we build automations for trade businesses, and here's what keeps them alive when the builder isn't around.",
   directAnswer:
-    "If nothing was written down, they become very hard to fix the day that person goes. Most will keep running, but when a connected program updates and one breaks, nobody knows how it works. Flow State keeps records on every system it builds, so a competent operator with solid systems knowledge can take over.",
+    "If nothing was written down, they become very hard to fix the day that person goes. Most will keep running, but when a connected program updates and one breaks, nobody knows how it works. Flowstate keeps records on every system it builds, so a competent operator with solid systems knowledge can take over.",
   sections: [
     {
       q: "What happens to all my automations if the person who built them leaves?",
       a: [
         "It comes down to record keeping. Whoever builds your automations should be required to write down everything they install, how it works, and why. Not as a nice-to-have. As part of the job.",
-        "Flow State recommends that the record for each automation covers:",
+        "Flowstate recommends that the record for each automation covers:",
         {
           list: [
             "What it was set up to do, and why.",
@@ -32,10 +32,10 @@ const post: Post = {
             "Any billing that comes with it.",
           ],
         },
-        "This is much easier now that AI is involved. If you keep everything in one central knowledge base (some people call it a \"second brain\"), you can get the AI to write the record at every step. For the bigger systems, Flow State also draws flowcharts of each step, because once you get deep into it, automations can get very complex.",
+        "This is much easier now that AI is involved. If you keep everything in one central knowledge base (some people call it a \"second brain\"), you can get the AI to write the record at every step. For the bigger systems, Flowstate also draws flowcharts of each step, because once you get deep into it, automations can get very complex.",
         "Records matter because automations need upkeep. Software changes. A computer update or a change in one of the programs it connects to can mean an automation needs a tweak.",
         "With a good map, that's a fairly simple fix for a systems analyst. You can even point AI at the records and the system, and in most cases it will help identify the fault.",
-        "Without records, it's a different story. If you built the kind of complex systems Flow State has built for other businesses and wrote nothing down, it would be an absolute nightmare for anyone else to take over. That's one reason Flow State builds record keeping into every system it deploys. If one of our engineers is sick or moves on, any one of our technical team can still look after it, and you still have one point of contact.",
+        "Without records, it's a different story. If you built the kind of complex systems Flowstate has built for other businesses and wrote nothing down, it would be an absolute nightmare for anyone else to take over. That's one reason Flowstate builds record keeping into every system it deploys. If one of our engineers is sick or moves on, any one of our technical team can still look after it, and you still have one point of contact.",
       ],
     },
     {
@@ -44,7 +44,7 @@ const post: Post = {
         "For the most part, yes, as long as there's a decent map of how it all works, a well-organised workspace, and thorough records. That's true even if you've built a lot of it yourself.",
         "If you're technical enough to build your own automations, keep that map inside your knowledge base.",
         "Then get it checked by someone outside the business, so at least one other party understands how your system runs.",
-        "Then, if the worst happens, a company like Flow State can come in, work out your system, and keep it running, but only if it was built properly and the records are good.",
+        "Then, if the worst happens, a company like Flowstate can come in, work out your system, and keep it running, but only if it was built properly and the records are good.",
         "Even then, we'd usually rebuild it properly on top of what's already there.",
         "If it wasn't built properly, or nothing was written down, it's usually cheaper to start again. In my estimate, you can end up spending tens of thousands of dollars for someone to work out how it all fits together, just to get things back online.",
       ],
@@ -52,10 +52,10 @@ const post: Post = {
     {
       q: "If you were away for a month, what would happen to your AI automations?",
       a: [
-        "Most of them would keep running. The systems Flow State deploys are tested hard before they go live, and many are set up to heal themselves.",
+        "Most of them would keep running. The systems Flowstate deploys are tested hard before they go live, and many are set up to heal themselves.",
         "Here's how that works. When something goes wrong, the system raises the fault straight away and logs a job for itself.",
         "An AI agent looks at the fault, works out what happened, and what it takes to put it right.",
-        "Then it fixes it and puts it back to work. If it's something bigger, like a login that's stopped working or another service that's down, it contacts you, or Flow State if we look after your system.",
+        "Then it fixes it and puts it back to work. If it's something bigger, like a login that's stopped working or another service that's down, it contacts you, or Flowstate if we look after your system.",
         "A real example: when Microsoft had an outage, a lot of automations couldn't connect to it.",
         "Each time one tried to run, its backup plan kicked in. The code scheduled retries on anything that didn't go through.",
         "The AI agent checked what was going on, found other people reporting the same errors, and set up rechecks until the service came back. Then it cleared the backlog.",
@@ -65,7 +65,7 @@ const post: Post = {
     {
       q: "When you automate, who did you just make critical?",
       a: [
-        "Whoever built the automations. They are now a critical person in your business, and Flow State's advice is to treat it the same way as any other critical role.",
+        "Whoever built the automations. They are now a critical person in your business, and Flowstate's advice is to treat it the same way as any other critical role.",
         {
           list: [
             "Keep a manual for every process they've set up.",
@@ -75,7 +75,7 @@ const post: Post = {
             "Think about key person insurance, in case they fall seriously ill. Talk to your insurance adviser about it.",
           ],
         },
-        "Here's one way Flow State has seen this done well. The business has its automator and a second person who's on the same level technically.",
+        "Here's one way Flowstate has seen this done well. The business has its automator and a second person who's on the same level technically.",
         "Every Friday morning they catch up. The automator explains what was built that week, what's happening in the system, and where the notes and records are kept.",
         "That does two things. It trains the second person to have a go at things if the automator is away.",
         "And it keeps the automator in the mindset of keeping excellent records, because every Friday they have to explain where everything is.",
@@ -84,14 +84,14 @@ const post: Post = {
     {
       q: "Who is driving AI within small businesses?",
       a: [
-        "At Flow State, we call them competent operators. I think this job role is going to become crucial over the next five years, especially within larger organisations.",
+        "At Flowstate, we call them competent operators. I think this job role is going to become crucial over the next five years, especially within larger organisations.",
         "A competent operator has a solid understanding of AI, and of computers and software systems. They use these tools to automate business systems and boost their own work.",
         "In what I've seen, that lets one person get through about five to ten times the work they could before.",
         "In a small business, one competent operator can end up running a whole department, or several, depending on the type of work.",
         "That person is worth a lot of money. If one person can do the work of ten, you can pay them extremely well and the business still comes out ahead.",
         "But it raises the same question as before.",
         "They become a critical part of your business, and everything explained in this article needs to become a core part of their job.",
-        "Flow State always recommends using an outside company for this role, specifically to reduce that risk.",
+        "Flowstate always recommends using an outside company for this role, specifically to reduce that risk.",
         "We'd only really recommend in-house competent operators (or automators) once a company reaches enterprise level. At that point it can afford two or more of them, which spreads the risk.",
         "Think of it in exactly the same way as having a managed IT service.",
       ],
@@ -101,7 +101,7 @@ const post: Post = {
       a: [
         "A lot of people are worried about job losses. My honest answer is both yes and no. Low-level data entry and admin work is at risk, because machines can now do it reliably.",
         "Jobs that need experience and judgement will mostly be safe, and they'll just get faster.",
-        "What Flow State sees is businesses that don't cut staff. They grow, because each person gets more done, with less stress.",
+        "What Flowstate sees is businesses that don't cut staff. They grow, because each person gets more done, with less stress.",
         "If you're young and starting out in any industry, put a big part of your time into learning AI.",
         "Become the competent operator. The value of what you can produce goes up enormously, and so does what you can earn.",
       ],
@@ -113,10 +113,10 @@ const post: Post = {
         "For larger businesses, that can be someone in your business you've trained up.",
         "If there's nobody, bring in an outside company to be your backup.",
         "You catch up each week, tell them what you've built and what's changed, and show them where to find it.",
-        "When Flow State fills this role, in some cases we also keep a copy of the folder your code lives in, with access for both of us, so we can look at it together.",
+        "When Flowstate fills this role, in some cases we also keep a copy of the folder your code lives in, with access for both of us, so we can look at it together.",
         "That does the same two things as the Friday catch-up.",
         "It keeps you in the habit of clean records, because someone else has to follow them. And if you go on holiday, they can keep things running for you.",
-        "Flow State can perform this function, but only for operators who are above a certain level of technical understanding.",
+        "Flowstate can perform this function, but only for operators who are above a certain level of technical understanding.",
         "For \"vibe coders\" (people who have built systems by prompting AI, without the engineering knowledge behind them), the economics don't stack up.",
         "We would spend more time working out a poorly built or poorly organised system than it would take to build it properly from the outset.",
         "If you know what you're doing, most of your automations should keep running without you. But that takes real systems knowledge.",
@@ -130,7 +130,7 @@ const post: Post = {
         "Yes. If you build them without any systems or engineering knowledge, it's a real key-person risk.",
         "Everything about how it's set up lives in your head. If you haven't followed good practice, it can be a nightmare for someone else to work out later.",
         "The fix is to keep it simple. Use as few platforms as you can, and keep everything in the same places.",
-        "Flow State typically builds its automations in node-based tools such as n8n, which lay each automation out as a chain of steps you can see.",
+        "Flowstate typically builds its automations in node-based tools such as n8n, which lay each automation out as a chain of steps you can see.",
         "Some small jobs would be quicker as a little script somewhere else. We put them into those tools anyway, so every automation has one home.",
         "That means anyone coming in from outside can look at the knowledge base and the workflows, and check each step to see where something went wrong.",
         "Keep your files and folders clean and easy to follow. The more complex you make it, and the more different software you use, the harder it is for the next person to fix.",
@@ -139,17 +139,17 @@ const post: Post = {
     {
       q: "What happens to logins and passwords when the person who built it leaves?",
       a: [
-        "Nothing, if they were set up properly. Flow State keeps every login in a password manager, and every decision maker in the business gets access to it.",
+        "Nothing, if they were set up properly. Flowstate keeps every login in a password manager, and every decision maker in the business gets access to it.",
         "For a full AI setup, we usually have an always-on computer or a server running in the business.",
         "That computer holds the password manager, with the logins for every service the system uses.",
         "We recommend more than one person can get into it, with backups, so you never lose the lot.",
-        "Flow State also exports and backs up the passwords as part of our monthly checks, so there's a secure copy kept somewhere else.",
+        "Flowstate also exports and backs up the passwords as part of our monthly checks, so there's a secure copy kept somewhere else.",
       ],
     },
     {
       q: "How do you hand an automation over to someone non-technical?",
       a: [
-        "For the part your staff use every day, there's nothing to hand over. Flow State builds automations into the software a business already uses.",
+        "For the part your staff use every day, there's nothing to hand over. Flowstate builds automations into the software a business already uses.",
         "Your team does what they normally do in that program, and that sets off the automation in the background.",
         "The behind-the-scenes part is different. Someone has to keep an eye on it and make sure it's working properly, and that needs a person who's sufficiently technical.",
         "Without solid technical skills and deep systems and computer knowledge, running that side would be hard.",
@@ -158,7 +158,7 @@ const post: Post = {
     {
       q: "What should actually be in the handover pack?",
       a: [
-        "There isn't really a pack. Flow State builds the handover into the system itself.",
+        "There isn't really a pack. Flowstate builds the handover into the system itself.",
         "On most systems we install an AI agent that acts as the system's architect. It runs on a schedule. It keeps a map of every automation and how the knowledge base is laid out. It keeps the manuals up to date, and it logs every change along the way.",
         "So if a technically capable person wants to take over, they don't read a big PDF. They ask the agent.",
         "It can explain the whole system as it stands today, how it was built, and how it's changed over time.",
@@ -168,7 +168,7 @@ const post: Post = {
     {
       q: "Your workflow works. Can your office team actually run it?",
       a: [
-        "Yes. Flow State designs every system to be as non-technical as possible, so even the least technical person on the team can learn it quickly.",
+        "Yes. Flowstate designs every system to be as non-technical as possible, so even the least technical person on the team can learn it quickly.",
         "We build it into the software your team already uses, so it feels like part of it. The changes are small, and they're in settings your team already knows. There's no new software to learn.",
         "We can also set it up so your team asks the system questions the same way they'd ask a workmate. For example, it can sit behind an email address. Someone emails it to ask what's going on, and it emails back, just like a colleague would.",
       ],
@@ -178,7 +178,7 @@ const post: Post = {
       a: [
         "That depends on who's in your team, and whether you have a sufficiently technical person who wants to take it over.",
         "For a bigger business, that can be the cheaper way to go. But it brings back the key-person risk, and that has to be managed.",
-        "Most of the time, Flow State keeps looking after the systems on a monthly retainer.",
+        "Most of the time, Flowstate keeps looking after the systems on a monthly retainer.",
         "That covers the upkeep, maintenance, and security, so the time-saving automations keep working the way they were meant to.",
         "On the same retainer we can build new automations as they come up, and change the existing ones as your business changes.",
       ],
@@ -186,33 +186,33 @@ const post: Post = {
     {
       q: "What happens when something breaks at 4pm on a Friday?",
       a: [
-        "If Flow State built it, you get in touch with us. Anyone on our team understands how our systems are set up, so we can log in remotely, find the problem, and fix it.",
+        "If Flowstate built it, you get in touch with us. Anyone on our team understands how our systems are set up, so we can log in remotely, find the problem, and fix it.",
         "Most of the time, the cause is outside your system. A server is down, Microsoft is down, Google is playing up, or another program has made an update, and the automations pause until it's sorted. If you're on a retainer, in some cases we get an automatic alert about it ourselves. But if you notice something at 4pm on a Friday, call us.",
       ],
     },
   ],
   inShort:
-    "When someone builds your automations, they become a critical person in your business. Records are what protect you: what each automation does, how it works, what it connects to, and where the logins are. Have a second person, inside or outside the business, who knows the system. Flow State builds that record keeping into every system it deploys, so the automations outlast any one person.",
+    "When someone builds your automations, they become a critical person in your business. Records are what protect you: what each automation does, how it works, what it connects to, and where the logins are. Have a second person, inside or outside the business, who knows the system. Flowstate builds that record keeping into every system it deploys, so the automations outlast any one person.",
   faq: [
     {
       q: "What happens to an automation with no owner?",
-      a: "It keeps running until something it connects to changes. Then it breaks, and nobody knows how to fix it. Flow State keeps a record of every automation it builds, so someone else can still look after it.",
+      a: "It keeps running until something it connects to changes. Then it breaks, and nobody knows how to fix it. Flowstate keeps a record of every automation it builds, so someone else can still look after it.",
     },
     {
       q: "What does key person risk mean in a small business?",
-      a: "It means one person holds knowledge the business can't run without. Whoever builds your automations becomes that person. Flow State's advice is to treat it like any other critical role: write it down, and make sure someone else understands it.",
+      a: "It means one person holds knowledge the business can't run without. Whoever builds your automations becomes that person. Flowstate's advice is to treat it like any other critical role: write it down, and make sure someone else understands it.",
     },
     {
       q: "How do I mitigate key person risk?",
-      a: "Keep a manual for every process, build crossover between staff, and have a second person who understands the system. Flow State recommends a weekly catch-up between the builder and that second person, which keeps the records current. Think about key person insurance too.",
+      a: "Keep a manual for every process, build crossover between staff, and have a second person who understands the system. Flowstate recommends a weekly catch-up between the builder and that second person, which keeps the records current. Think about key person insurance too.",
     },
     {
       q: "Who should handle AI incidents in a small business?",
-      a: "Most faults should be raised and fixed by the system itself. Anything bigger, like a broken login or an outside service going down, goes to the owner or to whoever looks after the system. Flow State does that for the systems it builds.",
+      a: "Most faults should be raised and fixed by the system itself. Anything bigger, like a broken login or an outside service going down, goes to the owner or to whoever looks after the system. Flowstate does that for the systems it builds.",
     },
     {
       q: "Should we pay an agency to monitor our automations?",
-      a: "If nobody in your team is sufficiently technical, yes. Flow State looks after most of the systems it builds on a monthly retainer, covering upkeep, maintenance, and security. With a competent operator in-house, the systems can be run internally, but the key-person risk comes back.",
+      a: "If nobody in your team is sufficiently technical, yes. Flowstate looks after most of the systems it builds on a monthly retainer, covering upkeep, maintenance, and security. With a competent operator in-house, the systems can be run internally, but the key-person risk comes back.",
     },
     {
       q: "Should an owner hire one AI-competent employee instead of using an outside agency?",
@@ -220,30 +220,30 @@ const post: Post = {
     },
     {
       q: "What documentation will I receive?",
-      a: "From Flow State, a live record rather than a PDF. On most systems, an AI agent keeps a map of every automation, keeps the manuals up to date, and logs every change. Any competent operator who takes over can ask it how the system works.",
+      a: "From Flowstate, a live record rather than a PDF. On most systems, an AI agent keeps a map of every automation, keeps the manuals up to date, and logs every change. Any competent operator who takes over can ask it how the system works.",
     },
     {
       q: "Does an internal AI assistant reduce key-person risk?",
-      a: "Yes, if it holds the records. On most systems Flow State builds, an agent keeps the map of the system and its history, so the knowledge isn't only in one person's head. Your team can ask it questions the way they'd ask a workmate.",
+      a: "Yes, if it holds the records. On most systems Flowstate builds, an agent keeps the map of the system and its history, so the knowledge isn't only in one person's head. Your team can ask it questions the way they'd ask a workmate.",
     },
     {
       q: "Will another developer be able to maintain it?",
-      a: "Yes, if it's built simply and kept in one place. Flow State typically builds its automations in node-based tools such as n8n, so an outsider can open each workflow and check each step to find what went wrong.",
+      a: "Yes, if it's built simply and kept in one place. Flowstate typically builds its automations in node-based tools such as n8n, so an outsider can open each workflow and check each step to find what went wrong.",
     },
   ],
   closing:
-    "If you want someone to look over what's been built in your business and tell you how exposed you are, [Flow State is happy to have a look](https://flowstate.net.nz/services/). A quick chat, no pitch deck.",
+    "If you want someone to look over what's been built in your business and tell you how exposed you are, [Flowstate is happy to have a look](https://flowstate.net.nz/services/). A quick chat, no pitch deck.",
   image: { src: "/assets/blog/key-person-risk-in-ai-automations/hero.jpg", alt: "Two people at a desk with three monitors, one watching closely as the other works through a system on screen", width: 1600, height: 1066 },
   claims: [
     "Every line of the post: Jordan's copy, docs/interviews/key-person-risk-in-ai-automations-answers-jordan.md (sent 2026-11-30), published as written except the D41 cuts below",
     "Byline, title and author bio: D46",
-    "Flow State claims (offer, positioning, team, how systems are built, client examples): Jordan as co-founder, D48 (settled by Ivan 2026-11-30); checked 2026-11-30 against decisions.md and Ivan's answers batch 1, no contradiction found",
+    "Flowstate claims (offer, positioning, team, how systems are built, client examples): Jordan as co-founder, D48 (settled by Ivan 2026-11-30); checked 2026-11-30 against decisions.md and Ivan's answers batch 1, no contradiction found",
     "Monthly retainer, upkeep and building more over time: D06, answers batch 1 Q1",
     "Testing before go-live: D25 (d)",
     "Built into the software the business already uses: D25 (q)",
     "Always-on computer or server in the business: consistent with D39 (client's own accounts); no hosting region named (D40)",
-    "Cut for D41 (training out of public copy): \"Flow State can record videos and train someone up\" (L196), \"Flow State can train them\" (L222, FAQ L266); L222 rejoined with \"and whether\", no new fact",
-    "Jordan's own views and estimates, not Flow State results figures: \"five to ten times the work\" (L104), \"tens of thousands of dollars\" (L60), businesses that grow rather than cut staff (L126), the competent operator role, advice on vibe coders and young people",
+    "Cut for D41 (training out of public copy): \"Flowstate can record videos and train someone up\" (L196), \"Flowstate can train them\" (L222, FAQ L266); L222 rejoined with \"and whether\", no new fact",
+    "Jordan's own views and estimates, not Flowstate results figures: \"five to ten times the work\" (L104), \"tens of thousands of dollars\" (L60), businesses that grow rather than cut staff (L126), the competent operator role, advice on vibe coders and young people",
   ],
 };
 

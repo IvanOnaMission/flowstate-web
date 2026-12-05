@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   openGraph: { url: "/privacy/" },
   title: "Privacy policy",
   description:
-    "How Flow State handles the information its automations use, including data accessed through Google accounts.",
+    "How Flowstate handles the information its automations use, including data accessed through Google accounts.",
 };
 
 /**
@@ -19,7 +19,7 @@ const sections = [
   {
     h: "Who we are",
     p: [
-      `Flow State builds automation systems for New Zealand trade businesses. Flow State is run by Ivan Barnett in Auckland. Contact: ${site.email}.`,
+      `Flowstate builds automation systems for New Zealand trade businesses. Flowstate is run by Ivan Barnett in Auckland. Contact: ${site.email}.`,
     ],
   },
   {
@@ -38,7 +38,7 @@ const sections = [
   {
     h: "Google user data",
     p: [
-      "Flow State's use and transfer of information received from Google APIs to any other app will adhere to the Google API Services User Data Policy, including the Limited Use requirements.",
+      "Flowstate's use and transfer of information received from Google APIs to any other app will adhere to the Google API Services User Data Policy, including the Limited Use requirements.",
     ],
   },
   {

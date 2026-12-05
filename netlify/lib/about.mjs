@@ -49,7 +49,7 @@ async function website(domain, timeoutMs) {
   let url = new URL(`https://${domain}/`);
   for (let hop = 0; hop <= 3; hop++) {
     if (!publicHttps(url)) return null;
-    const res = await fetch(url, {signal, redirect: 'manual', headers: {'user-agent': 'Mozilla/5.0 (Flow State lead alert)'}});
+    const res = await fetch(url, {signal, redirect: 'manual', headers: {'user-agent': 'Mozilla/5.0 (Flowstate lead alert)'}});
     if (res.status >= 300 && res.status < 400) {
       const next = res.headers.get('location');
       await res.body?.cancel().catch(() => {});
