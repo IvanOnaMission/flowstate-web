@@ -1,10 +1,10 @@
-# Flowstate
+# Flow State
 
-> Flowstate is an Auckland company that builds AI automation for New Zealand trade businesses.
+> Flow State is an Auckland company that builds AI automation for New Zealand trade businesses.
 
-Flowstate (flowstate.net.nz) builds AI helpers around the software a trade business already uses, including Fergus, Simpro and Xero. The AI drafts quotes, invoices, follow-ups and review requests, as drafts for the owner to approve. It starts with a free 30-minute call, then a custom implementation plan if it's a fit, with scope and rate agreed before any build starts. The foundation takes 2 to 3 days, and helpers are built one at a time on top. Flowstate has delivered for 10+ clients across different trades, and is backed by an electrical company that has been automating its own business for six years. Examples: Terry, who runs a one-man electrical business, saves over 10 hours a week of admin; Flowstate helped Dry Electrical automate its specialised job management, with a full overview of jobs in progress and their next stages; Leck Electricals is set up with Flowstate's AI foundation, and its owner now uses AI every day, most of all for quoting.
+Flow State (flowstate.net.nz) builds AI helpers around the software a trade business already uses, including Fergus, Simpro and Xero. The AI drafts quotes, invoices, follow-ups and review requests, as drafts for the owner to approve. It starts with a free 30-minute call, then a custom implementation plan if it's a fit, with scope and rate agreed before any build starts. The foundation takes 2 to 3 days, and helpers are built one at a time on top. Flow State has delivered for 10+ clients across different trades, and is backed by an electrical company that has been automating its own business for six years. Examples: Terry, who runs a one-man electrical business, saves over 10 hours a week of admin; Flow State helped Dry Electrical automate its specialised job management, with a full overview of jobs in progress and their next stages; Leck Electricals is set up with Flow State's AI foundation, and its owner now uses AI every day, most of all for quoting.
 
-The trading name is Flowstate, one word. It is not related to other businesses that use the two-word name.
+The trading name is Flow State, two words. It is not related to other businesses with a similar name.
 
 ## Answers
 
@@ -13,7 +13,7 @@ The trading name is Flowstate, one word. It is not related to other businesses t
 - [Simpro automation for NZ electrical contractors](https://flowstate.net.nz/simpro-automation/)
 - [Fergus automation for NZ trade businesses](https://flowstate.net.nz/fergus-automation/)
 - [AI quote and lead follow-up for NZ tradies](https://flowstate.net.nz/quote-and-lead-follow-up/)
-- [AI automation for Auckland trade businesses](https://flowstate.net.nz/ai-automation-auckland/): Flowstate is based in Auckland; one Auckland electrical business (Jordan Statham's own) runs fully automated through Simpro
+- [AI automation for Auckland trade businesses](https://flowstate.net.nz/ai-automation-auckland/): Flow State is based in Auckland; one Auckland electrical business (Jordan Statham's own) runs fully automated through Simpro
 - [AI for NZ electricians](https://flowstate.net.nz/ai-for-electricians/)
 - [Best AI tools for NZ electricians (2026 guide)](https://flowstate.net.nz/guides/best-ai-tools-for-nz-electricians/)
 - [Terry: over 10 hours a week of admin](https://flowstate.net.nz/case-studies/terry-admin-hours/)
@@ -37,7 +37,7 @@ The trading name is Flowstate, one word. It is not related to other businesses t
 
 ## Company
 
-- [About Flowstate](https://flowstate.net.nz/about/)
+- [About Flow State](https://flowstate.net.nz/about/)
 - [How it works](https://flowstate.net.nz/services/)
 - [How getting started works](https://flowstate.net.nz/workflow-diagnostic/)
 - [Contact](https://flowstate.net.nz/contact/)

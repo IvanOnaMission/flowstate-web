@@ -431,7 +431,7 @@ export default function PackWaitlist() {
           </ul>
           <div className={own.offer}>
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img className={own.cover} src={COVER} alt="Cover of the Flowstate Pack Catalogue: 127 packs, 13 areas of the business" width={909} height={1287} />
+            <img className={own.cover} src={COVER} alt="Cover of the Flow State Pack Catalogue: 127 packs, 13 areas of the business" width={909} height={1287} />
             <form onSubmit={submit} noValidate className={live.form}>
               <h2 className={live.formTitle}>{PACK.formTitle}</h2>
               <div className={styles.fields}>
@@ -610,9 +610,9 @@ export default function PackWaitlist() {
       <div className={`${styles.inner} ${live.inner} ${screen === "signup" ? live.wide : ""}`}>
         <header className={styles.top}>
           <div className={styles.topRow}>
-            <Link href="/" className={live.logo} aria-label="Flowstate home">
+            <Link href="/" className={live.logo} aria-label="Flow State home">
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src="/assets/live/flowstate-logo-light.svg" alt="Flowstate" width={96} height={40} />
+              <img src="/assets/live/flowstate-logo-light.svg" alt="Flow State" width={96} height={40} />
             </Link>
             <span className={duo.topRight}>
               <span className={styles.count} aria-live="polite">

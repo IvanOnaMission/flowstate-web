@@ -21,7 +21,7 @@ export const nzDate = (d: string) =>
 export function postMetadata(post: Post): Metadata {
   const path = postPath(post.slug);
   return {
-    // absolute: the layout's "%s | Flowstate" template would push the rendered title past the 50 to 60 rule.
+    // absolute: the layout's "%s | Flow State" template would push the rendered title past the 50 to 60 rule.
     title: { absolute: post.metaTitle },
     description: post.description,
     alternates: { canonical: path },
@@ -115,7 +115,7 @@ export default function BlogPost({ post }: { post: Post }) {
           <p className="text-base font-semibold text-atlantic"><Link className="inline-flex min-h-11 min-w-11 items-center" href="/blog/">Blog</Link></p>
           <h1 className="h-hero mt-3 max-w-[24ch] text-ink">{post.h1}</h1>
           <p className="mt-6 text-small text-mute">
-            By <Link className="font-semibold text-ink" href={author.url}>{author.name}</Link>, {author.title} at Flowstate
+            By <Link className="font-semibold text-ink" href={author.url}>{author.name}</Link>, {author.title} at Flow State
             <br />
             Published <time dateTime={post.published}>{nzDate(post.published)}</time>
             {post.updated && <> · Updated <time dateTime={post.updated}>{nzDate(post.updated)}</time></>}
