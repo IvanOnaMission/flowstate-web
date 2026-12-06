@@ -419,6 +419,26 @@ It's not a client. It's the proving ground: new tools are tried there before the
 ```
 Sources: D54 (c), D42 (Jordan's own business, not a client), D24, case-study page wording.
 
+**li-12: What stays with you** (link: `/guides/ai-for-builders-nz/`, last line; Tue 15 Dec)
+```
+What should AI not do in a trade business?
+
+Leads, quotes, follow-up, emails and admin can all go to AI today, as long as it drafts and you approve. Two things stay with you: pricing jobs on its own, and signing off compliance paperwork.
+
+Anything it can't price gets marked CHECK. It never guesses a number.
+```
+Sources: D25(m), (a), (b), as gbp-07 (Ivan's Q9 wording, shortened).
+
+**li-13: Job software or AI? Both** (link: `/guides/job-software-or-custom-ai/`, last line; Thu 17 Dec)
+```
+Job software or custom AI? You don't have to pick.
+
+Your job software runs the job. Custom AI takes on the repetitive work around it, and works best connected to your job software, Xero and everything else.
+
+Xero and AroFlo have full API access. Tradify doesn't, so there the AI works through the browser, which is more fiddly and can break when Tradify changes its screens.
+```
+Sources: D14, D25(j), Q12, as gbp-09.
+
 ## Not covered here (held or needing Ivan)
 
 - Ivan's and Johan's personal LinkedIn headlines (D09): not drafted; ask if wanted.
