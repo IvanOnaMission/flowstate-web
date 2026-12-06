@@ -71,6 +71,17 @@
   [headers.values]
     X-Robots-Tag = "noindex, nofollow"
 
+# Meta ad page for the free playbook. The page also sends noindex. Not in the sitemap or nav.
+[[headers]]
+  for = "/playbook-free"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+
+[[headers]]
+  for = "/playbook-free/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+
 [[headers]]
   for = "/audit-full/*"
   [headers.values]
