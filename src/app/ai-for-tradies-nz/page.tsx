@@ -8,8 +8,8 @@ import { FreeQuizLink } from "@/components/JordanDifferentiator";
 import { callPromise, site } from "@/lib/site";
 
 const path = "/ai-for-tradies-nz/";
-const title = "AI for tradies in New Zealand";
-const description = "Guides, use cases, the job-software comparison and case studies for New Zealand trade businesses, gathered in one place by Flow State.";
+const title = "Guides and pages for NZ tradies";
+const description = "An index of Flow State's pages for New Zealand tradies. AI for trades and AI for tradies in NZ are the two answers. This page is the map.";
 
 const sections = [
   {
@@ -139,10 +139,10 @@ export default function Page() {
       <main id="main" className="shell py-[clamp(3rem,6vw,5rem)]">
         <article className="max-w-[52rem]">
           <p className="eyebrow mb-5 text-atlantic">For tradies</p>
-          <h1 className="h-hero max-w-[16ch] text-ink">AI for tradies in New Zealand</h1>
+          <h1 className="h-hero max-w-[16ch] text-ink">A map of the pages for NZ tradies</h1>
           <PageFreshness path={path} headline={title} description={description} />
           <p className="mt-6 max-w-measure text-[1.125rem] font-semibold leading-relaxed text-ink">
-            Flow State builds AI automation for New Zealand trade businesses. This page gathers the guides, use cases, software comparison and case studies already on the site, so an owner can see what is set up, what stays with them, and where to read next.
+            This page is the map, not the answer. <Link className="text-atlantic underline underline-offset-4" href="/ai-for-trades-businesses/">AI for trades</Link> is for any trade business. <Link className="text-atlantic underline underline-offset-4" href="/ai-for-electricians/">AI for tradies in NZ</Link> is for electricians. The links below are the guides, use cases and case studies already on the site.
           </p>
           <div className="mt-8 grid gap-4">
             {sections.map((item) => (

@@ -18,6 +18,8 @@ export type Block = string | { list: readonly string[] } | { h3: string };
 export type Post = {
   /** URL slug: 3 to 7 words, lowercase, hyphenated, no year, no "best". */
   slug: string;
+  /** Public path when the post does not live at /blog/<slug>/. The blog path then redirects here. */
+  path?: string;
   /** H1: the main searched question in its own words, 60 characters or fewer. */
   h1: string;
   /** Meta title: 50 to 60 characters, the H1's words. Rendered as the whole <title>, with no " | Flow State" suffix added. */

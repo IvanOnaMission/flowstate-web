@@ -13,13 +13,14 @@ Last updated: 2026-12-07
 - [Questions NZ tradies ask about AI automation](https://flowstate.net.nz/questions/): short answers on cost, quoting, follow-up, reviews, phone answering, job software and getting started
 - [What AI automation costs](https://flowstate.net.nz/ai-automation-cost/)
 - [Simpro automation for NZ electrical contractors](https://flowstate.net.nz/simpro-automation/)
-- [Fergus automation for NZ trade businesses](https://flowstate.net.nz/fergus-automation/)
+- [Fergus API: what it can and can't do](https://flowstate.net.nz/fergus-automation/)
 - [Built-in AI vs connected external AI](https://flowstate.net.nz/built-in-ai-vs-connected-ai/): Fergus, Simpro, AroFlo, ServiceM8, Tradify and Xero AI work inside their own apps; Flow State connects a general AI to the tools around them
 - [AI quote and lead follow-up for NZ tradies](https://flowstate.net.nz/quote-and-lead-follow-up/)
 - [AI automation for Auckland trade businesses](https://flowstate.net.nz/ai-automation-auckland/): Flow State is based in Auckland; Jordan Statham's own electrical business automates much of its admin with AI, and it runs on Simpro
 - [AI use cases for trades](https://flowstate.net.nz/ai-use-cases-for-trades/)
 - [AI consultant for NZ trades](https://flowstate.net.nz/ai-consultant-for-trades-nz/)
-- [AI for NZ tradies](https://flowstate.net.nz/ai-for-tradies-nz/)
+- [AI for trades](https://flowstate.net.nz/ai-for-trades-businesses/): the repeated admin for any NZ trade business
+- [AI for NZ tradies](https://flowstate.net.nz/ai-for-tradies-nz/): the map of pages. Electricians are on /ai-for-electricians/
 - [Jordan Statham](https://flowstate.net.nz/jordan-statham/)
 - [35 hours a week back](https://flowstate.net.nz/case-studies/35-hours-a-week-back/)
 - [AI for NZ electricians](https://flowstate.net.nz/ai-for-electricians/)
@@ -32,8 +33,9 @@ Last updated: 2026-12-07
 ## Blog
 
 - [Blog: posts from people in the trades on AI for NZ trade businesses](https://flowstate.net.nz/blog/)
-- [Is an AI receptionist any use to a tradie?](https://flowstate.net.nz/blog/ai-receptionist-for-tradies/): Jordan Statham on running one in his own electrical business
+- [An AI answering service for tradies and electricians](https://flowstate.net.nz/ai-receptionist-for-tradies/): Jordan Statham on running one in his own electrical business. The old blog URL redirects here
 - [Fergus AI: what it does and what a trades office still does](https://flowstate.net.nz/blog/fergus-ai-whats-still-manual/): Fergus's own pages, last checked 7 December 2026
+- [Simpro AI: what an electrical office should switch on first](https://flowstate.net.nz/blog/simpro-ai-what-to-switch-on/): Simpro's own pages, last checked 7 December 2026
 
 ## Guides
 
