@@ -41,7 +41,7 @@ const post: Post = {
       q: "Where does a Flow State setup fit around Tradify?",
       a: [
         "Keep Tradify as the job record if it already runs the jobs. SmartRead and SmartWrite are for one bill or one piece of writing, with a person still checking the result.",
-        "A connected setup is for the email, the files and the way the office runs, which those two tools do not describe. The comparison is on [built-in AI vs connected external AI](/built-in-ai-vs-connected-ai/).",
+        "A connected setup is for the email, the files and the way the office runs, which those two tools do not describe. The comparison is on [built-in AI vs connected external AI](/built-in-ai-vs-connected-ai/). How that changes from a one-man band to a larger office is on [AI by business size](/ai-by-business-size/).",
         "Flow State is trained on a real electrical business that has been automating for five years. That business runs on Simpro, so it is not a Tradify example.",
         "The workbook and the automations PDF are free from Flow State, after a short quiz.",
       ],

@@ -41,7 +41,7 @@ const post: Post = {
       a: [
         "Keep Simpro as the job record, and keep JustDo's approval step. The built-in assistant is for work you can hand it inside Simpro.",
         "Flow State is the layer around that. On the [Simpro automation page](/simpro-automation/), the setup connects Simpro to email, the phone, quoting and the other tools, puts the foundation in the owner's name, and trains the team. Jordan Statham's own electrical business uses Simpro day to day. It is the proving ground, not a paying client.",
-        "A comparison of what JustDo can see, and what a connected setup adds, is on [built-in AI vs connected external AI](/built-in-ai-vs-connected-ai/). Electricians who are not on Simpro can read [AI for tradies in NZ](/ai-for-electricians/).",
+        "A comparison of what JustDo can see, and what a connected setup adds, is on [built-in AI vs connected external AI](/built-in-ai-vs-connected-ai/). Electricians who are not on Simpro can read [AI for tradies in NZ](/ai-for-electricians/). How the office setup changes with headcount is on [AI by business size](/ai-by-business-size/).",
         "The workbook and the automations PDF are free from Flow State, after a short quiz.",
       ],
     },

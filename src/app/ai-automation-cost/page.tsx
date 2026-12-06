@@ -19,7 +19,7 @@ const page = {
       a: [
         "It starts with a free 30-minute call. If it is a fit, Flow State writes an implementation plan, and you agree the scope and the rate before any build starts.",
         "The starting build sets up the accounts in your name, connects your job software and Xero, and builds the record of your prices, rules and processes. That foundation takes 2 to 3 days. Helpers are then added one at a time, and you still check a quote before it is sent.",
-        "The full steps are on [services](/services/). Electricians can also read [AI for tradies in NZ](/ai-for-electricians/), and any trade can start at [AI for trades](/ai-for-trades-businesses/).",
+        "The full steps are on [services](/services/). Electricians can also read [AI for tradies in NZ](/ai-for-electricians/), and any trade can start at [AI for trades](/ai-for-trades-businesses/). How the work changes with the size of the office is on [AI by business size](/ai-by-business-size/).",
       ],
     },
     {
