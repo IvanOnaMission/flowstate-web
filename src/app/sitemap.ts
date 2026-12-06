@@ -14,7 +14,33 @@ import { posts, postPath } from "@/lib/posts";
 export const dynamic = "force-static";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const pages = ["", "/services/", "/about/", "/contact/", "/ai-for-electricians/", "/workflow-diagnostic/", "/ai-quoting-for-electricians/", "/guides/", "/blog/", "/guides/ai-quoting-for-electricians/", "/guides/where-to-start-with-ai/", "/guides/job-software-or-custom-ai/", "/guides/ai-industrial-electrical-business/", "/questions/", ...answerPages.map((p) => p.href), ...posts.map((p) => postPath(p.slug))];
+  const pages = [...new Set([
+    "",
+    "/services/",
+    "/about/",
+    "/contact/",
+    "/contact/thanks/",
+    "/privacy/",
+    "/ai-for-electricians/",
+    "/ai-quoting-for-electricians/",
+    "/workflow-diagnostic/",
+    "/guides/",
+    "/guides/best-ai-tools-for-nz-electricians/",
+    "/guides/ai-quoting-for-electricians/",
+    "/guides/where-to-start-with-ai/",
+    "/guides/job-software-or-custom-ai/",
+    "/guides/ai-industrial-electrical-business/",
+    "/blog/",
+    "/questions/",
+    "/jordan-statham/",
+    "/case-studies/",
+    "/case-studies/35-hours-a-week-back/",
+    "/case-studies/terry-admin-hours/",
+    "/case-studies/dry-electrical/",
+    "/case-studies/leck-electricals/",
+    ...answerPages.map((p) => p.href),
+    ...posts.map((p) => postPath(p.slug)),
+  ])];
   return pages.map((path) => ({
     url: `${site.url}${path || "/"}`,
     changeFrequency: "monthly",

@@ -1,16 +1,17 @@
 import AnswerPage, { answerMetadata } from "@/components/AnswerPage";
 
-// Ivan's answers Q1 to Q3 (docs/content/answers-batch-1.md). No prices or figures (D06).
+// Ivan's answers Q1 to Q3 (docs/content/answers-batch-1.md). The NZ$6,000 Business Essentials price is the one published figure.
 // Exception: the last line of "Is AI worth it for a business with 1 to 5 staff?" is an added referral to Jordan's post, not Ivan's answer (docs/plans/2026-12-02-blog-post-5.md).
 const page = {
   title: "How much does AI automation cost for a small trade business in NZ?",
-  description: "Flow State has no set price list. The cost comes from what the problem is costing you, as a one-off fee or monthly retainer, and the build must pay for itself.",
+  description: "Business Essentials, the starting build, is NZ$6,000 with a 50% deposit. A retainer after that is optional. Further work is priced before it starts.",
   path: "/ai-automation-cost/",
   sections: [
     {
       q: "How much does AI automation cost for a small trade business in NZ?",
       a: [
-        "Flow State sets the cost from what the problem is costing you: a one-off fee or a monthly retainer. If it's a one-off build, it's one fee up front. If you want ongoing help, with Flow State maintaining it and building more over time, there's a monthly retainer.",
+        "Business Essentials, the starting build, is NZ$6,000 with a 50% deposit. A monthly retainer after that is optional. Further work is still priced from what the problem is costing you: one fee up front, or a monthly retainer if you want Flow State to maintain it and build more over time.",
+        "See [AI for NZ electricians](/ai-for-electricians/) and [Business Essentials](/services/#business-essentials).",
         "The price comes down to the size of the business and how much work you want done, and Flow State works it out from what the problem is costing you. If someone's losing five hours a week to quoting, that's the number Flow State starts from, and the build has to pay for itself off that. On top of that you pay your own running costs for hosting and AI.",
         "It starts with a free 30-minute call. If it's a fit, Flow State builds a custom implementation plan, and you and Flow State agree the scope and rate before any build starts.",
       ],

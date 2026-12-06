@@ -45,7 +45,7 @@ The tags only count once the site has analytics (D22). They do no harm before th
 Limit 750 characters, and Google allows no URLs or prices. This draft is 737 characters.
 
 ```
-Flow State is an Auckland company that builds AI automation for New Zealand trade businesses. Electricians first, plus plumbing and HVAC businesses. We take the admin off the owner: AI drafts quotes and invoices from your price list and job notes, drafts replies to new enquiries within minutes, follows up quotes nobody answered, and writes emails in your own voice. You approve the drafts, until you choose to let follow-ups send on their own. It runs on the software you already use, like Xero, Fergus, Simpro, AroFlo, Tradify and ServiceM8. Flow State has delivered for 10+ clients across different trades and is backed by an electrical company that has been automating its own business for six years. Start with a free 30-minute call.
+Flow State is an Auckland company that builds AI automation for New Zealand trade businesses. Electricians first, plus plumbing and HVAC businesses. We take the admin off the owner: AI drafts quotes and invoices from your price list and job notes, drafts replies to new enquiries within minutes, follows up quotes nobody answered, and writes emails in your own voice. You approve the drafts, until you choose to let follow-ups send on their own. It runs on the software you already use, like Xero, Fergus, Simpro, AroFlo, Tradify and ServiceM8. Flow State has delivered for 10+ clients across different trades and is backed by an electrical company that has been automating its own business for five years. Start with a free 30-minute call.
 ```
 
 Sources: entity sentence (D23 / `site.entity`); trades D05; quotes and invoices D25(c); enquiries and follow-up D25(e); voice D25(g); approval D25(a); tools Q10 to Q12 with D14; 10+ clients and six years D13; free 30-minute call D25(p) and the site's call button.
@@ -111,7 +111,7 @@ One a week, in this order. Post type "Update", with button "Learn more" pointing
 ```
 Same team, now two words: Flow State.
 
-Flow State is an Auckland company that builds AI automation for New Zealand trade businesses. We're backed by an electrical company that has been automating its own business for six years, and we've delivered for 10+ clients across different trades.
+Flow State is an Auckland company that builds AI automation for New Zealand trade businesses. We're backed by an electrical company that has been automating its own business for five years, and we've delivered for 10+ clients across different trades.
 
 We build on the software you already use. And if AI isn't the answer for something, we'll tell you straight.
 ```
@@ -268,7 +268,7 @@ AI drafts, you approve, until you choose to let follow-ups send on their own. Ev
 
 It runs on the software you already use: Xero, Fergus, Simpro, AroFlo, Tradify, ServiceM8. Flow State can work with any job management software.
 
-Flow State is backed by an electrical company that has been automating its own business for six years, and has delivered for 10+ clients across different trades. Electricians first, plus plumbing and HVAC businesses. If AI isn't the answer for something, we'll tell you straight.
+Flow State is backed by an electrical company that has been automating its own business for five years, and has delivered for 10+ clients across different trades. Electricians first, plus plumbing and HVAC businesses. If AI isn't the answer for something, we'll tell you straight.
 
 The goal: to be New Zealand's go-to for AI in trade businesses.
 
@@ -304,7 +304,7 @@ So we put AI on the admin:
 
 AI drafts, you approve, on the software you already use.
 
-Behind us is an electrical company that's been automating its own business for six years. We've delivered for 10+ clients across different trades. Our goal is to be New Zealand's go-to for AI in trade businesses, and if AI isn't the answer for something, we'll tell you straight.
+Behind us is an electrical company that's been automating its own business for five years. We've delivered for 10+ clients across different trades. Our goal is to be New Zealand's go-to for AI in trade businesses, and if AI isn't the answer for something, we'll tell you straight.
 
 Over the coming weeks we'll share what's working in NZ trade businesses: real examples, the tools, and what we'd skip.
 
@@ -348,6 +348,76 @@ Simpro's API covers quotes, invoices, payments, suppliers, purchase orders and s
 The real gain comes when it's connected to everything else, so the AI sees the whole business.
 ```
 Sources: D24, D25(i), Q11 (Jordan's role as on `/questions/`). Scheduled 2026-12-08 7:30 am NZDT as written here, with the UTM link (`utm_content=li-04`) on its own last line, as li-03.
+
+## Posts from 14 Dec (drafted 2026-12-06, not scheduled)
+
+Schedule and reach steps in `docs/plans/2026-12-06-linkedin-reach-plan.md`. Each link carries `?utm_source=linkedin&utm_medium=social&utm_campaign=li-post&utm_content=<id>`. Wording comes from the live case-study and blog pages, so it adds no new claim.
+
+**li-05: Terry, over 10 hours a week back** (link: `/case-studies/terry-admin-hours/`, last line)
+```
+Terry runs a one-man electrical business. Like most owners that size, he was also the one quoting, invoicing and chasing, on top of the work itself.
+
+Flow State has helped him save over 10 hours a week of admin.
+
+How it started: one look at where the time goes, then the first helper on the job eating the most hours. Then the next one.
+```
+Sources: D53 (Terry named, "over 10 hours a week"), case-study page wording.
+
+**li-06: Has your automation quietly stopped?** (link: `/blog/when-automations-break-silently/`, in the first comment)
+```
+How do you know an automation has quietly stopped working?
+
+Jordan Statham has been automating his own electrical business for about five years. In his new post he covers failing loudly, a daily green, orange or red report, and what has actually broken in his business.
+
+Link in the comments.
+```
+Sources: post 6 (D66) description and card; "about five years" as on `/case-studies/35-hours-a-week-back/`.
+
+**li-07: Dry Electrical, the whole job view** (link: `/case-studies/dry-electrical/`, last line)
+```
+Dry Electrical's jobs are specialised. The gap was the manual admin around them, and a clear view of which jobs were in progress and what came next.
+
+Flow State automated that job management. Now the system shows every job in progress and its next stage, so the chasing sits with the system instead of a person.
+
+And they kept the software they already use.
+```
+Sources: D53 (Dry Electrical named), case-study page wording.
+
+**li-08: Before the break** (link: `/blog/key-person-risk-in-ai-automations/`, in the first comment)
+```
+Before the Christmas break, one question: if the person who built your automations left tomorrow, would they keep running?
+
+Jordan Statham on the records, backup person and handover that keep a trade business's automations running without the builder.
+
+Link in the comments. Have a good break.
+```
+Sources: post on key-person risk, description and card.
+
+**li-09: Leck Electricals, AI every day** (link: `/case-studies/leck-electricals/`, last line)
+```
+Leck Electricals came to Flow State for the AI foundation. The owner now uses AI every day, most of all for quoting.
+
+A quote comes in as a draft. He checks the scope, quantities and prices, and approves it before the customer sees it.
+
+The foundation: accounts in the owner's name, job software and Xero connected, and the AI given the prices, rules and processes.
+```
+Sources: D53 (Leck Electricals named), case-study page wording. No setup time stated, to keep it off figures.
+
+**li-10: Your data** (link: `/questions/`, last line)
+```
+"Does the AI learn from my business data?"
+
+The business AI plans Flow State sets up don't train on your data by default. And everything runs on your own accounts.
+```
+Sources: D51 (exact wording kept, "by default"), D39 (runs on your own accounts).
+
+**li-11: 35 hours a week back** (link: `/case-studies/35-hours-a-week-back/`, last line)
+```
+Jordan Statham's electrical business, Conduction Company, now runs fully through AI. He gets over 35 hours a week of manual admin back.
+
+It's not a client. It's the proving ground: new tools are tried there before they go into a client's business. It runs on Simpro, and the AI pulls supplier pricing into his catalogue and builds pre-builds.
+```
+Sources: D54 (c), D42 (Jordan's own business, not a client), D24, case-study page wording.
 
 ## Not covered here (held or needing Ivan)
 
