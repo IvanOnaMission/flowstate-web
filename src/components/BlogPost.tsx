@@ -5,7 +5,7 @@ import CallButton from "@/components/CallButton";
 import StructuredData from "@/components/StructuredData";
 import Rich from "@/components/Rich";
 import Reveal from "@/components/Reveal";
-import { site, callPromise } from "@/lib/site";
+import { callPromise, conductionCompany, site } from "@/lib/site";
 import { authors, plain, type Author, type Block, type Post } from "@/lib/post-rules";
 import { posts, postPath } from "@/lib/posts";
 
@@ -90,14 +90,26 @@ export default function BlogPost({ post }: { post: Post }) {
         description: post.description,
         datePublished: post.published,
         dateModified: post.updated ?? post.published,
-        author: {
-          "@type": "Person",
-          name: author.name,
-          jobTitle: author.title,
-          url: `${site.url}${author.url}`,
-          ...(author.photo ? { image: `${site.url}${author.photo.src}` } : {}),
-          worksFor: { "@id": `${site.url}/#organization` },
-        },
+        author: post.author === "jordan"
+          ? {
+              "@type": "Person",
+              "@id": `${site.url}/jordan-statham/#person`,
+              name: author.name,
+              jobTitle: author.title,
+              url: `${site.url}/jordan-statham/`,
+              ...(author.photo ? { image: `${site.url}${author.photo.src}` } : {}),
+              worksFor: [
+                { "@id": `${site.url}/#organization` },
+                conductionCompany,
+              ],
+            }
+          : {
+              "@type": "Person",
+              name: author.name,
+              jobTitle: author.title,
+              url: `${site.url}${author.url}`,
+              worksFor: { "@id": `${site.url}/#organization` },
+            },
         publisher: { "@id": `${site.url}/#organization` },
         mainEntityOfPage: url,
         image: `${site.url}${post.image?.src ?? fallbackImage}`,

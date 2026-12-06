@@ -3,7 +3,7 @@ import Link from "next/link";
 import SiteNav from "@/components/SiteNav";
 import CallButton from "@/components/CallButton";
 import { callPromise } from "@/lib/site";
-import PageFreshness from "@/components/PageFreshness";
+import PageFreshness, { type PageAuthor } from "@/components/PageFreshness";
 
 const image = "/assets/hero/workshop-hook.jpg";
 
@@ -28,6 +28,7 @@ export default function CaseStudy({
   how,
   close,
   path,
+  author = "ivan",
 }: {
   eyebrow?: string;
   title: string;
@@ -37,6 +38,7 @@ export default function CaseStudy({
   how?: readonly HowStep[];
   close?: string;
   path?: string;
+  author?: PageAuthor;
 }) {
   return (
     <>
@@ -45,7 +47,7 @@ export default function CaseStudy({
         <article className="max-w-[52rem]">
           <p className="eyebrow mb-5 text-atlantic">{eyebrow}</p>
           <h1 className="h-hero max-w-[22ch] text-ink">{title}</h1>
-          {path ? <PageFreshness path={path} headline={title} /> : null}
+          {path ? <PageFreshness path={path} headline={title} author={author} /> : null}
           {lede ? <p className="mt-6 max-w-measure text-[1.0625rem] font-semibold leading-relaxed text-ink">{lede}</p> : null}
           {outcomes && outcomes.length > 0 ? (
             <ul className="mt-8 grid gap-3 sm:grid-cols-2">

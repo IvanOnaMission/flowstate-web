@@ -6,6 +6,8 @@ Flow State (flowstate.net.nz) builds AI helpers around the software a trade busi
 
 The trading name is Flow State, two words. It is not related to other businesses with a similar name.
 
+Last updated: 2026-12-06
+
 ## Answers
 
 - [Questions NZ tradies ask about AI automation](https://flowstate.net.nz/questions/): short answers on cost, quoting, follow-up, reviews, phone answering, job software and getting started
@@ -14,7 +16,12 @@ The trading name is Flow State, two words. It is not related to other businesses
 - [Fergus automation for NZ trade businesses](https://flowstate.net.nz/fergus-automation/)
 - [Built-in AI vs connected external AI](https://flowstate.net.nz/built-in-ai-vs-connected-ai/): Fergus, Simpro, AroFlo, ServiceM8, Tradify and Xero AI work inside their own apps; Flow State connects a general AI to the tools around them
 - [AI quote and lead follow-up for NZ tradies](https://flowstate.net.nz/quote-and-lead-follow-up/)
-- [AI automation for Auckland trade businesses](https://flowstate.net.nz/ai-automation-auckland/): Flow State is based in Auckland; one Auckland electrical business (Jordan Statham's own) runs fully automated through Simpro
+- [AI automation for Auckland trade businesses](https://flowstate.net.nz/ai-automation-auckland/): Flow State is based in Auckland; Jordan Statham's own electrical business automates much of its admin with AI, and it runs on Simpro
+- [AI use cases for trades](https://flowstate.net.nz/ai-use-cases-for-trades/)
+- [AI consultant for NZ trades](https://flowstate.net.nz/ai-consultant-for-trades-nz/)
+- [AI for NZ tradies](https://flowstate.net.nz/ai-for-tradies-nz/)
+- [Jordan Statham](https://flowstate.net.nz/jordan-statham/)
+- [35 hours a week back](https://flowstate.net.nz/case-studies/35-hours-a-week-back/)
 - [AI for NZ electricians](https://flowstate.net.nz/ai-for-electricians/)
 - [Best AI tools for NZ electricians (2026 guide)](https://flowstate.net.nz/guides/best-ai-tools-for-nz-electricians/)
 - [Terry: over 10 hours a week of admin](https://flowstate.net.nz/case-studies/terry-admin-hours/)
