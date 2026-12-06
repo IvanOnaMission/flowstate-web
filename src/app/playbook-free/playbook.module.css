@@ -23,8 +23,67 @@
   text-align: left;
 }
 
+/* Opt-in hero. Mobile: a short cover under the headline so the form stays on the first screen.
+   Desktop: cover on the right, copy and form on the left. */
+.signup {
+  max-width: 68rem;
+}
+.hero {
+  display: grid;
+}
+.preview {
+  display: block;
+  margin: 8px auto 0;
+  line-height: 0;
+}
+.preview img {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 118px;
+  margin: 0 auto;
+}
+.hero :global(form) {
+  margin-top: 10px;
+  padding-top: 16px;
+  padding-bottom: 14px;
+}
+@media (max-width: 799px) {
+  .hero p:nth-of-type(2) {
+    margin-top: 8px;
+    font-size: 0.9375rem;
+    line-height: 1.35;
+  }
+}
+@media (min-width: 800px) {
+  .hero {
+    grid-template-columns: minmax(0, 1.2fr) minmax(220px, 300px);
+    column-gap: 48px;
+    align-items: start;
+    text-align: left;
+  }
+  .hero h1,
+  .hero p {
+    text-align: left;
+  }
+  .preview {
+    grid-column: 2;
+    grid-row: 1 / span 4;
+    margin: 8px 0 0;
+    justify-self: center;
+  }
+  .preview img {
+    max-height: 440px;
+  }
+  /* The shared form goes to three columns at 700px. In this split that squeezes the fields. */
+  .hero :global(form) > div:first-of-type {
+    grid-template-columns: 1fr;
+  }
+}
+
 .eyebrow {
-  margin: 28px 0 0;
+  margin: 8px 0 0;
   color: #0f4b70;
   font-size: 0.8125rem;
   font-weight: 700;

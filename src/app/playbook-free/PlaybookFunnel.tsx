@@ -392,8 +392,21 @@ export default function PlaybookFunnel() {
       );
       return (
         <div className={page.landing}>
+          <div className={page.hero}>
           <p className={page.eyebrow}>Free workbook for trades businesses</p>
           <h1 ref={heading} tabIndex={-1} className={live.title}>Admin is running the day.</h1>
+          <picture className={page.preview}>
+            <source srcSet="/playbook/workbook-preview.webp" type="image/webp" />
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src="/playbook/workbook-preview.png"
+              alt="Cover of the free Building Your Best Employee Playbook workbook"
+              width={1200}
+              height={1484}
+              loading="eager"
+              decoding="async"
+            />
+          </picture>
           <p className={live.sub}>
             Quoting, invoicing, scheduling, emails, chasing payments. It piles up in a trades business, and it still lands on you.
             The Building Your Best Employee Playbook is a free workbook on setting up AI to take that repeat admin on, with a short video walkthrough.
@@ -419,6 +432,7 @@ export default function PlaybookFunnel() {
               We&apos;ll email the playbook to this address. <a href="/quoting-privacy/">Privacy notice</a>.
             </p>
           </form>
+          </div>
           <div className={live.faq}>
             <h2 className={live.faqTitle}>Questions</h2>
             <details>
@@ -492,7 +506,7 @@ export default function PlaybookFunnel() {
 
   return (
     <section ref={root} className={`${styles.quiz} ${live.page} ${page.funnel} ${duo.duo}`} aria-label="Free playbook for trades businesses">
-      <div className={`${styles.inner} ${live.inner} ${screen === "signup" ? live.wide : ""}`}>
+      <div className={`${styles.inner} ${live.inner} ${screen === "signup" ? `${live.wide} ${page.signup}` : ""}`}>
         <header className={styles.top}>
           <div className={styles.topRow}>
             <Link href="/" className={live.logo} aria-label="Flow State home">
