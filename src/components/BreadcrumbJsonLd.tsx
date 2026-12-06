@@ -10,6 +10,7 @@ const labels: Record<string, string> = {
   "/workflow-diagnostic/": "Book a call",
   "/questions/": "Questions",
   "/blog/": "Blog",
+  "/blog/fergus-ai-whats-still-manual/": "Fergus AI",
   "/guides/": "Guides",
   "/case-studies/": "Case studies",
   "/ai-for-electricians/": "AI for NZ electricians",

@@ -44,6 +44,8 @@ export type Post = {
   faq: readonly { q: string; a: string }[];
   /** Optional closing line above the call button, in the author's words (may hold inline links). */
   closing?: string;
+  /** When set, the post shows the free quiz link (freeQuizHref). The label stays the shared one. */
+  quiz?: boolean;
   /**
    * Prices and percentages the post may show (D45): third-party research figures, other companies'
    * published prices, and the author's own business data. Each exact string, e.g. "57%", must also
