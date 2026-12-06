@@ -38,7 +38,7 @@ export default function Page() {
       <HiddenForm name={ANSWERS_FORM} fields={answerFields} />
       <noscript>
         <p style={{ padding: "24px 16px", textAlign: "center" }}>
-          <a href="https://calendly.com/ivan-flowstate/30min">Book a free 30-minute audit with Ivan</a>
+          <a href="https://calendly.com/ivan-flowstate/30min">Book a free discovery call with Ivan</a>
         </p>
       </noscript>
       <Script src="/assets/quoting/analytics.js?v=2" strategy="afterInteractive" />

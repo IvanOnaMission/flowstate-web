@@ -423,7 +423,7 @@ export default function PlaybookFunnel() {
             <h2 className={live.faqTitle}>Questions</h2>
             <details>
               <summary>Is the playbook free?</summary>
-              <p>Yes. So is the 30-minute audit, when it&apos;s the right next step.</p>
+              <p>Yes. So is the discovery call, when it&apos;s the right next step.</p>
             </details>
             <details>
               <summary>Who is it for?</summary>
@@ -521,18 +521,10 @@ export default function PlaybookFunnel() {
             inert={screen !== "vsl"}
             data-fit={qualified ? "qualified" : "nurture"}
           >
-            {qualified ? (
-              <>
-                <h2 ref={screen === "vsl" ? heading : undefined} tabIndex={-1}>Watch the walkthrough.</h2>
-                <p className={styles.lede}>Then book a free 30-minute audit if you want Ivan to look at the admin in your business.</p>
-              </>
-            ) : (
-              <>
-                {/* TODO(playbook email): this sentence is ahead of the Kit sequence. See netlify/lib/playbook.mjs. */}
-                <h2 ref={screen === "vsl" ? heading : undefined} tabIndex={-1}>Your playbook is on its way to your inbox.</h2>
-                <p className={styles.lede}>Watch the short walkthrough of the workbook.</p>
-              </>
-            )}
+            {/* TODO(playbook email): the inbox line is ahead of the Kit sequence. See netlify/lib/playbook.mjs. */}
+            <p className={page.sent}>Your playbook is on its way</p>
+            <p className={page.sentNote}>It&apos;s on its way to your inbox.</p>
+            <h2 ref={screen === "vsl" ? heading : undefined} tabIndex={-1}>Before you go, watch this.</h2>
             <div className={page.frame}>
               <video
                 ref={vsl}
@@ -561,7 +553,7 @@ export default function PlaybookFunnel() {
                 rel="noopener noreferrer"
                 onClick={() => fbq("trackCustom", "PlaybookBookAudit", { content_name: OFFER })}
               >
-                Book your free 30-minute audit
+                Book your free discovery call
               </a>
             ) : null}
           </div>

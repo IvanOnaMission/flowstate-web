@@ -1,5 +1,5 @@
 /**
- * Who sees the "Book your free 30-minute audit" button.
+ * Who sees the "Book your free discovery call" button.
  * Change this file to change the rules. The page reads it and nothing else does.
  *
  * Nurture (playbook and video only, no booking button) when ANY rule matches.
