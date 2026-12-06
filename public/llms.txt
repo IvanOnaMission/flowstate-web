@@ -11,7 +11,7 @@ Last updated: 2026-12-07
 ## Answers
 
 - [Questions NZ tradies ask about AI automation](https://flowstate.net.nz/questions/): short answers on cost, quoting, follow-up, reviews, phone answering, job software and getting started
-- [What AI automation costs](https://flowstate.net.nz/ai-automation-cost/)
+- [AI automation NZ: cost and what's included](https://flowstate.net.nz/ai-automation-cost/)
 - [Simpro automation for NZ electrical contractors](https://flowstate.net.nz/simpro-automation/)
 - [Fergus API: what it can and can't do](https://flowstate.net.nz/fergus-automation/)
 - [Built-in AI vs connected external AI](https://flowstate.net.nz/built-in-ai-vs-connected-ai/): Fergus, Simpro, AroFlo, ServiceM8, Tradify and Xero AI work inside their own apps; Flow State connects a general AI to the tools around them
@@ -36,6 +36,8 @@ Last updated: 2026-12-07
 - [An AI answering service for tradies and electricians](https://flowstate.net.nz/ai-receptionist-for-tradies/): Jordan Statham on running one in his own electrical business. The old blog URL redirects here
 - [Fergus AI: what it does and what a trades office still does](https://flowstate.net.nz/blog/fergus-ai-whats-still-manual/): Fergus's own pages, last checked 7 December 2026
 - [Simpro AI: what an electrical office should switch on first](https://flowstate.net.nz/blog/simpro-ai-what-to-switch-on/): Simpro's own pages, last checked 7 December 2026
+- [ServiceM8 AI: what it does and what's still manual](https://flowstate.net.nz/blog/servicem8-ai-whats-still-manual/): ServiceM8's own pages, last checked 7 December 2026
+- [Tradify AI: what it does and what a trades office still does](https://flowstate.net.nz/blog/tradify-ai-whats-still-manual/): Tradify's own pages, last checked 7 December 2026
 
 ## Guides
 

@@ -1,4 +1,6 @@
 import { assertPosts, type Post } from "@/lib/post-rules";
+import tradifyAiWhatsStillManual from "@/content/posts/tradify-ai-whats-still-manual";
+import servicem8AiWhatsStillManual from "@/content/posts/servicem8-ai-whats-still-manual";
 import simproAiWhatToSwitchOn from "@/content/posts/simpro-ai-what-to-switch-on";
 import fergusAiWhatsStillManual from "@/content/posts/fergus-ai-whats-still-manual";
 import whenAutomationsBreakSilently from "@/content/posts/when-automations-break-silently";
@@ -16,7 +18,7 @@ import keyPersonRiskInAiAutomations from "@/content/posts/key-person-risk-in-ai-
  * To add a post, follow docs/sops/blog-posts.md (or run /seo-draft): write
  * src/content/posts/<slug>.ts and import it here, at the top.
  */
-export const posts: readonly Post[] = [simproAiWhatToSwitchOn, fergusAiWhatsStillManual, whenAutomationsBreakSilently, isAiWorthItForATradeBusiness, whichJobSoftwareCanYouAutomate, aiElectricalCertificatesAndTradePaperwork, keyPersonRiskInAiAutomations, aiReceptionistForTradies];
+export const posts: readonly Post[] = [tradifyAiWhatsStillManual, servicem8AiWhatsStillManual, simproAiWhatToSwitchOn, fergusAiWhatsStillManual, whenAutomationsBreakSilently, isAiWorthItForATradeBusiness, whichJobSoftwareCanYouAutomate, aiElectricalCertificatesAndTradePaperwork, keyPersonRiskInAiAutomations, aiReceptionistForTradies];
 
 /** The one place a post's URL is built. A post with its own path does not also live under /blog/. */
 export const postPath = (slug: string) => `/blog/${slug}/`;
