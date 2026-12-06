@@ -8,7 +8,7 @@
     "start": "next start",
     "lint": "eslint",
     "deploy": "bash scripts/deploy.sh",
-    "test": "node --test netlify/lib/*.test.mjs",
+    "test": "node --test --experimental-strip-types netlify/lib/*.test.mjs src/app/playbook-free/qualify.test.ts",
     "check:posts": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/check-posts.mts"
   },
   "dependencies": {
