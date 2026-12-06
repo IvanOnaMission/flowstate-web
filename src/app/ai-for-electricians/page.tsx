@@ -36,6 +36,8 @@ export default function Page() {
           <p className="mt-5 flex flex-wrap gap-x-6 gap-y-3">
             <Link className="inline-flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href="/case-studies/35-hours-a-week-back/">Over 35 hours a week back →</Link>
             <Link className="inline-flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href="/case-studies/">All case studies →</Link>
+            <Link className="inline-flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href="/ai-for-tradies-nz/">AI for tradies →</Link>
+            <Link className="inline-flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href="/ai-consultant-for-trades-nz/">AI consultant for NZ trades →</Link>
           </p>
           <h2 className="h-sec mb-3 mt-14 max-w-[30ch] border-t border-hair pt-9 text-ink">{"Start with a free 30-minute call"}</h2>
           <p className="mt-5 max-w-measure text-[1.0625rem] leading-relaxed text-mute">{"You and Flow State work out where the time's going and where AI could make a useful difference in your business."}</p>

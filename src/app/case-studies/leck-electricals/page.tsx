@@ -10,6 +10,7 @@ export default function Page() {
   return (
     <CaseStudy
       title={title}
+      path={path}
       lede="Leck Electricals came to Flow State for the AI foundation. The owner now uses AI every day, most of all for quoting, and he still approves what a customer sees."
       outcomes={[
         "Set up with the AI foundation",

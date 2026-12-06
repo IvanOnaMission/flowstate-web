@@ -3,6 +3,7 @@ import Link from "next/link";
 import SiteNav from "@/components/SiteNav";
 import CallButton from "@/components/CallButton";
 import StructuredData from "@/components/StructuredData";
+import PageFreshness from "@/components/PageFreshness";
 import { site } from "@/lib/site";
 
 const path = "/guides/best-ai-tools-for-nz-electricians/";
@@ -52,7 +53,8 @@ export default function Page() {
         <article className="max-w-[52rem]">
           <p className="eyebrow mb-5 text-atlantic">Guide</p>
           <h1 className="h-hero max-w-[22ch] text-ink">{title}</h1>
-          <p className="mt-6 text-small text-mute">By Ivan Barnett · 5 December 2026</p>
+          <p className="mt-6 text-small text-mute">By Ivan Barnett</p>
+          <PageFreshness path={path} headline={title} description={description} />
           <p className={`mt-6 font-semibold text-ink ${p}`}>These are not a ranked list. They are three different jobs, and the useful tool is the one that matches the job eating the time.</p>
 
           <h2 className={h2}>On-site compliance and certificate apps</h2>

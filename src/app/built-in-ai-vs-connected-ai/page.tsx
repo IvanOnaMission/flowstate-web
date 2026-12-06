@@ -5,6 +5,7 @@ import CallButton from "@/components/CallButton";
 import StructuredData from "@/components/StructuredData";
 import { FreeQuizLink } from "@/components/JordanDifferentiator";
 import { callPromise, site } from "@/lib/site";
+import PageFreshness from "@/components/PageFreshness";
 
 const path = "/built-in-ai-vs-connected-ai/";
 const title = "Built-in AI vs connected external AI";
@@ -260,6 +261,7 @@ export default function Page() {
         <article className="max-w-[76rem]">
           <p className="eyebrow mb-5 text-atlantic">A fair comparison</p>
           <h1 className="h-hero max-w-[20ch] text-ink">Built-in AI vs connected external AI</h1>
+          <PageFreshness path={path} headline={title} description={description} />
           <p className="mt-6 max-w-[68ch] text-[1.125rem] leading-relaxed text-ink">
             Fergus, Simpro, AroFlo, ServiceM8, Tradify and Xero now ship AI inside the product you already pay for. The notes below come from each vendor&apos;s own pages. Where a page did not say, it is marked unverified. Nothing here is a client result.
           </p>

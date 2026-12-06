@@ -2,6 +2,7 @@ import type { MetadataRoute } from "next";
 import { site } from "@/lib/site";
 import { answerPages } from "@/lib/answers";
 import { posts, postPath } from "@/lib/posts";
+import { pageDates } from "@/lib/page-dates";
 
 /**
  * Public pages, guides and blog posts.
@@ -25,6 +26,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/ai-quoting-for-electricians/",
     "/built-in-ai-vs-connected-ai/",
     "/ai-use-cases-for-trades/",
+    "/ai-for-tradies-nz/",
+    "/ai-consultant-for-trades-nz/",
     "/workflow-diagnostic/",
     "/guides/",
     "/guides/best-ai-tools-for-nz-electricians/",
@@ -43,9 +46,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...answerPages.map((p) => p.href),
     ...posts.map((p) => postPath(p.slug)),
   ])];
-  return pages.map((path) => ({
-    url: `${site.url}${path || "/"}`,
-    changeFrequency: "monthly",
-    priority: path === "" ? 1 : 0.8,
-  }));
+  return pages.map((path) => {
+    const dates = pageDates[path === "" ? "/" : path];
+    return {
+      url: `${site.url}${path || "/"}`,
+      changeFrequency: "monthly" as const,
+      priority: path === "" ? 1 : 0.8,
+      ...(dates ? { lastModified: dates.modified } : {}),
+    };
+  });
 }

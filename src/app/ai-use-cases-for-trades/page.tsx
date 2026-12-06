@@ -4,6 +4,7 @@ import CallButton from "@/components/CallButton";
 import UseCaseBrowser from "@/components/UseCaseBrowser";
 import { FreeQuizLink } from "@/components/JordanDifferentiator";
 import { callPromise } from "@/lib/site";
+import PageFreshness from "@/components/PageFreshness";
 
 const path = "/ai-use-cases-for-trades/";
 const title = "AI use cases for trades businesses";
@@ -30,6 +31,7 @@ export default function Page() {
         <article className="max-w-[46rem]">
           <p className="eyebrow mb-5 text-atlantic">Use cases</p>
           <h1 className="h-hero max-w-[18ch] text-ink">AI use cases for trades businesses</h1>
+          <PageFreshness path={path} headline={title} description={description} />
           <p className="mt-6 text-[1.125rem] leading-relaxed text-ink">
             Most of these are already built and running inside real New Zealand trades businesses.
           </p>
