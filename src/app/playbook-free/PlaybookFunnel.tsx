@@ -522,7 +522,6 @@ export default function PlaybookFunnel() {
             data-fit={qualified ? "qualified" : "nurture"}
           >
             {/* TODO(playbook email): the inbox line is ahead of the Kit sequence. See netlify/lib/playbook.mjs. */}
-            <p className={page.sent}>Your playbook is on its way</p>
             <p className={page.sentNote}>It&apos;s on its way to your inbox.</p>
             <h2 ref={screen === "vsl" ? heading : undefined} tabIndex={-1}>Before you go, watch this.</h2>
             <div className={page.frame}>

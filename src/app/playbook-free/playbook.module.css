@@ -32,15 +32,8 @@
   text-transform: uppercase;
 }
 
-.sent {
-  margin: 0;
-  color: var(--text);
-  font-weight: 800;
-  font-size: 1.125rem;
-  letter-spacing: -0.02em;
-}
 .sentNote {
-  margin: 6px 0 22px;
+  margin: 0 0 22px;
   color: var(--mute);
   font-size: 1.0625rem;
   line-height: 1.45;
