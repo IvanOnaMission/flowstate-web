@@ -150,7 +150,7 @@ export function postProblems(p: Post): string[] {
     const u = figures.reduce((acc, f) => acc.replace(new RegExp(`(?<![\\d.,])${esc(f)}`, "g"), " "), t);
     if (/\d\s*%|\bper ?cent\b/i.test(u)) e.push(`percentage (D06): "${t.slice(0, 60)}"`);
     if (/(\$|NZD|NZ\$)\s*\d|\b\d[\d,.]*\s*k?\s*(dollars|bucks)\b/i.test(u)) e.push(`price (D06): "${t.slice(0, 60)}"`);
-    if (/Flowstate|FlowState|FLOWSTATE/.test(t)) e.push(`name must be "Flow State", two words (D43): "${t.slice(0, 60)}"`);
+    if (/Flowstate|FlowState|FLOWSTATE/.test(t)) e.push(`name must be "Flow State", two words: "${t.slice(0, 60)}"`);
   }
   return e;
 }

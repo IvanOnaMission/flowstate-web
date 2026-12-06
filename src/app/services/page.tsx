@@ -3,12 +3,13 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import SiteNav from "@/components/SiteNav";
 import CallButton from "@/components/CallButton";
+import JordanDifferentiator from "@/components/JordanDifferentiator";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/services/" },
   openGraph: { url: "/services/", images: ["/assets/hero/workshop-hook.jpg"] },
   title: "How getting started with Flow State works",
-  description: "Book a free call with Flow State, then a custom implementation plan. Scope and rate are agreed before any build starts, then an ongoing AI partnership.",
+  description: "Business Essentials, the starting build, is NZ$6,000 with a 50% deposit. A retainer after that is optional. Then a free call and a plan if it's a fit.",
 };
 
 export default function Page() {
@@ -19,6 +20,8 @@ export default function Page() {
         <article className="max-w-[52rem]">
           <p className="eyebrow mb-5 text-atlantic">{"How it works"}</p>
           <h1 className="h-hero max-w-[24ch] text-ink">{"Start with the work that's getting held up."}</h1>
+          <p id="business-essentials" className="mt-5 max-w-measure text-[1.0625rem] font-semibold leading-relaxed text-ink">{"Business Essentials, the starting build, is NZ$6,000 with a 50% deposit. A retainer after that is optional."}</p>
+          <JordanDifferentiator embedded />
           <p className="mt-5 max-w-measure text-[1.0625rem] leading-relaxed text-mute">{"Flow State builds and configures AI around your team’s processes, business knowledge and existing tools. That helps reduce repetitive work, bring information together and keep work moving between people and systems."}</p>
           <p className="mt-5 max-w-measure text-[1.0625rem] leading-relaxed text-mute">{"Flow State starts by finding where AI could make the biggest difference, whether you work in industrial, commercial or residential electrical. It works out what your business needs most and what comes first, then picks the AI that suits it."}</p>
           <SoftwareExplanation />

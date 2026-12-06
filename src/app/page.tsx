@@ -6,12 +6,13 @@ import SiteNav from "@/components/SiteNav";
 import CallButton from "@/components/CallButton";
 import Reveal from "@/components/Reveal";
 import Rail from "@/components/Rail";
-import { callPromise, rungs } from "@/lib/site";
+import JordanDifferentiator from "@/components/JordanDifferentiator";
+import { callPromise, rungs, site } from "@/lib/site";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/" },
-  title: "AI partner for NZ electrical businesses",
-  description: "Flow State builds AI automation for New Zealand trade businesses, mainly electricians. Start with a free 30-minute call, then a custom plan.",
+  title: { absolute: `AI Automation & Admin Helpers for NZ Electricians | ${site.name}` },
+  description: "AI automation for NZ electricians. Flow State builds admin helpers around the tools you already use. Free 30-minute call, then a plan if it's a fit.",
 };
 
 /**
@@ -63,11 +64,9 @@ export default function Home() {
                   the first frame (opacity starts at 0.01), starts moving at
                   80ms and settles by ~500ms. Calm and still tiers, and reduced motion, show it as is. */}
               <div className="hero-stage flex max-w-[70rem] flex-col gap-6">
-                <div className="hero-in" style={{ "--i": 0 } as React.CSSProperties}>
-                  <p className="text-base font-semibold text-sky/90">AI help for New Zealand electrical businesses</p>
-                </div>
                 <div className="hero-in" style={{ "--i": 1 } as React.CSSProperties}>
                   <h1 className="home-hero-title max-w-[21ch] text-white">
+                    <span className="mb-6 block text-base font-semibold tracking-normal text-sky/90">AI for NZ electricians</span>
                     <span className="block">Less admin.</span>
                     <span className="block text-sky">More time to run your business.</span>
                   </h1>
@@ -101,6 +100,26 @@ export default function Home() {
           </a>
         </div>
       </section>
+
+      <section className="border-b border-hair">
+        <div className="shell py-8">
+          <p className="eyebrow mb-4 text-atlantic">Results</p>
+          <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+            {[
+              ["/case-studies/35-hours-a-week-back/", "35 hours a week back"],
+              ["/case-studies/terry-admin-hours/", "10 hours a week back"],
+              ["/case-studies/dry-electrical/", "Jobs in progress, in one view"],
+              ["/case-studies/leck-electricals/", "AI in daily use, mostly quoting"],
+            ].map(([href, label]) => (
+              <li key={href}>
+                <Link className="flex min-h-11 items-center rounded-2xl border border-hair bg-white px-4 py-3 text-[1rem] font-semibold leading-snug text-ink underline decoration-atlantic/30 underline-offset-4 hover:decoration-atlantic" href={href}>{label}</Link>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      <JordanDifferentiator />
 
       <section id="how-it-fits" className="shell scroll-mt-8 py-[clamp(3.25rem,7vw,5.75rem)]">
         <Reveal>

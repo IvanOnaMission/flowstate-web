@@ -86,7 +86,7 @@ No, you don't need to be a tech person. You can't be an elephant on a keyboard, 
 ## Getting started
 
 ### Q17. Who can automate my trade business in NZ, and what makes Flowstate different?
-Flowstate is trained and backed by a real electrical company that's been automating its own business for the last six years, so what we build has already been tested in a working trade business. We've delivered for 10+ clients across different trades, and the goal is to be New Zealand's go-to for AI in trade businesses. We build on the software you already use, it runs on your own accounts so you own it, and if AI isn't the answer for something we'll tell you straight.
+Flowstate is trained and backed by a real electrical company that's been automating its own business for the last five years, so what we build has already been tested in a working trade business. We've delivered for 10+ clients across different trades, and the goal is to be New Zealand's go-to for AI in trade businesses. We build on the software you already use, it runs on your own accounts so you own it, and if AI isn't the answer for something we'll tell you straight.
 
 ### Q18. What does getting set up look like, and how long does it take?
 First a 30-minute call to work out where the time's going. Stage one is building the foundation. We set up the accounts in your name, connect your job software and Xero, and build the AI brain, which is everything about how you run things, your prices, your rules and your processes, so the AI actually knows your business. Part of that stage is making sure you understand what's going on and how it all fits together. Once the foundation's in, we build the helpers on top one at a time, each one tested on real past jobs before it goes live.

@@ -7,6 +7,7 @@ import Rich from "@/components/Rich";
 import Reveal from "@/components/Reveal";
 import { site, callPromise } from "@/lib/site";
 import { answerPages, answersPublished } from "@/lib/answers";
+import { plain } from "@/lib/post-rules";
 
 /** An answer paragraph may hold [text](href) links. */
 export type Answer = { q: string; a: readonly string[] };
@@ -55,6 +56,16 @@ export default function AnswerPage({ title, description, path, sections, publish
         publisher: { "@id": `${site.url}/#organization` },
         mainEntityOfPage: `${site.url}${path}`,
         image: `${site.url}${image}`,
+      }} />
+      <StructuredData data={{
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "@id": `${site.url}${path}#faq`,
+        mainEntity: sections.map((s) => ({
+          "@type": "Question",
+          name: s.q,
+          acceptedAnswer: { "@type": "Answer", text: s.a.map(plain).join(" ") },
+        })),
       }} />
       <main id="main" className="shell py-[clamp(3rem,6vw,5rem)]">
         <article className="max-w-[52rem]">
