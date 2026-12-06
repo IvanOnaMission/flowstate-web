@@ -23,6 +23,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/privacy/",
     "/ai-for-electricians/",
     "/ai-quoting-for-electricians/",
+    "/built-in-ai-vs-connected-ai/",
     "/workflow-diagnostic/",
     "/guides/",
     "/guides/best-ai-tools-for-nz-electricians/",
