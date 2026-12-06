@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 import { site } from "@/lib/site";
 import { answerPages } from "@/lib/answers";
-import { posts, postPath } from "@/lib/posts";
+import { posts, postHref } from "@/lib/posts";
 import { pageDates } from "@/lib/page-dates";
 
 /**
@@ -27,6 +27,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/built-in-ai-vs-connected-ai/",
     "/ai-use-cases-for-trades/",
     "/ai-for-tradies-nz/",
+    "/ai-for-trades-businesses/",
+    "/ai-receptionist-for-tradies/",
     "/ai-consultant-for-trades-nz/",
     "/workflow-diagnostic/",
     "/guides/",
@@ -44,7 +46,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/case-studies/dry-electrical/",
     "/case-studies/leck-electricals/",
     ...answerPages.map((p) => p.href),
-    ...posts.map((p) => postPath(p.slug)),
+    ...posts.map((p) => postHref(p)),
   ])];
   return pages.map((path) => {
     const dates = pageDates[path === "" ? "/" : path];

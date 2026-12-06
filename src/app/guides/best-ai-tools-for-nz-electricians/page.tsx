@@ -63,7 +63,7 @@ export default function Page() {
           <p className={p}><a className="font-semibold text-atlantic underline underline-offset-4" href="https://www.certifi.co.nz/">CERTIFi</a> is a New Zealand compliance app. Its site says electricians create and send COCs, ESCs and ROIs on site, including when the phone is offline, and that the records are stored.</p>
 
           <h2 className={h2}>AI receptionists and phone answering</h2>
-          <p className={p}>Flow State&apos;s own position is a backstop, not a replacement for a person. <Link className="font-semibold text-atlantic underline underline-offset-4" href="/blog/ai-receptionist-for-tradies/">AI receptionist and phone answering</Link> sets out that view: take the details, then ring the customer back.</p>
+          <p className={p}>Flow State&apos;s own position is a backstop, not a replacement for a person. <Link className="font-semibold text-atlantic underline underline-offset-4" href="/ai-receptionist-for-tradies/">AI receptionist and phone answering</Link> sets out that view: take the details, then ring the customer back.</p>
           <p className={p}><a className="font-semibold text-atlantic underline underline-offset-4" href="https://www.goodcall.com/">Goodcall</a>&apos;s site says its AI phone agent answers calls, takes the caller&apos;s details, and can book a time or send the lead by text and email.</p>
           <p className={p}><a className="font-semibold text-atlantic underline underline-offset-4" href="https://smith.ai/ai-receptionist">Smith.ai</a>&apos;s site says its AI receptionist answers and qualifies calls, and that a person can take over when a call needs one.</p>
 

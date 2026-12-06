@@ -8,7 +8,7 @@ import Reveal from "@/components/Reveal";
 import { FreeQuizLink } from "@/components/JordanDifferentiator";
 import { callPromise, conductionCompany, site } from "@/lib/site";
 import { authors, plain, type Author, type Block, type Post } from "@/lib/post-rules";
-import { posts, postPath } from "@/lib/posts";
+import { posts, postHref } from "@/lib/posts";
 
 const fallbackImage = "/assets/hero/workshop-hook.jpg";
 const p = "mt-5 max-w-measure text-[1.0625rem] leading-relaxed text-mute";
@@ -20,7 +20,7 @@ export const nzDate = (d: string) =>
 
 /** Metadata for a post page: a page's openGraph replaces the layout's, so the image goes in every time. */
 export function postMetadata(post: Post): Metadata {
-  const path = postPath(post.slug);
+  const path = postHref(post);
   return {
     // absolute: the layout's "%s | Flow State" template would push the rendered title past the 50 to 60 rule.
     title: { absolute: post.metaTitle },
@@ -76,7 +76,7 @@ function AuthorBox({ author }: { author: Author }) {
  * as the visible text, so they can't drift apart.
  */
 export default function BlogPost({ post }: { post: Post }) {
-  const path = postPath(post.slug);
+  const path = postHref(post);
   const url = `${site.url}${path}`;
   const author: Author = authors[post.author];
   const related = posts.filter((x) => x.slug !== post.slug).slice(0, 4);
@@ -183,7 +183,7 @@ export default function BlogPost({ post }: { post: Post }) {
             <li><Link className={`flex min-h-11 items-center font-semibold ${a}`} href="/blog/">All posts →</Link></li>
             <li><Link className={`flex min-h-11 items-center font-semibold ${a}`} href="/questions/">Questions tradies ask about AI →</Link></li>
             {related.map((r) => (
-              <li key={r.slug}><Link className={`flex min-h-11 items-center font-semibold ${a}`} href={postPath(r.slug)}>{r.h1} →</Link></li>
+              <li key={r.slug}><Link className={`flex min-h-11 items-center font-semibold ${a}`} href={postHref(r)}>{r.h1} →</Link></li>
             ))}
           </ul>
         </article>

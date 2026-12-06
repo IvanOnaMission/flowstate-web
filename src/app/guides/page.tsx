@@ -41,7 +41,10 @@ export default function Page() {
           <h2 className="mt-10 text-2xl font-bold text-ink">All of it in one place</h2>
           <p className="mt-5 max-w-measure text-[1.0625rem] leading-relaxed text-mute">The guides, use cases, comparison and case studies, gathered for New Zealand tradies.</p>
           <p className="mt-6 flex flex-wrap gap-x-6 gap-y-3">
-            <Link className="inline-flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href="/ai-for-tradies-nz/">AI for tradies →</Link>
+            <Link className="inline-flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href="/ai-for-trades-businesses/">AI for trades →</Link>
+            <Link className="inline-flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href="/ai-for-electricians/">AI for tradies in NZ →</Link>
+            <Link className="inline-flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href="/blog/fergus-ai-whats-still-manual/">Fergus AI →</Link>
+            <Link className="inline-flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href="/ai-for-tradies-nz/">All tradie pages →</Link>
             <Link className="inline-flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href="/ai-use-cases-for-trades/">Use cases →</Link>
             <Link className="inline-flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href="/ai-consultant-for-trades-nz/">AI consultant →</Link>
           </p>

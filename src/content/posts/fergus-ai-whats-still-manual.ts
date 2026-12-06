@@ -45,7 +45,7 @@ const post: Post = {
       a: [
         "Keep Fergus as the job record. The built-in AI is useful when the job, the price and the customer are already in there, and a person is still going to check the draft.",
         "Flow State is the layer around that. On the [Fergus automation page](/fergus-automation/), the setup connects Fergus to the email, the phone, quoting and the other tools, puts the foundation in the owner's name, and trains the team. That is the email help, the admin that is not already a Fergus record, and the training, rather than a second copy of Fergus Assistant.",
-        "Flow State is trained and backed by a real electrical company that has been automating its own business for five years. That company is the proving ground, not a paying client. A wider comparison of built-in AI and a connected setup is on [built-in AI vs connected external AI](/built-in-ai-vs-connected-ai/).",
+        "Flow State is trained and backed by a real electrical company that has been automating its own business for five years. That company is the proving ground, not a paying client. Electricians can start on [AI for tradies in NZ](/ai-for-electricians/). Any other trade can start on [AI for trades](/ai-for-trades-businesses/). A wider comparison of built-in AI and a connected setup is on [built-in AI vs connected external AI](/built-in-ai-vs-connected-ai/).",
         "The workbook and the automations PDF are free from Flow State, after a short quiz.",
       ],
     },
