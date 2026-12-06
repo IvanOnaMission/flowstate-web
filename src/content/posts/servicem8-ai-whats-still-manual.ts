@@ -41,7 +41,7 @@ const post: Post = {
       q: "Where does a Flow State setup fit around ServiceM8?",
       a: [
         "Keep ServiceM8 as the job record if it already runs the jobs. Office Agent is for the work already inside that account, with a person still approving the draft.",
-        "The wider read of what each built-in AI can see is on [built-in AI vs connected external AI](/built-in-ai-vs-connected-ai/). How far ServiceM8's API goes, compared with Fergus, Simpro and Tradify, is in [which job software you can automate](/blog/which-job-software-can-you-automate/).",
+        "The wider read of what each built-in AI can see is on [built-in AI vs connected external AI](/built-in-ai-vs-connected-ai/). How far ServiceM8's API goes, compared with Fergus, Simpro and Tradify, is in [which job software you can automate](/blog/which-job-software-can-you-automate/). How the setup changes with the size of the office is on [AI by business size](/ai-by-business-size/).",
         "The workbook and the automations PDF are free from Flow State, after a short quiz.",
       ],
     },

@@ -20,6 +20,12 @@ Last updated: 2026-12-07
 - [AI use cases for trades](https://flowstate.net.nz/ai-use-cases-for-trades/)
 - [AI consultant for NZ trades](https://flowstate.net.nz/ai-consultant-for-trades-nz/)
 - [AI for trades](https://flowstate.net.nz/ai-for-trades-businesses/): the repeated admin for any NZ trade business
+- [AI for trade businesses at every size](https://flowstate.net.nz/ai-by-business-size/): how the admin problem changes from a one-man band to a large office
+- [AI for sole trader electricians in NZ](https://flowstate.net.nz/ai-for-sole-traders/)
+- [AI when a trade business hires its first admin](https://flowstate.net.nz/ai-for-a-first-admin-hire/)
+- [AI for a trade office with 2 to 4 admin staff](https://flowstate.net.nz/ai-for-a-growing-office/)
+- [AI for a trade office with 5 or more admin staff](https://flowstate.net.nz/ai-for-five-plus-admin/)
+- [AI for a trade office with 10 or more admin staff](https://flowstate.net.nz/ai-for-ten-plus-admin/): the dollar figure on this page is a worked example the reader fills in, not a result
 - [AI for NZ tradies](https://flowstate.net.nz/ai-for-tradies-nz/): the map of pages. Electricians are on /ai-for-electricians/
 - [Jordan Statham](https://flowstate.net.nz/jordan-statham/)
 - [35 hours a week back](https://flowstate.net.nz/case-studies/35-hours-a-week-back/)
