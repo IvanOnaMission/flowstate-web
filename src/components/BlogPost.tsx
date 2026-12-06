@@ -5,6 +5,7 @@ import CallButton from "@/components/CallButton";
 import StructuredData from "@/components/StructuredData";
 import Rich from "@/components/Rich";
 import Reveal from "@/components/Reveal";
+import { FreeQuizLink } from "@/components/JordanDifferentiator";
 import { callPromise, conductionCompany, site } from "@/lib/site";
 import { authors, plain, type Author, type Block, type Post } from "@/lib/post-rules";
 import { posts, postPath } from "@/lib/posts";
@@ -170,7 +171,8 @@ export default function BlogPost({ post }: { post: Post }) {
             </>
           )}
           {post.closing && <p className={`${p} mt-12`}><Rich text={post.closing} /></p>}
-          <div className={`${post.closing ? "mt-7" : "mt-12"} flex flex-wrap items-center gap-6`}>
+          {post.quiz ? <FreeQuizLink className="mt-6" /> : null}
+          <div className={`${post.closing || post.quiz ? "mt-7" : "mt-12"} flex flex-wrap items-center gap-6`}>
             <CallButton tone="atlantic" />
             <a className={`inline-flex min-h-11 items-center font-semibold ${a}`} href="/workflow-diagnostic/">See how getting started works</a>
           </div>

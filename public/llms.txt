@@ -6,7 +6,7 @@ Flow State (flowstate.net.nz) builds AI helpers around the software a trade busi
 
 The trading name is Flow State, two words. It is not related to other businesses with a similar name.
 
-Last updated: 2026-12-06
+Last updated: 2026-12-07
 
 ## Answers
 
@@ -33,6 +33,7 @@ Last updated: 2026-12-06
 
 - [Blog: posts from people in the trades on AI for NZ trade businesses](https://flowstate.net.nz/blog/)
 - [Is an AI receptionist any use to a tradie?](https://flowstate.net.nz/blog/ai-receptionist-for-tradies/): Jordan Statham on running one in his own electrical business
+- [Fergus AI: what it does and what a trades office still does](https://flowstate.net.nz/blog/fergus-ai-whats-still-manual/): Fergus's own pages, last checked 7 December 2026
 
 ## Guides
 
