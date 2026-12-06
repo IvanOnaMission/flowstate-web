@@ -4,7 +4,7 @@ export type PageDate = { published: string; modified: string };
 
 export const pageDates: Record<string, PageDate> = {
   "/": { published: "2026-08-14", modified: "2026-12-07" },
-  "/services/": { published: "2026-08-14", modified: "2026-12-06" },
+  "/services/": { published: "2026-08-14", modified: "2026-12-07" },
   "/about/": { published: "2026-08-14", modified: "2026-12-06" },
   "/contact/": { published: "2026-08-14", modified: "2026-12-03" },
   "/contact/thanks/": { published: "2026-08-14", modified: "2026-12-03" },
@@ -29,7 +29,7 @@ export const pageDates: Record<string, PageDate> = {
   "/case-studies/terry-admin-hours/": { published: "2026-12-06", modified: "2026-12-06" },
   "/case-studies/dry-electrical/": { published: "2026-12-06", modified: "2026-12-06" },
   "/case-studies/leck-electricals/": { published: "2026-12-06", modified: "2026-12-06" },
-  "/ai-automation-cost/": { published: "2026-11-25", modified: "2026-12-06" },
+  "/ai-automation-cost/": { published: "2026-11-25", modified: "2026-12-07" },
   "/simpro-automation/": { published: "2026-11-25", modified: "2026-12-07" },
   "/fergus-automation/": { published: "2026-11-25", modified: "2026-12-07" },
   "/blog/fergus-ai-whats-still-manual/": { published: "2026-12-07", modified: "2026-12-07" },
@@ -43,7 +43,9 @@ export const pageDates: Record<string, PageDate> = {
   "/blog/is-ai-worth-it-for-trades/": { published: "2026-12-02", modified: "2026-12-02" },
   "/blog/key-person-risk-in-ai-automations/": { published: "2026-11-30", modified: "2026-12-06" },
   "/blog/when-automations-break-silently/": { published: "2026-12-03", modified: "2026-12-03" },
-  "/blog/which-job-software-can-you-automate/": { published: "2026-12-01", modified: "2026-12-02" },
+  "/blog/which-job-software-can-you-automate/": { published: "2026-12-01", modified: "2026-12-07" },
+  "/blog/servicem8-ai-whats-still-manual/": { published: "2026-12-07", modified: "2026-12-07" },
+  "/blog/tradify-ai-whats-still-manual/": { published: "2026-12-07", modified: "2026-12-07" },
   "/ai-consultant-for-trades-nz/": { published: "2026-12-06", modified: "2026-12-06" },
   "/ai-for-tradies-nz/": { published: "2026-12-06", modified: "2026-12-07" },
 };

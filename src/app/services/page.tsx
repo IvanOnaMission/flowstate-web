@@ -8,8 +8,8 @@ import JordanDifferentiator from "@/components/JordanDifferentiator";
 export const metadata: Metadata = {
   alternates: { canonical: "/services/" },
   openGraph: { url: "/services/", images: ["/assets/hero/workshop-hook.jpg"] },
-  title: "How getting started with Flow State works",
-  description: "Business Essentials, the starting build, is NZ$6,000 with a 50% deposit. A retainer after that is optional. Then a free call and a plan if it's a fit.",
+  title: "Services",
+  description: "Flow State services for NZ trade businesses. Business Essentials is NZ$6,000 with a 50% deposit. One-off automations are available, and a retainer is optional.",
 };
 
 export default function Page() {
@@ -19,8 +19,8 @@ export default function Page() {
       <main id="main" className="shell py-[clamp(3rem,6vw,5rem)]">
         <article className="max-w-[52rem]">
           <p className="eyebrow mb-5 text-atlantic">{"How it works"}</p>
-          <h1 className="h-hero max-w-[24ch] text-ink">{"Start with the work that's getting held up."}</h1>
-          <p id="business-essentials" className="mt-5 max-w-measure text-[1.0625rem] font-semibold leading-relaxed text-ink">{"Business Essentials, the starting build, is NZ$6,000 with a 50% deposit. A retainer after that is optional."}</p>
+          <h1 className="h-hero max-w-[18ch] text-ink">{"Flow State services"}</h1>
+          <p id="business-essentials" className="mt-5 max-w-measure text-[1.0625rem] font-semibold leading-relaxed text-ink">{"Business Essentials, the starting build, is NZ$6,000 with a 50% deposit. A retainer after that is optional. One-off automations are available, with the scope and rate agreed before that work starts."}</p>
           <JordanDifferentiator embedded />
           <p className="mt-5 max-w-measure text-[1.0625rem] leading-relaxed text-mute">{"Flow State builds and configures AI around your team’s processes, business knowledge and existing tools. That helps reduce repetitive work, bring information together and keep work moving between people and systems."}</p>
           <p className="mt-5 max-w-measure text-[1.0625rem] leading-relaxed text-mute">{"Flow State starts by finding where AI could make the biggest difference, whether you work in industrial, commercial or residential electrical. It works out what your business needs most and what comes first, then picks the AI that suits it."}</p>
@@ -37,11 +37,17 @@ export default function Page() {
           <p className="mt-5 max-w-measure text-[1.0625rem] leading-relaxed text-mute">{"Implementation can include building and testing workflows around your existing tools, making sure you understand how it all fits together, and improving them within the agreed scope."}</p>
           <p className="mt-5 max-w-measure text-[1.0625rem] leading-relaxed text-mute">{"For a quoting workflow, AI helps prepare the drafts. You check the scope, quantities and prices, and approve the final quote before it is sent."}</p>
           <p className="mt-6"><a className="inline-flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href="/workflow-diagnostic/">{"See how getting started works →"}</a></p>
-          <p className="mt-6"><Link className="inline-flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href="/ai-quoting-for-electricians/">{"Explore the quoting workflow →"}</Link></p>
-          <p className="mt-3"><Link className="inline-flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href="/built-in-ai-vs-connected-ai/">{"Built-in AI vs connected external AI →"}</Link></p>
-          <p className="mt-3"><Link className="inline-flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href="/ai-use-cases-for-trades/">{"AI use cases for trades →"}</Link></p>
-          <p className="mt-3"><Link className="inline-flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href="/ai-consultant-for-trades-nz/">{"AI consultant for NZ trades →"}</Link></p>
-          <p className="mt-3"><Link className="inline-flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href="/ai-for-tradies-nz/">{"AI for tradies →"}</Link></p>
+          <p className="mt-8 flex flex-wrap gap-x-6 gap-y-3">
+            <Link className="inline-flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href="/ai-automation-cost/">AI automation cost →</Link>
+            <Link className="inline-flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href="/ai-for-trades-businesses/">AI for trades →</Link>
+            <Link className="inline-flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href="/ai-for-electricians/">AI for tradies in NZ →</Link>
+            <Link className="inline-flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href="/fergus-automation/">Fergus →</Link>
+            <Link className="inline-flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href="/simpro-automation/">Simpro →</Link>
+            <Link className="inline-flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href="/blog/servicem8-ai-whats-still-manual/">ServiceM8 AI →</Link>
+            <Link className="inline-flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href="/blog/tradify-ai-whats-still-manual/">Tradify AI →</Link>
+            <Link className="inline-flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href="/ai-quoting-for-electricians/">Quoting →</Link>
+            <Link className="inline-flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href="/ai-use-cases-for-trades/">Use cases →</Link>
+          </p>
           <h2 className="h-sec mb-3 mt-14 max-w-[30ch] border-t border-hair pt-9 text-ink">{"5. Ongoing support"}</h2>
           <p className="mt-5 max-w-measure text-[1.0625rem] leading-relaxed text-mute">{"You and Flow State agree what support is included in the AI partnership, review how the work is going and decide together what to tackle next from your plan."}</p>
           <h2 className="h-sec mb-3 mt-14 max-w-[30ch] border-t border-hair pt-9 text-ink">{"What you'll need to bring"}</h2>

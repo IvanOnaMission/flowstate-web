@@ -14,9 +14,9 @@ const post: Post = {
   card: "Which job management software trade businesses can connect AI and automations to, compared by API, instant alerts, and what each company's terms allow.",
   author: "jordan",
   published: "2026-12-01",
-  updated: "2026-12-02",
+  updated: "2026-12-07",
   intro:
-    "Most trade businesses pick their job software on features and price. If you want AI and automation doing some of your admin, there's a better test: what can the software actually be connected to? Flow State read 14 of the pages that rank on Google in New Zealand for job software searches in December 2026, and none of them mentions an API, Zapier, webhooks, or n8n. So here's the answer, product by product.",
+    "Last checked: 7 December 2026. Most trade businesses pick their job software on features and price. If you want AI and automation doing some of your admin, there's a better test: what can the software actually be connected to? Flow State read 14 of the pages that rank on Google in New Zealand for job software searches in December 2026, and none of them mentions an API, Zapier, webhooks, or n8n. So here's the answer, product by product.",
   directAnswer:
     "Most of them can be automated, but not equally. In Flow State's checks, Simpro and ServiceM8 give automations the most access. Fergus is open but sends no instant alerts, and Tradify has no public API. Check the API and its terms before you sign up.",
   sections: [
@@ -152,6 +152,20 @@ const post: Post = {
       ],
     },
     {
+      q: "Where can I read what each product's own AI does?",
+      a: [
+        "Each of these is a separate read of that company's own pages. Last checked: 7 December 2026.",
+        {
+          list: [
+            "[Fergus AI: what it does and what a trades office still does](/blog/fergus-ai-whats-still-manual/)",
+            "[Simpro AI: what an electrical office should switch on first](/blog/simpro-ai-what-to-switch-on/)",
+            "[ServiceM8 AI: what it does and what's still manual](/blog/servicem8-ai-whats-still-manual/)",
+            "[Tradify AI: what it does and what a trades office still does](/blog/tradify-ai-whats-still-manual/)",
+          ],
+        },
+      ],
+    },
+    {
       q: "Is NZ Trade Group's Katipolt worth it for an electrician?",
       a: [
         "This one is for electricians only, because Katipolt is NZ Trade Group's own job software for its electrical members. You can't buy it on its own. It comes with [NZ Trade Group membership, $250 + GST a month as at December 2026](https://nztradegroup.co.nz/member-benefits), along with the group's other member benefits.",
@@ -230,6 +244,7 @@ const post: Post = {
     height: 1001,
   },
   claims: [
+    "On 2026-12-07 a last-checked line was added to the intro, and a new section was added with links to the Fergus, Simpro, ServiceM8 and Tradify AI posts. Those links are not Jordan's sentences. The rest of the post is unchanged",
     "Every line of the post except one: Jordan's copy, docs/interviews/which-job-software-can-you-automate-answers-jordan.md (sent 2026-12-01), published as written apart from the cuts below; only formatting changed: the bold lead-ins in the choosing list (L60 to L63) and the bold labels of the comparison paragraphs (L71 to L79, made a list) and of the AI price list (L121 to L123) are plain text, since the renderer has no bold; cuts (Johan's rule: a wrong or unconfirmed minor line is cut, never rewritten, and listed for Jordan; details in docs/plans/2026-12-01-blog-post-4.md): (1) \"Its NZ pricing page lists the Open API as included\" (L34), as the page lists it among available integrations next to paid add-ons and never says included; (2) \"AroFlo's terms give you 180 days after you leave to export your data. Simpro's give you 30 days to get a backup.\" (L143), as AroFlo's 180 days is its help centre's data-retention period, not a terms export window, and the Simpro sentence can't stand without it; (3) the FAQ \"Does NextMinute have AI yet?\" (L221 to L223), as NextMinute's read-only AI-assistant connector is already live on its integrations page; (4) the words \"and Fergus AI\" from the Fergus FAQ answer (L231), as Fergus's help centre (help.fergus.com/en/articles/16935791, 13 Sept 2026) still lists Fergus AI as \"Coming soon\" and in beta; Fergus Assistant's September 2026 launch is in Fergus's 2026 release notes",
     "The one sentence that isn't Jordan's: \"So you know: Flow State has applied to Simpro's partner programme, which pays a fee for referrals.\" Added by Johan's decision (D60, 2026-12-01); its Fergus clause (\"is a Fergus referral partner\") was cut on 2026-12-02 (D63) after Jordan said Flow State is a Service Ninja referral partner, not a Fergus one, pending Ivan's confirmation. Facts: the Simpro partner application was submitted 2026-11-26 with no reply as at 2026-11-30, and Flow State chose Simpro's referral fee (D27) (docs/status.md, Focus 3)",
     "Byline, title and author bio: D46 (the bio in the copy, L243, matches it word for word)",

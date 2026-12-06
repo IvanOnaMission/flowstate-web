@@ -5,7 +5,7 @@ import { site } from "@/lib/site";
 
 const labels: Record<string, string> = {
   "/about/": "About",
-  "/services/": "How it works",
+  "/services/": "Services",
   "/contact/": "Contact",
   "/workflow-diagnostic/": "Book a call",
   "/questions/": "Questions",
@@ -18,8 +18,10 @@ const labels: Record<string, string> = {
   "/ai-for-trades-businesses/": "AI for trades",
   "/ai-receptionist-for-tradies/": "Answering service",
   "/blog/simpro-ai-what-to-switch-on/": "Simpro AI",
-  "/ai-consultant-for-trades-nz/": "AI consultant for NZ trades",
+  "/blog/servicem8-ai-whats-still-manual/": "ServiceM8 AI",
+  "/blog/tradify-ai-whats-still-manual/": "Tradify AI",
   "/ai-automation-cost/": "AI automation cost",
+  "/ai-consultant-for-trades-nz/": "AI consultant for NZ trades",
   "/ai-automation-auckland/": "AI automation in Auckland",
   "/ai-use-cases-for-trades/": "AI use cases for trades",
   "/built-in-ai-vs-connected-ai/": "Built-in AI vs connected AI",
