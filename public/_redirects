@@ -21,3 +21,6 @@
 # The first Conduction Company URL led with the name. The page now leads with the outcome.
 /case-studies/conduction-company/  /case-studies/35-hours-a-week-back/  301
 /case-studies/conduction-company   /case-studies/35-hours-a-week-back/  301
+# First comparison URL named Flow State. The page now names the two kinds of AI.
+/built-in-ai-vs-flow-state/        /built-in-ai-vs-connected-ai/  301
+/built-in-ai-vs-flow-state         /built-in-ai-vs-connected-ai/  301
