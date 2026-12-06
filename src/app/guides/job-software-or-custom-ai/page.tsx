@@ -4,6 +4,7 @@ import Image from "next/image";
 import SiteNav from "@/components/SiteNav";
 import CallButton from "@/components/CallButton";
 import StructuredData from "@/components/StructuredData";
+import { LastUpdated, articleFields } from "@/components/PageFreshness";
 
 const title = "Your job management software runs the job. There’s still manual work around it.";
 const description = "Flow State builds AI workflows for the repetitive work around your job software, using your processes and tools. Your team checks the results.";
@@ -26,9 +27,7 @@ export default function Page() {
         "@id": `https://flowstate.net.nz${path}#article`,
         headline: title,
         description,
-        datePublished: "2026-09-09",
-        author: { "@type": "Person", name: "Ivan Barnett", url: "https://flowstate.net.nz/about/" },
-        publisher: { "@id": "https://flowstate.net.nz/#organization" },
+        ...articleFields(path),
         mainEntityOfPage: `https://flowstate.net.nz${path}`,
         image: "https://flowstate.net.nz/assets/guides/job-information-to-invoice.webp",
       }} />
@@ -52,7 +51,8 @@ export default function Page() {
       <main id="main" className="shell py-[clamp(3rem,6vw,5rem)]">
         <article>
           <h1 className="max-w-[30ch] text-[clamp(2.25rem,5vw,4rem)] font-bold leading-[1.1] tracking-tight text-ink">{title}</h1>
-          <p className="mt-6 text-small text-mute">By Ivan Barnett · 9 September 2026</p>
+          <p className="mt-6 text-small text-mute">By Ivan Barnett</p>
+          <LastUpdated path={path} />
           <ul className="mt-9 grid max-w-[60rem] gap-3 sm:grid-cols-2 lg:grid-cols-3">
             {["Entering information.", "Gathering photos and job notes.", "Preparing invoices.", "Updating records.", "Summarising what happened on site."].map((task) => (
               <li key={task} className="rounded-xl border border-hair bg-sky/20 px-5 py-4 text-lg font-medium text-atlantic">{task}</li>

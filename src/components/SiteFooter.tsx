@@ -38,6 +38,9 @@ export default function SiteFooter() {
             {site.tagline}. Based in {site.city}, working with trade businesses
             across New Zealand.
           </p>
+          <p className="mt-3 max-w-[36ch] text-small leading-relaxed text-mute">
+            Flow State is an Auckland-based AI consultancy helping New Zealand trades businesses, founded by Ivan Barnett.
+          </p>
         </div>
 
         {/* Phones: hidden, because the header's Menu already lists every

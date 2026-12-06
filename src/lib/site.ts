@@ -61,6 +61,8 @@ export const footerNav = [
   { href: "/jordan-statham/", label: "Jordan Statham" },
   { href: "/case-studies/", label: "Case studies" },
   { href: "/ai-use-cases-for-trades/", label: "Use cases" },
+  { href: "/ai-for-tradies-nz/", label: "AI for tradies" },
+  { href: "/ai-consultant-for-trades-nz/", label: "AI consultant" },
   { href: "/contact/", label: "Contact" },
 ] as const;
 

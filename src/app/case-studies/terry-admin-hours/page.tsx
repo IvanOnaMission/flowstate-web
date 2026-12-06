@@ -10,6 +10,7 @@ export default function Page() {
   return (
     <CaseStudy
       title={title}
+      path={path}
       lede="Terry runs a one-man electrical business. In a business that size, the owner is usually also the person quoting, invoicing and chasing, on top of the work itself."
       outcomes={["Over 10 hours a week of admin back"]}
       how={[

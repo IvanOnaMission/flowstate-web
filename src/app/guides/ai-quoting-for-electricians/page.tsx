@@ -1,4 +1,5 @@
 import StructuredData from "@/components/StructuredData";
+import { LastUpdated, articleFields } from "@/components/PageFreshness";
 import type { Metadata } from "next";
 import SiteNav from "@/components/SiteNav";
 import CallButton from "@/components/CallButton";
@@ -19,15 +20,14 @@ export default function Page() {
         "@type": "BlogPosting",
         "@id": "https://flowstate.net.nz/guides/ai-quoting-for-electricians/#article",
         headline: "AI quoting for electricians: what it can prepare, what you still check",
-        datePublished: "2026-09-07",
-        author: { "@type": "Person", name: "Ivan Barnett", url: "https://flowstate.net.nz/about/" },
-        publisher: { "@id": "https://flowstate.net.nz/#organization" },
+        ...articleFields("/guides/ai-quoting-for-electricians/"),
         mainEntityOfPage: "https://flowstate.net.nz/guides/ai-quoting-for-electricians/",
       }} />
       <main id="main" className="shell py-[clamp(3rem,6vw,5rem)]">
         <article className="max-w-[52rem]">
           <h1 className="h-hero max-w-[24ch] text-ink">{"AI quoting for electricians: what it can prepare, what you still check"}</h1>
-          <p className="mt-6 text-small text-mute">Ivan Barnett, Flow State · <time dateTime="2026-09-07">7 September 2026</time></p>
+          <p className="mt-6 text-small text-mute">Ivan Barnett, Flow State</p>
+          <LastUpdated path="/guides/ai-quoting-for-electricians/" />
           <p className="mt-5 max-w-measure text-[1.0625rem] leading-relaxed text-mute">{"At Flow State, a useful starting point for AI quoting is preparing a draft from information you supply. That keeps the scope clear: the job details, quantities and prices come from you, and you review the quote before it goes to the customer."}</p>
           <p className="mt-5 max-w-measure text-[1.0625rem] leading-relaxed text-mute">{"That's the first quoting workflow Flow State is developing. It isn't a claim that a finished system can independently estimate an electrical job. Here's the process Flow State is designing around, and the questions to settle before building it into a business."}</p>
           <h2 className="h-sec mb-3 mt-14 max-w-[30ch] border-t border-hair pt-9 text-ink">{"Start with a real quote"}</h2>
