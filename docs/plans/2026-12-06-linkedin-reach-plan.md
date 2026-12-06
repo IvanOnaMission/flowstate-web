@@ -38,14 +38,14 @@ Goal by 31 January (proposed): 100 followers, most of them NZ trade businesses, 
 
 ## Post queue (company page, 7:30 am NZDT)
 
-Texts are in `docs/content/profile-copy-google-linkedin.md` (li-05 to li-13), each with its sources. li-05 to li-08 scheduled on the page 2026-12-07 (Johan's go), checked in LinkedIn's scheduled-posts list. li-12 and li-13 drafted, not scheduled.
+Texts are in `docs/content/profile-copy-google-linkedin.md` (li-05 to li-13), each with its sources. li-05 to li-08 scheduled on the page 2026-12-07 (Johan's go), checked in LinkedIn's scheduled-posts list. li-12 and li-13 scheduled the same day; the scheduled list then showed every weekday from 8 to 21 Dec filled.
 
 | id | date | topic | link |
 |---|---|---|---|
 | li-05 | Mon 14 Dec | Terry: over 10 hours a week back (D53) | `/case-studies/terry-admin-hours/` |
-| li-12 | Tue 15 Dec | What AI shouldn't do in your business (from gbp-07); drafted | `/guides/ai-for-builders-nz/` |
+| li-12 | Tue 15 Dec | What AI shouldn't do in your business (from gbp-07) | `/guides/ai-for-builders-nz/` |
 | li-06 | Wed 16 Dec | Automations that break without anyone noticing (post 6) | `/blog/when-automations-break-silently/` |
-| li-13 | Thu 17 Dec | Job software or custom AI? Both (from gbp-09); drafted | `/guides/job-software-or-custom-ai/` |
+| li-13 | Thu 17 Dec | Job software or custom AI? Both (from gbp-09) | `/guides/job-software-or-custom-ai/` |
 | li-07 | Fri 18 Dec | Dry Electrical: the job view (D53) | `/case-studies/dry-electrical/` |
 | li-08 | Mon 21 Dec | Before the break: who knows how your automations work? (post on key-person risk) | `/blog/key-person-risk-in-ai-automations/` |
 | | 22 Dec to 11 Jan | No posts: most trade owners are on their break | |
