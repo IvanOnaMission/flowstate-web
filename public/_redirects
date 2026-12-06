@@ -18,3 +18,6 @@
 /ai-receptionist-for-tradies/  /blog/ai-receptionist-for-tradies/  301
 /ai-receptionist-for-tradies   /blog/ai-receptionist-for-tradies/  301
 /ai-receptionist-for-tradies/index.html  /blog/ai-receptionist-for-tradies/  301
+# Workbook player. The short link opens the intro. Each lesson has its own URL.
+/playbook/                     /playbook/intro/  301
+/playbook                      /playbook/intro/  301
