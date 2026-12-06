@@ -1,6 +1,8 @@
 import StructuredData from "@/components/StructuredData";
 import { pageDates } from "@/lib/page-dates";
-import { site } from "@/lib/site";
+import { conductionCompany, site } from "@/lib/site";
+
+export type PageAuthor = "ivan" | "jordan";
 
 const showDate = (d: string) =>
   new Date(`${d}T12:00:00+13:00`).toLocaleDateString("en-NZ", {
@@ -11,18 +13,28 @@ const showDate = (d: string) =>
   });
 
 /** Author and dates for Article JSON-LD. Dates come from src/lib/page-dates.ts. */
-export function articleFields(path: string) {
+export function articleFields(path: string, who: PageAuthor = "ivan") {
   const dates = pageDates[path];
   if (!dates) throw new Error(`No git date for ${path}`);
+  const author = who === "jordan"
+    ? {
+        "@type": "Person",
+        "@id": `${site.url}/jordan-statham/#person`,
+        name: "Jordan Statham",
+        jobTitle: "Partner, Business Strategy",
+        url: `${site.url}/jordan-statham/`,
+        worksFor: conductionCompany,
+      }
+    : {
+        "@type": "Person",
+        name: "Ivan Barnett",
+        jobTitle: "Founder of Flow State",
+        url: `${site.url}/about/`,
+      };
   return {
     datePublished: dates.published,
     dateModified: dates.modified,
-    author: {
-      "@type": "Person",
-      name: "Ivan Barnett",
-      jobTitle: "Founder of Flow State",
-      url: `${site.url}/about/`,
-    },
+    author,
     publisher: {
       "@type": "Organization",
       name: site.name,
@@ -42,7 +54,7 @@ export function LastUpdated({ path }: { path: string }) {
 }
 
 /** Article schema plus the visible last-updated line. */
-export default function PageFreshness({ path, headline, description }: { path: string; headline: string; description?: string }) {
+export default function PageFreshness({ path, headline, description, author = "ivan" }: { path: string; headline: string; description?: string; author?: PageAuthor }) {
   return (
     <>
       <StructuredData data={{
@@ -51,7 +63,7 @@ export default function PageFreshness({ path, headline, description }: { path: s
         "@id": `${site.url}${path}#article`,
         headline,
         ...(description ? { description } : {}),
-        ...articleFields(path),
+        ...articleFields(path, author),
         mainEntityOfPage: `${site.url}${path}`,
       }} />
       <LastUpdated path={path} />

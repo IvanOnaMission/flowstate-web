@@ -6,7 +6,7 @@ import CallButton from "@/components/CallButton";
 import Reveal from "@/components/Reveal";
 import StructuredData from "@/components/StructuredData";
 import JordanDifferentiator from "@/components/JordanDifferentiator";
-import { callPromise, site } from "@/lib/site";
+import { callPromise, site, webProfiles } from "@/lib/site";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/about/" },
@@ -126,6 +126,47 @@ export default function About() {
               </Reveal>
             ))}
           </ol>
+        </section>
+
+        <section className="shell pb-[clamp(3rem,6vw,5rem)]">
+          <div className="max-w-[52rem] border-t border-hair pt-[clamp(1.75rem,3vw,2.5rem)]">
+            <h2 className="h-sec max-w-[24ch] text-ink">Flow State facts</h2>
+            <dl className="mt-6 grid gap-x-10 gap-y-5 sm:grid-cols-2">
+              {[
+                ["Trading name", "Flow State"],
+                ["Legal name", "Barnett Digital Limited"],
+                ["NZBN", "9429053542113"],
+                ["Address", "8A Rowe Street, Onehunga, Auckland 1061"],
+                ["Hours", "Mon to Fri, 9am to 5pm"],
+                ["Phone", site.phone],
+                ["Email", site.email],
+                ["Founder", "Ivan Barnett"],
+                ["Partner", "Jordan Statham"],
+              ].map(([label, value]) => (
+                <div key={label}>
+                  <dt className="text-sm font-bold text-ink">{label}</dt>
+                  <dd className="mt-1 text-[1.0625rem] leading-relaxed text-mute">
+                    {label === "Phone" ? <a className="text-atlantic underline underline-offset-4" href={site.phoneHref}>{value}</a> : null}
+                    {label === "Email" ? <a className="text-atlantic underline underline-offset-4" href={`mailto:${site.email}`}>{value}</a> : null}
+                    {label === "Partner" ? <Link className="text-atlantic underline underline-offset-4" href="/jordan-statham/">{value}</Link> : null}
+                    {label !== "Phone" && label !== "Email" && label !== "Partner" ? value : null}
+                  </dd>
+                </div>
+              ))}
+            </dl>
+            {webProfiles.length > 0 ? (
+              <>
+                <h3 className="mt-10 text-lg font-bold text-ink">Elsewhere on the web</h3>
+                <ul className="mt-3 space-y-2">
+                  {webProfiles.map((profile) => (
+                    <li key={profile.href}>
+                      <a className="text-[1.0625rem] text-atlantic underline underline-offset-4" href={profile.href} rel="me">{profile.label}</a>
+                    </li>
+                  ))}
+                </ul>
+              </>
+            ) : null}
+          </div>
         </section>
 
         {/* ── What Flow State is ─────────────────────────────────────

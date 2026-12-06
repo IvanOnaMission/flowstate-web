@@ -1,0 +1,78 @@
+"use client";
+
+import { usePathname } from "next/navigation";
+import { site } from "@/lib/site";
+
+const labels: Record<string, string> = {
+  "/about/": "About",
+  "/services/": "How it works",
+  "/contact/": "Contact",
+  "/workflow-diagnostic/": "Book a call",
+  "/questions/": "Questions",
+  "/blog/": "Blog",
+  "/guides/": "Guides",
+  "/case-studies/": "Case studies",
+  "/ai-for-electricians/": "AI for NZ electricians",
+  "/ai-for-tradies-nz/": "AI for NZ tradies",
+  "/ai-consultant-for-trades-nz/": "AI consultant for NZ trades",
+  "/ai-automation-cost/": "AI automation cost",
+  "/ai-automation-auckland/": "AI automation in Auckland",
+  "/ai-use-cases-for-trades/": "AI use cases for trades",
+  "/built-in-ai-vs-connected-ai/": "Built-in AI vs connected AI",
+  "/simpro-automation/": "Simpro automation",
+  "/fergus-automation/": "Fergus automation",
+  "/quote-and-lead-follow-up/": "Quote and lead follow-up",
+  "/ai-quoting-for-electricians/": "AI quoting for electricians",
+  "/jordan-statham/": "Jordan Statham",
+  "/case-studies/35-hours-a-week-back/": "35 hours a week back",
+  "/case-studies/terry-admin-hours/": "Terry admin hours",
+  "/case-studies/dry-electrical/": "Dry Electrical",
+  "/case-studies/leck-electricals/": "Leck Electricals",
+};
+
+const keep: Record<string, string> = { ai: "AI", nz: "NZ", pdf: "PDF" };
+const small = new Set(["a", "an", "and", "for", "in", "of", "or", "the", "to", "vs"]);
+
+function labelFor(href: string, slug: string) {
+  const known = labels[href];
+  if (known) return known;
+  return slug.split("-").map((word, i) => {
+    const mapped = keep[word];
+    if (mapped) return mapped;
+    if (i > 0 && small.has(word)) return word;
+    return word.charAt(0).toUpperCase() + word.slice(1);
+  }).join(" ");
+}
+
+/** BreadcrumbList JSON-LD for every page except the homepage. No visible trail. */
+export default function BreadcrumbJsonLd() {
+  const pathname = usePathname() || "/";
+  const path = pathname.endsWith("/") ? pathname : `${pathname}/`;
+  if (path === "/") return null;
+
+  const crumbs = [{ name: "Home", item: `${site.url}/` }];
+  let acc = "";
+  for (const part of path.split("/").filter(Boolean)) {
+    acc += `/${part}`;
+    const href = `${acc}/`;
+    crumbs.push({ name: labelFor(href, part), item: `${site.url}${href}` });
+  }
+
+  const data = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: crumbs.map((crumb, i) => ({
+      "@type": "ListItem",
+      position: i + 1,
+      name: crumb.name,
+      item: crumb.item,
+    })),
+  };
+
+  return (
+    <script
+      type="application/ld+json"
+      dangerouslySetInnerHTML={{ __html: JSON.stringify(data).replace(/</g, "\\u003c") }}
+    />
+  );
+}
