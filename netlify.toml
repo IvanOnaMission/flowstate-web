@@ -75,3 +75,21 @@
   for = "/audit-full/*"
   [headers.values]
     X-Robots-Tag = "noindex, nofollow"
+
+# Workbook player. The pages also send noindex. Readers get the link; search does not.
+[[headers]]
+  for = "/playbook"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+
+[[headers]]
+  for = "/playbook/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+
+# The intro film is small. A week is long enough to replay without re-downloading,
+# and short enough that a replaced file does not stick forever.
+[[headers]]
+  for = "/playbook/*.mp4"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
