@@ -38,7 +38,7 @@ Goal by 31 January (proposed): 100 followers, most of them NZ trade businesses, 
 
 ## Post queue (company page, 7:30 am NZDT)
 
-Texts are in `docs/content/profile-copy-google-linkedin.md` (li-05 to li-13), each with its sources. li-05 to li-08 scheduled on the page 2026-12-07 (Johan's go), checked in LinkedIn's scheduled-posts list. li-12 and li-13 scheduled the same day; the scheduled list then showed every weekday from 8 to 21 Dec filled.
+Texts are in `docs/content/profile-copy-google-linkedin.md` (li-05 to li-13), each with its sources. li-05 to li-08 scheduled on the page 2026-12-07 (Johan's go), checked in LinkedIn's scheduled-posts list. li-12 and li-13 scheduled the same day, and li-09 to li-11 (12, 14 and 19 Jan) too; the scheduled list then showed every weekday from 8 to 21 Dec filled.
 
 | id | date | topic | link |
 |---|---|---|---|
