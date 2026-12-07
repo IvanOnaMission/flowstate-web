@@ -6,7 +6,7 @@ import { posts } from "@/lib/posts";
 export const dynamicParams = false;
 
 export function generateStaticParams() {
-  return posts.map((p) => ({ slug: p.slug }));
+  return posts.filter((p) => !p.path).map((p) => ({ slug: p.slug }));
 }
 
 const find = (slug: string) => {

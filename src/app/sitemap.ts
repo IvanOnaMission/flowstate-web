@@ -1,7 +1,8 @@
 import type { MetadataRoute } from "next";
 import { site } from "@/lib/site";
 import { answerPages } from "@/lib/answers";
-import { posts, postPath } from "@/lib/posts";
+import { posts, postHref } from "@/lib/posts";
+import { pageDates } from "@/lib/page-dates";
 
 /**
  * Public pages, guides and blog posts.
@@ -23,6 +24,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/privacy/",
     "/ai-for-electricians/",
     "/ai-quoting-for-electricians/",
+    "/built-in-ai-vs-connected-ai/",
+    "/ai-use-cases-for-trades/",
+    "/ai-for-tradies-nz/",
+    "/ai-for-trades-businesses/",
+    "/ai-by-business-size/",
+    "/ai-for-sole-traders/",
+    "/ai-for-a-first-admin-hire/",
+    "/ai-for-a-growing-office/",
+    "/ai-for-five-plus-admin/",
+    "/ai-for-ten-plus-admin/",
+    "/ai-receptionist-for-tradies/",
+    "/ai-consultant-for-trades-nz/",
     "/workflow-diagnostic/",
     "/guides/",
     "/guides/best-ai-tools-for-nz-electricians/",
@@ -39,11 +52,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/case-studies/dry-electrical/",
     "/case-studies/leck-electricals/",
     ...answerPages.map((p) => p.href),
-    ...posts.map((p) => postPath(p.slug)),
+    ...posts.map((p) => postHref(p)),
   ])];
-  return pages.map((path) => ({
-    url: `${site.url}${path || "/"}`,
-    changeFrequency: "monthly",
-    priority: path === "" ? 1 : 0.8,
-  }));
+  return pages.map((path) => {
+    const dates = pageDates[path === "" ? "/" : path];
+    return {
+      url: `${site.url}${path || "/"}`,
+      changeFrequency: "monthly" as const,
+      priority: path === "" ? 1 : 0.8,
+      ...(dates ? { lastModified: dates.modified } : {}),
+    };
+  });
 }

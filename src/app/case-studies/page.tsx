@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import SiteNav from "@/components/SiteNav";
+import PageFreshness from "@/components/PageFreshness";
 
 const path = "/case-studies/";
 const title = "Case studies";
@@ -44,6 +45,7 @@ export default function Page() {
         <article className="max-w-[52rem]">
           <p className="eyebrow mb-5 text-atlantic">Proof</p>
           <h1 className="h-hero max-w-[16ch] text-ink">Case studies</h1>
+          <PageFreshness path={path} headline={title} description={description} />
           <p className="mt-6 max-w-measure text-[1.0625rem] leading-relaxed text-mute">
             Hours back, jobs in view, and quoting in daily use. One of them is Jordan Statham&apos;s own business, and the page says so.
           </p>

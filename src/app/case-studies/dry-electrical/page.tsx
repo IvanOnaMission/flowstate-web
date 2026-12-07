@@ -10,6 +10,7 @@ export default function Page() {
   return (
     <CaseStudy
       title={title}
+      path={path}
       lede="Dry Electrical's jobs are specialised. The manual admin around that job management was the gap, including a clear view of which jobs were in progress and what the next stage was."
       outcomes={[
         "Specialised job management automated",

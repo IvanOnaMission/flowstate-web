@@ -5,7 +5,7 @@ import SiteNav from "@/components/SiteNav";
 import CallButton from "@/components/CallButton";
 import StructuredData from "@/components/StructuredData";
 import { FreeAssetCards, FreeQuizLink } from "@/components/JordanDifferentiator";
-import { callPromise, site } from "@/lib/site";
+import { callPromise, conductionCompany, site } from "@/lib/site";
 
 const path = "/jordan-statham/";
 const title = "Jordan Statham: 5 years automating an NZ electrical business";
@@ -50,7 +50,10 @@ export default function Page() {
         url: `${site.url}${path}`,
         image: `${site.url}/assets/team/jordan.jpg`,
         description,
-        worksFor: { "@id": `${site.url}/#organization` },
+        worksFor: [
+          { "@id": `${site.url}/#organization` },
+          conductionCompany,
+        ],
         knowsAbout: ["Electrical contracting", "Simpro", "AI automation for trade businesses"],
       }} />
       <StructuredData data={{
