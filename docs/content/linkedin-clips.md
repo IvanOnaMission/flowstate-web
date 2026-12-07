@@ -59,7 +59,7 @@ That's in his own electrical business. When we set it up, anything it can't pric
 
 https://flowstate.net.nz/ai-quoting-for-electricians/?utm_source=linkedin&utm_medium=social&utm_campaign=li-post&utm_content=li-v03
 ```
-Sources: D12 with D42 (quotes almost fully built, Jordan's own business), D25(b), D25(c), D57.
+Sources: D12 with D42 (quotes almost fully built, Jordan's own business), D25(b), D25(c), D68.
 
 **li-v04: Talk 07, 100 pre-builds from two prompts** (link: `/simpro-automation/`)
 ```
@@ -172,7 +172,7 @@ Do that a few times and the business starts to run without you.
 
 https://flowstate.net.nz/contact/?utm_source=linkedin&utm_medium=social&utm_campaign=li-post&utm_content=li-v13
 ```
-Sources: D57 (Jordan's own view, as said in the clip).
+Sources: D68 (Jordan's own view, as said in the clip).
 
 **li-v14: Interview 14, Faster answers for customers** (link: `/ai-quoting-for-electricians/`)
 ```
@@ -247,7 +247,7 @@ In Jordan's business it's built into the status dropdowns they already use. Clic
 
 https://flowstate.net.nz/services/?utm_source=linkedin&utm_medium=social&utm_campaign=li-post&utm_content=li-v20
 ```
-Sources: D42, D57 (Jordan's own business, as shown in the clip). Clip re-cut to start at "We build everything into status dropdowns".
+Sources: D42, D68 (Jordan's own business, as shown in the clip). Clip re-cut to start at "We build everything into status dropdowns".
 
 **li-v21: Talk 05, The regulations agent** (link: `/ai-for-electricians/`)
 ```
@@ -257,7 +257,7 @@ So he built an agent that knows the standards. His staff ask it on their phones,
 
 https://flowstate.net.nz/ai-for-electricians/?utm_source=linkedin&utm_medium=social&utm_campaign=li-post&utm_content=li-v21
 ```
-Sources: D46 (Jordan is an electrical inspector), D42, D57.
+Sources: D46 (Jordan is an electrical inspector), D42, D68.
 
 **li-v22: Talk 03, From advisor to worker** (link: `/questions/`)
 ```
@@ -293,7 +293,7 @@ Held, built but not scheduled: interview 10 (same point as 17, which is the bett
 
 ## Tracker
 
-Johan's picks, 2026-11-30: eight clips, posted across two weeks in the order below (about four a week), Ivan cleared these eight on 2026-11-30 (D57), so they can go out now. Weeks count from the first post, not fixed dates. All eight are now posted or scheduled on the LinkedIn page (aim column), 7:30 am NZDT; fill the LinkedIn URL when each goes live. Checked 2026-12-04: li-v01, li-v02, li-v16 and li-v05 are live; li-v12, li-v06, li-v08 and li-v17 are in LinkedIn's scheduled list for 7, 9, 10 and 11 Dec, with li-04 (text post) on 8 Dec. The other 16 built clips are held and need their own clearance from Ivan before they can be added. On Drive, "LinkedIn ready" holds only the eight picks; everything else (the 16 held clips plus interviews 07, 10 and 11) sits in its subfolder "Held (not posting)".
+Johan's picks, 2026-11-30: eight clips, posted across two weeks in the order below (about four a week), Ivan cleared these eight on 2026-11-30 (D57), so they can go out now. Weeks count from the first post, not fixed dates. All eight are now posted or scheduled on the LinkedIn page (aim column), 7:30 am NZDT; fill the LinkedIn URL when each goes live. Checked 2026-12-04: li-v01, li-v02, li-v16 and li-v05 are live; li-v12, li-v06, li-v08 and li-v17 are in LinkedIn's scheduled list for 7, 9, 10 and 11 Dec, with li-04 (text post) on 8 Dec. The other 16 built clips were held until Ivan cleared them on 2026-12-07 (D68, reported by Johan); which go out and when is Johan's call. Johan's first four: li-v03, li-v21, li-v20 and li-v13. On Drive, "LinkedIn ready" holds only the eight picks; everything else (the 16 held clips plus interviews 07, 10 and 11) sits in its subfolder "Held (not posting)" (the folder name predates D68; the 16 tracker clips in it are now cleared, interviews 07, 10 and 11 are not).
 
 | order | post id | clip | file | fixes | QA | status | aim | link | LinkedIn URL |
 |---|---|---|---|---|---|---|---|---|---|
@@ -305,19 +305,19 @@ Johan's picks, 2026-11-30: eight clips, posted across two weeks in the order bel
 | 6 | li-v06 | Talk 06 Solar proposals in 20 minutes | talk-06-solar-proposals-in-20-minutes.mp4 | end card | pass | scheduled | 2026-12-09 | `/simpro-automation/` | |
 | 7 | li-v08 | Talk 20 Getting started with AI | talk-20-getting-started-with-ai.mp4 | end card | pass | scheduled | 2026-12-10 | `/fergus-automation/` | |
 | 8 | li-v17 | Interview 09 Advice on getting started | interview-09-advice-on-getting-started.mp4 | "Flowstate" name card patched (D43), makeover card replaced | pass | scheduled | 2026-12-11 | `/contact/` | |
-| | li-v03 | Talk 11 Quotes built from the inbox | talk-11-quotes-built-from-the-inbox.mp4 | end card | pass | held | | `/ai-quoting-for-electricians/` | |
+| | li-v03 | Talk 11 Quotes built from the inbox | talk-11-quotes-built-from-the-inbox.mp4 | end card | pass | planned | 2027-01-21 | `/ai-quoting-for-electricians/` | |
 | | li-v04 | Talk 07 100 pre-builds from two prompts | talk-07-100-pre-builds-from-two-prompts.mp4 | end card | pass | held | | `/simpro-automation/` | |
 | | li-v07 | Talk 18 Systems before automation | talk-18-systems-before-automation.mp4 | end card | pass | held | | `/services/` | |
 | | li-v09 | Talk 19 Go to Ivan | talk-19-go-to-ivan.mp4 | end card | pass | held | | `/contact/` | |
 | | li-v10 | Interview 08 Quotes built on the drive back | interview-08-quotes-built-on-the-drive-back.mp4 | "Flowstate" name card patched (D43), makeover card replaced, "95%" card covered | pass | held | | `/ai-quoting-for-electricians/` | |
 | | li-v11 | Interview 19 Taking a week off | interview-19-taking-a-week-off.mp4 | "Flowstate" name card patched (D43), makeover card replaced | pass | held | | `/services/` | |
-| | li-v13 | Interview 17 Finding time to start | interview-17-finding-time-to-start.mp4 | "Flowstate" name card patched (D43), makeover card replaced | pass | held | | `/contact/` | |
+| | li-v13 | Interview 17 Finding time to start | interview-17-finding-time-to-start.mp4 | "Flowstate" name card patched (D43), makeover card replaced | pass | planned | 2027-02-02 | `/contact/` | |
 | | li-v14 | Interview 14 Faster answers for customers | interview-14-faster-answers-for-customers.mp4 | "Flowstate" name card patched (D43), makeover card replaced | pass | held | | `/ai-quoting-for-electricians/` | |
 | | li-v15 | Interview 18 Systems before scaling | interview-18-systems-before-scaling.mp4 | "Flowstate" name card patched (D43), makeover card replaced | pass | held | | `/services/` | |
 | | li-v18 | Interview 12 Small tasks, automated | interview-12-process-for-customer-calls.mp4 | "Flowstate" name card patched (D43), opening cut, makeover card replaced | pass | held | | `/quote-and-lead-follow-up/` | |
 | | li-v19 | Interview 04 Small efficiencies add up | interview-04-small-efficiencies-add-up.mp4 | opening cut, makeover card replaced | pass | held | | `/services/` | |
-| | li-v20 | Talk 16 Admin staff don't need to learn AI | talk-16-admin-staff-dont-need-to-learn-ai.mp4 | opening line cut | pass | held | | `/services/` | |
-| | li-v21 | Talk 05 The regulations agent | talk-05-the-regulations-agent.mp4 | one swear dipped | pass | held | | `/ai-for-electricians/` | |
+| | li-v20 | Talk 16 Admin staff don't need to learn AI | talk-16-admin-staff-dont-need-to-learn-ai.mp4 | opening line cut | pass | planned | 2027-01-28 | `/services/` | |
+| | li-v21 | Talk 05 The regulations agent | talk-05-the-regulations-agent.mp4 | one swear dipped | pass | planned | 2027-01-26 | `/ai-for-electricians/` | |
 | | li-v22 | Talk 03 From advisor to worker | talk-03-from-advisor-to-worker.mp4 | one swear dipped | pass | held | | `/questions/` | |
 | | li-v23 | Talk 15 Overheads cut in one weekend | talk-15-overheads-cut-in-one-weekend.mp4 | one swear dipped, "$" card replaced | pass | held | | `/ai-automation-cost/` | |
 | | li-v24 | Talk 02 AI is the new power drill | talk-02-ai-is-the-new-power-drill.mp4 | five swears dipped; Johan listens first | pass; listen to dips | held | | `/questions/` | |
