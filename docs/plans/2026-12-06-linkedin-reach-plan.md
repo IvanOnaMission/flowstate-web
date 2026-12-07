@@ -30,7 +30,7 @@ The posts have gone out to an audience that isn't the target. Seven posts in the
 2. **Reactions and comments in the first hour** from Ivan, Jordan and Johan.
 3. **Follow invites to the right people.** The page's monthly invite credits go to Ivan's and Jordan's NZ trade contacts (electricians, plumbers, builders, wholesalers), not to tech contacts. Owner: Ivan or Jordan, since invites go to their own connections.
 4. **Comment on trade posts.** Ten minutes a week as the page or as Ivan on posts by Master Electricians NZ, wholesalers, Fergus and Simpro.
-5. **Tag Fergus and Simpro** in posts about them, and clients in their case-study posts, once Ivan agrees to the tag (naming is cleared by D53; a tag also notifies them).
+5. **Tag Fergus and Simpro** in posts about them, and clients in their case-study posts, once Ivan agrees to the tag (naming is cleared by D53; a tag also notifies them). Proposed as D69 on Johan's go, 2026-12-07; waits on Ivan's agreement being confirmed. Checked 2026-12-07: Dry Electrical and Leck Electricals have no LinkedIn page to tag.
 6. **Link test.** li-05 and li-07 carry the link in the post's last line, as before; li-06 and li-08 put it in the first comment. Compare impressions when Johan exports them.
 7. **Measure weekly.** Every Monday: followers, new followers, NZ share, impressions and clicks for last week's posts, and `utm_source=linkedin` visits once site analytics exist. One line in `docs/status.md`.
 
@@ -53,11 +53,16 @@ Texts are in `docs/content/profile-copy-google-linkedin.md` (li-05 to li-13), ea
 | li-10 | Thu 14 Jan | The business AI plans don't train on your data by default (D51) | `/questions/` |
 | li-11 | Tue 19 Jan | Jordan's business: over 35 hours a week back (D54 c) | `/case-studies/35-hours-a-week-back/` |
 
-From 19 Jan, two a week: the clips below if Ivan clears them, and the client videos from the acquisition plan.
+| li-v03 | Thu 21 Jan | Clip: quotes built from the inbox (D68) | `/ai-quoting-for-electricians/` |
+| li-v21 | Tue 26 Jan | Clip: the regulations agent (D68) | `/ai-for-electricians/` |
+| li-v20 | Thu 28 Jan | Clip: admin staff don't need to learn AI (D68) | `/services/` |
+| li-v13 | Tue 2 Feb | Clip: finding time to start (D68) | `/contact/` |
+
+The four clips are planned, not yet scheduled: the video files (21 to 72 MB) are too big for the browser tool's upload, so Johan schedules them by hand from `flowstate-clips/out/`, with the texts in `docs/content/linkedin-clips.md`, at 7:30 am. After that, two a week: more D68 clips and the client videos from the acquisition plan.
 
 Link comments: li-06 and li-08 say "Link in the comments". LinkedIn can't schedule a comment, so the 8:00 task `linkedin-post-day-ask` adds it as the Flow State page on 16 and 21 Dec ("Read it here:" plus the UTM link; added to the task 2026-12-07). If the run reports it skipped or failed, Johan adds it by hand.
 
-## Held clips to ask Ivan about (D57 covers only the first eight)
+## Held clips (cleared by D68, 2026-12-07)
 
 Proposed four for January, each tied to a live page and with nothing risky left in it:
 
