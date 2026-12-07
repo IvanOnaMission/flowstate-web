@@ -10,7 +10,7 @@ owner: Johan
 supersedes: none
 ---
 
-Run on 2026-12-07 (Johan's go: "Yes, check pages") after Ivan's PRs 159 to 172 went to production. Google only; Bing not checked this time.
+Run on 2026-12-07 (Johan's go: "Yes, check pages") after Ivan's PRs 159 to 172 went to production. Google URL by URL; Bing at site level.
 
 ## Summary
 
@@ -56,6 +56,13 @@ Indexing was not requested during this check.
 
 Follow-up the same day (Johan's go, "Yes, request indexing"), about an hour later: three of the five priority pages had been indexed in the meantime: `/built-in-ai-vs-connected-ai/`, `/ai-consultant-for-trades-nz/` and `/case-studies/35-hours-a-week-back/`, so 15 of 28 are now indexed. Indexing was requested for the two that weren't: `/jordan-statham/` (discovered, not indexed) and `/ai-by-business-size/` (unknown to Google). Google confirmed both with "URL was added to a priority crawl queue".
 
+## Bing (7 Dec, Webmaster Tools)
+
+- **Site Explorer:** 18 URLs indexed, 0 errors, 1 warning, 0 excluded (the live sitemap has 50). Over the last 6 months: 8 clicks, 92 impressions, 2 backlinks. Most crawl dates are from Oct and Nov, so Bing hasn't caught up with the December pages yet.
+- **Sitemaps:** `sitemap.xml` last submitted and crawled 6 Dec, status Success, 44 URLs discovered (70 across both known sitemaps).
+- **IndexNow:** the production deploy plugin (PR 163) works. The 7 Dec 10:39 deploy log (main@71449a1) shows `IndexNow: HTTP 200; 50 public URLs submitted.` Bing's IndexNow report still shows only the 26 Nov manual run (39 URLs), so that report lags.
+- **AI Performance (beta), Copilot and partner citations:** 0 citations and 0 cited pages over the last 3 months (to 5 Dec). This is a free "before" figure for Microsoft's AI answers. Read it again on 21 Dec alongside the protocol run; it doesn't replace the protocol.
+
 ## Similarity and word count (method)
 
 The same method as `scripts/check-posts.mts` (playbook 12.5, D30), applied to every page in the live sitemap: the text of each page's `<main>` from the production HTML, with trade, place and product names removed, compared as five-word runs. Share = shared runs divided by the smaller page's runs. Word counts are all words in `<main>`, so shared blocks (quiz link, Jordan box) count too, and the true "own words" figure is lower. Pairs at 30% or more:
@@ -74,5 +81,5 @@ All pages return 200, have `index, follow` (except `/contact/thanks/`, noindex a
 
 1. Request indexing in Google for the pages that matter most for the 21 Dec run: `/built-in-ai-vs-connected-ai/`, `/ai-consultant-for-trades-nz/`, `/jordan-statham/`, `/case-studies/35-hours-a-week-back/`, `/ai-by-business-size/`. Google allows about 10 requests a day.
 2. Expand or merge the thin content pages before adding new ones, starting with `/guides/ai-industrial-electrical-business/` (114 words).
-3. Check Bing (Webmaster Tools, URL Inspection or Site Explorer). IndexNow now runs after each production deploy (PR 163).
+3. Bing: checked 7 Dec (see above). Look again after the 14 Dec release; if the December pages still aren't indexed by then, submit them in URL Submission.
 4. Look at the Pages report again after it updates: a long-standing "Crawled - currently not indexed" usually means a quality issue, not just a delay.
