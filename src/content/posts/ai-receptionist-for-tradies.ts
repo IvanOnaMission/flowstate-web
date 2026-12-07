@@ -2,22 +2,33 @@ import type { Post } from "@/lib/post-rules";
 
 /**
  * Jordan's first post, as he wrote it (docs/interviews/ai-receptionist-for-tradies-answers-jordan.md).
- * Replaces the old /ai-receptionist-for-tradies/ answer page, which now 301s here (public/_redirects).
+ * Canonical URL is /ai-receptionist-for-tradies/ (the URL Search Console ranks higher).
+ * /blog/ai-receptionist-for-tradies/ 301s there. Title, one H2 and one FAQ
+ * add the "answering service" wording; the body stays Jordan's.
  */
 const post: Post = {
   slug: "ai-receptionist-for-tradies",
-  h1: "Is an AI receptionist any use to a tradie?",
-  metaTitle: "Is an AI Receptionist Any Use to a Tradie? | Flow State",
+  path: "/ai-receptionist-for-tradies/",
+  h1: "An AI answering service for tradies and electricians",
+  metaTitle: "An AI answering service for tradies and electricians",
   description:
     "Flow State's take for trades: an AI receptionist is useful on email, weak on the phone. In Jordan Statham's electrical business, about half of callers hang up.",
   card: "An honest look at AI receptionists for trade businesses: where they help, where callers hang up, and why people still want people.",
   author: "jordan",
   published: "2026-11-27",
+  updated: "2026-12-07",
   intro:
     "If you're a tradie on the tools, you've probably had an AI receptionist pitched to you. I run one in my own electrical business, and Flow State has set them up for clients, though they aren't the core of what Flow State sells. The examples here come from electrical work, because that's my trade, but the problem of missing calls while you're on the tools is common to any trade. This is an honest take, including the parts the sellers leave out.",
   directAnswer:
     "Yes, but not as a replacement for a person. It's genuinely useful on email and web enquiries. On the phone, Flow State recommends it only as a smart voicemail. It takes the details and a person calls back, because many callers hang up the moment they hear it's an AI.",
   sections: [
+    {
+      q: "Is an answering service for tradies and electricians worth it?",
+      a: [
+        "For the calls and emails a tradie or electrician cannot take while they are on the tools, yes, as a backstop. Flow State treats an AI answering service as a smarter voicemail: it takes the details, and a person calls back.",
+        "Email and web enquiries are where it earns its keep. On the phone, many callers hang up when they hear it is an AI. That limit is the rest of this page.",
+      ],
+    },
     {
       q: "Does an AI receptionist actually work?",
       a: [
@@ -121,6 +132,10 @@ const post: Post = {
     "An AI receptionist is worth having for email and web enquiries. On the phone, use it as a better voicemail for the calls you genuinely can't take, and nothing more. For most small and medium trade businesses in New Zealand, Flow State's view is that going deeper isn't worth the time or the risk. The real gains are in the background work: the data entry, the paperwork, and the tasks nobody wants to do. That frees you up for the part a machine can't do, which is talking to your clients.",
   faq: [
     {
+      q: "What is an answering service for tradies and electricians?",
+      a: "It catches the call or the enquiry when the tradie or electrician is on the tools. Flow State's version takes the name, the number and the basics of the job, then a person rings back. It is not a replacement for picking up.",
+    },
+    {
       q: "Are AI receptionists any good?",
       a: "On email and web enquiries, yes, in Flow State's view. On the phone, they work best as a smarter voicemail that takes the details for a person to call back. In my own electrical business, about half of the callers who reach my AI receptionist hang up.",
     },
@@ -150,7 +165,7 @@ const post: Post = {
   figures: ["87%", "57%", "20%", "52.5%", "53.8%", "25%", "100%", "$200 a month", "$199 a month"],
   image: { src: "/assets/blog/ai-receptionist-for-tradies/hero.jpg", alt: "A tradie in a hard hat and hi-vis vest working on a box mounted to a fence post on site", width: 1600, height: 1304 },
   claims: [
-    "Every line of the post: Jordan's copy, docs/interviews/ai-receptionist-for-tradies-answers-jordan.md (sent 2026-11-27), published as written",
+    "Body of the post: Jordan's copy, docs/interviews/ai-receptionist-for-tradies-answers-jordan.md (sent 2026-11-27), published as written. On 2026-12-07 the H1, one new H2 and one new FAQ were added so the page says answering service for tradies and electricians. Those three lines restate Jordan's existing limit (take the details, a person calls back) and add no new result",
     "Byline, title \"Partner, Business Strategy\" and the author bio (registered electrician, electrical inspector, runs an Auckland electrical contracting business, built its office automations): Jordan's own statement, D46",
     "Client lines (Flow State has set receptionists up for clients; seen clients get bad reviews; most it sets up sit inside an internet phone system; the Northland heat pump business): Jordan's copy, D46",
     "87%: Gartner survey of 3,566 customers, July 2026, linked inline; third-party research figure, D45",

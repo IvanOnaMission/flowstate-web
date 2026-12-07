@@ -7,6 +7,8 @@ import Rich from "@/components/Rich";
 import Reveal from "@/components/Reveal";
 import { site, callPromise } from "@/lib/site";
 import { answerPages, answersPublished } from "@/lib/answers";
+import { plain } from "@/lib/post-rules";
+import { LastUpdated, articleFields } from "@/components/PageFreshness";
 
 /** An answer paragraph may hold [text](href) links. */
 export type Answer = { q: string; a: readonly string[] };
@@ -17,6 +19,8 @@ type Props = {
   path: string;
   /** First published date (yyyy-mm-dd) when it differs from the batch-1 date. */
   published?: string;
+  /** Last modified date from git. When set, the page shows Last updated. */
+  modified?: string;
   sections: readonly Answer[];
 };
 
@@ -39,7 +43,7 @@ const showDate = (d: string) => new Date(`${d}T12:00:00+13:00`).toLocaleDateStri
  * A page that answers a few customer questions in Ivan's words. Each H2 is the question as a
  * customer (or an AI assistant) would ask it, so the answer under it can be quoted on its own.
  */
-export default function AnswerPage({ title, description, path, sections, published = answersPublished }: Props) {
+export default function AnswerPage({ title, description, path, sections, published = answersPublished, modified }: Props) {
   const related = answerPages.filter((p) => p.href !== path);
   return (
     <>
@@ -50,16 +54,31 @@ export default function AnswerPage({ title, description, path, sections, publish
         "@id": `${site.url}${path}#article`,
         headline: title,
         description,
-        datePublished: published,
-        author: { "@type": "Person", name: "Ivan Barnett", url: `${site.url}/about/` },
-        publisher: { "@id": `${site.url}/#organization` },
+        ...(modified
+          ? articleFields(path)
+          : {
+              datePublished: published,
+              author: { "@type": "Person", name: "Ivan Barnett", jobTitle: "Founder of Flow State", url: `${site.url}/about/` },
+              publisher: { "@type": "Organization", name: site.name, "@id": `${site.url}/#organization` },
+            }),
         mainEntityOfPage: `${site.url}${path}`,
         image: `${site.url}${image}`,
+      }} />
+      <StructuredData data={{
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "@id": `${site.url}${path}#faq`,
+        mainEntity: sections.map((s) => ({
+          "@type": "Question",
+          name: s.q,
+          acceptedAnswer: { "@type": "Answer", text: s.a.map(plain).join(" ") },
+        })),
       }} />
       <main id="main" className="shell py-[clamp(3rem,6vw,5rem)]">
         <article className="max-w-[52rem]">
           <h1 className="h-hero max-w-[24ch] text-ink">{title}</h1>
           <p className="mt-6 text-small text-mute">By Ivan Barnett · {showDate(published)}</p>
+          {modified ? <LastUpdated path={path} /> : null}
           <p className="mt-6 max-w-measure text-[1.0625rem] font-semibold leading-relaxed text-ink">{site.entity}</p>
           <p className="mt-4 max-w-measure text-[1.0625rem] leading-relaxed text-mute">{description}</p>
           {sections.map((s) => (

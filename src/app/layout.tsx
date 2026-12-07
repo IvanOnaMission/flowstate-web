@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 import { Plus_Jakarta_Sans } from "next/font/google";
-import { site } from "@/lib/site";
+import { ivanLinkedIn, site } from "@/lib/site";
 import SiteFooter from "@/components/SiteFooter";
 import StickyCall from "@/components/StickyCall";
 import WorkshopBar from "@/components/WorkshopBar";
 import "./globals.css";
 import StructuredData from "@/components/StructuredData";
+import BreadcrumbJsonLd from "@/components/BreadcrumbJsonLd";
 
 /**
  * next/font downloads and self-hosts at build time, so there is no request to
@@ -65,19 +66,49 @@ export default function RootLayout({
       <body>
         <StructuredData data={{
           "@context": "https://schema.org",
-          "@type": "Organization",
+          "@type": "ProfessionalService",
           "@id": `${site.url}/#organization`,
           name: site.name,
+          legalName: "Barnett Digital Limited",
           alternateName: site.alternateName,
           url: site.url,
+          telephone: "+64 27 200 6121",
           email: site.email,
-          telephone: site.phone,
-          description: site.entity,
-          address: { "@type": "PostalAddress", addressLocality: site.city, addressCountry: "NZ" },
-          areaServed: { "@type": "Country", name: "New Zealand" },
-          knowsAbout: ["AI automation for trade businesses", "Simpro", "Fergus", "ServiceM8", "Xero", "AroFlo", "Tradify"],
+          description: "Flow State is an Auckland AI consultancy for New Zealand trades businesses.",
+          disambiguatingDescription: "Flow State (flowstate.net.nz) is an Auckland AI consultancy for New Zealand trades businesses and is not related to flowstate.nz or other Flow-named products.",
+          identifier: { "@type": "PropertyValue", name: "NZBN", value: "9429053542113" },
+          logo: { "@type": "ImageObject", url: `${site.url}/assets/live/flowstate-logo-light.svg` },
+          image: `${site.url}/assets/hero/workshop-hook.jpg`,
+          address: {
+            "@type": "PostalAddress",
+            streetAddress: "8A Rowe Street",
+            addressLocality: "Onehunga",
+            addressRegion: "Auckland",
+            postalCode: "1061",
+            addressCountry: "NZ",
+          },
+          openingHours: "Mo-Fr 09:00-17:00",
+          areaServed: [
+            { "@type": "Country", name: "New Zealand" },
+            { "@type": "City", name: "Auckland" },
+          ],
+          founder: {
+            "@type": "Person",
+            name: "Ivan Barnett",
+            jobTitle: "Founder",
+            description: "Founder of Flow State. Spent four years in the trades, most recently as an electrical apprentice.",
+            sameAs: [ivanLinkedIn],
+          },
+          knowsAbout: ["Fergus", "Simpro", "AroFlo", "ServiceM8", "Tradify", "Xero", "Claude", "ChatGPT", "AI automation for trades"],
+          makesOffer: {
+            "@type": "Offer",
+            name: "Business Essentials",
+            url: `${site.url}/services/#business-essentials`,
+            description: "Business Essentials, the starting build, is priced by the size of the business and the scope. A monthly retainer after that is optional.",
+          },
           ...(site.sameAs.length > 0 && { sameAs: site.sameAs }),
         }} />
+        <BreadcrumbJsonLd />
         {/* Keyboard users land here first. Hidden until focused. */}
         <a
           href="#main"

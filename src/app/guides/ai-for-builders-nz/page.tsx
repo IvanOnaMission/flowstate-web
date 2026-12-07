@@ -1,4 +1,5 @@
 import AnswerPage, { answerMetadata } from "@/components/AnswerPage";
+import { pageDates } from "@/lib/page-dates";
 
 // Ivan's answers Q9 and Q20 (D12, D25 a, m). Q20: no "95%" (no percentages on public pages) and
 // no "we work with" until Ivan confirms whose business it is (status.md, questions for Ivan).
@@ -6,6 +7,8 @@ const page = {
   title: "How NZ builders and tradies use AI to cut admin",
   description: "Flow State's view on which admin a builder, plumber or electrician can hand to AI today, what stays with you, and what the businesses getting ahead do.",
   path: "/guides/ai-for-builders-nz/",
+  published: pageDates["/guides/ai-for-builders-nz/"].published,
+  modified: pageDates["/guides/ai-for-builders-nz/"].modified,
   sections: [
     {
       q: "How can a NZ builder use AI to cut admin?",

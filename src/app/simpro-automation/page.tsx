@@ -28,6 +28,15 @@ const page = {
       a: [
         "It does a different job. The AI inside Simpro only works inside Simpro. The system Flow State sets up gives the AI the context of your whole business: all the software you use, your emails, your job management software, calendar, quoting platform and business knowledge.",
         "So it works like an employee who understands everything, not one who only works inside the job software.",
+        "More on [AI for NZ electricians](/ai-for-electricians/) and [Business Essentials](/services/#business-essentials).",
+      ],
+    },
+    {
+      q: "Simpro has AI now. Do I still need Flow State?",
+      a: [
+        "Simpro introduced [JustDo](https://www.simprogroup.com/features/justdo-ai-office-assistant-field-service) in November 2026. It is an AI office assistant in Simpro Lightning. You tell it what needs doing in plain language, or hand it an email, a photo, a PDF or a spreadsheet, and it drafts the job, the customer or the quote. Your team checks the draft and approves it before anything is saved. Simpro's [write-up](https://www.simprogroup.com/blog/manual-data-entry-rekeying-jobs-field-service) is dated 17 November 2026.",
+        "JustDo works inside Simpro. Flow State connects across email, the phone, quoting and the other tools a business uses. Flow State sets up the AI foundation in the owner's name, and trains the team. Many electrical businesses keep Simpro and add Flow State around it. See [built-in AI vs connected external AI](/built-in-ai-vs-connected-ai/).",
+        "What an electrical office should switch on first, from Simpro's own pages, is in [Simpro AI: what an electrical office should switch on first](/blog/simpro-ai-what-to-switch-on/).",
       ],
     },
   ],

@@ -1,7 +1,15 @@
+/** Ivan Barnett's LinkedIn. On his founder Person and in webProfiles. */
+export const ivanLinkedIn = "https://www.linkedin.com/in/ivan-barnett-8754433b6/";
+
+/** Profiles linked from the site. Empty means the About "Elsewhere" list renders nothing. */
+export const webProfiles = [
+  { href: ivanLinkedIn, label: "Ivan Barnett on LinkedIn" },
+] as const;
+
 /** Shared public business details and booking settings. */
 export const site = {
   name: "Flow State",
-  // The old one-word spelling (D04, superseded by D43) stays in schema so engines join the two.
+  // The one-word spelling stays only as an alternate name, so engines still join it to Flow State.
   alternateName: "Flowstate",
   tagline: "AI systems for New Zealand trade businesses",
   /** One fixed sentence, repeated verbatim on every answer page and in the Organization schema.
@@ -17,12 +25,22 @@ export const site = {
   booking: "/workflow-diagnostic/",
   callMinutes: 30,
   url: "https://flowstate.net.nz",
-  /** Our own profiles elsewhere (Google Business Profile, LinkedIn), emitted as schema.org
-   *  sameAs so search engines tie them to this site and not to other "Flow State" brands. */
-  sameAs: [
-    "https://maps.google.com/?cid=3743371768875082870",
-    "https://www.linkedin.com/company/146714299/",
-  ] as string[],
+  /** Profiles that exist and are linked from the site. Organization schema and the
+   *  About "Elsewhere on the web" list read this. Ivan's founder Person uses ivanLinkedIn.
+   *  Not linked from the site, so they stay commented:
+   *  LinkedIn company: https://www.linkedin.com/company/146714299/
+   *  Founder URL other than the LinkedIn profile below: none yet
+   *  Google Maps: https://maps.google.com/?cid=3743371768875082870
+   *  Apple Maps: none yet
+   */
+  sameAs: webProfiles.map((profile) => profile.href),
+} as const;
+
+/** Jordan's electrical business. Schema only; visible copy keeps the site's wording. */
+export const conductionCompany = {
+  "@type": "Organization",
+  name: "The Conduction Company",
+  url: "https://tcco.co.nz",
 } as const;
 
 /**
@@ -58,6 +76,11 @@ export const footerNav = [
   ...nav,
   { href: "/questions/", label: "Questions" },
   { href: "/about/", label: "About" },
+  { href: "/jordan-statham/", label: "Jordan Statham" },
+  { href: "/case-studies/", label: "Case studies" },
+  { href: "/ai-use-cases-for-trades/", label: "Use cases" },
+  { href: "/ai-for-tradies-nz/", label: "AI for tradies" },
+  { href: "/ai-consultant-for-trades-nz/", label: "AI consultant" },
   { href: "/contact/", label: "Contact" },
 ] as const;
 
