@@ -349,6 +349,96 @@ The real gain comes when it's connected to everything else, so the AI sees the w
 ```
 Sources: D24, D25(i), Q11 (Jordan's role as on `/questions/`). Scheduled 2026-12-08 7:30 am NZDT as written here, with the UTM link (`utm_content=li-04`) on its own last line, as li-03.
 
+## Posts from 14 Dec (drafted 2026-12-06, not scheduled)
+
+Schedule and reach steps in `docs/plans/2026-12-06-linkedin-reach-plan.md`. Each link carries `?utm_source=linkedin&utm_medium=social&utm_campaign=li-post&utm_content=<id>`. Wording comes from the live case-study and blog pages, so it adds no new claim.
+
+**li-05: Terry, over 10 hours a week back** (link: `/case-studies/terry-admin-hours/`, last line)
+```
+Terry runs a one-man electrical business. Like most owners that size, he was also the one quoting, invoicing and chasing, on top of the work itself.
+
+Flow State has helped him save over 10 hours a week of admin.
+
+How it started: one look at where the time goes, then the first helper on the job eating the most hours. Then the next one.
+```
+Sources: D53 (Terry named, "over 10 hours a week"), case-study page wording.
+
+**li-06: Has your automation quietly stopped?** (link: `/blog/when-automations-break-silently/`, in the first comment)
+```
+How do you know an automation has quietly stopped working?
+
+Jordan Statham has been automating his own electrical business for about five years. In his new post he covers failing loudly, a daily green, orange or red report, and what has actually broken in his business.
+
+Link in the comments.
+```
+Sources: post 6 (D66) description and card; "about five years" as on `/case-studies/35-hours-a-week-back/`.
+
+**li-07: Dry Electrical, the whole job view** (link: `/case-studies/dry-electrical/`, last line)
+```
+Dry Electrical's jobs are specialised. The gap was the manual admin around them, and a clear view of which jobs were in progress and what came next.
+
+Flow State automated that job management. Now the system shows every job in progress and its next stage, so the chasing sits with the system instead of a person.
+
+And they kept the software they already use.
+```
+Sources: D53 (Dry Electrical named), case-study page wording.
+
+**li-08: Before the break** (link: `/blog/key-person-risk-in-ai-automations/`, in the first comment)
+```
+Before the Christmas break, one question: if the person who built your automations left tomorrow, would they keep running?
+
+Jordan Statham on the records, backup person and handover that keep a trade business's automations running without the builder.
+
+Link in the comments. Have a good break.
+```
+Sources: post on key-person risk, description and card.
+
+**li-09: Leck Electricals, AI every day** (link: `/case-studies/leck-electricals/`, last line)
+```
+Leck Electricals came to Flow State for the AI foundation. The owner now uses AI every day, most of all for quoting.
+
+A quote comes in as a draft. He checks the scope, quantities and prices, and approves it before the customer sees it.
+
+The foundation: accounts in the owner's name, job software and Xero connected, and the AI given the prices, rules and processes.
+```
+Sources: D53 (Leck Electricals named), case-study page wording. No setup time stated, to keep it off figures.
+
+**li-10: Your data** (link: `/questions/`, last line)
+```
+"Does the AI learn from my business data?"
+
+The business AI plans Flow State sets up don't train on your data by default. And everything runs on your own accounts.
+```
+Sources: D51 (exact wording kept, "by default"), D39 (runs on your own accounts).
+
+**li-11: 35 hours a week back** (link: `/case-studies/35-hours-a-week-back/`, last line)
+```
+Jordan Statham's electrical business, Conduction Company, now runs fully through AI. He gets over 35 hours a week of manual admin back.
+
+It's not a client. It's the proving ground: new tools are tried there before they go into a client's business. It runs on Simpro, and the AI pulls supplier pricing into his catalogue and builds pre-builds.
+```
+Sources: D54 (c), D42 (Jordan's own business, not a client), D24, case-study page wording.
+
+**li-12: What stays with you** (link: `/guides/ai-for-builders-nz/`, last line; Tue 15 Dec)
+```
+What should AI not do in a trade business?
+
+Leads, quotes, follow-up, emails and admin can all go to AI today, as long as it drafts and you approve. Two things stay with you: pricing jobs on its own, and signing off compliance paperwork.
+
+Anything it can't price gets marked CHECK. It never guesses a number.
+```
+Sources: D25(m), (a), (b), as gbp-07 (Ivan's Q9 wording, shortened).
+
+**li-13: Job software or AI? Both** (link: `/guides/job-software-or-custom-ai/`, last line; Thu 17 Dec)
+```
+Job software or custom AI? You don't have to pick.
+
+Your job software runs the job. Custom AI takes on the repetitive work around it, and works best connected to your job software, Xero and everything else.
+
+Xero and AroFlo have full API access. Tradify doesn't, so there the AI works through the browser, which is more fiddly and can break when Tradify changes its screens.
+```
+Sources: D14, D25(j), Q12, as gbp-09.
+
 ## Not covered here (held or needing Ivan)
 
 - Ivan's and Johan's personal LinkedIn headlines (D09): not drafted; ask if wanted.

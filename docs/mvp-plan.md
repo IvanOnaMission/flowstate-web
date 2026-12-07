@@ -10,7 +10,7 @@ owner: Johan
 supersedes: none
 ---
 
-The first cycle runs from the baseline (week of 2026-11-23) to the "after" run on 2026-12-21 (D20). Week-by-week tasks and owners live in `docs/plans/2026-11-30-end-to-end-plan.md` (December order from its "Independent mode" section, Johan 2026-11-30: Auckland moves to 14 Dec, row 3 to January; Johan 2026-12-04: Auckland to 7 Dec, D67); current state in `docs/status.md`.
+The first cycle runs from the baseline (week of 2026-11-23) to the "after" run on 2026-12-21 (D20). Week-by-week tasks and owners live in `docs/plans/2026-11-30-end-to-end-plan.md` (December order from its "Independent mode" section, Johan 2026-11-30: Auckland moves to 14 Dec, row 3 to January; Johan 2026-12-04: Auckland to 7 Dec, then released early on 4 Dec, D67); current state in `docs/status.md`.
 
 ## Scope
 
@@ -29,7 +29,8 @@ Out: what the brief lists under "Outside this brief"; plumbing and HVAC pages (D
 | date | milestone |
 |---|---|
 | 2026-11-23 to 27 | Baseline, decisions D01 to D47, answer pages live |
-| 2026-12-07 | Release: D51, D54, D55 site lines; blog post 2; Auckland page (moved from 14 Dec, D67) |
+| 2026-12-04 | Early release by hand (PR 154): Auckland page (moved from 14 Dec, D67), client examples (D53) |
+| 2026-12-07 | Release: D51, D54, D55 site lines; blog post 2 |
 | 2026-12-14 | Release: backlog row 1 (or its fallback guide) |
 | 2026-12-21 | Release: backlog row 4. "After" run |
 | January | Read the results; backlog row 3 and the next pages |

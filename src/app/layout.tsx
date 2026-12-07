@@ -104,9 +104,7 @@ export default function RootLayout({
             "@type": "Offer",
             name: "Business Essentials",
             url: `${site.url}/services/#business-essentials`,
-            price: "6000",
-            priceCurrency: "NZD",
-            description: "Business Essentials, the starting build, is NZ$6,000 with a 50% deposit. A monthly retainer after that is optional.",
+            description: "Business Essentials, the starting build, is priced by the size of the business and the scope. A monthly retainer after that is optional.",
           },
           ...(site.sameAs.length > 0 && { sameAs: site.sameAs }),
         }} />
