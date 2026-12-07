@@ -22,7 +22,7 @@ const faqs = [
   },
   {
     q: "How does getting started work?",
-    a: "A free call of about 30 minutes, then a plan if it is a fit. Business Essentials, the starting build, is NZ$6,000 with a 50% deposit. A retainer after that is optional. The foundation takes 2 to 3 days, then helpers are added one at a time.",
+    a: "A free call of about 30 minutes, then a plan if it is a fit. Business Essentials, the starting build, is priced by the size of the business and the scope. A retainer after that is optional. The foundation takes 2 to 3 days, then helpers are added one at a time.",
   },
   {
     q: "Who is it for?",

@@ -232,7 +232,7 @@ const faqs = [
   },
   {
     q: "What does Flow State cost, next to AI that is included?",
-    a: "Built-in AI is included with the app, or with a higher plan or add-on. Business Essentials, the Flow State starting build, is NZ$6,000 with a 50% deposit. A retainer after that is optional. The workbook and the PDF of over 100 automations are free after a short quiz.",
+    a: "Built-in AI is included with the app, or with a higher plan or add-on. Business Essentials, the Flow State starting build, is priced by the size of the business and the scope. A retainer after that is optional. The workbook and the PDF of over 100 automations are free after a short quiz.",
   },
 ] as const;
 
@@ -363,7 +363,7 @@ export default function Page() {
           <div className="mt-6 grid gap-4 md:grid-cols-2">
             {[
               ["Setup", "Switching on the assistant inside Fergus, Simpro or AroFlo is the vendor's own control. Flow State starts with a free 30-minute call and a plan, then a foundation of 2 to 3 days, then helpers one at a time. A bare ChatGPT or Claude subscription is faster still, and it stops at whatever you paste in."],
-              ["Cost", "Built-in AI is included, or a small add-on. Business Essentials is NZ$6,000 with a 50% deposit. A retainer after that is optional. You also pay the running cost of hosting and the AI. A chat subscription on its own is cheaper and does less."],
+              ["Cost", "Built-in AI is included, or a small add-on. Business Essentials is priced by the size of the business and the scope. A retainer after that is optional. You also pay the running cost of hosting and the AI. A chat subscription on its own is cheaper and does less."],
               ["Maintenance", "The vendor maintains the AI inside their app. A connected setup needs someone when a login, a file layout or an API changes. Flow State can do that on a retainer. Without one, changes are agreed as further work. Response times were not published."],
               ["Security and risk", "The business AI plans Flow State sets up do not train on your data by default, and the accounts are in the owner's name. The risk is the opposite of a narrow app: a connected assistant can see more, so a wrong draft or a wide permission can reach more tools. Customer-facing work stays a draft until the owner approves it."],
             ].map(([h, b]) => (
