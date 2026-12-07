@@ -55,7 +55,7 @@ Texts are in `docs/content/profile-copy-google-linkedin.md` (li-05 to li-13), ea
 
 From 19 Jan, two a week: the clips below if Ivan clears them, and the client videos from the acquisition plan.
 
-Link comments: li-06 and li-08 say "Link in the comments". LinkedIn can't schedule a comment, so someone adds it as the Flow State page soon after 7:30 on 16 and 21 Dec ("Read it here:" plus the UTM link). The 8:00 task doesn't do this yet.
+Link comments: li-06 and li-08 say "Link in the comments". LinkedIn can't schedule a comment, so the 8:00 task `linkedin-post-day-ask` adds it as the Flow State page on 16 and 21 Dec ("Read it here:" plus the UTM link; added to the task 2026-12-07). If the run reports it skipped or failed, Johan adds it by hand.
 
 ## Held clips to ask Ivan about (D57 covers only the first eight)
 

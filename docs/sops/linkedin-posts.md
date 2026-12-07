@@ -2,7 +2,7 @@
 title: SOP, LinkedIn post day
 purpose: What happens after a company-page post goes live: Johan's comment, the Slack ask to Ivan and Jordan with talking points, and the 6-hour check
 read_when: a LinkedIn post is scheduled or live, editing the LinkedIn scheduled tasks, writing a comment for the page's posts
-updated: 2026-12-06
+updated: 2026-12-07
 audience: [Johan, agents]
 status: active
 stability: changing
@@ -17,11 +17,11 @@ The company page reaches almost nobody on its own (25 followers, 0 new in 30 day
 | when (NZ time) | what | who |
 |---|---|---|
 | 7:30 | Post goes live on the company page (scheduled) | Johan schedules |
-| about 8:00 | Slack DM to Ivan and to Jordan: link, what the post says, three talking points and a repost draft (template below) | scheduled task `linkedin-post-day-ask` |
+| about 8:00 | If the post says "Link in the comments": a comment from the Flow State page, "Read it here:" plus the UTM link (below). Then the Slack DM to Ivan and to Jordan: link, what the post says, three talking points and a repost draft (template below) | scheduled task `linkedin-post-day-ask` |
 | any time before 13:30 | Johan comments from his own account (rules below) | Johan |
 | about 13:30 (6 hours after) | Check the post: who has commented or reposted, reactions, comments. Slack reminder to Ivan or Jordan if they haven't commented or reposted. Comment from Johan's account if he hasn't | scheduled task `linkedin-post-6h-check` |
 
-Johan approved the automated Slack DMs on 2026-12-06 ("send a automated slack message to Jordan and Ivan"), and the automated comment from his own account if he hasn't commented ("make sure to do it from my account"). That approval covers these two tasks and these templates only. Any other Slack message is still drafted first.
+Johan approved the automated Slack DMs on 2026-12-06 ("send a automated slack message to Jordan and Ivan"), and the automated comment from his own account if he hasn't commented ("make sure to do it from my account"). On 2026-12-07 Johan added the link comment from the Flow State page to the 8:00 task ("add the link comments to the 8:00 task"). That approval covers these two tasks and these templates only. Any other Slack message is still drafted first.
 
 ## How Alloy's team comments (read 2026-12-06)
 
@@ -54,6 +54,16 @@ Patterns that fit (adapt to the post, never copy word for word):
 - Question: "Curious what other sparkies do here: do you quote on site or that night at the table?"
 - Builder's view: "The CHECK line is my favourite part to set up. It's the bit that makes owners trust the drafts."
 - Point to the job: "This is the one I'd start with if quotes stack up over the weekend."
+
+## Link comment (posted by `linkedin-post-day-ask`)
+
+Only on posts whose text says "Link in the comments" (li-06 and li-08 so far). Posted as the Flow State page, not as Johan; the task checks the "commenting as" avatar is the page logo and posts nothing if it can't switch. Skipped if the page has already left a link comment. Text, exactly:
+
+```
+Read it here: https://flowstate.net.nz<path>?utm_source=linkedin&utm_medium=social&utm_campaign=li-post&utm_content=<id>
+```
+
+The path is the one in the post's heading in `docs/content/profile-copy-google-linkedin.md` ("link: ..., in the first comment"). This is the one exception to "no links" in the comment rules above.
 
 ## Slack DM to Ivan and Jordan (sent by `linkedin-post-day-ask`)
 
