@@ -55,7 +55,7 @@ Answered 2026-11-30 (Slack DM, `docs/interviews/ivan-answers-2026-11-30.md`): Jo
 
 Answered 2026-11-30 13:33 (Slack DM, `docs/interviews/ivan-answers-2026-11-30-followup.md`, logged 2026-12-01): the three clients may be named and "over 10 hours a week" may go public (D53 settled); it helps across the business, not only quoting, and can chase overdue invoices; no ServiceM8 or AroFlo builds yet; trades so far are electrical, plus a welding company (D59). Not answered: how invoices are chased, and whether a client has had it done (row 8).
 
-Open since 2026-12-07 (from Ivan's 5 to 7 Dec merges to `main`, see Changes; nothing sent yet, Johan to send):
+Open since 2026-12-07 (from Ivan's 5 to 7 Dec merges to `main`, see Changes; sent to Ivan by Slack DM 2026-12-07, Johan's go, "yes, send it"; waiting for his answers):
 1. Prices: the site now shows "Business Essentials is NZ$6,000 with a 50% deposit" on `/ai-automation-cost/`, `/ai-consultant-for-trades-nz/`, `/ai-for-tradies-nz/`, `/built-in-ai-vs-connected-ai/` and in the site-wide schema (`Offer`, `src/app/layout.tsx`). D06 (Ivan, settled) says no prices on the site, and D45 keeps Flow State's own prices off every page. Is the NZ$6,000 figure and the 50% deposit set and meant to be public, replacing D06?
 2. "Six years" or "five years": D13 sources "six years" (Ivan, 25 Nov); the site now says five years everywhere (PR 169 checked that none still says six). Which is right?
 3. New claim on `/ai-by-business-size/`: "about a year of work from one-man bands up to 60-person companies". Can it stay, and what's its source?
