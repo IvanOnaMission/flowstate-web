@@ -7,12 +7,12 @@ import CallButton from "@/components/CallButton";
 import Reveal from "@/components/Reveal";
 import Rail from "@/components/Rail";
 import JordanDifferentiator from "@/components/JordanDifferentiator";
-import { callPromise, rungs, site } from "@/lib/site";
+import { callPromise, rungs } from "@/lib/site";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/" },
-  title: { absolute: `AI Automation & Admin Helpers for NZ Electricians | ${site.name}` },
-  description: "AI automation for NZ electricians. Flow State builds admin helpers around the tools you already use. Free 30-minute call, then a plan if it's a fit.",
+  title: { absolute: "AI consultant for NZ electricians and trades | Flow State" },
+  description: "Flow State builds AI automation for NZ electricians and other trades, around the tools you already use. A free 30-minute call, with no pitch deck.",
 };
 
 /**
@@ -316,6 +316,12 @@ export default function Home() {
               <CallButton tone="atlantic" />
               <span className="text-small text-[rgba(6,40,61,.75)]">{callPromise}</span>
             </div>
+            <p className="mt-6 flex flex-wrap gap-x-6 gap-y-2 text-[1rem] font-semibold">
+              <Link className="inline-flex min-h-11 items-center underline decoration-hair underline-offset-4 hover:decoration-atlantic" href="/ai-for-trades-businesses/">AI for trades</Link>
+              <Link className="inline-flex min-h-11 items-center underline decoration-hair underline-offset-4 hover:decoration-atlantic" href="/ai-by-business-size/">AI by business size</Link>
+              <Link className="inline-flex min-h-11 items-center underline decoration-hair underline-offset-4 hover:decoration-atlantic" href="/ai-for-electricians/">AI for tradies in NZ</Link>
+              <Link className="inline-flex min-h-11 items-center underline decoration-hair underline-offset-4 hover:decoration-atlantic" href="/blog/fergus-ai-whats-still-manual/">Fergus AI</Link>
+            </p>
           </Reveal>
           <figure className="v4-gold__card">
             <img

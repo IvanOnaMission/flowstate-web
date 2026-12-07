@@ -6,14 +6,29 @@ Flow State (flowstate.net.nz) builds AI helpers around the software a trade busi
 
 The trading name is Flow State, two words. It is not related to other businesses with a similar name.
 
+Last updated: 2026-12-07
+
 ## Answers
 
 - [Questions NZ tradies ask about AI automation](https://flowstate.net.nz/questions/): short answers on cost, quoting, follow-up, reviews, phone answering, job software and getting started
-- [What AI automation costs](https://flowstate.net.nz/ai-automation-cost/)
+- [AI automation NZ: cost and what's included](https://flowstate.net.nz/ai-automation-cost/)
 - [Simpro automation for NZ electrical contractors](https://flowstate.net.nz/simpro-automation/)
-- [Fergus automation for NZ trade businesses](https://flowstate.net.nz/fergus-automation/)
+- [Fergus API: what it can and can't do](https://flowstate.net.nz/fergus-automation/)
+- [Built-in AI vs connected external AI](https://flowstate.net.nz/built-in-ai-vs-connected-ai/): Fergus, Simpro, AroFlo, ServiceM8, Tradify and Xero AI work inside their own apps; Flow State connects a general AI to the tools around them
 - [AI quote and lead follow-up for NZ tradies](https://flowstate.net.nz/quote-and-lead-follow-up/)
-- [AI automation for Auckland trade businesses](https://flowstate.net.nz/ai-automation-auckland/): Flow State is based in Auckland; one Auckland electrical business (Jordan Statham's own) runs fully automated through Simpro
+- [AI automation for Auckland trade businesses](https://flowstate.net.nz/ai-automation-auckland/): Flow State is based in Auckland; Jordan Statham's own electrical business automates much of its admin with AI, and it runs on Simpro
+- [AI use cases for trades](https://flowstate.net.nz/ai-use-cases-for-trades/)
+- [AI consultant for NZ trades](https://flowstate.net.nz/ai-consultant-for-trades-nz/)
+- [AI for trades](https://flowstate.net.nz/ai-for-trades-businesses/): the repeated admin for any NZ trade business
+- [AI for trade businesses at every size](https://flowstate.net.nz/ai-by-business-size/): how the admin problem changes from a one-man band to a large office
+- [AI for sole trader electricians in NZ](https://flowstate.net.nz/ai-for-sole-traders/)
+- [AI when a trade business hires its first admin](https://flowstate.net.nz/ai-for-a-first-admin-hire/)
+- [AI for a trade office with 2 to 4 admin staff](https://flowstate.net.nz/ai-for-a-growing-office/)
+- [AI for a trade office with 5 or more admin staff](https://flowstate.net.nz/ai-for-five-plus-admin/)
+- [AI for a trade office with 10 or more admin staff](https://flowstate.net.nz/ai-for-ten-plus-admin/): the dollar figure on this page is a worked example the reader fills in, not a result
+- [AI for NZ tradies](https://flowstate.net.nz/ai-for-tradies-nz/): the map of pages. Electricians are on /ai-for-electricians/
+- [Jordan Statham](https://flowstate.net.nz/jordan-statham/)
+- [35 hours a week back](https://flowstate.net.nz/case-studies/35-hours-a-week-back/)
 - [AI for NZ electricians](https://flowstate.net.nz/ai-for-electricians/)
 - [Best AI tools for NZ electricians (2026 guide)](https://flowstate.net.nz/guides/best-ai-tools-for-nz-electricians/)
 - [Terry: over 10 hours a week of admin](https://flowstate.net.nz/case-studies/terry-admin-hours/)
@@ -24,7 +39,11 @@ The trading name is Flow State, two words. It is not related to other businesses
 ## Blog
 
 - [Blog: posts from people in the trades on AI for NZ trade businesses](https://flowstate.net.nz/blog/)
-- [Is an AI receptionist any use to a tradie?](https://flowstate.net.nz/blog/ai-receptionist-for-tradies/): Jordan Statham on running one in his own electrical business
+- [An AI answering service for tradies and electricians](https://flowstate.net.nz/ai-receptionist-for-tradies/): Jordan Statham on running one in his own electrical business. The old blog URL redirects here
+- [Fergus AI: what it does and what a trades office still does](https://flowstate.net.nz/blog/fergus-ai-whats-still-manual/): Fergus's own pages, last checked 7 December 2026
+- [Simpro AI: what an electrical office should switch on first](https://flowstate.net.nz/blog/simpro-ai-what-to-switch-on/): Simpro's own pages, last checked 7 December 2026
+- [ServiceM8 AI: what it does and what's still manual](https://flowstate.net.nz/blog/servicem8-ai-whats-still-manual/): ServiceM8's own pages, last checked 7 December 2026
+- [Tradify AI: what it does and what a trades office still does](https://flowstate.net.nz/blog/tradify-ai-whats-still-manual/): Tradify's own pages, last checked 7 December 2026
 
 ## Guides
 

@@ -11,6 +11,8 @@ export default function Page() {
     <CaseStudy
       eyebrow="Jordan's own business"
       title={title}
+      path={path}
+      author="jordan"
       outcomes={[
         "Over 35 hours a week of manual admin back",
         "Quotes come back almost fully built",
