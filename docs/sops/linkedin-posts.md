@@ -2,7 +2,7 @@
 title: SOP, LinkedIn post day
 purpose: What happens after a company-page post goes live: Johan's comment, the Slack ask to Ivan and Jordan with talking points, and the 6-hour check
 read_when: a LinkedIn post is scheduled or live, editing the LinkedIn scheduled tasks, writing a comment for the page's posts
-updated: 2026-12-07
+updated: 2026-12-08
 audience: [Johan, agents]
 status: active
 stability: changing
@@ -57,7 +57,7 @@ Patterns that fit (adapt to the post, never copy word for word):
 
 ## Link comment (posted by `linkedin-post-day-ask`)
 
-Only on posts whose text says "Link in the comments" (li-06 and li-08 so far). Posted as the Flow State page, not as Johan; the task checks the "commenting as" avatar is the page logo and posts nothing if it can't switch. Skipped if the page has already left a link comment. Text, exactly:
+Only on posts whose text says "Link in the comments" (li-06 and li-08 so far). This covers every future post that says it too, with no change to the task: write "Link in the comments" in the post and put the link in its heading in `docs/content/profile-copy-google-linkedin.md` or `docs/content/linkedin-clips.md` as "(link: `/path/`, in the first comment)". Posted as the Flow State page, not as Johan; the task checks the "commenting as" avatar is the page logo and posts nothing if it can't switch. Skipped if the page has already left a link comment. Text, exactly:
 
 ```
 Read it here: https://flowstate.net.nz<path>?utm_source=linkedin&utm_medium=social&utm_campaign=li-post&utm_content=<id>
