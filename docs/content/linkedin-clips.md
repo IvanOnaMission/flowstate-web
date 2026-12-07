@@ -305,19 +305,19 @@ Johan's picks, 2026-11-30: eight clips, posted across two weeks in the order bel
 | 6 | li-v06 | Talk 06 Solar proposals in 20 minutes | talk-06-solar-proposals-in-20-minutes.mp4 | end card | pass | scheduled | 2026-12-09 | `/simpro-automation/` | |
 | 7 | li-v08 | Talk 20 Getting started with AI | talk-20-getting-started-with-ai.mp4 | end card | pass | scheduled | 2026-12-10 | `/fergus-automation/` | |
 | 8 | li-v17 | Interview 09 Advice on getting started | interview-09-advice-on-getting-started.mp4 | "Flowstate" name card patched (D43), makeover card replaced | pass | scheduled | 2026-12-11 | `/contact/` | |
-| | li-v03 | Talk 11 Quotes built from the inbox | talk-11-quotes-built-from-the-inbox.mp4 | end card | pass | planned | 2027-01-21 | `/ai-quoting-for-electricians/` | |
+| | li-v03 | Talk 11 Quotes built from the inbox | talk-11-quotes-built-from-the-inbox.mp4 | end card | pass | scheduled | 2027-01-21 | `/ai-quoting-for-electricians/` | |
 | | li-v04 | Talk 07 100 pre-builds from two prompts | talk-07-100-pre-builds-from-two-prompts.mp4 | end card | pass | held | | `/simpro-automation/` | |
 | | li-v07 | Talk 18 Systems before automation | talk-18-systems-before-automation.mp4 | end card | pass | held | | `/services/` | |
 | | li-v09 | Talk 19 Go to Ivan | talk-19-go-to-ivan.mp4 | end card | pass | held | | `/contact/` | |
 | | li-v10 | Interview 08 Quotes built on the drive back | interview-08-quotes-built-on-the-drive-back.mp4 | "Flowstate" name card patched (D43), makeover card replaced, "95%" card covered | pass | held | | `/ai-quoting-for-electricians/` | |
 | | li-v11 | Interview 19 Taking a week off | interview-19-taking-a-week-off.mp4 | "Flowstate" name card patched (D43), makeover card replaced | pass | held | | `/services/` | |
-| | li-v13 | Interview 17 Finding time to start | interview-17-finding-time-to-start.mp4 | "Flowstate" name card patched (D43), makeover card replaced | pass | planned | 2027-02-02 | `/contact/` | |
+| | li-v13 | Interview 17 Finding time to start | interview-17-finding-time-to-start.mp4 | "Flowstate" name card patched (D43), makeover card replaced | pass | scheduled | 2027-02-02 | `/contact/` | |
 | | li-v14 | Interview 14 Faster answers for customers | interview-14-faster-answers-for-customers.mp4 | "Flowstate" name card patched (D43), makeover card replaced | pass | held | | `/ai-quoting-for-electricians/` | |
 | | li-v15 | Interview 18 Systems before scaling | interview-18-systems-before-scaling.mp4 | "Flowstate" name card patched (D43), makeover card replaced | pass | held | | `/services/` | |
 | | li-v18 | Interview 12 Small tasks, automated | interview-12-process-for-customer-calls.mp4 | "Flowstate" name card patched (D43), opening cut, makeover card replaced | pass | held | | `/quote-and-lead-follow-up/` | |
 | | li-v19 | Interview 04 Small efficiencies add up | interview-04-small-efficiencies-add-up.mp4 | opening cut, makeover card replaced | pass | held | | `/services/` | |
-| | li-v20 | Talk 16 Admin staff don't need to learn AI | talk-16-admin-staff-dont-need-to-learn-ai.mp4 | opening line cut | pass | planned | 2027-01-28 | `/services/` | |
-| | li-v21 | Talk 05 The regulations agent | talk-05-the-regulations-agent.mp4 | one swear dipped | pass | planned | 2027-01-26 | `/ai-for-electricians/` | |
+| | li-v20 | Talk 16 Admin staff don't need to learn AI | talk-16-admin-staff-dont-need-to-learn-ai.mp4 | opening line cut | pass | scheduled | 2027-01-28 | `/services/` | |
+| | li-v21 | Talk 05 The regulations agent | talk-05-the-regulations-agent.mp4 | one swear dipped | pass | scheduled | 2027-01-26 | `/ai-for-electricians/` | |
 | | li-v22 | Talk 03 From advisor to worker | talk-03-from-advisor-to-worker.mp4 | one swear dipped | pass | held | | `/questions/` | |
 | | li-v23 | Talk 15 Overheads cut in one weekend | talk-15-overheads-cut-in-one-weekend.mp4 | one swear dipped, "$" card replaced | pass | held | | `/ai-automation-cost/` | |
 | | li-v24 | Talk 02 AI is the new power drill | talk-02-ai-is-the-new-power-drill.mp4 | five swears dipped; Johan listens first | pass; listen to dips | held | | `/questions/` | |

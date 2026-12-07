@@ -58,7 +58,7 @@ Texts are in `docs/content/profile-copy-google-linkedin.md` (li-05 to li-13), ea
 | li-v20 | Thu 28 Jan | Clip: admin staff don't need to learn AI (D68) | `/services/` |
 | li-v13 | Tue 2 Feb | Clip: finding time to start (D68) | `/contact/` |
 
-The four clips are planned, not yet scheduled: the video files (21 to 72 MB) are too big for the browser tool's upload, so Johan schedules them by hand from `flowstate-clips/out/`, with the texts in `docs/content/linkedin-clips.md`, at 7:30 am. After that, two a week: more D68 clips and the client videos from the acquisition plan.
+The four clips were scheduled on the page 2026-12-08 at 7:30 am (Johan's go), checked in LinkedIn's scheduled list. The browser upload takes 10 MB at most, so each went up as a 720x1280 copy just under 10 MB (two-pass H.264, AAC 128k) made from the `flowstate-clips/out/` file; the originals are unchanged. li-v03's on-screen card says "Quoting now takes a tenth of the time" (Jordan's own business, cleared with the clip under D68). After that, two a week: more D68 clips and the client videos from the acquisition plan.
 
 Link comments: li-06 and li-08 say "Link in the comments". LinkedIn can't schedule a comment, so the 8:00 task `linkedin-post-day-ask` adds it as the Flow State page on 16 and 21 Dec ("Read it here:" plus the UTM link; added to the task 2026-12-07). If the run reports it skipped or failed, Johan adds it by hand.
 
