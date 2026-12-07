@@ -1,17 +1,17 @@
 import AnswerPage, { answerMetadata } from "@/components/AnswerPage";
 
-// Ivan's answers Q1 to Q3 (docs/content/answers-batch-1.md). The NZ$6,000 Business Essentials price is the one published figure.
+// Ivan's answers Q1 to Q3 (docs/content/answers-batch-1.md). No Flow State price is published (D06; Ivan, 7 Dec: "you can remove the price from the site").
 // Exception: the last line of "Is AI worth it for a business with 1 to 5 staff?" is an added referral to Jordan's post, not Ivan's answer (docs/plans/2026-12-02-blog-post-5.md).
 const page = {
   title: "AI automation NZ: cost and what's included",
-  description: "AI automation in NZ starts with a free call. Business Essentials is NZ$6,000 with a 50% deposit. One-off automations are available. A retainer is optional.",
+  description: "AI automation in NZ starts with a free call. The price is set by the size of your business and the scope, from what the problem is costing you. One-off automations are available. A retainer is optional.",
   path: "/ai-automation-cost/",
   sections: [
     {
       q: "What does AI automation cost in NZ?",
       a: [
-        "The published starting price is Business Essentials at NZ$6,000, with a 50% deposit. A monthly retainer after that is optional. One-off automations are available too: Flow State agrees the scope and the rate before that work starts, and a retainer is not required.",
-        "That is the only Flow State price on this page. Hosting and the AI tools themselves are your own running costs, on top of the build.",
+        "Flow State doesn't publish a fixed price. Business Essentials, the starting build, is priced by the size of the business and the scope, from what the problem is costing you. A monthly retainer after that is optional. One-off automations are available too: Flow State agrees the scope and the rate before that work starts, and a retainer is not required.",
+        "Hosting and the AI tools themselves are your own running costs, on top of the build.",
       ],
     },
     {
@@ -31,7 +31,7 @@ const page = {
     {
       q: "How much does AI automation cost for a small trade business in NZ?",
       a: [
-        "Business Essentials, the starting build, is NZ$6,000 with a 50% deposit. A monthly retainer after that is optional. Further work is still priced from what the problem is costing you: one fee up front, or a monthly retainer if you want Flow State to maintain it and build more over time.",
+        "Business Essentials, the starting build, is priced by the size of the business and the scope. A monthly retainer after that is optional. Further work is also priced from what the problem is costing you: one fee up front, or a monthly retainer if you want Flow State to maintain it and build more over time.",
         "See [AI for NZ electricians](/ai-for-electricians/) and [Business Essentials](/services/#business-essentials).",
         "The price comes down to the size of the business and how much work you want done, and Flow State works it out from what the problem is costing you. If someone's losing five hours a week to quoting, that's the number Flow State starts from, and the build has to pay for itself off that. On top of that you pay your own running costs for hosting and AI.",
         "It starts with a free 30-minute call. If it's a fit, Flow State builds a custom implementation plan, and you and Flow State agree the scope and rate before any build starts.",

@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/services/" },
   openGraph: { url: "/services/", images: ["/assets/hero/workshop-hook.jpg"] },
   title: "Services",
-  description: "Flow State services for NZ trade businesses. Business Essentials is NZ$6,000 with a 50% deposit. One-off automations are available, and a retainer is optional.",
+  description: "Flow State services for NZ trade businesses. Business Essentials is priced by the size of the business and the scope. One-off automations are available, and a retainer is optional.",
 };
 
 export default function Page() {
@@ -20,7 +20,7 @@ export default function Page() {
         <article className="max-w-[52rem]">
           <p className="eyebrow mb-5 text-atlantic">{"How it works"}</p>
           <h1 className="h-hero max-w-[18ch] text-ink">{"Flow State services"}</h1>
-          <p id="business-essentials" className="mt-5 max-w-measure text-[1.0625rem] font-semibold leading-relaxed text-ink">{"Business Essentials, the starting build, is NZ$6,000 with a 50% deposit. A retainer after that is optional. One-off automations are available, with the scope and rate agreed before that work starts."}</p>
+          <p id="business-essentials" className="mt-5 max-w-measure text-[1.0625rem] font-semibold leading-relaxed text-ink">{"Business Essentials, the starting build, is priced by the size of the business and the scope, from what the problem is costing you. A retainer after that is optional. One-off automations are available, with the scope and rate agreed before that work starts."}</p>
           <JordanDifferentiator embedded />
           <p className="mt-5 max-w-measure text-[1.0625rem] leading-relaxed text-mute">{"Flow State builds and configures AI around your team’s processes, business knowledge and existing tools. That helps reduce repetitive work, bring information together and keep work moving between people and systems."}</p>
           <p className="mt-5 max-w-measure text-[1.0625rem] leading-relaxed text-mute">{"Flow State starts by finding where AI could make the biggest difference, whether you work in industrial, commercial or residential electrical. It works out what your business needs most and what comes first, then picks the AI that suits it."}</p>

@@ -2,7 +2,7 @@
 title: Status
 purpose: Current phase, this week's focus, blockers and recent changes
 read_when: starting a session, planning the week
-updated: 2026-12-07
+updated: 2026-12-08
 audience: [Ivan, Johan, agents]
 status: active
 stability: changing
@@ -55,12 +55,9 @@ Answered 2026-11-30 (Slack DM, `docs/interviews/ivan-answers-2026-11-30.md`): Jo
 
 Answered 2026-11-30 13:33 (Slack DM, `docs/interviews/ivan-answers-2026-11-30-followup.md`, logged 2026-12-01): the three clients may be named and "over 10 hours a week" may go public (D53 settled); it helps across the business, not only quoting, and can chase overdue invoices; no ServiceM8 or AroFlo builds yet; trades so far are electrical, plus a welding company (D59). Not answered: how invoices are chased, and whether a client has had it done (row 8).
 
-Open since 2026-12-07 (from Ivan's 5 to 7 Dec merges to `main`, see Changes; sent to Ivan by Slack DM 2026-12-07, Johan's go, "yes, send it"; waiting for his answers):
-1. Prices: the site now shows "Business Essentials is NZ$6,000 with a 50% deposit" on `/ai-automation-cost/`, `/ai-consultant-for-trades-nz/`, `/ai-for-tradies-nz/`, `/built-in-ai-vs-connected-ai/` and in the site-wide schema (`Offer`, `src/app/layout.tsx`). D06 (Ivan, settled) says no prices on the site, and D45 keeps Flow State's own prices off every page. Is the NZ$6,000 figure and the 50% deposit set and meant to be public, replacing D06?
-2. "Six years" or "five years": D13 sources "six years" (Ivan, 25 Nov); the site now says five years everywhere (PR 169 checked that none still says six). Which is right?
-3. New claim on `/ai-by-business-size/`: "about a year of work from one-man bands up to 60-person companies". Can it stay, and what's its source?
-4. December's new-page cap (D30, four a month; the Auckland page was a fifth, D67): Ivan's PRs added about 18 more new URLs. An exception for these, or does D30 change?
-5. Going forward: should site PRs go into `staging` (D47), or will Ivan's PRs keep going straight to `main`?
+Answered 2026-12-07 17:27 (Ivan, Slack DM) and applied 2026-12-08 (D70 to D74): the price comes off the site (D70, removed in the PR that records this); "five years" is right (D71, replaces D13's six); the `/ai-by-business-size/` line stays, but his reply is ambiguous about which client has about 60 people, so none is named (D72); the 5 to 7 Dec pages stay for now as a one-off D30 exception (D73); site PRs go to `staging` first, his included (D74).
+
+Still open: which client is the 60-person business (D72), only if a page needs to name it.
 
 The Actions setting is on (the 1 Dec release opened and merged PR 123 itself).
 
@@ -73,6 +70,7 @@ Thanks Ivan, all logged.
 3. When you have a minute: a prospect asks "does it only do quoting, or can it help with emails and invoicing too?" What do you tell them? And have we built on ServiceM8 or AroFlo, chased overdue invoices for anyone, and which trades have we built for so far?
 
 ## Changes since last update
+2026-12-08: Ivan's answers applied (Johan's go, "Yes, apply them"): D70 to D74 in `decisions.md`, D13's "six years" marked replaced by D71. The NZ$6,000 / 50% deposit lines removed from `/ai-automation-cost/`, `/ai-consultant-for-trades-nz/`, `/ai-for-tradies-nz/`, `/built-in-ai-vs-connected-ai/`, `/questions/`, `/services/` and the schema `Offer`; pages now say the build is priced by business size and scope (D06's wording). Client-only `/private/p/` offer pages untouched. PR into staging, out with the Mon 14 Dec release unless released early.
 2026-12-08: Johan confirmed Ivan agreed to the tags ("Tags yes") and that D68 covers the 16 tracker clips only ("16 only"): D69 now settled, original unverified; the judge review's two user-confirmable conditions are met. No scheduled post needs a tag yet: Dry Electrical and Leck Electricals have no LinkedIn page, and none of the scheduled posts is about Fergus or Simpro.
 2026-12-07: Ivan cleared the 16 held clips, Johan picks which and when (D68, settled, original unverified: reported by Johan). li-v03, li-v21, li-v20 and li-v13 planned for 21, 26, 28 Jan and 2 Feb; Johan schedules them by hand (the files are too big for the browser upload). Tags proposed as D69 on Johan's go, waiting on Ivan's agreement being confirmed; Dry Electrical and Leck Electricals have no LinkedIn page. Judge review: upheld with conditions; conditions 2, 3 and 5 checked met by a fresh reviewer, 1 and 4 are Johan's to confirm.
 2026-12-07: LinkedIn per-post analytics read from the Content tab (Export still hangs; table copied to `docs/data/2026-12/linkedin-posts-2026-12-07.md`): 119 impressions 6 Nov to 5 Dec; li-v12 (first post with the Slack ask) has the most reactions (2) and comments (2). AGENTS.md row added for `docs/sops/linkedin-posts.md` (Johan's OK; judge review upheld).

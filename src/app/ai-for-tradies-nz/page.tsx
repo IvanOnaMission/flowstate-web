@@ -100,7 +100,7 @@ const sections = [
   {
     href: "/services/#business-essentials",
     title: "Business Essentials",
-    body: "The starting build is NZ$6,000 with a 50% deposit. A retainer after that is optional. A free call comes first.",
+    body: "The starting build is priced by the size of the business and the scope, from what the problem is costing you. A retainer after that is optional. A free call comes first.",
   },
 ] as const;
 

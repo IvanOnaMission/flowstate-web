@@ -2,15 +2,17 @@
 title: Proposed context updates after Ivan's 5 to 7 Dec merges
 purpose: Decision-log rows and doc changes to apply once Ivan answers, so decisions.md matches what's live
 read_when: Ivan answers the 2026-12-07 questions in status.md, or editing decisions.md
-updated: 2026-12-07
+updated: 2026-12-08
 audience: [Johan, agents]
-status: proposed
+status: done
 stability: changing
 owner: Johan
 supersedes: none
 ---
 
 Ivan merged PRs 159 to 172 straight into `main` (5 to 7 Dec). Some of the live copy differs from settled decisions. `decisions.md` is edited by proposal only (AGENTS.md), and a row can only be marked settled when Ivan's own words decide it. So nothing here is applied yet. Each row waits on the matching question in `docs/status.md` (Questions for Ivan, 2026-12-07). Changing a settled decision needs an independent review (judge-review) before it is merged.
+
+Outcome (2026-12-08): Ivan answered on 2026-12-07 (Slack DM). Applied as D70 to D74, not D68 to D72, because PR 178 took D68 and D69 first. D68 here became D70 (price removed, D06 stands, not replaced), D69 became D71 (five years), D70 became D72, D71 became D73, D72 became D74.
 
 ## Proposed rows (numbers taken when applied)
 
