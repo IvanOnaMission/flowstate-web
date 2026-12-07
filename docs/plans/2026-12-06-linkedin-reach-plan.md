@@ -30,7 +30,7 @@ The posts have gone out to an audience that isn't the target. Seven posts in the
 2. **Reactions and comments in the first hour** from Ivan, Jordan and Johan.
 3. **Follow invites to the right people.** The page's monthly invite credits go to Ivan's and Jordan's NZ trade contacts (electricians, plumbers, builders, wholesalers), not to tech contacts. Owner: Ivan or Jordan, since invites go to their own connections.
 4. **Comment on trade posts.** Ten minutes a week as the page or as Ivan on posts by Master Electricians NZ, wholesalers, Fergus and Simpro.
-5. **Tag Fergus and Simpro** in posts about them, and clients in their case-study posts, once Ivan agrees to the tag (naming is cleared by D53; a tag also notifies them). Proposed as D69 on Johan's go, 2026-12-07; waits on Ivan's agreement being confirmed. Checked 2026-12-07: Dry Electrical and Leck Electricals have no LinkedIn page to tag.
+5. **Tag Fergus and Simpro** in posts about them, and clients in their case-study posts, once Ivan agrees to the tag (naming is cleared by D53; a tag also notifies them). Cleared by D69 (Ivan's agreement confirmed by Johan, 2026-12-08). Checked 2026-12-07: Dry Electrical and Leck Electricals have no LinkedIn page to tag.
 6. **Link test.** li-05 and li-07 carry the link in the post's last line, as before; li-06 and li-08 put it in the first comment. Compare impressions when Johan exports them.
 7. **Measure weekly.** Every Monday: followers, new followers, NZ share, impressions and clicks for last week's posts, and `utm_source=linkedin` visits once site analytics exist. One line in `docs/status.md`.
 
