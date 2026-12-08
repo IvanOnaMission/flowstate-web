@@ -26,7 +26,7 @@ Flow State (flowstate.net.nz) builds AI automation for NZ trade businesses. Joha
 | `docs/sweeps/` | Dated monthly checks (index check, visibility sweep) | the monthly sweep, indexing questions | changing | direct |
 | `docs/data/` | Raw exports by month (Search Console, Bing, autocomplete) | scoring the backlog, checking an evidence line | stable | propose (new months are added directly) |
 | `.claude/agents/flowstate-seo.md`, `.claude/commands/seo-interview.md`, `.claude/commands/seo-draft.md` | SEO agent rules, the interview command and the post formatter | research or drafting sessions, running an interview, formatting a post | stable | propose |
-| Jordan's SEO plan (tasks T1...), Project only | Original plan and task ids | checking task ids or original scope | stable | propose (owned by Jordan, not edited here) |
+| Jordan's SEO plan: his SEO report in Slack #mktg-seo, 2026-11-10 ([message](https://flowstatelab.slack.com/archives/C0CEPPXUK8U/p1794258788673839), linked, never copied here, D29), the source of the plan's scope; the task ids (T1...) are in the Claude Team Project version | Original scope; task ids | checking task ids or original scope | stable | propose (owned by Jordan, not edited here) |
 | Jordan's playbook: `marketing/seo/claude-seo-aio-playbook.md` in the private repo `IvanOnaMission/flowstate-business` (linked, never copied here: this repo is public, D29) | Full method for SEO and AI-answer work: agent setup, question data, interview, page rules, Google profile, measurement, mistakes log. Where it differs from our decisions, see D29 to D35 | planning pages, the Google profile, measurement or the monthly sweep | stable | propose (owned by Jordan, not edited here) |
 
 ## Rules
