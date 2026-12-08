@@ -57,7 +57,7 @@ Answered 2026-11-30 13:33 (Slack DM, `docs/interviews/ivan-answers-2026-11-30-fo
 
 Answered 2026-12-07 17:27 (Ivan, Slack DM) and applied 2026-12-08 (D70 to D74): the price comes off the site (D70, removed in the PR that records this); "five years" is right (D71, replaces D13's six); the `/ai-by-business-size/` line stays, but his reply is ambiguous about which client has about 60 people, so none is named (D72); the 5 to 7 Dec pages stay for now as a one-off D30 exception (D73); site PRs go to `staging` first, his included (D74).
 
-Still open: which client is the 60-person business (D72), only if a page needs to name it. TradeFlow (2 Dec reply to the editorial email): it offers a link only through a paid affiliate arrangement, a commission on each customer it refers; whether to take it up is a budget call for Ivan; nothing is replied until he decides. Its editor asked for a personal reply, so Johan writes it himself.
+Still open: which client is the 60-person business (D72), only if a page needs to name it. TradeFlow (2 Dec reply to the editorial email): it offers a link only through a paid affiliate arrangement, a commission on each customer it refers; whether to take it up is a budget call for Ivan, asked by Slack DM on 2026-12-08 (Johan's go: take it up, say no and stay on their radar, or leave it for now); nothing is replied until he decides. Its editor asked for a personal reply, so Johan writes it himself.
 
 The Actions setting is on (the 1 Dec release opened and merged PR 123 itself).
 
