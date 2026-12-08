@@ -2,7 +2,7 @@
 title: Third-party pitches, round 1 (agencies.nz, Levy Street, TradeFlow, Fergus)
 purpose: Paste-ready text for the targets picked from the third-party source map, for Johan to send
 read_when: submitting or sending any of these, or checking what was sent where
-updated: 2026-11-30
+updated: 2026-12-08
 status: sent, replies logged
 owner: Johan
 ---
@@ -93,6 +93,6 @@ Sources: the CHECK rule, drafts and approval, and the software list (D25, as use
 | 2026-12-01 | agencies.nz | form submitted (send list row 1); listing not confirmed on 2026-12-08 (no email from agencies.nz in Johan's Gmail) | Johan |
 | 2026-12-01 | Fergus | Marketplace question sent to the partner manager (PartnerStack) | Johan |
 | 2026-12-02 | Levy Street, TradeFlow | emailed | Johan |
-| 2026-12-02 | TradeFlow | replied: a link only through a paid affiliate arrangement (commission per referred customer); asked that the reply not be AI-drafted. Decision for Ivan (budget); Johan replies himself | Johan's Gmail, read 2026-12-08 |
-| 2026-12-04 | Fergus | replied: complete the partner training in the PartnerStack portal first (accept the partner terms, then the Training tab); Johan's step (D26), issue opened 2026-12-08 | Johan's Gmail, read 2026-12-08 |
+| 2026-12-02 | TradeFlow | replied: a link only through a paid affiliate arrangement (commission per referred customer); asked for a personal reply. Decision for Ivan (budget); Johan replies himself | Johan's Gmail, read 2026-12-08 |
+| 2026-12-04 | Fergus | replied: complete the partner training in the PartnerStack portal first (accept the partner terms, then the Training tab); Johan's step (D26), issue 196 | Johan's Gmail, read 2026-12-08 |
 | 2026-12-08 | Levy Street, Simpro | no reply in Johan's Gmail (the Simpro form and chaser may have used another address) | agent |
