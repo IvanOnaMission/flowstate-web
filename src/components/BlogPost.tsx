@@ -5,13 +5,16 @@ import CallButton from "@/components/CallButton";
 import StructuredData from "@/components/StructuredData";
 import Rich from "@/components/Rich";
 import Reveal from "@/components/Reveal";
-import { site, callPromise } from "@/lib/site";
+import { FreeQuizLink } from "@/components/JordanDifferentiator";
+import { callPromise, conductionCompany, site } from "@/lib/site";
 import { authors, plain, type Author, type Block, type Post } from "@/lib/post-rules";
-import { posts, postPath } from "@/lib/posts";
+import { posts, postHref } from "@/lib/posts";
 
 const fallbackImage = "/assets/hero/workshop-hook.jpg";
 const p = "mt-5 max-w-measure text-[1.0625rem] leading-relaxed text-mute";
 const a = "text-atlantic underline underline-offset-4";
+/** A link that stands on its own line, not inside a sentence: a full fingertip tall (44px). */
+const tap = "inline-flex min-h-11 min-w-11 items-center";
 
 /** "2026-06-15" -> "15 June 2026". Read as a calendar date in UTC, so the day never shifts with the NZ daylight-saving offset. */
 export const nzDate = (d: string) =>
@@ -19,7 +22,7 @@ export const nzDate = (d: string) =>
 
 /** Metadata for a post page: a page's openGraph replaces the layout's, so the image goes in every time. */
 export function postMetadata(post: Post): Metadata {
-  const path = postPath(post.slug);
+  const path = postHref(post);
   return {
     // absolute: the layout's "%s | Flow State" template would push the rendered title past the 50 to 60 rule.
     title: { absolute: post.metaTitle },
@@ -75,7 +78,7 @@ function AuthorBox({ author }: { author: Author }) {
  * as the visible text, so they can't drift apart.
  */
 export default function BlogPost({ post }: { post: Post }) {
-  const path = postPath(post.slug);
+  const path = postHref(post);
   const url = `${site.url}${path}`;
   const author: Author = authors[post.author];
   const related = posts.filter((x) => x.slug !== post.slug).slice(0, 4);
@@ -90,14 +93,26 @@ export default function BlogPost({ post }: { post: Post }) {
         description: post.description,
         datePublished: post.published,
         dateModified: post.updated ?? post.published,
-        author: {
-          "@type": "Person",
-          name: author.name,
-          jobTitle: author.title,
-          url: `${site.url}${author.url}`,
-          ...(author.photo ? { image: `${site.url}${author.photo.src}` } : {}),
-          worksFor: { "@id": `${site.url}/#organization` },
-        },
+        author: post.author === "jordan"
+          ? {
+              "@type": "Person",
+              "@id": `${site.url}/jordan-statham/#person`,
+              name: author.name,
+              jobTitle: author.title,
+              url: `${site.url}/jordan-statham/`,
+              ...(author.photo ? { image: `${site.url}${author.photo.src}` } : {}),
+              worksFor: [
+                { "@id": `${site.url}/#organization` },
+                conductionCompany,
+              ],
+            }
+          : {
+              "@type": "Person",
+              name: author.name,
+              jobTitle: author.title,
+              url: `${site.url}${author.url}`,
+              worksFor: { "@id": `${site.url}/#organization` },
+            },
         publisher: { "@id": `${site.url}/#organization` },
         mainEntityOfPage: url,
         image: `${site.url}${post.image?.src ?? fallbackImage}`,
@@ -150,15 +165,16 @@ export default function BlogPost({ post }: { post: Post }) {
           {post.sources && post.sources.length > 0 && (
             <>
               <h2 className="mt-14 border-t border-hair pt-9 text-xl font-bold text-ink">Sources</h2>
-              <ul className="mt-5 grid gap-2">
+              <ul className="mt-5 grid">
                 {post.sources.map((s) => (
-                  <li key={s.href}><a className={a} href={s.href} rel="noopener">{s.label}</a></li>
+                  <li key={s.href}><a className={`${tap} ${a}`} href={s.href} rel="noopener">{s.label}</a></li>
                 ))}
               </ul>
             </>
           )}
           {post.closing && <p className={`${p} mt-12`}><Rich text={post.closing} /></p>}
-          <div className={`${post.closing ? "mt-7" : "mt-12"} flex flex-wrap items-center gap-6`}>
+          {post.quiz ? <FreeQuizLink className="mt-6" /> : null}
+          <div className={`${post.closing || post.quiz ? "mt-7" : "mt-12"} flex flex-wrap items-center gap-6`}>
             <CallButton tone="atlantic" />
             <a className={`inline-flex min-h-11 items-center font-semibold ${a}`} href="/workflow-diagnostic/">See how getting started works</a>
           </div>
@@ -169,7 +185,7 @@ export default function BlogPost({ post }: { post: Post }) {
             <li><Link className={`flex min-h-11 items-center font-semibold ${a}`} href="/blog/">All posts →</Link></li>
             <li><Link className={`flex min-h-11 items-center font-semibold ${a}`} href="/questions/">Questions tradies ask about AI →</Link></li>
             {related.map((r) => (
-              <li key={r.slug}><Link className={`flex min-h-11 items-center font-semibold ${a}`} href={postPath(r.slug)}>{r.h1} →</Link></li>
+              <li key={r.slug}><Link className={`flex min-h-11 items-center font-semibold ${a}`} href={postHref(r)}>{r.h1} →</Link></li>
             ))}
           </ul>
         </article>

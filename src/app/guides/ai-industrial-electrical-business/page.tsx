@@ -3,6 +3,7 @@ import Image from "next/image";
 import SiteNav from "@/components/SiteNav";
 import CallButton from "@/components/CallButton";
 import StructuredData from "@/components/StructuredData";
+import { LastUpdated, articleFields } from "@/components/PageFreshness";
 
 const title = "AI for the work around industrial electrical projects.";
 const description = "Flow State builds AI workflows around your processes and existing software. Your team reviews the output and keeps control of technical decisions.";
@@ -25,16 +26,15 @@ export default function Page() {
         "@id": `https://flowstate.net.nz${path}#article`,
         headline: title,
         description,
-        datePublished: "2026-09-09",
-        author: { "@type": "Person", name: "Ivan Barnett", url: "https://flowstate.net.nz/about/" },
-        publisher: { "@id": "https://flowstate.net.nz/#organization" },
+        ...articleFields(path),
         mainEntityOfPage: `https://flowstate.net.nz${path}`,
         image: "https://flowstate.net.nz/assets/guides/industrial-handover.webp",
       }} />
       <main id="main" className="shell py-[clamp(3rem,6vw,5rem)]">
         <article>
           <h1 className="max-w-[30ch] text-[clamp(2.25rem,5vw,4rem)] font-bold leading-[1.1] tracking-tight text-ink">{title}</h1>
-          <p className="mt-6 text-small text-mute">By Ivan Barnett · 9 September 2026</p>
+          <p className="mt-6 text-small text-mute">By Ivan Barnett</p>
+          <LastUpdated path={path} />
           <p className="mt-7 max-w-measure text-xl leading-relaxed text-mute">Flow State builds AI for the repetitive processes around your team&apos;s technical work:</p>
           <ul className="mt-9 grid gap-4 sm:grid-cols-2">
             {[

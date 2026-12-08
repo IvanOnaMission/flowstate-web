@@ -13,7 +13,7 @@ export default function SiteFooter() {
     <footer className="border-t border-hair bg-sky-50">
       {/* Secondary to the call, deliberately. Someone who isn't ready to book
           can still leave an address instead of leaving. */}
-      <div className="shell border-b border-hair py-12">
+      <div className="shell border-b border-hair py-10 md:py-12">
         <div className="grid gap-7 md:grid-cols-[1fr_auto] md:items-center md:gap-14">
           <div>
             <h2 className="text-[clamp(1.25rem,2.4vw,1.6rem)] font-extrabold leading-tight tracking-[-0.025em] text-ink">
@@ -29,7 +29,9 @@ export default function SiteFooter() {
         </div>
       </div>
 
-      <div className="shell flex flex-col gap-8 py-14 md:flex-row md:items-start md:justify-between">
+      {/* Phones get less padding and smaller gaps, so the footer is a short
+          scroll (the 2 Dec readability preview). Desktop spacing is unchanged. */}
+      <div className="shell flex flex-col gap-6 py-8 md:flex-row md:items-start md:justify-between md:gap-8 md:py-14">
         <div>
           <p className="text-[1.0625rem] font-[750] tracking-[-0.015em] text-ink">
             {site.name}
@@ -37,6 +39,9 @@ export default function SiteFooter() {
           <p className="mt-2 max-w-[34ch] text-base leading-relaxed text-mute">
             {site.tagline}. Based in {site.city}, working with trade businesses
             across New Zealand.
+          </p>
+          <p className="mt-3 max-w-[36ch] text-small leading-relaxed text-mute">
+            Flow State is an Auckland-based AI consultancy helping New Zealand trades businesses, founded by Ivan Barnett.
           </p>
         </div>
 

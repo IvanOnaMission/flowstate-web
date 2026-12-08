@@ -9,6 +9,11 @@
   command = "npm run build"
   publish = "out"
 
+# After a production deploy, run the existing IndexNow script.
+# It reads public/indexnow-key.txt and submits the live sitemap. Previews skip it.
+[[plugins]]
+  package = "./netlify/plugins/indexnow"
+
 [build.environment]
   NODE_VERSION = "22"
 

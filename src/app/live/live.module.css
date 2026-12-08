@@ -28,7 +28,7 @@
 .signup { margin-top: calc(-1 * clamp(14px, 4vh, 44px)); }
 
 .hero { text-align: center; }
-.eyebrow { margin: 0 0 12px; color: var(--link); font-size: 0.8125rem; font-weight: 700; letter-spacing: 0.04em; }
+.eyebrow { margin: 0 0 12px; color: var(--link); font-size: 0.875rem; font-weight: 700; letter-spacing: 0.04em; }
 .title {
   margin: 0 auto !important;
   max-width: 760px;
