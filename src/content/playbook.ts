@@ -1,8 +1,8 @@
 /**
  * Lessons for the free workbook, Building Your Best Employee Playbook.
  *
- * One row per lesson, in watching order. A stage video comes first, then its
- * walkthrough when there is one. To add or replace a film, set `video` to a
+ * One row per lesson, in watching order. Each stage is one continuous film.
+ * To add or replace a film, set `video` to a
  * public mp4 path and `poster` to a still. Leave `video` unset and the player
  * shows Coming soon. Set `embed` instead of `video` for an external player
  * URL. The lesson stays in the sidebar either way.
@@ -21,7 +21,7 @@ export const playbookAuditHref = "https://calendly.com/ivan-flowstate/30min";
 
 export const playbookPdf = "/playbook/Flowstate-AI-Setup-Workbook.pdf";
 
-/** Intro and the screen walkthroughs. */
+/** Intro frame. Stage films are 1280x720. */
 export const playbookAspect = "1112 / 720";
 
 /** Stage films shot at 1280x720. */
@@ -67,22 +67,11 @@ export const lessons: readonly PlaybookLesson[] = [
     kind: "stage",
     kicker: "Stage 1",
     title: "Context",
-    description: "The background it needs so it works the way you do.",
-    video: "/playbook/videos/s1-1.mp4",
-    poster: "/playbook/posters/s1-1.jpg",
-    duration: "1:27",
+    description: "The background it needs so it works the way you do, including a screen walkthrough.",
+    video: "/playbook/videos/stage-1.mp4",
+    poster: "/playbook/posters/stage-1.jpg",
+    duration: "8:44",
     aspect: wide,
-  },
-  {
-    slug: "stage-1-walkthrough",
-    group: "Stage 1",
-    kind: "walkthrough",
-    kicker: "Walkthrough",
-    title: "Claude Team Setup, Instructions, Projects",
-    description: "Screen walkthrough: Claude Team Setup, Instructions, Projects.",
-    video: "/playbook/videos/s1-2.mp4",
-    poster: "/playbook/posters/s1-2.jpg",
-    duration: "7:17",
   },
   {
     slug: "stage-2",
@@ -90,22 +79,11 @@ export const lessons: readonly PlaybookLesson[] = [
     kind: "stage",
     kicker: "Stage 2",
     title: "The AI Brain",
-    description: "How the employee is set up to think.",
-    video: "/playbook/videos/s2-1.mp4",
-    poster: "/playbook/posters/s2-1.jpg",
-    duration: "1:16",
+    description: "How the employee is set up to think, including a screen walkthrough.",
+    video: "/playbook/videos/stage-2.mp4",
+    poster: "/playbook/posters/stage-2.jpg",
+    duration: "6:56",
     aspect: wide,
-  },
-  {
-    slug: "stage-2-walkthrough",
-    group: "Stage 2",
-    kind: "walkthrough",
-    kicker: "Walkthrough",
-    title: "Connect GitHub to Claude for Job Context",
-    description: "Screen walkthrough: Connect GitHub to Claude for Job Context.",
-    video: "/playbook/videos/s2-2.mp4",
-    poster: "/playbook/posters/s2-2.jpg",
-    duration: "5:40",
   },
   {
     slug: "stage-3",
@@ -113,22 +91,11 @@ export const lessons: readonly PlaybookLesson[] = [
     kind: "stage",
     kicker: "Stage 3",
     title: "Connect Your Tools",
-    description: "Link the tools it should be able to use.",
-    video: "/playbook/videos/s3-1.mp4",
-    poster: "/playbook/posters/s3-1.jpg",
-    duration: "0:34",
+    description: "Link the tools it should be able to use, including a screen walkthrough.",
+    video: "/playbook/videos/stage-3.mp4",
+    poster: "/playbook/posters/stage-3.jpg",
+    duration: "7:57",
     aspect: wide,
-  },
-  {
-    slug: "stage-3-walkthrough",
-    group: "Stage 3",
-    kind: "walkthrough",
-    kicker: "Walkthrough",
-    title: "Connecting AI to Your Business Tools",
-    description: "Screen walkthrough: Connecting AI to Your Business Tools.",
-    video: "/playbook/videos/s3-2.mp4",
-    poster: "/playbook/posters/s3-2.jpg",
-    duration: "7:23",
   },
   {
     slug: "stage-4",
@@ -137,8 +104,8 @@ export const lessons: readonly PlaybookLesson[] = [
     kicker: "Stage 4",
     title: "Focus",
     description: "Pick the work to do first.",
-    video: "/playbook/videos/s4-1.mp4",
-    poster: "/playbook/posters/s4-1.jpg",
+    video: "/playbook/videos/stage-4.mp4",
+    poster: "/playbook/posters/stage-4.jpg",
     duration: "4:03",
     aspect: wide,
   },
@@ -148,22 +115,11 @@ export const lessons: readonly PlaybookLesson[] = [
     kind: "stage",
     kicker: "Stage 5",
     title: "Skills",
-    description: "The jobs you teach it to do your way.",
-    video: "/playbook/videos/s5-1.mp4",
-    poster: "/playbook/posters/s5-1.jpg",
-    duration: "1:18",
+    description: "The jobs you teach it to do your way, including a screen walkthrough.",
+    video: "/playbook/videos/stage-5.mp4",
+    poster: "/playbook/posters/stage-5.jpg",
+    duration: "5:34",
     aspect: wide,
-  },
-  {
-    slug: "stage-5-walkthrough",
-    group: "Stage 5",
-    kind: "walkthrough",
-    kicker: "Walkthrough",
-    title: "Train AI Like a New Starter",
-    description: "Screen walkthrough: Train AI Like a New Starter.",
-    video: "/playbook/videos/s5-2.mp4",
-    poster: "/playbook/posters/s5-2.jpg",
-    duration: "4:16",
   },
   {
     slug: "stage-6",
@@ -171,22 +127,11 @@ export const lessons: readonly PlaybookLesson[] = [
     kind: "stage",
     kicker: "Stage 6",
     title: "Automations",
-    description: "Repeatable jobs set up to run.",
-    video: "/playbook/videos/s6-1.mp4",
-    poster: "/playbook/posters/s6-1.jpg",
-    duration: "1:41",
+    description: "Repeatable jobs set up to run, including a screen walkthrough.",
+    video: "/playbook/videos/stage-6.mp4",
+    poster: "/playbook/posters/stage-6.jpg",
+    duration: "9:35",
     aspect: wide,
-  },
-  {
-    slug: "stage-6-walkthrough",
-    group: "Stage 6",
-    kind: "walkthrough",
-    kicker: "Walkthrough",
-    title: "Automations, Workflows, and Webhooks",
-    description: "Screen walkthrough: Automations, Workflows, and Webhooks.",
-    video: "/playbook/videos/s6-2.mp4",
-    poster: "/playbook/posters/s6-2.jpg",
-    duration: "7:53",
   },
   {
     slug: "stage-7",
@@ -195,8 +140,8 @@ export const lessons: readonly PlaybookLesson[] = [
     kicker: "Stage 7",
     title: "Team Adoption",
     description: "How the team starts using it.",
-    video: "/playbook/videos/s7-1.mp4",
-    poster: "/playbook/posters/s7-1.jpg",
+    video: "/playbook/videos/stage-7.mp4",
+    poster: "/playbook/posters/stage-7.jpg",
     duration: "7:03",
     aspect: wide,
   },
@@ -207,8 +152,8 @@ export const lessons: readonly PlaybookLesson[] = [
     kicker: "Stage 8",
     title: "Map Your Business",
     description: "Map the business, the last stage of the playbook.",
-    video: "/playbook/videos/s8-1.mp4",
-    poster: "/playbook/posters/s8-1.jpg",
+    video: "/playbook/videos/stage-8.mp4",
+    poster: "/playbook/posters/stage-8.jpg",
     duration: "6:51",
     aspect: wide,
   },

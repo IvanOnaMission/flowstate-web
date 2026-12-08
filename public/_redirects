@@ -24,3 +24,14 @@
 # Workbook player. The short link opens the intro. Each lesson has its own URL.
 /playbook/                     /playbook/intro/  301
 /playbook                      /playbook/intro/  301
+# Walkthroughs were folded into the stage film. Old links land on that stage.
+/playbook/stage-1-walkthrough/ /playbook/stage-1/  301
+/playbook/stage-1-walkthrough  /playbook/stage-1/  301
+/playbook/stage-2-walkthrough/ /playbook/stage-2/  301
+/playbook/stage-2-walkthrough  /playbook/stage-2/  301
+/playbook/stage-3-walkthrough/ /playbook/stage-3/  301
+/playbook/stage-3-walkthrough  /playbook/stage-3/  301
+/playbook/stage-5-walkthrough/ /playbook/stage-5/  301
+/playbook/stage-5-walkthrough  /playbook/stage-5/  301
+/playbook/stage-6-walkthrough/ /playbook/stage-6/  301
+/playbook/stage-6-walkthrough  /playbook/stage-6/  301
