@@ -10,7 +10,7 @@ owner: Johan
 supersedes: none
 ---
 
-Outcome: all six pages now clear 300 words on the sweep's own measure, using only material already settled in `docs/decisions.md` or recorded in Ivan's answers. Nothing was published or merged; the change sits on branch `claude/thin-pages-2026-12` for a PR into `staging`. Titles, H1s, URLs, the existing schema and the pages' existing sentences are untouched; `/quote-and-lead-follow-up/`'s FAQPage schema gains the four new questions, because AnswerPage builds it from the page's sections, which matters most for the two guides that already rank (Search Console, 26 Nov: the industrial guide at position 7.3 and the job-software guide at 9.2, `docs/data/2026-11/2026-11-26-gsc-pages.csv`).
+Outcome: all six pages now clear 300 words on the sweep's own measure, using only material already settled in `docs/decisions.md` or recorded in Ivan's answers. Nothing was published or merged; the change sits on branch `claude/thin-pages-2026-12` for a PR into `staging`. Titles, H1s, URLs, the existing schema and the pages' existing sentences are untouched, which matters most for the two guides that already rank (Search Console, 26 Nov: the industrial guide at position 7.3 and the job-software guide at 9.2, `docs/data/2026-11/2026-11-26-gsc-pages.csv`). `/quote-and-lead-follow-up/`'s FAQPage schema gains the four new questions, because AnswerPage builds it from the page's sections.
 
 ## Method
 
