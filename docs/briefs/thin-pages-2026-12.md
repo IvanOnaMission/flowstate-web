@@ -4,15 +4,17 @@ purpose: Expand-or-merge call for each page under 300 words, what each needs, an
 read_when: expanding any of the six pages, or running their interview with /seo-interview
 updated: 2026-12-08
 audience: [Johan, agents]
-status: draft
+status: optional
 stability: changing
 owner: Johan
 supersedes: none
 ---
 
-Issue 190. Found by the 7 Dec check (`docs/sweeps/2026-12-07-index-and-similarity-check.md`): six content pages under D30's 300 words. Word counts include shared blocks, so each page's own words are fewer. These are recommendations; Johan makes the expand-or-merge call per page (issue 190). New copy comes only from recorded answers or settled decisions, and each change is a site PR into `staging` (D74).
+Issue 190 (closed). Found by the 7 Dec check (`docs/sweeps/2026-12-07-index-and-similarity-check.md`): six content pages under D30's 300 words.
 
-One interview covers five of the six pages: run `/seo-interview docs/briefs/thin-pages-2026-12.md`. Answers go to `docs/interviews/thin-pages-2026-12-answers.md`.
+**Update 2026-12-08:** PR 198 already expanded all six pages past 300 words from settled decisions and Ivan's published answers (industrial guide 391, Leck 381, job-software guide 428, Terry 447, Dry 411, quote-and-lead 490; highest similarity 26%). Every added claim and its source: `docs/plans/2026-12-08-thin-pages.md`. So nothing below is needed to meet D30. What's left is optional: the interview adds specifics only Ivan can give (the industrial guide's new text is general, because nothing in the repo supports an industrial example). The "call" column below was written before PR 198 and is kept as the reason for each question group; the `/quote-and-lead-follow-up/` row is done (PR 198 added four FAQs).
+
+To run it: `/seo-interview docs/briefs/thin-pages-2026-12.md`. Answers go to `docs/interviews/thin-pages-2026-12-answers.md`. New copy only from recorded answers or settled decisions; each change is a site PR into `staging` (D74).
 
 ## Recommendation per page
 
