@@ -1,7 +1,6 @@
 import Link from "next/link";
 import SiteNav from "@/components/SiteNav";
 import {
-  lessonGroups,
   lessonNeighbours,
   lessonPath,
   lessons,
@@ -30,6 +29,8 @@ export default function PlaybookLessonView({ lesson }: { lesson: PlaybookLesson 
   const { index, prev, next } = lessonNeighbours(lesson.slug);
   const position = index + 1;
   const aspect = lesson.aspect ?? playbookAspect;
+  const heading = lesson.kind === "intro" ? lesson.title : `${lesson.kicker}: ${lesson.title}`;
+  const stage = lesson.group.match(/^Stage (\d+)$/)?.[1];
 
   return (
     <>
@@ -46,19 +47,16 @@ export default function PlaybookLessonView({ lesson }: { lesson: PlaybookLesson 
             <div className="min-w-0">
               <details className="group mb-5 rounded-2xl bg-white ring-1 ring-hair lg:hidden">
                 <summary className="flex cursor-pointer list-none items-center gap-3 px-4 py-3.5 [&::-webkit-details-marker]:hidden">
-                  <span
-                    aria-hidden="true"
-                    className="grid size-9 shrink-0 place-items-center rounded-full bg-gold text-[0.8125rem] font-bold tabular-nums text-ink"
-                  >
-                    {position}
-                  </span>
-                  <span className="min-w-0 flex-1">
-                    <span className="block text-small font-semibold text-mute">Workbook</span>
-                    <span className="mt-0.5 block truncate text-[1.02rem] font-bold tracking-[-0.015em] text-ink">
-                      {position} of {lessons.length}
-                      <span aria-hidden="true"> · </span>
-                      {lesson.title}
+                  {stage ? (
+                    <span
+                      aria-hidden="true"
+                      className="grid size-9 shrink-0 place-items-center rounded-full bg-gold text-[0.8125rem] font-bold tabular-nums text-ink"
+                    >
+                      {stage}
                     </span>
+                  ) : null}
+                  <span className="min-w-0 flex-1 truncate text-[1.02rem] font-bold tracking-[-0.015em] text-ink">
+                    {heading}
                   </span>
                   <span className="inline-flex shrink-0 items-center gap-1 text-small font-semibold text-mute">
                     Lessons
@@ -70,31 +68,13 @@ export default function PlaybookLessonView({ lesson }: { lesson: PlaybookLesson 
                 </div>
               </details>
 
+              <h1 className="mb-5 text-[clamp(1.85rem,3.2vw,2.5rem)] font-extrabold leading-[1.08] tracking-[-0.03em] text-balance text-ink lg:mb-6">
+                {heading}
+              </h1>
+
               <Player lesson={lesson} aspect={aspect} />
 
-              <header className="mt-8 sm:mt-11">
-                <p className="eyebrow text-atlantic">
-                  {lesson.kicker}
-                  {lesson.duration ? (
-                    <>
-                      <span aria-hidden="true"> · </span>
-                      <span className="text-mute">{lesson.duration}</span>
-                    </>
-                  ) : null}
-                </p>
-                <h1
-                  className={
-                    lesson.kind === "walkthrough"
-                      ? "mt-3 max-w-[22ch] text-[clamp(1.85rem,3.2vw,2.65rem)] font-extrabold leading-[1.08] tracking-[-0.03em] text-balance text-ink"
-                      : "mt-3 max-w-[16ch] text-[clamp(2.35rem,4.6vw,3.5rem)] font-extrabold leading-[1.02] tracking-[-0.038em] text-balance text-ink sm:max-w-[18ch]"
-                  }
-                >
-                  {lesson.title}
-                </h1>
-                <p className="mt-4 max-w-[38rem] text-[1.125rem] leading-relaxed text-mute">{lesson.description}</p>
-              </header>
-
-              <div className="mt-9 flex flex-col-reverse gap-3 sm:mt-10 sm:flex-row sm:items-center sm:gap-8">
+              <div className="mt-8 flex flex-col-reverse gap-3 sm:mt-9 sm:flex-row sm:items-center sm:gap-8">
                 {prev ? (
                   <Link href={lessonPath(prev.slug)} className={quietControl}>
                     <Arrow direction="left" />
@@ -151,56 +131,47 @@ function CourseHeading({ position }: { position: number }) {
 function LessonList({ currentSlug }: { currentSlug: string }) {
   return (
     <nav aria-label="Lessons">
-      {lessonGroups().map((group) => (
-        <div key={group.name} className="mt-4 first:mt-0">
-          <p className="px-2.5 pb-1 text-small font-bold tracking-[-0.01em] text-ink">{group.name}</p>
-          <ol className="space-y-0.5">
-            {group.items.map((item) => (
-              <li key={item.slug}>
-                <LessonLink lesson={item} current={item.slug === currentSlug} />
-              </li>
-            ))}
-          </ol>
-        </div>
-      ))}
+      <ol className="space-y-0.5">
+        {lessons.map((item) => (
+          <li key={item.slug}>
+            <LessonLink lesson={item} current={item.slug === currentSlug} />
+          </li>
+        ))}
+      </ol>
     </nav>
   );
 }
 
 function LessonLink({ lesson, current }: { lesson: PlaybookLesson; current: boolean }) {
-  const filmed = Boolean(lesson.video || lesson.embed);
-  const walkthrough = lesson.kind === "walkthrough";
   const stage = lesson.group.match(/^Stage (\d+)$/)?.[1];
   return (
     <Link
       href={lessonPath(lesson.slug)}
       aria-current={current ? "page" : undefined}
       className={`flex min-h-12 items-center gap-3 rounded-xl px-2.5 py-2 ${
-        walkthrough ? "ml-3" : ""
-      } ${current ? "bg-[#f3f5f6]" : "hover:bg-[#f6f8f9]"}`}
+        current ? "bg-[#f3f5f6]" : "hover:bg-[#f6f8f9]"
+      }`}
     >
-      <span
-        aria-hidden="true"
-        className={`grid size-8 shrink-0 place-items-center rounded-full text-[0.8125rem] font-bold tabular-nums ${
-          current ? "bg-gold text-ink" : filmed ? "bg-white text-ink ring-1 ring-hair" : "bg-white text-mute ring-1 ring-hair"
-        }`}
-      >
-        {walkthrough ? <ScreenMark /> : stage ?? ""}
-      </span>
-      <span className="min-w-0 flex-1">
+      {stage ? (
         <span
-          className={`block truncate text-[0.9375rem] leading-tight tracking-[-0.012em] ${
-            current ? "font-bold text-ink" : "font-semibold text-ink"
+          aria-hidden="true"
+          className={`grid size-8 shrink-0 place-items-center rounded-full text-[0.8125rem] font-bold tabular-nums ${
+            current ? "bg-gold text-ink" : "bg-white text-ink ring-1 ring-hair"
           }`}
         >
-          {lesson.title}
+          {stage}
         </span>
-        <span className="mt-0.5 block truncate text-small leading-tight text-mute">
-          {walkthrough ? "Walkthrough" : lesson.kicker}
-          <span aria-hidden="true"> · </span>
-          {filmed ? lesson.duration : "Coming soon"}
-        </span>
+      ) : null}
+      <span
+        className={`min-w-0 flex-1 truncate text-[0.9375rem] leading-tight tracking-[-0.012em] ${
+          current ? "font-bold text-ink" : "font-semibold text-ink"
+        }`}
+      >
+        {lesson.title}
       </span>
+      {lesson.duration ? (
+        <span className="shrink-0 text-small tabular-nums text-mute">{lesson.duration}</span>
+      ) : null}
     </Link>
   );
 }
@@ -282,15 +253,6 @@ function Player({ lesson, aspect }: { lesson: PlaybookLesson; aspect: string }) 
         <p className="mt-3 text-base leading-relaxed text-mute">This lesson is not filmed yet. It will play here.</p>
       </div>
     </div>
-  );
-}
-
-function ScreenMark() {
-  return (
-    <svg viewBox="0 0 16 16" className="size-3.5" aria-hidden="true">
-      <rect x="2" y="3" width="12" height="8" rx="1.2" fill="none" stroke="currentColor" strokeWidth="1.4" />
-      <path d="M6 13.2h4" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" />
-    </svg>
   );
 }
 
