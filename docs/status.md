@@ -2,7 +2,7 @@
 title: Status
 purpose: Current phase, this week's focus, blockers and recent changes
 read_when: starting a session, planning the week
-updated: 2026-12-08
+updated: 2026-12-09
 audience: [Ivan, Johan, agents]
 status: active
 stability: changing
@@ -57,7 +57,7 @@ Answered 2026-11-30 13:33 (Slack DM, `docs/interviews/ivan-answers-2026-11-30-fo
 
 Answered 2026-12-07 17:27 (Ivan, Slack DM) and applied 2026-12-08 (D70 to D74): the price comes off the site (D70, removed in the PR that records this); "five years" is right (D71, replaces D13's six); the `/ai-by-business-size/` line stays, but his reply is ambiguous about which client has about 60 people, so none is named (D72); the 5 to 7 Dec pages stay for now as a one-off D30 exception (D73); site PRs go to `staging` first, his included (D74).
 
-Still open: which client is the 60-person business (D72), only if a page needs to name it. TradeFlow (2 Dec reply to the editorial email): it offers a link only through a paid affiliate arrangement, a commission on each customer it refers; whether to take it up is a budget call for Ivan, asked by Slack DM on 2026-12-08 (Johan's go: take it up, say no and stay on their radar, or leave it for now); nothing is replied until he decides. Its editor asked for a personal reply, so Johan writes it himself.
+Still open: which client is the 60-person business (D72), only if a page needs to name it. TradeFlow's affiliate offer is answered: Ivan declined it (Slack DM, 2026-12-08 19:48: "nah im not gna do a comission deal"). Johan writes the personal reply to their editor himself; nothing sent yet.
 
 The Actions setting is on (the 1 Dec release opened and merged PR 123 itself).
 
@@ -70,6 +70,7 @@ Thanks Ivan, all logged.
 3. When you have a minute: a prospect asks "does it only do quoting, or can it help with emails and invoicing too?" What do you tell them? And have we built on ServiceM8 or AroFlo, chased overdue invoices for anyone, and which trades have we built for so far?
 
 ## Changes since last update
+2026-12-09: TradeFlow: Ivan declined the paid affiliate arrangement (8% commission per referred customer, 365-day cookie) by Slack DM on 2026-12-08 19:48, so no backlink from their AI-for-electricians guide on those terms. Johan replies to their editor himself (they asked for a personal reply); nothing sent. Logged in `docs/listings/third-party-pitches-2026-11.md`.
 2026-12-08: Thin pages (issue 190, Johan's go, "Draft them"): brief `docs/briefs/thin-pages-2026-12.md` with an expand-or-merge call per page (Q1 to Q19 for one interview with Ivan). PR 198 had already expanded all six pages past 300 words, so the brief is now optional: it only adds specifics Ivan alone can give. Reminder set for 9 Dec 9:00: Fergus partner training (issue 196) and the TradeFlow affiliate question for Ivan.
 2026-12-08: Thin pages (issue 190, closed): the six content pages under 300 words expanded from settled decisions and Ivan's published answers only, PR 198 merged into staging for the 14 Dec release: industrial guide 391 words, Leck 381, job-software guide 428, Terry 447, Dry 411, quote and lead follow-up 490 (built `<main>`); titles, H1s and URLs unchanged; highest similarity pair still 47%. Three independent claims checks; their fixes cut an unsourced payback line, invoice chasing and a Simpro line from client pages. Plan, sources and optional question packs for Ivan: `docs/plans/2026-12-08-thin-pages.md`. Open issues now: 188 and 189 (dated), 193 (Ivan), 196 (Fergus training); 191 closed the same day after Johan confirmed the Project plan came from Jordan's 10 Nov report.
 2026-12-08: Open issues worked through (Johan: "do all that you can end to end"). Issue 192: Johan's Gmail read for pitch replies (logged in `docs/listings/third-party-pitches-2026-11.md`): TradeFlow replied 2 Dec offering a link only through a paid affiliate arrangement (Ivan's call, under Questions for Ivan); Fergus replied 4 Dec asking Johan to complete the partner training in PartnerStack first (issue 196); no reply from Levy Street or Simpro; agencies.nz listing not confirmed. Issue 191: Jordan's 10 Nov SEO report (Slack #mktg-seo) linked from `AGENTS.md` as the plan's source; the T-id version is in the Project, so 191 stays open for Johan to confirm. Nothing sent or replied.
