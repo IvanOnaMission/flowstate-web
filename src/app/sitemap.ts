@@ -1,7 +1,8 @@
 import type { MetadataRoute } from "next";
 import { site } from "@/lib/site";
 import { answerPages } from "@/lib/answers";
-import { posts, postPath } from "@/lib/posts";
+import { posts, postHref } from "@/lib/posts";
+import { pageDates } from "@/lib/page-dates";
 
 /**
  * Public pages, guides and blog posts.
@@ -15,10 +16,52 @@ import { posts, postPath } from "@/lib/posts";
 export const dynamic = "force-static";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const pages = ["", "/services/", "/about/", "/contact/", "/ai-for-electricians/", "/workflow-diagnostic/", "/ai-quoting-for-electricians/", "/guides/", "/blog/", "/guides/ai-quoting-for-electricians/", "/guides/where-to-start-with-ai/", "/guides/job-software-or-custom-ai/", "/guides/ai-industrial-electrical-business/", "/questions/", ...answerPages.map((p) => p.href), ...posts.map((p) => postPath(p.slug))];
-  return pages.map((path) => ({
-    url: `${site.url}${path || "/"}`,
-    changeFrequency: "monthly",
-    priority: path === "" ? 1 : 0.8,
-  }));
+  const pages = [...new Set([
+    "",
+    "/services/",
+    "/about/",
+    "/contact/",
+    "/contact/thanks/",
+    "/privacy/",
+    "/ai-for-electricians/",
+    "/ai-quoting-for-electricians/",
+    "/built-in-ai-vs-connected-ai/",
+    "/ai-use-cases-for-trades/",
+    "/ai-for-tradies-nz/",
+    "/ai-for-trades-businesses/",
+    "/ai-by-business-size/",
+    "/ai-for-sole-traders/",
+    "/ai-for-a-first-admin-hire/",
+    "/ai-for-a-growing-office/",
+    "/ai-for-five-plus-admin/",
+    "/ai-for-ten-plus-admin/",
+    "/ai-receptionist-for-tradies/",
+    "/ai-consultant-for-trades-nz/",
+    "/workflow-diagnostic/",
+    "/guides/",
+    "/guides/best-ai-tools-for-nz-electricians/",
+    "/guides/ai-quoting-for-electricians/",
+    "/guides/where-to-start-with-ai/",
+    "/guides/job-software-or-custom-ai/",
+    "/guides/ai-industrial-electrical-business/",
+    "/blog/",
+    "/questions/",
+    "/jordan-statham/",
+    "/case-studies/",
+    "/case-studies/35-hours-a-week-back/",
+    "/case-studies/terry-admin-hours/",
+    "/case-studies/dry-electrical/",
+    "/case-studies/leck-electricals/",
+    ...answerPages.map((p) => p.href),
+    ...posts.map((p) => postHref(p)),
+  ])];
+  return pages.map((path) => {
+    const dates = pageDates[path === "" ? "/" : path];
+    return {
+      url: `${site.url}${path || "/"}`,
+      changeFrequency: "monthly" as const,
+      priority: path === "" ? 1 : 0.8,
+      ...(dates ? { lastModified: dates.modified } : {}),
+    };
+  });
 }

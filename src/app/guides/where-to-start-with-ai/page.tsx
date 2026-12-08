@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import SiteNav from "@/components/SiteNav";
 import CallButton from "@/components/CallButton";
 import StructuredData from "@/components/StructuredData";
+import { LastUpdated, articleFields } from "@/components/PageFreshness";
 
 export const metadata: Metadata = {
  title: "Where should an electrical business start with AI?",
@@ -14,12 +15,10 @@ export default function Page() {
  "@context": "https://schema.org", "@type": "BlogPosting",
  "@id": "https://flowstate.net.nz/guides/where-to-start-with-ai/#article",
  headline: "Where should an electrical business start with AI?",
- datePublished: "2026-09-09",
- author: { "@type": "Person", name: "Ivan Barnett", url: "https://flowstate.net.nz/about/" },
- publisher: { "@id": "https://flowstate.net.nz/#organization" },
+ ...articleFields("/guides/where-to-start-with-ai/"),
  mainEntityOfPage: "https://flowstate.net.nz/guides/where-to-start-with-ai/",
  }} /><main id="main" className="shell py-[clamp(3rem,6vw,5rem)]"><article className="max-w-[52rem]">
-<h1 className="h-hero max-w-[24ch] text-ink">{"Where should an electrical business start with AI?"}</h1><p className="mt-6 text-small text-mute">By Ivan Barnett · 9 September 2026</p>
+<h1 className="h-hero max-w-[24ch] text-ink">{"Where should an electrical business start with AI?"}</h1><p className="mt-6 text-small text-mute">By Ivan Barnett</p><LastUpdated path="/guides/where-to-start-with-ai/" />
 <p className="mt-5 max-w-measure text-lg leading-relaxed text-mute">{"Flow State's advice is to start with the owner. The goal is to free up your time for work that moves the business forward."}</p>
 <p className="mt-5 max-w-measure text-lg leading-relaxed text-mute">{"Choose a repetitive task that keeps coming back to you. Then give AI the information and instructions you would give an employee taking it over."}</p>
 <h2 className="mt-12 border-t border-hair pt-8 text-2xl font-bold text-ink">{"1. Pick one repeated task"}</h2>

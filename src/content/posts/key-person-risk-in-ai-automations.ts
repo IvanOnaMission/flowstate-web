@@ -9,7 +9,7 @@ const post: Post = {
   h1: "What happens to your automations if the builder leaves?",
   metaTitle: "What Happens to Your Automations if the Builder Leaves?",
   description:
-    "Jordan Statham on what happens to a trade business's automations when the builder leaves, and how Flow State's records keep them running without them.",
+    "Jordan Statham on what happens to a trade business's automations when the builder leaves, and how Flow State's own records keep them running without them.",
   card: "What happens to your automations when the person who built them leaves, and the records, backup person, and handover that keep them running.",
   author: "jordan",
   published: "2026-11-30",
