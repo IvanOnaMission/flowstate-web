@@ -173,3 +173,13 @@ For `/seo-interview`. Each asks for something only Flow State can say. These are
 - **Terry and "days on the tools".** Ivan's sentence (line 39) reads "...save over 10 hours per week in admin here. After coming home from being on the tools all day, we've helped [x] automate specialized job management...". The "tools all day" clause sits next to the Dry Electrical example grammatically, though D53 applies it to the one-man business. The Terry page now says only "In a one-man business the admin comes on top of days on the tools", which is D53's wording; confirm with Ivan if it matters (Q1 of the Terry pack asks for it in his words).
 - **Industrial guide.** The new sections are sourced but not industrial-specific; the pack's Q1 and Q2 decide whether the page should name an industrial result or be folded into `/ai-for-electricians/`.
 - **Checks.** `npm run build` and `npm run check:posts` pass; ESLint on the changed folders is clean, but the repo-wide `npm run lint` already fails on files I didn't touch (19 errors, for example `supabase/functions/meta-sync/index.ts`).
+
+## Changes after the independent review (2026-12-08)
+
+An independent claims check (build, `check:posts`, tests and a source trace of every added sentence) asked for these changes, all applied. They replace any row above that says otherwise:
+
+- Terry: "The build has to pay for itself from that number" cut (no source); the line now ends as Q2 does, "so you know what it's worth going in". "Can chase overdue invoices" cut from this client page, because the page's lede says the owner does the chasing and D59 (b) is a capability only, not a claim about a client.
+- Dry Electrical: the Simpro status sentence cut (it read as if Dry uses Simpro, which the repo doesn't say); the "what Flow State needs" sentence cut as repeated filler.
+- Leck: "the owner's price list" now "the business's own price list" (the paragraph is general, not about Leck); the "what Flow State needs" sentence cut as repeated filler.
+- Job-software guide: "To get started, Flow State needs…" now "Once the build starts…" (Q19: starting needs only the call).
+- Industrial guide: "the job software and Xero you already use" now "the software you already use" (Q17); the "Start with whatever takes the most time" heading's spacing class restored to `mt-10` (unchanged from staging).
