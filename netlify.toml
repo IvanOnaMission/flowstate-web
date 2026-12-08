@@ -92,9 +92,15 @@
   [headers.values]
     X-Robots-Tag = "noindex, nofollow"
 
-# The intro film is small. A week is long enough to replay without re-downloading,
-# and short enough that a replaced file does not stick forever.
+# The films are small enough to self-host. A week is long enough to replay
+# without re-downloading, and short enough that a replaced file does not stick.
 [[headers]]
   for = "/playbook/*.mp4"
   [headers.values]
+    Cache-Control = "public, max-age=604800"
+
+[[headers]]
+  for = "/playbook/videos/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
     Cache-Control = "public, max-age=604800"

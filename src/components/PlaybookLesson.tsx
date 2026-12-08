@@ -1,11 +1,13 @@
 import Link from "next/link";
 import SiteNav from "@/components/SiteNav";
 import {
+  lessonGroups,
   lessonNeighbours,
   lessonPath,
   lessons,
   playbookAspect,
   playbookAuditHref,
+  playbookPdf,
   playbookTitle,
   type PlaybookLesson,
 } from "@/content/playbook";
@@ -35,9 +37,10 @@ export default function PlaybookLessonView({ lesson }: { lesson: PlaybookLesson 
       <main id="main" className="bg-white">
         <div className="shell pb-[clamp(4.5rem,9vw,7rem)] pt-[clamp(1.25rem,3vw,2rem)] lg:pt-[clamp(2.25rem,4vw,3.25rem)]">
           <div className="lg:grid lg:grid-cols-[18.75rem_minmax(0,1fr)] lg:items-start lg:gap-x-16 xl:grid-cols-[20rem_minmax(0,1fr)] xl:gap-x-20">
-            <aside className="sticky top-6 hidden lg:block">
+            <aside className="sticky top-6 hidden max-h-[calc(100dvh-3rem)] overflow-y-auto lg:block">
               <CourseHeading position={position} />
               <LessonList currentSlug={lesson.slug} />
+              <WorkbookDownload className="mt-6" />
             </aside>
 
             <div className="min-w-0">
@@ -79,7 +82,13 @@ export default function PlaybookLessonView({ lesson }: { lesson: PlaybookLesson 
                     </>
                   ) : null}
                 </p>
-                <h1 className="mt-3 max-w-[14ch] text-[clamp(2.35rem,4.6vw,3.5rem)] font-extrabold leading-[1.02] tracking-[-0.038em] text-balance text-ink sm:max-w-[18ch]">
+                <h1
+                  className={
+                    lesson.kind === "walkthrough"
+                      ? "mt-3 max-w-[22ch] text-[clamp(1.85rem,3.2vw,2.65rem)] font-extrabold leading-[1.08] tracking-[-0.03em] text-balance text-ink"
+                      : "mt-3 max-w-[16ch] text-[clamp(2.35rem,4.6vw,3.5rem)] font-extrabold leading-[1.02] tracking-[-0.038em] text-balance text-ink sm:max-w-[18ch]"
+                  }
+                >
                   {lesson.title}
                 </h1>
                 <p className="mt-4 max-w-[38rem] text-[1.125rem] leading-relaxed text-mute">{lesson.description}</p>
@@ -99,6 +108,8 @@ export default function PlaybookLessonView({ lesson }: { lesson: PlaybookLesson 
                   </Link>
                 ) : null}
               </div>
+
+              <WorkbookDownload className="mt-10 lg:hidden" />
 
               <div className="mt-14 max-w-[36rem] border-t border-hair pt-8">
                 <p className="text-[1.0625rem] leading-relaxed text-ink">Want a hand setting this up?</p>
@@ -140,34 +151,33 @@ function CourseHeading({ position }: { position: number }) {
 function LessonList({ currentSlug }: { currentSlug: string }) {
   return (
     <nav aria-label="Lessons">
-      <ol className="space-y-0.5">
-        {lessons.map((item, itemIndex) => (
-          <li key={item.slug}>
-            <LessonLink lesson={item} index={itemIndex} current={item.slug === currentSlug} />
-          </li>
-        ))}
-      </ol>
+      {lessonGroups().map((group) => (
+        <div key={group.name} className="mt-4 first:mt-0">
+          <p className="px-2.5 pb-1 text-small font-bold tracking-[-0.01em] text-ink">{group.name}</p>
+          <ol className="space-y-0.5">
+            {group.items.map((item) => (
+              <li key={item.slug}>
+                <LessonLink lesson={item} current={item.slug === currentSlug} />
+              </li>
+            ))}
+          </ol>
+        </div>
+      ))}
     </nav>
   );
 }
 
-function LessonLink({
-  lesson,
-  index,
-  current,
-}: {
-  lesson: PlaybookLesson;
-  index: number;
-  current: boolean;
-}) {
-  const filmed = Boolean(lesson.video);
+function LessonLink({ lesson, current }: { lesson: PlaybookLesson; current: boolean }) {
+  const filmed = Boolean(lesson.video || lesson.embed);
+  const walkthrough = lesson.kind === "walkthrough";
+  const stage = lesson.group.match(/^Stage (\d+)$/)?.[1];
   return (
     <Link
       href={lessonPath(lesson.slug)}
       aria-current={current ? "page" : undefined}
-      className={`flex min-h-14 items-center gap-3 rounded-xl px-2.5 py-2 ${
-        current ? "bg-[#f3f5f6]" : "hover:bg-[#f6f8f9]"
-      }`}
+      className={`flex min-h-12 items-center gap-3 rounded-xl px-2.5 py-2 ${
+        walkthrough ? "ml-3" : ""
+      } ${current ? "bg-[#f3f5f6]" : "hover:bg-[#f6f8f9]"}`}
     >
       <span
         aria-hidden="true"
@@ -175,7 +185,7 @@ function LessonLink({
           current ? "bg-gold text-ink" : filmed ? "bg-white text-ink ring-1 ring-hair" : "bg-white text-mute ring-1 ring-hair"
         }`}
       >
-        {index + 1}
+        {walkthrough ? <ScreenMark /> : stage ?? ""}
       </span>
       <span className="min-w-0 flex-1">
         <span
@@ -186,7 +196,7 @@ function LessonLink({
           {lesson.title}
         </span>
         <span className="mt-0.5 block truncate text-small leading-tight text-mute">
-          {lesson.kicker}
+          {walkthrough ? "Walkthrough" : lesson.kicker}
           <span aria-hidden="true"> · </span>
           {filmed ? lesson.duration : "Coming soon"}
         </span>
@@ -195,13 +205,37 @@ function LessonLink({
   );
 }
 
+function WorkbookDownload({ className = "" }: { className?: string }) {
+  return (
+    <a
+      href={playbookPdf}
+      download
+      className={`flex min-h-11 items-center gap-3 rounded-2xl px-2.5 py-2 ring-1 ring-hair hover:bg-[#f6f8f9] ${className}`}
+    >
+      <picture>
+        <source srcSet="/playbook/workbook-preview.webp" type="image/webp" />
+        <img
+          src="/playbook/workbook-preview.png"
+          alt="Cover of the Building Your Best Employee Playbook workbook"
+          width={1200}
+          height={1484}
+          className="h-16 w-auto shrink-0"
+        />
+      </picture>
+      <span className="text-[0.9375rem] font-bold leading-snug tracking-[-0.01em] text-ink">
+        Download the workbook (PDF)
+      </span>
+    </a>
+  );
+}
+
 function Player({ lesson, aspect }: { lesson: PlaybookLesson; aspect: string }) {
+  const frame =
+    "overflow-hidden rounded-[1.25rem] bg-night shadow-[0_30px_80px_-36px_rgba(3,16,26,0.7)] ring-1 ring-black/10";
+  const label = `${lesson.kicker}: ${lesson.title}`;
   if (lesson.video) {
     return (
-      <div
-        className="overflow-hidden rounded-[1.25rem] bg-night shadow-[0_30px_80px_-36px_rgba(3,16,26,0.7)] ring-1 ring-black/10"
-        style={{ aspectRatio: aspect }}
-      >
+      <div className={frame} style={{ aspectRatio: aspect }}>
         <video
           className="h-full w-full bg-night object-contain"
           src={lesson.video}
@@ -209,7 +243,21 @@ function Player({ lesson, aspect }: { lesson: PlaybookLesson; aspect: string }) 
           controls
           playsInline
           preload="metadata"
-          aria-label={`${lesson.kicker}: ${lesson.title}`}
+          aria-label={label}
+        />
+      </div>
+    );
+  }
+
+  if (lesson.embed) {
+    return (
+      <div className={frame} style={{ aspectRatio: aspect }}>
+        <iframe
+          className="h-full w-full"
+          src={lesson.embed}
+          title={label}
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+          allowFullScreen
         />
       </div>
     );
@@ -234,6 +282,15 @@ function Player({ lesson, aspect }: { lesson: PlaybookLesson; aspect: string }) 
         <p className="mt-3 text-base leading-relaxed text-mute">This lesson is not filmed yet. It will play here.</p>
       </div>
     </div>
+  );
+}
+
+function ScreenMark() {
+  return (
+    <svg viewBox="0 0 16 16" className="size-3.5" aria-hidden="true">
+      <rect x="2" y="3" width="12" height="8" rx="1.2" fill="none" stroke="currentColor" strokeWidth="1.4" />
+      <path d="M6 13.2h4" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" />
+    </svg>
   );
 }
 
