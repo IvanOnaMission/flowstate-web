@@ -10,7 +10,7 @@ owner: Johan
 supersedes: none
 ---
 
-Outcome: all six pages now clear 300 words on the sweep's own measure, using only material already settled in `docs/decisions.md` or recorded in Ivan's answers. Nothing was published or merged; the change sits on branch `claude/thin-pages-2026-12` for a PR into `staging`. Titles, H1s, URLs, schema and the pages' existing sentences are untouched, which matters most for the two guides that already rank (Search Console, 26 Nov: the industrial guide at position 7.3 and the job-software guide at 9.2, `docs/data/2026-11/2026-11-26-gsc-pages.csv`).
+Outcome: all six pages now clear 300 words on the sweep's own measure, using only material already settled in `docs/decisions.md` or recorded in Ivan's answers. Nothing was published or merged; the change sits on branch `claude/thin-pages-2026-12` for a PR into `staging`. Titles, H1s, URLs, the existing schema and the pages' existing sentences are untouched; `/quote-and-lead-follow-up/`'s FAQPage schema gains the four new questions, because AnswerPage builds it from the page's sections, which matters most for the two guides that already rank (Search Console, 26 Nov: the industrial guide at position 7.3 and the job-software guide at 9.2, `docs/data/2026-11/2026-11-26-gsc-pages.csv`).
 
 ## Method
 
@@ -37,7 +37,7 @@ Four existing cards stay. New H2 sections:
 
 | added claim | source |
 |---|---|
-| The AI drafts and organises; written items are drafts the owner approves before they go anywhere | D25 (a) (Q6, Q7, Q9, Q14) |
+| The AI drafts and organises; by default, written items are drafts the owner approves before they go anywhere | D25 (a) (Q6, Q7, Q9, Q14) |
 | Anything it can't price is marked CHECK instead of guessed | D25 (b) (Q6, Q14) |
 | Signing off compliance paperwork stays with a person | D25 (m) (Q9) |
 | "It does not make technical decisions" | Restates the page's own description ("your team ... keeps control of technical decisions") and D25 (m); not a new fact |
@@ -180,3 +180,4 @@ An independent claims check (build, `check:posts`, tests and a source trace of e
 - Job-software guide: "To get started, Flow State needs…" now "Once the build starts…" (Q19: starting needs only the call).
 - Industrial guide: "the job software and Xero you already use" now "the software you already use" (Q17); the "Start with whatever takes the most time" heading's spacing class restored to `mt-10` (unchanged from staging).
 - Second review: Terry's payback line now reads "How quickly the build pays for itself depends on…" (Q2's wording; the earlier cut left "it does" with nothing to refer to). Leck: "tender-style jobs still need a person's judgement" (not Leck's owner, and no source says Leck does tenders); its code comment now names Q9, D25 (m) and D53. Quote page: the "To set it up, Flow State needs…" line cut (Q19 timing, off-question, third copy). Dry: the added paragraph opens "In general," so it doesn't read as Dry's own build. Results table above updated to the final build.
+- Third review: the industrial guide's draft line now opens "By default," (D25 (a) and Q7: follow-ups can be switched to send on their own); the Outcome note now says the quote page's FAQPage schema gains its four new questions.

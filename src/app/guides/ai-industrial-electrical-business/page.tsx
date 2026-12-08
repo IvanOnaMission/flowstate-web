@@ -54,7 +54,7 @@ export default function Page() {
           </figure>
           {/* Added 2026-12-08 for D30 (issue 190). Sources: Q6, Q9, Q14, Q17, Q18, Q19 with D15, D25 (a, b, d, m, p), D39, D54 (a, b), D59 (c). */}
           <h2 className="mt-14 max-w-[34ch] border-t border-hair pt-9 text-2xl font-bold text-ink">What stays with your team</h2>
-          <p className="mt-5 max-w-measure text-[1.0625rem] leading-relaxed text-mute">Flow State&apos;s AI drafts and organises. It does not make technical decisions. Anything written for a customer or a client is a draft that you approve before it goes anywhere, and anything the AI can&apos;t price is marked CHECK instead of guessed. Signing off compliance paperwork stays with a person.</p>
+          <p className="mt-5 max-w-measure text-[1.0625rem] leading-relaxed text-mute">Flow State&apos;s AI drafts and organises. It does not make technical decisions. By default, anything written for a customer or a client is a draft that you approve before it goes anywhere, and anything the AI can&apos;t price is marked CHECK instead of guessed. Signing off compliance paperwork stays with a person.</p>
           <h2 className="mt-12 max-w-[34ch] text-2xl font-bold text-ink">Where it helps less</h2>
           <p className="mt-5 max-w-measure text-[1.0625rem] leading-relaxed text-mute">The AI works best on repeatable work. Big tender-style jobs still need your estimator&apos;s judgement, so the help with tenders on this page is about getting documents organised and flagging information for the estimator to review, not about setting the price.</p>
           <h2 className="mt-12 max-w-[34ch] text-2xl font-bold text-ink">Do we have to change our software?</h2>
