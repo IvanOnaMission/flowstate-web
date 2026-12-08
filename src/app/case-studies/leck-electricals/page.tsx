@@ -13,9 +13,9 @@ export default function Page() {
       path={path}
       lede="Leck Electricals came to Flow State for the AI foundation. The owner now uses AI every day, most of all for quoting, and he still approves what a customer sees."
       after={[
-        // Added 2026-12-08 for D30 (issue 190). How Flow State builds quoting in general, not a claim about Leck's own quotes: Q6, D25 (b, c), D59 (a).
+        // Added 2026-12-08 for D30 (issue 190). How Flow State builds quoting in general, not a claim about Leck's own quotes. Sources: Q6, Q9; D25 (b, c, m); D53; D59 (a).
         "Here is how Flow State builds quoting. The AI drafts the quote in Xero or the job software from the business's own price list and the job notes. Supplier pricing can be pulled in, and the draft can be put together as a PDF quote pack from a proposal template. Anything the AI can't price is marked CHECK instead of a made-up number.",
-        "Quoting works best on repeatable jobs. Big tender-style jobs still need the owner's judgement, and pricing a job on its own is something Flow State's AI does not do.",
+        "Quoting works best on repeatable jobs. Big tender-style jobs still need a person's judgement, and pricing a job on its own is something Flow State's AI does not do.",
         "Quoting is where Leck Electricals uses AI most, but it is not the limit. Flow State's AI can help with all areas of a trade business, from marketing to client management, admin and retention.",
       ]}
       outcomes={[

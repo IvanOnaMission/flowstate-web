@@ -14,7 +14,7 @@ export default function Page() {
       lede="Dry Electrical's jobs are specialised. The manual admin around that job management was the gap, including a clear view of which jobs were in progress and what the next stage was."
       after={[
         // Added 2026-12-08 for D30 (issue 190). Sources: D54 (a, b); Q12 with D14 and D25 (j). No claim about which job software Dry Electrical uses.
-        "Flow State starts by working out what a business needs most and what its priorities are, then picks the AI that suits it. The setup also differs from the AI built into a job management program. Flow State gives the AI the context of the whole business: the software it uses, its emails, its job management software, its calendar, its quoting platform and its business knowledge. It works like an employee who understands everything, not one who only works inside the job software.",
+        "In general, Flow State starts by working out what a business needs most and what its priorities are, then picks the AI that suits it. The setup also differs from the AI built into a job management program. Flow State gives the AI the context of the whole business: the software it uses, its emails, its job management software, its calendar, its quoting platform and its business knowledge. It works like an employee who understands everything, not one who only works inside the job software.",
         "Flow State can work with any job management software. Where the software has full API access, which is a proper way for other systems to plug into it, the connection is direct. Where it doesn't, Flow State automates through the browser, which is more fiddly and can break when the screens change.",
       ]}
       outcomes={[

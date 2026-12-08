@@ -21,7 +21,7 @@ const page = {
         "One rule Flow State sticks to: never ask for a 5-star review and never only ask the happy customers. Google bans both, and it can get reviews taken down.",
       ],
     },
-    // Added 2026-12-08 for D30 (issue 190). Sources: Q13 (D25 g); Q5 (D25 k); D59 (a, b); Q14 (D25 b, d); Q19 (D25 p).
+    // Added 2026-12-08 for D30 (issue 190). Sources: Q13 (D25 g); Q5 (D25 k); D59 (a, b); Q14 (D25 b, d).
     {
       q: "Will the follow-ups sound like me?",
       a: [
@@ -45,7 +45,6 @@ const page = {
       q: "What happens if the AI gets something wrong?",
       a: [
         "Anything it isn't sure about gets marked CHECK rather than guessed, and every helper is tested on real past jobs before it goes live.",
-        "To set it up, Flow State needs your price list, some past quotes and invoices, and access to your job software and Xero, which you log into yourself.",
       ],
     },
   ],
