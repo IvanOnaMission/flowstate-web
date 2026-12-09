@@ -13,6 +13,8 @@ import { posts, postHref } from "@/lib/posts";
 const fallbackImage = "/assets/hero/workshop-hook.jpg";
 const p = "mt-5 max-w-measure text-[1.0625rem] leading-relaxed text-mute";
 const a = "text-atlantic underline underline-offset-4";
+/** A link that stands on its own line, not inside a sentence: a full fingertip tall (44px). */
+const tap = "inline-flex min-h-11 min-w-11 items-center";
 
 /** "2026-06-15" -> "15 June 2026". Read as a calendar date in UTC, so the day never shifts with the NZ daylight-saving offset. */
 export const nzDate = (d: string) =>
@@ -163,9 +165,9 @@ export default function BlogPost({ post }: { post: Post }) {
           {post.sources && post.sources.length > 0 && (
             <>
               <h2 className="mt-14 border-t border-hair pt-9 text-xl font-bold text-ink">Sources</h2>
-              <ul className="mt-5 grid gap-2">
+              <ul className="mt-5 grid">
                 {post.sources.map((s) => (
-                  <li key={s.href}><a className={a} href={s.href} rel="noopener">{s.label}</a></li>
+                  <li key={s.href}><a className={`${tap} ${a}`} href={s.href} rel="noopener">{s.label}</a></li>
                 ))}
               </ul>
             </>

@@ -32,7 +32,7 @@ export default function SiteNav({ ground = "light" }: { ground?: "light" | "dark
         </Link>
 
         {/* Desktop: links sit between the wordmark and the button. */}
-        <nav aria-label="Main" className="hidden gap-7 text-base lg:flex">
+        <nav aria-label="Main" className="hidden gap-12 text-base lg:flex">
           {nav.map((item) => (
             <Link key={item.href} href={item.href} className={link(dark)}>
               {item.label}
