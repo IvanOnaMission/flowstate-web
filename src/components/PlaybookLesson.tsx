@@ -1,5 +1,6 @@
 import Link from "next/link";
 import SiteNav from "@/components/SiteNav";
+import PlaybookVideo from "@/components/PlaybookVideo";
 import {
   lessonNeighbours,
   lessonPath,
@@ -24,6 +25,7 @@ const quietControl =
  * Workbook player. Desktop: every lesson in a left column, the film large
  * on the right. Phones: the column collapses into one menu above the film.
  * Server-rendered, so the list, the links and the video work with JS off.
+ * The speed buttons under the film need JS and stay hidden without it.
  */
 export default function PlaybookLessonView({ lesson }: { lesson: PlaybookLesson }) {
   const { index, prev, next } = lessonNeighbours(lesson.slug);
@@ -206,17 +208,13 @@ function Player({ lesson, aspect }: { lesson: PlaybookLesson; aspect: string }) 
   const label = `${lesson.kicker}: ${lesson.title}`;
   if (lesson.video) {
     return (
-      <div className={frame} style={{ aspectRatio: aspect }}>
-        <video
-          className="h-full w-full bg-night object-contain"
-          src={lesson.video}
-          poster={lesson.poster}
-          controls
-          playsInline
-          preload="metadata"
-          aria-label={label}
-        />
-      </div>
+      <PlaybookVideo
+        src={lesson.video}
+        poster={lesson.poster}
+        label={label}
+        frameClassName={frame}
+        aspect={aspect}
+      />
     );
   }
 
