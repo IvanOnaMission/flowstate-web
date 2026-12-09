@@ -20,7 +20,7 @@ import keyPersonRiskInAiAutomations from "@/content/posts/key-person-risk-in-ai-
  * To add a post, follow docs/sops/blog-posts.md (or run /seo-draft): write
  * src/content/posts/<slug>.ts and import it here, at the top.
  */
-export const posts: readonly Post[] = [learnAiWithNoCodingBackground, whatAiReallyCostsAMonth, tradifyAiWhatsStillManual, servicem8AiWhatsStillManual, simproAiWhatToSwitchOn, fergusAiWhatsStillManual, whenAutomationsBreakSilently, isAiWorthItForATradeBusiness, whichJobSoftwareCanYouAutomate, aiElectricalCertificatesAndTradePaperwork, keyPersonRiskInAiAutomations, aiReceptionistForTradies];
+export const posts: readonly Post[] = [whatAiReallyCostsAMonth, learnAiWithNoCodingBackground, tradifyAiWhatsStillManual, servicem8AiWhatsStillManual, simproAiWhatToSwitchOn, fergusAiWhatsStillManual, whenAutomationsBreakSilently, isAiWorthItForATradeBusiness, whichJobSoftwareCanYouAutomate, aiElectricalCertificatesAndTradePaperwork, keyPersonRiskInAiAutomations, aiReceptionistForTradies];
 
 /** The one place a post's URL is built. A post with its own path does not also live under /blog/. */
 export const postPath = (slug: string) => `/blog/${slug}/`;

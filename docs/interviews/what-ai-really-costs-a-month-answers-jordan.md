@@ -10,7 +10,7 @@ owner: Johan
 supersedes: none
 ---
 
-Interviewee: Jordan Statham. Sent on 2026-12-10 as his approved upload file (a finished post, not a Q&A interview), saved below exactly as sent, between the two rules. Read-back: yes (Jordan wrote and approved every line himself on 2026-12-10). Flow State lines rest on D48; his own business data on D42 and D45; other companies' plan prices on D45, from each company's linked pricing page, December 2026. Not a backlog row: Jordan's own question.
+Interviewee: Jordan Statham. Sent on 2026-12-10 as his approved upload file (a finished post, not a Q&A interview), saved below exactly as sent, between the two rules. Read-back: yes (Jordan wrote and approved every line himself on 2026-12-10). Flow State lines rest on D48; his own business data on D42 and D45; other companies' plan prices on D45, from each company's linked pricing page, December 2026. Not a backlog row: Jordan's own question. Corrected by Jordan on 2026-12-10, before publishing: the ChatGPT paragraph (L65) now gives OpenAI's Business plan prices in US dollars from its help page, replacing NZ$ prices from chatgpt.com/pricing that could not be confirmed; the first version is in git history (commit 4bd1984). The file below is the corrected approved file.
 
 Line references: cite as `docs/interviews/what-ai-really-costs-a-month-answers-jordan.md, L<n>`, where n is the line number in the original file (add 17 for the line in this file).
 
@@ -79,7 +79,7 @@ Most of it is priced per seat, meaning per person, per month. These are the busi
 
 **Claude (Anthropic):** the Team plan is for 2 to 150 people. A standard seat is $25 a month, or $20 a month billed yearly. A premium seat, with five times the usage, is $125 a month, or $100 billed yearly. Enterprise is US$20 a seat a month billed yearly, for at least 20 seats, plus usage charged at API rates. [Claude's pricing page](https://claude.com/pricing) shows the Team prices in dollars without naming the currency, gives Enterprise in US dollars, and says its prices don't include applicable tax.
 
-**ChatGPT (OpenAI):** the Business plan starts at one seat and goes up to 200. A standard seat is NZ$41 a month, or NZ$33 billed yearly. A premium seat, with more usage and no five-hour limit, is NZ$205 a month, or NZ$165 billed yearly. Enterprise is priced by OpenAI's sales team. [ChatGPT's pricing page](https://chatgpt.com/pricing) doesn't say whether GST is included.
+**ChatGPT (OpenAI):** the Business plan starts at one seat and goes up to 200. A standard seat is US$25 a month, or US$20 billed yearly. A premium seat, with more usage and no five-hour limit, is US$125 a month, or US$100 billed yearly. Enterprise is priced by OpenAI's sales team. [OpenAI's Business plan page](https://help.openai.com/en/articles/8792828-chatgpt-business-overview) gives these prices in US dollars for most countries, and doesn't say whether GST is included.
 
 **Grok (xAI):** the Teams plan lets you mix seat types: Premium at $30 a seat a month, Super at $100, and Ultra at $200. Enterprise is priced by xAI's sales team. [Grok's pricing page](https://grok.com/pricing) doesn't say which currency the Teams prices are in, and says they don't include taxes.
 
