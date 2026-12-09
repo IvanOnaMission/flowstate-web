@@ -2,7 +2,7 @@
 title: Status
 purpose: Current phase, this week's focus, blockers and recent changes
 read_when: starting a session, planning the week
-updated: 2026-12-08
+updated: 2026-12-10
 audience: [Ivan, Johan, agents]
 status: active
 stability: changing
@@ -70,6 +70,7 @@ Thanks Ivan, all logged.
 3. When you have a minute: a prospect asks "does it only do quoting, or can it help with emails and invoicing too?" What do you tell them? And have we built on ServiceM8 or AroFlo, chased overdue invoices for anyone, and which trades have we built for so far?
 
 ## Changes since last update
+2026-12-10: Open work planned end to end (Johan's go): `docs/plans/2026-12-10-open-work-plan.md`. PR 204 merged into staging. PRs 166 and 168 reviewed, nothing changed on them: 166 ready after fixes (stage films 320 MB at 1080p, re-encode or host off-repo before merging), 168 not ready (promises an email no sequence sends; shared lead tag; VSL unchecked for the D70 price line; URL pre-fill leaks to the Meta pixel). Drafted, nothing sent: workbook email sequence for Ivan to set up in Kit (`docs/content/workbook-email-sequence-draft.md`), TradeFlow reply and Fergus follow-up with the issue 196 checklist (`docs/listings/outreach-drafts-2026-12-10.md`). The two 10 Dec posts (D76) are live and in the sitemap; SOP step 7 not yet recorded. The 14 Dec task prompt is out of date (fix proposed in the plan).
 2026-12-10: Row 1 task (scheduled): nothing new to build. Jordan answered row 1 as blog post 4, live since 1 Dec at `/blog/which-job-software-can-you-automate/` (D61), so the fallback guide was not written (it would duplicate the post and exceed D30's December cap). The post was linked only from `/guides/job-software-or-custom-ai/`; links added from `/fergus-automation/`, `/simpro-automation/` (one sentence each, no new claims) and `/questions/` (the Tradify, ServiceM8, AroFlo or Xero answer now points to the post), merged into staging for the 14 Dec release.
 2026-12-08: Thin pages (issue 190, Johan's go, "Draft them"): brief `docs/briefs/thin-pages-2026-12.md` with an expand-or-merge call per page (Q1 to Q19 for one interview with Ivan). PR 198 had already expanded all six pages past 300 words, so the brief is now optional: it only adds specifics Ivan alone can give. Reminder set for 9 Dec 9:00: Fergus partner training (issue 196) and the TradeFlow affiliate question for Ivan.
 2026-12-08: Thin pages (issue 190, closed): the six content pages under 300 words expanded from settled decisions and Ivan's published answers only, PR 198 merged into staging for the 14 Dec release: industrial guide 391 words, Leck 381, job-software guide 428, Terry 447, Dry 411, quote and lead follow-up 490 (built `<main>`); titles, H1s and URLs unchanged; highest similarity pair still 47%. Three independent claims checks; their fixes cut an unsourced payback line, invoice chasing and a Simpro line from client pages. Plan, sources and optional question packs for Ivan: `docs/plans/2026-12-08-thin-pages.md`. Open issues now: 188 and 189 (dated), 193 (Ivan), 196 (Fergus training); 191 closed the same day after Johan confirmed the Project plan came from Jordan's 10 Nov report.
