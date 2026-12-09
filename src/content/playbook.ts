@@ -21,10 +21,10 @@ export const playbookAuditHref = "https://calendly.com/ivan-flowstate/30min";
 
 export const playbookPdf = "/playbook/Flowstate-AI-Setup-Workbook.pdf";
 
-/** Intro frame. Stage films are 1280x720. */
+/** Intro frame. Stage films are 16:9. */
 export const playbookAspect = "1112 / 720";
 
-/** Stage films shot at 1280x720. */
+/** Stage films are 1920x1080 (16:9). */
 const wide = "1280 / 720";
 
 export type PlaybookLesson = {
@@ -94,7 +94,7 @@ export const lessons: readonly PlaybookLesson[] = [
     description: "Link the tools it should be able to use, including a screen walkthrough.",
     video: "/playbook/videos/stage-3.mp4",
     poster: "/playbook/posters/stage-3.jpg",
-    duration: "7:57",
+    duration: "9:50",
     aspect: wide,
   },
   {
@@ -118,7 +118,7 @@ export const lessons: readonly PlaybookLesson[] = [
     description: "The jobs you teach it to do your way, including a screen walkthrough.",
     video: "/playbook/videos/stage-5.mp4",
     poster: "/playbook/posters/stage-5.jpg",
-    duration: "5:34",
+    duration: "5:33",
     aspect: wide,
   },
   {
@@ -130,7 +130,7 @@ export const lessons: readonly PlaybookLesson[] = [
     description: "Repeatable jobs set up to run, including a screen walkthrough.",
     video: "/playbook/videos/stage-6.mp4",
     poster: "/playbook/posters/stage-6.jpg",
-    duration: "9:35",
+    duration: "12:31",
     aspect: wide,
   },
   {
