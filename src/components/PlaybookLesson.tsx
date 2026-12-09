@@ -1,6 +1,7 @@
 import Link from "next/link";
 import SiteNav from "@/components/SiteNav";
 import PlaybookVideo from "@/components/PlaybookVideo";
+import PlaybookFeedback from "@/components/PlaybookFeedback";
 import {
   lessonNeighbours,
   lessonPath,
@@ -32,7 +33,7 @@ export default function PlaybookLessonView({ lesson }: { lesson: PlaybookLesson 
   const position = index + 1;
   const aspect = lesson.aspect ?? playbookAspect;
   const heading = lesson.kind === "intro" ? lesson.title : `${lesson.kicker}: ${lesson.title}`;
-  const stage = lesson.group.match(/^Stage (\d+)$/)?.[1];
+  const stage = lessonNumber(lesson);
 
   return (
     <>
@@ -93,6 +94,8 @@ export default function PlaybookLessonView({ lesson }: { lesson: PlaybookLesson 
 
               <WorkbookDownload className="mt-10 lg:hidden" />
 
+              <PlaybookFeedback lesson={lesson} />
+
               <div className="mt-14 max-w-[36rem] border-t border-hair pt-8">
                 <p className="text-[1.0625rem] leading-relaxed text-ink">Want a hand setting this up?</p>
                 <a
@@ -145,7 +148,7 @@ function LessonList({ currentSlug }: { currentSlug: string }) {
 }
 
 function LessonLink({ lesson, current }: { lesson: PlaybookLesson; current: boolean }) {
-  const stage = lesson.group.match(/^Stage (\d+)$/)?.[1];
+  const stage = lessonNumber(lesson);
   return (
     <Link
       href={lessonPath(lesson.slug)}
@@ -276,4 +279,10 @@ function Arrow({ direction }: { direction: "left" | "right" }) {
       />
     </svg>
   );
+}
+
+/** The number in the lesson's circle: 0 for the intro, then the stage number. */
+function lessonNumber(lesson: PlaybookLesson) {
+  if (lesson.kind === "intro") return "0";
+  return lesson.group.match(/^Stage (\d+)$/)?.[1];
 }
