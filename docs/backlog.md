@@ -95,7 +95,7 @@ Score = D x G x F (maximum 125). Triage: Johan writes build, park or reject in t
 
 | # | page (proposed slug) | D | G | F | score | gate | proof | triage |
 |---|---|---|---|---|---|---|---|---|
-| 1 | Which job software can you automate? (built as Jordan's post `/blog/which-job-software-can-you-automate/`) | 5 | 5 | 5 | 125 | 1 | sourced | built, released 1 Dec (D61) |
+| 1 | Which job software can you automate? (built as Jordan's post `/blog/which-job-software-can-you-automate/`) | 5 | 5 | 5 | 125 | 1 | sourced | built, released 1 Dec (D61); linked from the Fergus, Simpro and questions pages 10 Dec |
 | 2 | AI phone answering for electricians (`/ai-answering-for-electricians/`) | 5 | 4 | 3 | 60 | 1 | sourced | park |
 | 3 | Fergus or Tradify: what you can automate (`/guides/fergus-or-tradify-automation/`) | 3 | 3 | 5 | 45 | 1 | sourced | build (January: December cap full, Johan 2026-12-01) |
 | 4 | Is AI worth it for a trade business? (built as Jordan's post `/blog/is-ai-worth-it-for-trades/`) | 3 | 3 | 5 | 45 | 2 | sourced | live 2 Dec, released by hand (D62) |
