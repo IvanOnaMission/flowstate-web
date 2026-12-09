@@ -130,7 +130,7 @@ export const lessons: readonly PlaybookLesson[] = [
     description: "Repeatable jobs set up to run, including a screen walkthrough.",
     video: "/playbook/videos/stage-6.mp4",
     poster: "/playbook/posters/stage-6.jpg",
-    duration: "4:38",
+    duration: "4:37",
     aspect: wide,
   },
   {
