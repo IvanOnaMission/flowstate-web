@@ -42,6 +42,7 @@ const page = {
         "Fergus announced its own AI on 13 September 2026. [Fergus Assistant](https://help.fergus.com/en/articles/16935791-what-is-ai-at-fergus) is built into Fergus on the web and in Fergus Go. You ask in plain language, Fergus prepares admin such as quotes and invoices, and you check it before it is sent. [Fergus AI](https://fergus.com/fergus-ai/) is Fergus's newer way to take on admin from the enquiry through to the invoice, still inside Fergus. Fergus's [announcement](https://www.globenewswire.com/news-release/2026/09/13/3360663/0/en/fergus-launches-ai-first-job-management-for-tradespeople.html) is dated 13 September 2026.",
         "That AI works inside Fergus. Flow State connects across email, the phone, quoting and the other tools a business uses. Flow State sets up the AI foundation in the owner's name, and trains the team. Many businesses keep Fergus and add Flow State around it. See [built-in AI vs connected external AI](/built-in-ai-vs-connected-ai/).",
         "What Fergus's own pages say that AI does, and what a trades office still does by hand, is in [Fergus AI: what it does and what a trades office still does](/blog/fergus-ai-whats-still-manual/).",
+        "How Fergus's API compares with Simpro, AroFlo, Tradify and other NZ job software is in [Which job management software can you automate in NZ?](/blog/which-job-software-can-you-automate/).",
       ],
     },
   ],
