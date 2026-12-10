@@ -6,6 +6,7 @@ import CallButton from "@/components/CallButton";
 import StructuredData from "@/components/StructuredData";
 import { FreeAssetCards, FreeQuizLink } from "@/components/JordanDifferentiator";
 import { callPromise, conductionCompany, site } from "@/lib/site";
+import { postHref, posts } from "@/lib/posts";
 
 const path = "/jordan-statham/";
 const title = "Jordan Statham: 5 years automating an NZ electrical business";
@@ -100,6 +101,15 @@ export default function Page() {
           <p className="mt-6">
             <Link className="inline-flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href="/case-studies/35-hours-a-week-back/">Over 35 hours a week back →</Link>
           </p>
+
+          <h2 className="h-sec mb-3 mt-14 max-w-[30ch] border-t border-hair pt-9 text-ink">Jordan&apos;s posts</h2>
+          <ul className="mt-5 max-w-measure space-y-3 text-[1.0625rem] leading-relaxed">
+            {posts.filter((p) => p.author === "jordan").map((p) => (
+              <li key={p.slug}>
+                <Link className="font-semibold text-atlantic underline underline-offset-4" href={postHref(p)}>{p.h1}</Link>
+              </li>
+            ))}
+          </ul>
 
           <h2 className="h-sec mb-3 mt-14 max-w-[30ch] border-t border-hair pt-9 text-ink">Free with Flow State, from that work and from client work</h2>
           <p className="mt-5 max-w-measure text-[1.0625rem] leading-relaxed text-mute">

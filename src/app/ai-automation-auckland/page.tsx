@@ -7,7 +7,7 @@ import AnswerPage, { answerMetadata } from "@/components/AnswerPage";
 const page = {
   title: "AI automation for Auckland trade businesses",
   description: "What AI automation looks like for an Auckland trade business: who builds it, what is already running in one Auckland electrical business, and how to work out where to start.",
-  published: "2026-12-14",
+  published: "2026-12-04",
   path: "/ai-automation-auckland/",
   sections: [
     {

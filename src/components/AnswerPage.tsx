@@ -9,6 +9,7 @@ import { site, callPromise } from "@/lib/site";
 import { answerPages, answersPublished } from "@/lib/answers";
 import { plain } from "@/lib/post-rules";
 import { LastUpdated, articleFields } from "@/components/PageFreshness";
+import { pageDates } from "@/lib/page-dates";
 
 /** An answer paragraph may hold [text](href) links. */
 export type Answer = { q: string; a: readonly string[] };
@@ -58,6 +59,7 @@ export default function AnswerPage({ title, description, path, sections, publish
           ? articleFields(path)
           : {
               datePublished: published,
+              dateModified: pageDates[path]?.modified ?? published,
               author: { "@type": "Person", name: "Ivan Barnett", jobTitle: "Founder of Flow State", url: `${site.url}/about/` },
               publisher: { "@type": "Organization", name: site.name, "@id": `${site.url}/#organization` },
             }),

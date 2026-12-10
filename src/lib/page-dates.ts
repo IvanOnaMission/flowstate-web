@@ -33,6 +33,8 @@ export const pageDates: Record<string, PageDate> = {
   "/simpro-automation/": { published: "2026-11-25", modified: "2026-12-07" },
   "/fergus-automation/": { published: "2026-11-25", modified: "2026-12-07" },
   "/blog/fergus-ai-whats-still-manual/": { published: "2026-12-07", modified: "2026-12-07" },
+  "/blog/learn-ai-with-no-coding-background/": { published: "2026-12-09", modified: "2026-12-10" },
+  "/blog/what-ai-really-costs-a-month/": { published: "2026-12-10", modified: "2026-12-10" },
   "/quote-and-lead-follow-up/": { published: "2026-11-25", modified: "2026-11-27" },
   "/ai-automation-auckland/": { published: "2026-12-04", modified: "2026-12-04" },
   "/blog/ai-electrical-certificates-and-trade-paperwork/": { published: "2026-12-01", modified: "2026-12-01" },
