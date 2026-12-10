@@ -11,7 +11,7 @@ const page = {
       q: "What does AI automation cost in NZ?",
       a: [
         "Flow State doesn't publish a fixed price. Business Essentials, the starting build, is priced by the size of the business and the scope, from what the problem is costing you. A monthly retainer after that is optional. One-off automations are available too: Flow State agrees the scope and the rate before that work starts, and a retainer is not required.",
-        "Hosting and the AI tools themselves are your own running costs, on top of the build.",
+        "Hosting and the AI tools themselves are [your own running costs](/blog/what-ai-really-costs-a-month/), on top of the build.",
       ],
     },
     {
