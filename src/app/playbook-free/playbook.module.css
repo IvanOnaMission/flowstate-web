@@ -1,0 +1,251 @@
+/* /playbook-free/ on the light quiz styles (live.module.css). White page, one yellow button.
+   Yellow #f5cc47 with ink text is the site's booking gold (globals.css, 9.87:1). */
+
+.funnel.funnel {
+  --night: #ffffff;
+  --surface: #ffffff;
+  --duo-cta: #f5cc47;
+  --duo-cta-edge: #c9a227;
+  background: #fff;
+}
+
+/* duo.chunky forces white text. Ink on gold is the one that passes contrast. */
+.funnel.funnel :global(button[type="submit"]) {
+  color: #06283d !important;
+}
+
+.landing {
+  padding-top: 8px;
+  text-align: center;
+}
+.landing form,
+.landing :global(details) {
+  text-align: left;
+}
+
+/* Opt-in hero. Mobile: a short cover under the headline so the form stays on the first screen.
+   Desktop: cover on the right, copy and form on the left. */
+.signup {
+  max-width: 68rem;
+}
+.hero {
+  display: grid;
+}
+.preview {
+  display: block;
+  margin: 8px auto 0;
+  line-height: 0;
+}
+.preview img {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 118px;
+  margin: 0 auto;
+}
+.hero :global(form) {
+  margin-top: 10px;
+  padding-top: 16px;
+  padding-bottom: 14px;
+}
+@media (max-width: 799px) {
+  .hero p:nth-of-type(2) {
+    margin-top: 8px;
+    font-size: 0.9375rem;
+    line-height: 1.35;
+  }
+}
+@media (min-width: 800px) {
+  .hero {
+    grid-template-columns: minmax(0, 1.2fr) minmax(220px, 300px);
+    column-gap: 48px;
+    align-items: start;
+    text-align: left;
+  }
+  .hero h1,
+  .hero p {
+    text-align: left;
+  }
+  .preview {
+    grid-column: 2;
+    grid-row: 1 / span 4;
+    margin: 8px 0 0;
+    justify-self: center;
+  }
+  .preview img {
+    max-height: 440px;
+  }
+  /* The shared form goes to three columns at 700px. In this split that squeezes the fields. */
+  .hero :global(form) > div:first-of-type {
+    grid-template-columns: 1fr;
+  }
+}
+
+.eyebrow {
+  margin: 8px 0 0;
+  color: #0f4b70;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.sentNote {
+  margin: 0;
+  color: var(--mute);
+  font-size: 1.0625rem;
+  line-height: 1.45;
+}
+.course,
+.download {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  width: fit-content;
+  color: #0f4b70;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.course {
+  margin-top: 8px;
+  font-size: 1.0625rem;
+}
+.download {
+  margin: 0 0 18px;
+  font-size: 0.9375rem;
+  font-weight: 600;
+}
+.course:focus-visible,
+.download:focus-visible {
+  outline: 2px solid #06283d;
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+.intro {
+  margin: 0 0 22px;
+  padding: 12px 14px;
+  border-radius: 12px;
+  background: #fff8e1;
+  border: 1px solid #ead89a;
+  color: #06283d;
+  font-size: 0.9375rem;
+  line-height: 1.45;
+}
+
+/* 1 to 20, then 20+ and "None" on their own rows so the numbers stay tappable. */
+.numbers {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 8px;
+}
+.funnel .numbers button {
+  justify-content: center;
+  text-align: center;
+  min-height: 48px;
+  padding: 8px 4px;
+  font-size: 1rem;
+}
+.funnel .numbers button:nth-last-child(-n + 2) {
+  grid-column: 1 / -1;
+  min-height: 56px;
+  font-size: 1.02rem;
+}
+
+/* Off-screen, but painted and full size, so play() from the last tap can start with sound.
+   display:none would make that play() fail. */
+.parked {
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: min(100vw, 40rem);
+  transform: translateY(-150%);
+  pointer-events: none;
+}
+
+.vsl {
+  position: relative;
+  transform: none;
+  opacity: 1;
+}
+.funnel.funnel .full {
+  transition: none;
+  width: 100%;
+}
+.vsl h2 {
+  margin: 0;
+  color: var(--text);
+  font-weight: 800;
+  letter-spacing: -0.032em;
+  line-height: 1.1;
+  font-size: clamp(1.7rem, 5.4vw, 2.3rem);
+}
+
+.frame {
+  position: relative;
+  margin-top: 18px;
+  border-radius: 16px;
+  overflow: hidden;
+  background: #000;
+  border: 1px solid #d6e4ec;
+}
+.frame video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  background: #000;
+}
+
+.tap {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: 16px;
+  background: rgba(3, 16, 26, 0.45);
+  border: 0;
+  cursor: pointer;
+}
+.tap span {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 64px;
+  padding: 0 28px;
+  border-radius: 999px;
+  background: #f5cc47;
+  color: #06283d;
+  font: 800 1.25rem/1 var(--font-sans);
+  box-shadow: 0 10px 28px rgba(3, 16, 26, 0.28);
+}
+.tap:focus-visible {
+  outline: 3px solid #f5cc47;
+  outline-offset: -6px;
+}
+
+.book {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 56px;
+  margin-top: 22px;
+  padding: 0 22px;
+  border-radius: 16px;
+  background: #f5cc47;
+  color: #06283d;
+  font: 800 1.0625rem/1.2 var(--font-sans);
+  text-align: center;
+  text-decoration: none;
+  box-shadow: 0 5px 0 #c9a227;
+}
+.book:hover { filter: brightness(1.04); }
+.book:active { transform: translateY(5px); box-shadow: none; }
+.book:focus-visible { outline: 2px solid #06283d; outline-offset: 3px; }
+
+@media (min-width: 700px) {
+  .landing { padding-top: 24px; }
+  .eyebrow { margin-top: 36px; }
+}
