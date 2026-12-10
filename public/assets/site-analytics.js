@@ -5,7 +5,8 @@
  * browser you use; that browser is then skipped for good. ?fs-team=off undoes it.
  * Preview, staging and local hosts are never counted either. */
 (() => {
-  const GA_ID = '';
+  // The Google tag for the Analytics property "flowstate.net.nz" (measurement ID G-SNBCLTEFV2).
+  const TAG_ID = 'GTM-W5RDB4B8';
   const KEY = 'fs-team';
 
   let team = false;
@@ -34,23 +35,18 @@
     return;
   }
 
-  if (!GA_ID) return;
   if (!['flowstate.net.nz', 'www.flowstate.net.nz'].includes(location.hostname)) return;
   if (window.gtag) return;
 
+  // Google's own install snippet, loaded from here so the checks above run first.
   window.dataLayer = window.dataLayer || [];
   window.gtag = function () {
     window.dataLayer.push(arguments);
   };
   window.gtag('js', new Date());
-  // No advertising features: this is for reading the site's own traffic only.
-  window.gtag('config', GA_ID, {
-    allow_google_signals: false,
-    allow_ad_personalization_signals: false,
-  });
 
   const script = document.createElement('script');
   script.async = true;
-  script.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
+  script.src = 'https://www.googletagmanager.com/gtm.js?id=' + TAG_ID;
   document.head.appendChild(script);
 })();
