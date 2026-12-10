@@ -62,6 +62,8 @@ export default function RootLayout({
               "(function(d){d.classList.add('js');var t='calm';try{var s=sessionStorage,l=localStorage,n=+(l.getItem('fs-visits')||0);if(!s.getItem('fs-counted')){n++;l.setItem('fs-visits',n);s.setItem('fs-counted','1')}t=n<=1?'first':n<=4?'calm':'still'}catch(e){}d.setAttribute('data-tier',t);function h(){d.setAttribute('data-hero-done','')}addEventListener('animationend',function(e){var c=e.target.classList;if(c&&c.contains('hero-in--cta'))h()});['pointerdown','keydown','click','popstate'].forEach(function(n){addEventListener(n,h,{once:true,capture:true})});setTimeout(h,1200)})(document.documentElement)",
           }}
         />
+        {/* Visitor analytics. Skips team browsers and every non-production host; see the file. */}
+        <script src="/assets/site-analytics.js?v=1" defer />
       </head>
       <body>
         <StructuredData data={{
