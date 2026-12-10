@@ -176,6 +176,7 @@ export default function About() {
                     </li>
                   ))}
                 </ul>
+                <p className="mt-4 max-w-measure text-[1.0625rem] leading-relaxed text-mute">{"Flow State (flowstate.net.nz) is not related to flowstate.nz or other Flow-named products."}</p>
               </>
             ) : null}
           </div>
