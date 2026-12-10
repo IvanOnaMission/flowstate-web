@@ -208,5 +208,5 @@ No sentence in the six posts is without a source. Claims considered and left out
 ## Proposed context updates
 
 - Update `docs/content/profile-copy-google-linkedin.md`: change gbp-05 to gbp-09 from "Flowstate" to "Flow State" (D43), and list gbp-10 to gbp-15 as drafted in `docs/content/gbp-posts-2026-12.md`.
-- Add this file to the AGENTS.md documents table, or fold it into the profile copy file's "Weekly posts" section, once Johan has posted.
+- Done 2026-12-10: this file is in the AGENTS.md documents table (`docs/content/gbp-posts-*.md`).
 - Add a line to `docs/status.md` once posts go live, with the dates.
