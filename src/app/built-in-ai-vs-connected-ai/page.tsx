@@ -72,7 +72,7 @@ const products: {
       { label: "What it can see", text: "Jobs, clients, diary history, the ServiceM8 inbox, staff availability, forms and the business's ServiceM8 knowledge articles. The NZ site says auto-quote and auto-invoice also use notes, checklists, items, time, transcribed videos, email and SMS already in ServiceM8, and supplier invoices." },
       { label: "What it can do", text: "Find and summarise jobs, draft quotes and invoices, prepare email and SMS, prepare bookings and status changes. It prepares the action. Approving carries it out. Pro can run a scheduled task. The NZ site also describes a Phone Agent, a voice chat, and writing helpers. A separate price and a New Zealand go-live date for the Phone Agent were not on the pages checked." },
       { label: "Email, files, accounting, prices, calendar", text: "It can read the ServiceM8 inbox and prepare a message. A connection from the AI to Gmail, Drive, Xero, a supplier file outside ServiceM8, or an outside calendar is not described. ServiceM8 the product does list accounting sync. That is not the same as the AI using it." },
-      { label: "Price and NZ", text: "Office Agent chat is included on current Starter, Growing, Premium and Premium Plus plans, with a daily allowance. Pro is listed at NZ$59 a month. The NZ marketing page lists paid plans from $29 to $349 a month and says AI uses are included. It does not print NZ$ beside those plan prices, and it was not reconciled with the Office Agent daily allowance." },
+      { label: "Price and NZ", text: "Office Agent chat is included on current Starter, Growing, Premium and Premium Plus plans, with a daily allowance. Pro has its own monthly price on ServiceM8's page. The NZ marketing page says AI uses are included in paid plans; that was not reconciled with the Office Agent daily allowance." },
       { label: "Training and hosting", text: "Online chat is private to that staff member. Reports need the Advanced Reporting Pack. Whether the chat is used to train a model, and where it is hosted, was not stated.", unverified: true },
       { label: "Limits", text: "The Office Agent allowance is shared across the account and pauses when it is used up. There is no overage charge. What it can do depends on permissions and add-ons. A public complaint roundup was not verified.", unverified: true },
     ],
@@ -86,7 +86,7 @@ const products: {
       { label: "What it can see", text: "A supplier invoice you upload as a PDF or photo, and the quote, invoice or email text you are already writing." },
       { label: "What it can do", text: "SmartRead creates a draft bill from that document. SmartWrite can fix spelling, change tone, summarise, or draft a description from line items. Tradify says you should review both before you approve or save." },
       { label: "Email, files, accounting, prices, calendar", text: "The file is one upload, not a live Drive or inbox connection. SmartRead adds lines as miscellaneous items even when a matching price-list item exists. Tradify the product can sync Google Calendar and Xero. SmartRead and SmartWrite are not described as using those connections." },
-      { label: "Price and NZ", text: "SmartTools are on the Plus plan only. The public pricing page lists Plus at US$61 per user a month. A New Zealand dollar price was not on that page. Tradify sells to New Zealand trades.", unverified: true },
+      { label: "Price and NZ", text: "SmartTools are on the Plus plan only. Plus is priced per user a month on Tradify's public pricing page, which does not show a New Zealand dollar price. Tradify sells to New Zealand trades.", unverified: true },
       { label: "Training and hosting", text: "Whether SmartTools train on customer documents, and where that processing is hosted, was not stated.", unverified: true },
       { label: "Limits", text: "Tradify's help centre says captured lines can disagree with the original bill, including extra adjustment lines. It always creates a new bill. It cannot add a scan to a bill that already exists. A wider complaint roundup was not verified.", unverified: true },
     ],
@@ -119,7 +119,7 @@ const notes: Record<string, { suggest: string; voices: Voice[]; empty?: string; 
   "Simpro JustDo": {
     suggest: "Use JustDo to turn one email, photo or Drive file into a draft job or quote inside Simpro, then approve it. Public comments on Lightning's AI, which JustDo belongs to, say basic questions have come back wrong and the extra cost has not paid off for some businesses. A connected setup can use the inbox, the files, the supplier prices and how you run the job, and it is not tied to Simpro credits. Keep Simpro as the job record.",
     voices: [
-      { text: "Asking the AI how much the business had invoiced that month \"produces wildly inaccurate answers\". After a price rise of about 30% for Lightning, this owner built a connection to Claude and says it is well ahead of what they are now paying for.", meta: "Phi Stevenson, Trustpilot, 3 November 2026", href: "https://au.trustpilot.com/review/simprogroup.com" },
+      { text: "Asking the AI how much the business had invoiced that month \"produces wildly inaccurate answers\". After a price rise for Lightning, this owner built a connection to Claude and says it is well ahead of what they are now paying for.", meta: "Phi Stevenson, Trustpilot, 3 November 2026", href: "https://au.trustpilot.com/review/simprogroup.com" },
       { text: "\"AI and the lightning upgrade has been worthless to my company.\"", meta: "Jake B, managing director, G2, 2 November 2026", href: "https://www.g2.com/products/simpro/reviews" },
       { text: "\"Simpro lightning / just ask has yet to prove useful for the money being charged. Poor, Just ask has been a failure to date.\" The same review says the AI-generated notes work ok.", meta: "G2 review, submitted 30 August 2026. Simpro's reply names the reviewer Kon.", href: "https://www.g2.com/products/simpro/reviews" },
     ],
@@ -149,7 +149,7 @@ const notes: Record<string, { suggest: string; voices: Voice[]; empty?: string; 
   "Xero JAX": {
     suggest: "Use JAX for a question about the books, or to draft an invoice or a quote, then check the numbers. A published test, and an accountant quoted in the same piece, found it slow or unable to answer a straightforward income question. It does not see the job card, the photos or the inbox. The job context stays with the connected AI Flow State sets up. The books stay in Xero.",
     voices: [
-      { text: "A test asking for paid invoices over $1,000 in the past 12 months returned a list that included an invoice for $550, and showed only the first five of 18, with no link to the full list. The same article says JAX often sits on \"generating response\" while a person could have clicked to the answer.", meta: "Sholto Macpherson, Public Accountant, 11 September 2025", href: "https://publicaccountant.com.au/features/ai-assistants-accounting-software/" },
+      { text: "A test asking for paid invoices over a set amount in the past 12 months returned a list that included an invoice below that amount, and showed only the first five of 18, with no link to the full list. The same article says JAX often sits on \"generating response\" while a person could have clicked to the answer.", meta: "Sholto Macpherson, Public Accountant, 11 September 2025", href: "https://publicaccountant.com.au/features/ai-assistants-accounting-software/" },
       { text: "\"I asked JAX what the income from a particular contact was each year (for 13 years)... That's what it should be able to do, but it couldn't.\" She pulled a report and edited it in Excel.", meta: "Kylie Parker, Lotus Accountants, quoted in the same article", href: "https://publicaccountant.com.au/features/ai-assistants-accounting-software/" },
     ],
   },
@@ -281,7 +281,7 @@ export default function Page() {
               ["Simpro JustDo", "The Simpro record, plus Gmail or Drive as a source", "Sources only. The draft stays in Simpro", "Yes", "Sold in NZ. Lightning coverage unverified."],
               ["AroFlo", "The AroFlo record, plus a file you attach", "Not described", "Yes", "Yes, with Lightning"],
               ["ServiceM8", "The ServiceM8 job, inbox and stored messages", "Not described", "Yes", "Yes"],
-              ["Tradify", "One uploaded bill, or the text you are writing", "Not described", "Yes, before you approve", "Yes. Public price is US$61. NZ$ unverified."],
+              ["Tradify", "One uploaded bill, or the text you are writing", "Not described", "Yes, before you approve", "Yes. Price on Tradify's pricing page. NZ price unverified."],
               ["Xero JAX", "The books that user may already see", "Not described", "You prompt every action", "Yes. Beta is on the AU help article."],
               ["Flow State", "Job software, email, files, prices and how you run things", "Yes, once those tools are connected", "Yes, for anything a customer sees", "Yes. Set up in the owner's name."],
             ].map((row) => (
@@ -314,7 +314,7 @@ export default function Page() {
                   ["Simpro JustDo", "The Simpro record, plus Gmail or Drive as a source", "Sources only. The draft stays in Simpro", "Yes", "Sold in NZ. Lightning coverage unverified."],
                   ["AroFlo", "The AroFlo record, plus a file you attach", "Not described", "Yes", "Yes, with Lightning"],
                   ["ServiceM8", "The ServiceM8 job, inbox and stored messages", "Not described", "Yes", "Yes"],
-                  ["Tradify", "One uploaded bill, or the text you are writing", "Not described", "Yes, before you approve", "Yes. Public price is US$61. NZ$ unverified."],
+                  ["Tradify", "One uploaded bill, or the text you are writing", "Not described", "Yes, before you approve", "Yes. Price on Tradify's pricing page. NZ price unverified."],
                   ["Xero JAX", "The books that user may already see", "Not described", "You prompt every action", "Yes. Beta is on the AU help article."],
                   ["Flow State", "Job software, email, files, prices and how you run things", "Yes, once those tools are connected", "Yes, for anything a customer sees", "Yes. Set up in the owner's name."],
                 ].map((row) => (
@@ -441,8 +441,8 @@ export default function Page() {
             <li><a className="text-atlantic underline underline-offset-4" href="https://aroflo.com/about-aroflo">AroFlo, about the company, Australia and New Zealand</a></li>
             <li><a className="text-atlantic underline underline-offset-4" href="https://www.servicem8.com/september-2026-update">ServiceM8, September 2026 update</a></li>
             <li><a className="text-atlantic underline underline-offset-4" href="https://www.servicem8.com/nz/ai-job-management-software-for-trade-contractors">ServiceM8 New Zealand AI page</a></li>
-            <li><a className="text-atlantic underline underline-offset-4" href="https://support.servicem8.com/help-center/servicem8-add-ons/office-agent/office-agent-plans-and-daily-usage">ServiceM8 Office Agent plans, including NZ$59</a></li>
-            <li><a className="text-atlantic underline underline-offset-4" href="https://www.tradifyhq.com/pricing">Tradify pricing, Plus plan, US$61</a></li>
+            <li><a className="text-atlantic underline underline-offset-4" href="https://support.servicem8.com/help-center/servicem8-add-ons/office-agent/office-agent-plans-and-daily-usage">ServiceM8 Office Agent plans and daily usage</a></li>
+            <li><a className="text-atlantic underline underline-offset-4" href="https://www.tradifyhq.com/pricing">Tradify pricing, Plus plan</a></li>
             <li><a className="text-atlantic underline underline-offset-4" href="https://www.tradifyhq.com/features/smarttools">Tradify SmartTools</a></li>
             <li><a className="text-atlantic underline underline-offset-4" href="https://help.tradifyhq.com/hc/en-us/articles/38204367222169-Use-SmartRead-to-Create-Bills-on-Tradify-Web">Tradify help, SmartRead</a></li>
             <li><a className="text-atlantic underline underline-offset-4" href="https://www.xero.com/nz/ai-in-accounting/jax/">Xero NZ, JAX</a></li>
