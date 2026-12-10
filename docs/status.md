@@ -2,7 +2,7 @@
 title: Status
 purpose: Current phase, this week's focus, blockers and recent changes
 read_when: starting a session, planning the week
-updated: 2026-12-10
+updated: 2026-12-11
 audience: [Ivan, Johan, agents]
 status: active
 stability: changing
@@ -57,7 +57,7 @@ Answered 2026-11-30 13:33 (Slack DM, `docs/interviews/ivan-answers-2026-11-30-fo
 
 Answered 2026-12-07 17:27 (Ivan, Slack DM) and applied 2026-12-08 (D70 to D74): the price comes off the site (D70, removed in the PR that records this); "five years" is right (D71, replaces D13's six); the `/ai-by-business-size/` line stays, but his reply is ambiguous about which client has about 60 people, so none is named (D72); the 5 to 7 Dec pages stay for now as a one-off D30 exception (D73); site PRs go to `staging` first, his included (D74).
 
-Sent 2026-12-10 (Slack DM, Johan's go, https://flowstatelab.slack.com/archives/D0CKRFBL3C3/p1796880030619909): the partner directories questions from `docs/research/partner-directories-2026-12.md` (Xero development partners: two client projects that connect to Xero, with references? AroFlo Partner Network, ServiceM8 Partner Directory, Tradify referral scheme: join or skip?). Waiting on his answers; nothing signed.
+Sent 2026-12-10 (Slack DM, Johan's go, https://flowstatelab.slack.com/archives/D0CKRFBL3C3/p1796880030619909): the partner directories questions from `docs/research/partner-directories-2026-12.md` (Xero development partners: two client projects that connect to Xero, with references? AroFlo Partner Network, ServiceM8 Partner Directory, Tradify referral scheme: join or skip?). Ivan answered 2026-12-10 18:21, "yep all of them will be good": yes to all four (D79). Still to ask him: which two Xero clients would be references. Nothing signed yet.
 
 Still open: which client is the 60-person business (D72), only if a page needs to name it. TradeFlow's affiliate offer is answered: Ivan declined it (Slack DM, 2026-12-08 19:48: "nah im not gna do a comission deal"). Johan writes the personal reply to their editor himself; nothing sent yet.
 
@@ -72,6 +72,7 @@ Thanks Ivan, all logged.
 3. When you have a minute: a prospect asks "does it only do quoting, or can it help with emails and invoicing too?" What do you tell them? And have we built on ServiceM8 or AroFlo, chased overdue invoices for anyone, and which trades have we built for so far?
 
 ## Changes since last update
+2026-12-11: Ivan said yes to all four partner directories (D79). Johan signs up to AroFlo and ServiceM8 himself; Xero waits on two named client references, Tradify on asking Tradify in writing about browser automation first.
 2026-12-10: `/playbook-free/` thank-you step links to the workbook course (`/playbook/intro/`) and the PDF (`/playbook/Flowstate-AI-Setup-Workbook.pdf`). Playbook signups are tagged with `KIT_TAG_WORKBOOK_LEAD` only, not the shared makeover tag. The tag is not set in Netlify yet; until it is, the signup is saved without a Kit tag.
 2026-12-10: Partner directories questions sent to Ivan by Slack DM on Johan's go (see Questions for Ivan). Before sending, Slack was checked: none of them had been asked before.
 2026-12-10: Off-site and briefs pass (Johan's go, "do all of these"). Nothing signed up, submitted or sent. (1) Partner directories researched in `docs/research/partner-directories-2026-12.md`: Flow State is in none; realistic routes are the Xero App Store Development partners list (only if Ivan confirms two Xero API projects with client references), the AroFlo Partner Network and the ServiceM8 Partner Directory; every agreement is outside D26, so each needs Ivan's yes; a UK "FlowState" is already on ServiceM8's list. (2) Row 11 brief `docs/briefs/ai-for-trades-businesses.md`: `/ai-for-trades-businesses/` is already live, so row 11 is an expansion in place (outside D30's cap); it names only electrical and welding (D59); its two live lines naming plumbers now name electrical and welding instead (D52, D59; Johan's go, same PR); Q1 to Q8 for Ivan. (3) Row 3 brief updated for January (similarity with the row 1, Fergus AI and Tradify AI posts; Jordan's session builds it, D75) with eight questions for Jordan, sent by Slack DM 2026-12-10 on Johan's go; waiting on his answers. (4) AI Forum capability map entry drafted in `docs/listings/ai-forum-capability-map.md`; Johan confirms it's free on the form and submits.

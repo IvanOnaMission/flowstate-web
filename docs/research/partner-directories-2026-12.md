@@ -2,7 +2,7 @@
 title: Partner directories of job software and Xero, December 2026
 purpose: Which job-software and Xero partner directories a tradie could use to find someone to connect their software, whether Flow State can honestly be listed today, what each costs and needs, and the route on
 read_when: before applying to any software partner programme or directory, planning listing work, or answering "should we join the ServiceM8, AroFlo, Tradify or Xero programme"
-updated: 2026-12-10
+updated: 2026-12-11
 audience: [Ivan, Johan, agents]
 status: draft
 stability: changing
@@ -48,18 +48,18 @@ One line only on Service Ninja: a search found no partner directory for it (unco
 - **ServiceM8 (3)** has the biggest tradie base, but its directory is about setup, training and consulting. A listing that doesn't mislead is possible but narrow, and it commits time to the certification course.
 - **Tradify (4)** is a referral scheme. Skip for visibility.
 - **5 to 7** need an app or an accounting practice. Not open to us.
-- **Every agreement here is a partner agreement outside D26.** None may be signed by Johan without Ivan's yes. If any pays referral fees, D63 applies: say "partner" or "referral partner" only for programmes Ivan has confirmed, and check the disclosure on the job-software post.
+- **Every agreement here is a partner agreement outside D26.** None may be signed by Johan without Ivan's yes. Ivan gave it for all four on 2026-12-10 (D79). If any pays referral fees, D63 applies: say "partner" or "referral partner" only for programmes Ivan has confirmed, and check the disclosure on the job-software post.
 
 ## Do next (Johan picks)
 
-Nothing here is started. Every sign-up is Johan's to do, and nothing is sent without his go.
+Ivan said yes to all four on 2026-12-10 (D79, "yep all of them will be good"). He named no Xero clients, so item 5 still waits on that. Every sign-up is Johan's to do, and nothing is sent without his go.
 
 - [x] 1. (Sent with item 2 by Slack DM, 2026-12-10, https://flowstatelab.slack.com/archives/D0CKRFBL3C3/p1796880030619909) Ask Ivan whether Flow State has finished two Xero API integration projects for clients who would act as a Xero reference, and whether a case study can be published. Ivan decides. If no, drop row 1.
 - [x] 2. (Sent 2026-12-10, see item 1) Ask Ivan whether he wants Flow State to join the AroFlo Partner Network (Registered tier, referral fee, directory listing), the ServiceM8 Partner Program (agreement, training course), or the Tradify programme. These agreements are outside D26, so Johan signs none without Ivan's yes (D11 for any paid tier; none was found).
-- [ ] 3. If Ivan says yes to AroFlo: Johan opens aroflo.com/resources/partners/become-a-partner, reads the sign-up form's fields before typing anything, and either fills it in or emails partners@aroflo.com using the text below. Ask in the same message whether a listing needs an AroFlo client or build.
-- [ ] 4. If Ivan says yes to ServiceM8: Johan reads the Partner Agreement and the status table on servicem8.com/partners first, then creates the account at servicem8.com/nz/partner-registration. Check the 6-month new-client rule before agreeing. Landing page text only from the sourced lines below.
-- [ ] 5. If Ivan says yes to Xero (item 1 answered yes): Johan reads developer.xero.com/partner/developer-partner and its terms, then registers. Ask api@xero.com whether a services business with a custom build qualifies if anything is unclear.
-- [ ] 6. Tradify: only if Ivan wants referrals. First email partners@tradifyhq.com and ask whether partner status allows automating Tradify through the browser. No application before that answer.
+- [ ] 3. AroFlo (yes, D79): Johan opens aroflo.com/resources/partners/become-a-partner, reads the sign-up form's fields before typing anything, and either fills it in or emails partners@aroflo.com using the text below. Ask in the same message whether a listing needs an AroFlo client or build.
+- [ ] 4. ServiceM8 (yes, D79): Johan reads the Partner Agreement and the status table on servicem8.com/partners first, then creates the account at servicem8.com/nz/partner-registration. Check the 6-month new-client rule before agreeing. Landing page text only from the sourced lines below.
+- [ ] 5. Xero (yes, D79, once Ivan names the two client references and they agree): Johan reads developer.xero.com/partner/developer-partner and its terms, then registers. Ask api@xero.com whether a services business with a custom build qualifies if anything is unclear.
+- [ ] 6. Tradify (yes, D79, on condition): First email partners@tradifyhq.com and ask whether partner status allows automating Tradify through the browser. No application before that answer.
 - [ ] 7. Skip rows 5, 6 and 7 (add-on store, Xero app listing, Xero advisor directory). Not open to us.
 - [ ] 8. On 21 Dec, in the after run, note whether any AI engine names a partner directory (ServiceM8, AroFlo, Xero) when answering the baseline questions. That is the only test of whether these directories feed AI answers.
 
