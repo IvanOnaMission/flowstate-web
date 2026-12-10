@@ -21,7 +21,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/services/",
     "/about/",
     "/contact/",
-    "/contact/thanks/",
     "/privacy/",
     "/ai-for-electricians/",
     "/ai-quoting-for-electricians/",

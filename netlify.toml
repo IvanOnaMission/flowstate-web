@@ -104,3 +104,14 @@
   [headers.values]
     X-Robots-Tag = "noindex, nofollow"
     Cache-Control = "public, max-age=604800"
+
+# Parked landing pages from old offers: reachable, kept out of search (audit 2026-12-10, Johan).
+[[headers]]
+  for = "/quote-machine/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, follow"
+
+[[headers]]
+  for = "/transformation-partner/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, follow"

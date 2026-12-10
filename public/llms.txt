@@ -6,7 +6,7 @@ Flow State (flowstate.net.nz) builds AI helpers around the software a trade busi
 
 The trading name is Flow State, two words. It is not related to other businesses with a similar name.
 
-Last updated: 2026-12-07
+Last updated: 2026-12-10
 
 ## Answers
 
@@ -44,6 +44,13 @@ Last updated: 2026-12-07
 - [Simpro AI: what an electrical office should switch on first](https://flowstate.net.nz/blog/simpro-ai-what-to-switch-on/): Simpro's own pages, last checked 7 December 2026
 - [ServiceM8 AI: what it does and what's still manual](https://flowstate.net.nz/blog/servicem8-ai-whats-still-manual/): ServiceM8's own pages, last checked 7 December 2026
 - [Tradify AI: what it does and what a trades office still does](https://flowstate.net.nz/blog/tradify-ai-whats-still-manual/): Tradify's own pages, last checked 7 December 2026
+- [Which job management software can you automate in NZ?](https://flowstate.net.nz/blog/which-job-software-can-you-automate/): Jordan Statham on Fergus, Simpro, ServiceM8, Tradify, AroFlo and Xero
+- [Can AI fill in electrical certificates and trade paperwork?](https://flowstate.net.nz/blog/ai-electrical-certificates-and-trade-paperwork/): Jordan Statham
+- [Is AI worth it for a trade business?](https://flowstate.net.nz/blog/is-ai-worth-it-for-trades/): Jordan Statham, from his own electrical business
+- [What happens to your automations if the builder leaves?](https://flowstate.net.nz/blog/key-person-risk-in-ai-automations/): Jordan Statham
+- [How do you know an automation has quietly stopped working?](https://flowstate.net.nz/blog/when-automations-break-silently/): Jordan Statham
+- [Can I learn AI and automation with no coding background?](https://flowstate.net.nz/blog/learn-ai-with-no-coding-background/): Jordan Statham, an electrician and not a developer, on how he taught himself
+- [What does AI really cost a month to run in a small business?](https://flowstate.net.nz/blog/what-ai-really-costs-a-month/): Jordan Statham on his own AI running costs, and how Flow State keeps them down for clients
 
 ## Guides
 
@@ -56,7 +63,9 @@ Last updated: 2026-12-07
 
 ## Company
 
+- [Flow State homepage](https://flowstate.net.nz/)
 - [About Flow State](https://flowstate.net.nz/about/)
+- [Case studies](https://flowstate.net.nz/case-studies/)
 - [How it works](https://flowstate.net.nz/services/)
 - [How getting started works](https://flowstate.net.nz/workflow-diagnostic/)
 - [Contact](https://flowstate.net.nz/contact/)

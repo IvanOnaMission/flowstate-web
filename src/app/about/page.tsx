@@ -117,9 +117,21 @@ export default function About() {
                       {p.name}
                     </h2>
                     <div className="mt-4 max-w-[54ch] space-y-4 text-[1.0625rem] leading-relaxed text-mute">
-                      {p.paras.map((para) => (
-                        <p key={para.slice(0, 24)}>{para}</p>
-                      ))}
+                      {p.paras.map((para) => {
+                        const linked = "five years of automating his own electrical business";
+                        const [before, after] = para.split(linked);
+                        return (
+                          <p key={para.slice(0, 24)}>
+                            {after === undefined ? para : (
+                              <>
+                                {before}
+                                <Link className="text-atlantic underline underline-offset-4" href="/blog/learn-ai-with-no-coding-background/">{linked}</Link>
+                                {after}
+                              </>
+                            )}
+                          </p>
+                        );
+                      })}
                     </div>
                   </div>
                 </div>
@@ -164,6 +176,7 @@ export default function About() {
                     </li>
                   ))}
                 </ul>
+                <p className="mt-4 max-w-measure text-[1.0625rem] leading-relaxed text-mute">{"Flow State (flowstate.net.nz) is not related to flowstate.nz or other Flow-named products."}</p>
               </>
             ) : null}
           </div>

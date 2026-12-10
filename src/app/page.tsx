@@ -106,7 +106,7 @@ export default function Home() {
           <p className="eyebrow mb-4 text-atlantic">Results</p>
           <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
             {[
-              ["/case-studies/35-hours-a-week-back/", "35 hours a week back"],
+              ["/case-studies/35-hours-a-week-back/", "35 hours a week back (Jordan's own business)"],
               ["/case-studies/terry-admin-hours/", "10 hours a week back"],
               ["/case-studies/dry-electrical/", "Jobs in progress, in one view"],
               ["/case-studies/leck-electricals/", "AI in daily use, mostly quoting"],

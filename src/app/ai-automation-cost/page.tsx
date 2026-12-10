@@ -4,14 +4,14 @@ import AnswerPage, { answerMetadata } from "@/components/AnswerPage";
 // Exception: the last line of "Is AI worth it for a business with 1 to 5 staff?" is an added referral to Jordan's post, not Ivan's answer (docs/plans/2026-12-02-blog-post-5.md).
 const page = {
   title: "AI automation NZ: cost and what's included",
-  description: "AI automation in NZ starts with a free call. The price is set by the size of your business and the scope, from what the problem is costing you. One-off automations are available. A retainer is optional.",
+  description: "AI automation in NZ with Flow State starts with a free call. Price is set by your business size and scope. One-off automations are available, retainer optional.",
   path: "/ai-automation-cost/",
   sections: [
     {
       q: "What does AI automation cost in NZ?",
       a: [
         "Flow State doesn't publish a fixed price. Business Essentials, the starting build, is priced by the size of the business and the scope, from what the problem is costing you. A monthly retainer after that is optional. One-off automations are available too: Flow State agrees the scope and the rate before that work starts, and a retainer is not required.",
-        "Hosting and the AI tools themselves are your own running costs, on top of the build.",
+        "Hosting and the AI tools themselves are [your own running costs](/blog/what-ai-really-costs-a-month/), on top of the build.",
       ],
     },
     {

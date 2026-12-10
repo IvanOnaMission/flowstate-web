@@ -153,6 +153,65 @@ Subject: Re: Welcome to the Fergus Partner Program – Let’s Get Started! (sen
 
 Sources: no new claim. "Builds AI automation for NZ trade businesses" (D59, D43); "on top of Fergus" rests on D25h (the Fergus API facts) and the Fergus page already live, not on any client claim. It says nothing about referrals or about a client.
 
+## 5. Follow-ups, 9 Dec (drafts, nothing sent)
+
+Rewritten against a cold-email checklist Johan shared on 2026-12-09: short enough to read in under a minute; what we do in plain words first; one goal per email; the ask on its own line just before the sign-off; no flattery, backstory or meeting request; credibility borrowed from names they know (Xero, Fergus, Simpro); a casual subject line; follow up 2 to 4 times a few days apart, then leave it for a few months.
+
+Two rules we can't meet yet:
+- **Send from a company address with your name in it.** There's no Flow State address for Johan on record; the 2 Dec emails went from his Gmail. If he has or gets one (for example on flowstate.net.nz), send these from it. Ivan decides whether that address is created.
+- **Find a real common point with the reader.** Nothing on record links us to Levy Street, Simpro's partner team or TradeFlow's editor beyond being in NZ, so none is invented.
+
+Claims are all already sourced: AI automation for NZ trade businesses, starting with electrical (D43, D59); drafts quotes, invoices and enquiry replies, owner approves (D25a, c, e, i); works in Xero, Fergus and Simpro (D25h); 10+ clients (D13).
+
+### 5a. Levy Street, follow-up 1 (first email 2 Dec, no reply)
+
+Send to: hello@levystreet.com, as a reply to the 2 Dec email so the first one sits underneath.
+
+Subject: Re: Please consider Flow State for your NZ AI automation agencies comparison
+
+> Hi,
+>
+> Following up on my note from last week. Flow State builds AI that drafts quotes, invoices and enquiry replies for NZ trade businesses, inside Xero, Fergus and Simpro. The owner approves the drafts. We've done it for 10+ clients, mostly electricians.
+>
+> We're not on your NZ AI automation agencies page yet.
+>
+> Could you add us?
+>
+> Johan
+> Flow State, https://flowstate.net.nz/
+
+If there's no reply by about 16 Dec, one last nudge of two lines, then leave it until March.
+
+### 5b. Simpro partner team, follow-up 2 (form 26 Nov, chaser 2 Dec, no reply)
+
+Send from the same address the form and the 2 Dec chaser used (the 8 Dec check found no reply in Johan's Gmail, so check that inbox first), as a reply to the chaser.
+
+Subject: Re: Partner application: Flow State (NZ), Service Provider
+
+> Hi Simpro partner team,
+>
+> Checking on our partner application (form 26 Nov). Flow State builds AI automation for NZ trade businesses that run on Simpro, and we'd like a Service Provider listing in the Partner Directory.
+>
+> Who looks after NZ partner applications?
+>
+> Johan
+> Flow State, https://flowstate.net.nz/simpro-automation/
+
+The ask is a name, not a meeting. If nobody answers by about 16 Dec, ask the same question of a Simpro contact on LinkedIn instead.
+
+### 5c. TradeFlow, reply to their affiliate offer (starting point only)
+
+Ivan declined the affiliate arrangement (Slack DM, 2026-12-08). Their editor asked for a personal reply, so Johan writes it himself; this is a starting point to rewrite in his own words. It turns the offer down without giving a reason Ivan didn't give, and leaves a free door open.
+
+> Hi [name],
+>
+> Thanks for sending the affiliate terms. It's not something we'll take up.
+>
+> If the AI for electricians guide ever covers getting someone to set it up for you, we're happy to check facts or answer questions for it, free.
+>
+> Johan
+> Flow State
+
 ## Log
 
 | date | target | what | by |
@@ -162,3 +221,7 @@ Sources: no new claim. "Builds AI automation for NZ trade businesses" (D59, D43)
 | 2026-12-02 | Levy Street | emailed hello@levystreet.com as drafted (4:41 pm) | Claude, Johan's go |
 | 2026-12-02 | TradeFlow | emailed support@tradeflow.org.nz as drafted, without the guest-piece sentence (4:42 pm) | Claude, Johan's go |
 | 2026-12-02 | Fergus | replied to Ethan Mardle's welcome email as drafted (4:47 pm) | Claude, Johan's go |
+| 2026-12-09 | Levy Street, Simpro, TradeFlow | follow-ups drafted against Johan's cold-email checklist (section 5), nothing sent | Claude, at Johan's request |
+| 2026-12-09 | Levy Street | follow-up 1 (5a) sent from Johan's Gmail as a reply in the 2 Dec thread | Claude, Johan's go |
+| 2026-12-09 | Simpro | follow-up 2 (5b) not sent: neither the 26 Nov form confirmation nor the 2 Dec chaser is in Johan's Gmail, so there is no thread or partner-team address to reply to | Claude |
+| 2026-12-10 | agencies.nz | listing live at https://agencies.nz/agencies/flow-state (title "Flow State, Auckland AI Agency", links flowstate.net.nz); checked with a page fetch | Claude |
