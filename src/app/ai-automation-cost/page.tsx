@@ -4,7 +4,7 @@ import AnswerPage, { answerMetadata } from "@/components/AnswerPage";
 // Exception: the last line of "Is AI worth it for a business with 1 to 5 staff?" is an added referral to Jordan's post, not Ivan's answer (docs/plans/2026-12-02-blog-post-5.md).
 const page = {
   title: "AI automation NZ: cost and what's included",
-  description: "AI automation in NZ starts with a free call. The price is set by the size of your business and the scope, from what the problem is costing you. One-off automations are available. A retainer is optional.",
+  description: "AI automation in NZ with Flow State starts with a free call. The price is set by your business size and scope. One-off automations are available; a retainer is optional.",
   path: "/ai-automation-cost/",
   sections: [
     {

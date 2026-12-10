@@ -9,7 +9,7 @@ import PageFreshness from "@/components/PageFreshness";
 
 const path = "/built-in-ai-vs-connected-ai/";
 const title = "Built-in AI vs connected external AI";
-const description = "Built-in AI is the assistant inside one app, such as Fergus or Simpro. Connected external AI is a general AI that Flow State connects to your software, email, files and know-how.";
+const description = "Built-in AI is the assistant inside one app, like Fergus or Simpro. Connected AI is a general AI that Flow State links to your software, email, files and know-how.";
 
 type Fact = { label: string; text: string; unverified?: boolean };
 

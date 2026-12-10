@@ -94,6 +94,7 @@ export default function RootLayout({
           ],
           founder: {
             "@type": "Person",
+            "@id": `${site.url}/about/#ivan`,
             name: "Ivan Barnett",
             jobTitle: "Founder",
             description: "Founder of Flow State. Spent four years in the trades, most recently as an electrical apprentice.",
