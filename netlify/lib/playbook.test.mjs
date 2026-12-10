@@ -1,6 +1,6 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
-import {EXTRA, HEADLINE, OFFER, playbookAnswers, playbookCustomerType} from './playbook.mjs';
+import {EXTRA, HEADLINE, OFFER, playbookAnswers, playbookCustomerType, workbookTag} from './playbook.mjs';
 import {formLeadMessage} from './messages.mjs';
 import {holdLead, updateHeldLead} from './pending.mjs';
 
@@ -27,6 +27,24 @@ test('customer type only once a role is given', () => {
   assert.equal(playbookCustomerType({role: 'Business partner', trade: 'Plumbing'}), 'other_trade_owner');
   assert.equal(playbookCustomerType({role: 'Manager', trade: 'Electrical'}), 'other');
   assert.equal(playbookCustomerType({role: 'Other'}), 'other');
+});
+
+test('the workbook tag is KIT_TAG_WORKBOOK_LEAD, and missing means no tag', () => {
+  const previous = process.env.KIT_TAG_WORKBOOK_LEAD;
+  const warnings = [];
+  const warn = console.warn;
+  console.warn = (...args) => warnings.push(args.join(' '));
+  try {
+    process.env.KIT_TAG_WORKBOOK_LEAD = 'workbook-tag';
+    assert.equal(workbookTag(), 'workbook-tag');
+    delete process.env.KIT_TAG_WORKBOOK_LEAD;
+    assert.equal(workbookTag(), '');
+    assert.match(warnings.join('\n'), /KIT_TAG_WORKBOOK_LEAD/);
+  } finally {
+    console.warn = warn;
+    if (previous === undefined) delete process.env.KIT_TAG_WORKBOOK_LEAD;
+    else process.env.KIT_TAG_WORKBOOK_LEAD = previous;
+  }
 });
 
 test('the held alert picks up the quiz and shows the playbook line', async () => {

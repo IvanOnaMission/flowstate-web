@@ -31,7 +31,7 @@ import {ANSWERS_FORM as LIVE_ANSWERS_FORM, EXTRA as LIVE_EXTRA, HEADLINE as LIVE
 import {ANSWERS_FORM as PACK_ANSWERS_FORM, EXTRA as PACK_EXTRA, HEADLINE as PACK_HEADLINE, FORM as PACK_FORM, OFFER as PACK, SOURCE as PACK_SOURCE,
   packAnswers, packCustomerType, waitlistTag, welcomeSequence as packWelcomeSequence} from '../lib/pack-waitlist.mjs';
 import {ANSWERS_FORM as PLAYBOOK_ANSWERS_FORM, EXTRA as PLAYBOOK_EXTRA, HEADLINE as PLAYBOOK_HEADLINE, FORM as PLAYBOOK_FORM, OFFER as PLAYBOOK, SOURCE as PLAYBOOK_SOURCE,
-  playbookAnswers, playbookCustomerType} from '../lib/playbook.mjs';
+  playbookAnswers, playbookCustomerType, workbookTag} from '../lib/playbook.mjs';
 const FORMS = ['ai-makeover', 'quote-machine', ESSENTIALS_FORM, LIVE_FORM, PACK_FORM, PLAYBOOK_FORM];
 // The questions asked after a signup on /live/, /pack/ or /playbook-free/. Never a second lead.
 const ANSWER_FORMS = new Map([
@@ -113,10 +113,10 @@ export default async (req) => {
   const click = acceptedMatch({fbclid: data.fbclid, fbc: data.fbc, fbp: data.fbp}, Date.parse(submittedAt) || Date.now());
   const source = quoteMachine ? 'Quote Machine page' : essentials ? 'Business Essentials quiz' : live ? LIVE_SOURCE : pack ? PACK_SOURCE : playbook ? PLAYBOOK_SOURCE : 'form';
   // Keep the existing lead tag and automations; the separate Quote Machine tag starts its booking reminder.
-  // Every landing page uses the same lead tag. Live-session signups also get KIT_TAG_LIVE_SESSION when it's set;
-  // pack signups get the pack-waitlist tag (who to send the pack to) and its "you're on the list" email.
-  // Playbook signups get the shared lead tag only. No Kit sequence sends the workbook yet (netlify/lib/playbook.mjs).
-  const kitTag = process.env.KIT_TAG_MAKEOVER_LEAD;
+  // Every landing page except the playbook uses the shared lead tag. Live-session signups also get
+  // KIT_TAG_LIVE_SESSION when it's set; pack signups get the pack-waitlist tag and its welcome email.
+  // Playbook signups get KIT_TAG_WORKBOOK_LEAD only. If that var is missing they are not tagged.
+  const kitTag = playbook ? workbookTag() : process.env.KIT_TAG_MAKEOVER_LEAD;
   const extraTags = quoteMachine ? [process.env.KIT_TAG_QUOTE_MACHINE_LEAD] : live ? [sessionTag()] : pack ? [waitlistTag()] : [];
   const sequenceIds = live ? [welcomeSequence()] : pack ? [packWelcomeSequence()] : [];
   await Promise.all([

@@ -5,11 +5,8 @@
 // The answers are saved as a CRM note and, while the Telegram alert is still on hold,
 // folded into that alert so Ivan gets one message.
 //
-// TODO(playbook email): nothing in this repo sends the workbook. /live/ and /pack/ each
-// start a Kit sequence (a real sequence id). There is no sequence or tag for this playbook.
-// Do not invent one. When a sequence exists, subscribe these signups to it from
-// submission-created.mjs (sequenceIds) and delete this note.
-// The shared lead tag (KIT_TAG_MAKEOVER_LEAD) still applies, the same as /essentials/, /live/ and /pack/.
+// Kit: these signups are tagged with KIT_TAG_WORKBOOK_LEAD only. That tag starts the
+// workbook email in Kit. They are not given the shared makeover lead tag.
 // Role and trade strings match src/app/playbook-free/questions.ts.
 import {clean} from './messages.mjs';
 
@@ -19,6 +16,15 @@ export const ANSWERS_FORM = 'playbook-free-answers';
 export const SOURCE = 'Playbook page';
 export const EXTRA = 'Asked for the free Building Your Best Employee Playbook';
 export const HEADLINE = 'New playbook lead (not booked yet)';
+
+// The Kit tag that delivers the workbook. Empty when the env var is not set, so the
+// caller must not fall back to the makeover tag.
+export function workbookTag() {
+  const id = process.env.KIT_TAG_WORKBOOK_LEAD;
+  if (id) return id;
+  console.warn('KIT_TAG_WORKBOOK_LEAD is not set; playbook signup was not tagged');
+  return '';
+}
 
 export const QUIZ_FIELDS = [
   ['trade', 'Trade'],

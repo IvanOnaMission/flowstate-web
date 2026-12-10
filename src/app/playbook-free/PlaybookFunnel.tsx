@@ -12,8 +12,7 @@
  * 3. The VSL. play() is called inside the last answer's click, so it can start with sound.
  * Contact details never reach the pixel or browser storage.
  *
- * TODO(playbook email): the on-page line says the playbook is on its way. No Kit sequence
- * sends it yet. See netlify/lib/playbook.mjs.
+ * The workbook email is started in Kit by the KIT_TAG_WORKBOOK_LEAD tag.
  */
 import { useCallback, useEffect, useRef, useState, type FormEvent } from "react";
 import Link from "next/link";
@@ -26,7 +25,7 @@ import SoundButton from "../essentials/SoundButton";
 import MorphSubmit from "../essentials/MorphSubmit";
 import { questions } from "./questions";
 import { fitLabel, isQualified } from "./qualify";
-import { ANSWERS_FORM, CALENDLY, CAMPAIGN, FORM_NAME, OFFER, VIDEO, VIDEO_POSTER } from "./playbook";
+import { ANSWERS_FORM, CALENDLY, CAMPAIGN, COURSE_PATH, FORM_NAME, OFFER, VIDEO, VIDEO_POSTER, WORKBOOK_PDF } from "./playbook";
 import page from "./playbook.module.css";
 
 type Screen = "signup" | "vsl" | `q${number}`;
@@ -535,8 +534,9 @@ export default function PlaybookFunnel() {
             inert={screen !== "vsl"}
             data-fit={qualified ? "qualified" : "nurture"}
           >
-            {/* TODO(playbook email): the inbox line is ahead of the Kit sequence. See netlify/lib/playbook.mjs. */}
-            <p className={page.sentNote}>It&apos;s on its way to your inbox.</p>
+            <p className={page.sentNote}>Your playbook is on its way.</p>
+            <Link className={page.course} href={COURSE_PATH}>Start the workbook course</Link>
+            <a className={page.download} href={WORKBOOK_PDF} download>Download the workbook (PDF)</a>
             <h2 ref={screen === "vsl" ? heading : undefined} tabIndex={-1}>Before you go, watch this.</h2>
             <div className={page.frame}>
               <video
