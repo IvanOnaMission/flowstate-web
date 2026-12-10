@@ -10,7 +10,7 @@ owner: Johan
 supersedes: none
 ---
 
-Interviewee: Jordan Statham. Sent on 2026-12-11 as his approved upload file (a finished post, not a Q&A interview), saved below exactly as sent, between the two rules. Read-back: yes (Jordan wrote and approved every line himself on 2026-12-11). Flow State lines rest on D48 (and D46 for the receptionists Flow State has set up); his own business's calls and setup on D42 and D45; the Commerce Commission quote and the Klarna, Commonwealth Bank and Taco Bell examples are third-party facts, each linked inline. Not a backlog row: Jordan's own question.
+Interviewee: Jordan Statham. Sent on 2026-12-11 as his approved upload file (a finished post, not a Q&A interview), saved below exactly as sent, between the two rules. Read-back: yes (Jordan wrote and approved every line himself on 2026-12-11). Flow State lines rest on D48 (and D46 for the receptionists Flow State has set up); his own business's calls and setup on D42 and D45; the Commerce Commission quote and the Klarna, Commonwealth Bank and Taco Bell examples are third-party facts, each linked inline. Not a backlog row: Jordan's own question. Corrected by Jordan on 2026-12-11, before publishing (D78): L80 and L108 no longer say Flow State keeps a person checking every written message, only quotes and bookings, so they don't contradict D25(a) and (e); the first version is in git history (commit 4d929d3). The file below is the corrected approved file.
 
 Line references: cite as `docs/interviews/ai-receptionist-when-it-gets-it-wrong-answers-jordan.md, L<n>`, where n is the line number in the original file (add 17 for the line in this file).
 
@@ -94,7 +94,7 @@ You can take it further. It can hold a register of what each technician is licen
 
 You can also protect yourself a little. The quote can say it was based on the conversation, and you keep a record of the call. But think about the client. They talked to a robot, the robot sent a quote, and they accepted it. Then someone turns up and says, "Sorry, our robot got it wrong." That is frustrating for them, especially if the price goes up.
 
-A person taking the call can get it wrong too. But usually an experienced person puts the quote together or checks it. So Flow State does not build a fully automatic process for quotes, bookings, or messages that go to a client. If a step sends one of those, a person checks it first. AI can do most of the work. Flow State just wouldn't build it without human checkpoints.
+A person taking the call can get it wrong too. But usually an experienced person puts the quote together or checks it. So Flow State does not build a fully automatic process for quotes or bookings that go to a client. A person checks them first. AI can do most of the work. Flow State just wouldn't build it without human checkpoints.
 
 ## What happens if the agent gets a booking wrong or sends the wrong van?
 
@@ -122,7 +122,7 @@ So use the technology. It is useful for website chat, and for voice agents when 
 
 ## In short
 
-An AI receptionist will get some calls wrong, and your business is accountable for what it says. Kept to a smart voicemail, its mistakes are small, because a person calls back. Flow State recommends a person checks every quote, booking, or written message before it goes out.
+An AI receptionist will get some calls wrong, and your business is accountable for what it says. Kept to a smart voicemail, its mistakes are small, because a person calls back. Flow State recommends a person checks every quote and booking before it goes out.
 
 ## FAQ
 
