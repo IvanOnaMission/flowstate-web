@@ -224,3 +224,4 @@ Ivan declined the affiliate arrangement (Slack DM, 2026-12-08). Their editor ask
 | 2026-12-09 | Levy Street, Simpro, TradeFlow | follow-ups drafted against Johan's cold-email checklist (section 5), nothing sent | Claude, at Johan's request |
 | 2026-12-09 | Levy Street | follow-up 1 (5a) sent from Johan's Gmail as a reply in the 2 Dec thread | Claude, Johan's go |
 | 2026-12-09 | Simpro | follow-up 2 (5b) not sent: neither the 26 Nov form confirmation nor the 2 Dec chaser is in Johan's Gmail, so there is no thread or partner-team address to reply to | Claude |
+| 2026-12-10 | agencies.nz | listing live at https://agencies.nz/agencies/flow-state (title "Flow State, Auckland AI Agency", links flowstate.net.nz); checked with a page fetch | Claude |
