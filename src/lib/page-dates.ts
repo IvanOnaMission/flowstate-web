@@ -40,7 +40,7 @@ export const pageDates: Record<string, PageDate> = {
   "/blog/ai-electrical-certificates-and-trade-paperwork/": { published: "2026-12-01", modified: "2026-12-01" },
   "/blog/ai-receptionist-for-tradies/": { published: "2026-11-27", modified: "2026-12-07" },
   "/ai-receptionist-for-tradies/": { published: "2026-11-27", modified: "2026-12-07" },
-  "/ai-for-trades-businesses/": { published: "2026-12-07", modified: "2026-12-07" },
+  "/ai-for-trades-businesses/": { published: "2026-12-07", modified: "2026-12-10" },
   "/ai-by-business-size/": { published: "2026-12-07", modified: "2026-12-07" },
   "/ai-for-sole-traders/": { published: "2026-12-07", modified: "2026-12-07" },
   "/ai-for-a-first-admin-hire/": { published: "2026-12-07", modified: "2026-12-07" },

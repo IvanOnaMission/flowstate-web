@@ -22,7 +22,7 @@ const faqs = [
   },
   {
     q: "Does AI for trades replace the job software?",
-    a: "No. The job software keeps the job. Flow State connects it to email, files and the way the business runs. A builder, a plumber and an electrician can share that pattern and still keep their own system.",
+    a: "No. The job software keeps the job. Flow State connects it to email, files and the way the business runs. An electrical business and a welding shop can share that pattern and still keep their own system.",
   },
   {
     q: "Where should a trade business start?",
@@ -60,7 +60,7 @@ export default function Page() {
             AI for trades is the admin a trade business repeats: enquiries, draft quotes, follow-ups and review requests. Flow State builds that around the job software you already use, and you still check what a customer would see. Electricians should start on <Link className="text-atlantic underline underline-offset-4" href="/ai-for-electricians/">AI for tradies in NZ</Link>.
           </p>
           <p className="mt-5 max-w-measure text-[1.0625rem] leading-relaxed text-mute">
-            {site.entity} The same shape of work shows up for builders, plumbers and electricians. The job card stays in Fergus, Simpro or the system you have. The gain is connecting that card to email, files and how the office actually runs.
+            {site.entity} The same shape of work shows up in electrical businesses and in welding. The job card stays in Fergus, Simpro or the system you have. The gain is connecting that card to email, files and how the office actually runs.
           </p>
           <ul className="mt-8 grid gap-3 sm:grid-cols-2">
             <li className="rounded-2xl border border-hair bg-sky-50 px-5 py-4 text-[1.0625rem] font-semibold leading-snug text-ink">One repeated task first, not a new software pile</li>

@@ -35,7 +35,7 @@ Only trades Flow State has built for, as the request asks:
 
 Not named on this page: plumbing, HVAC, roofing, landscaping, or any other trade. D05 and D52 would allow naming plumbing and HVAC as trades served, but this brief is stricter on purpose: a "best company for tradies" page that lists trades reads as a client list. The page says "any trade business" for the rest.
 
-Fix on the live page, whatever else happens: the FAQ answer "A builder, a plumber and an electrician can share that pattern" and the intro line "builders, plumbers and electricians" name plumbing next to client trades. Reword both to "an electrical business or a welding shop", or to "any trade". The builders guide link stays (it is a guide, not a client claim). This is a small D52 risk fix and could ship on its own before the expansion.
+Fix on the live page, whatever else happens: the FAQ answer "A builder, a plumber and an electrician can share that pattern" and the intro line "builders, plumbers and electricians" name plumbing next to client trades. Reword both to "an electrical business or a welding shop", or to "any trade". The builders guide link stays (it is a guide, not a client claim). Done 2026-12-10 (PR 221, Johan's go): both lines now name an electrical business and a welding shop.
 
 ## Questions the page answers
 
