@@ -74,7 +74,7 @@ export default function ContactFormEnhancer() {
             >
               {site.phone}
             </a>{" "}
-            is the fastest way to reach me.
+            is the fastest way to reach me. Have an example ready of work that gets held up.
           </>
         }
       />
