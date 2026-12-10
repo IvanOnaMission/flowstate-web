@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import SiteNav from "@/components/SiteNav";
 import CallButton from "@/components/CallButton";
+import WhatHappensNext from "@/components/WhatHappensNext";
 import { callPromise, site } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -36,6 +37,8 @@ export default function Thanks() {
           </a>{" "}
           is the fastest way to reach me.
         </p>
+
+        <WhatHappensNext />
 
         <div className="mt-10 flex flex-wrap items-center gap-4 border-t border-hair pt-9">
           <CallButton tone="atlantic">Book the call anyway</CallButton>

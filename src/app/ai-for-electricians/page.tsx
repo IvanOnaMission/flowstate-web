@@ -97,7 +97,7 @@ export default function Page() {
             </section>
           ))}
           <h2 className="h-sec mb-3 mt-14 max-w-[30ch] border-t border-hair pt-9 text-ink">{"Bring a recent example."}</h2>
-          <p className="mt-5 max-w-measure text-[1.0625rem] leading-relaxed text-mute">{"A quote that took too long. An enquiry that slipped through. Something you keep having to chase yourself. Ivan at Flow State will use it to work out where to start."}</p>
+          <p className="mt-5 max-w-measure text-[1.0625rem] leading-relaxed text-mute">{"A quote that took too long. "}<Link className="font-semibold text-atlantic underline underline-offset-4" href="/ai-receptionist-for-tradies/">An enquiry that slipped through.</Link>{" Something you keep having to chase yourself. Ivan at Flow State will use it to work out where to start."}</p>
           <div className="mt-7"><CallButton tone="atlantic" /></div>
         </article>
       </main>

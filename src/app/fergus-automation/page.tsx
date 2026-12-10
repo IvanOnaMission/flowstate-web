@@ -3,7 +3,7 @@ import AnswerPage, { answerMetadata } from "@/components/AnswerPage";
 // Ivan's answer Q10 (D25 h); the built-in AI answer is D54 (b), worded as how the setup differs.
 const page = {
   title: "Fergus API: what it can and can't do",
-  description: "The Fergus API can create jobs, quotes and calendar events. Invoices are read-only, and the public docs include no webhooks. Flow State connects the rest.",
+  description: "The Fergus API, from its own docs: it creates jobs, quotes, customers and calendar events, reads invoices only and has no webhooks. What that means for you.",
   path: "/fergus-automation/",
   sections: [
     {

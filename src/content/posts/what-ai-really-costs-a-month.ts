@@ -45,7 +45,7 @@ const post: Post = {
             "Suno makes music. It's niche, but it's my favourite piece of AI software.",
           ],
         },
-        "Anthropic, the company behind Claude, [has said](https://claude.com/blog/building-agents-with-skills-equipping-agents-for-specialized-work) it stopped building a separate agent for every job. Instead it gives one general agent skills, which are folders of files. That's how Flow State builds on Claude.",
+        "Anthropic, the company behind Claude, [has said](https://claude.com/resources/articles/building-agents-with-skills-equipping-agents-for-specialized-work) it stopped building a separate agent for every job. Instead it gives one general agent skills, which are folders of files. That's how Flow State builds on Claude.",
         "Which one Flow State picks for a client depends on how comfortable the business is with technology. Claude is usually the main one, because we find it's excellent for business.",
       ],
     },
@@ -155,7 +155,7 @@ const post: Post = {
     },
     {
       q: "Who pays for usage-based AI, and is there a cap?",
-      a: "With Flow State, the client does, on their own plan, so it's theirs. Flow State doesn't resell AI usage. A subscription has usage limits. The API doesn't unless you set one, so Flow State sets one.",
+      a: "With Flow State, the client does, [on their own plan](/ai-automation-cost/), so it's theirs. Flow State doesn't resell AI usage. A subscription has usage limits. The API doesn't unless you set one, so Flow State sets one.",
     },
     {
       q: "Is one all-in-one AI subscription better than paying for several?",
@@ -174,7 +174,7 @@ const post: Post = {
     "Claude (Anthropic) business plans, from Claude's pricing page (https://claude.com/pricing, linked L63), December 2026, other companies' published prices under D45: Team plan for 2 to 150 people; standard seat $25 a month or $20 billed yearly; premium seat with five times the usage, $125 a month or $100 billed yearly; Enterprise US$20 a seat a month billed yearly, for at least 20 seats, plus usage at API rates; the page names no currency for Team and says prices exclude applicable tax (L63)",
     "ChatGPT (OpenAI) Business plan, from OpenAI's Business plan help page (https://help.openai.com/en/articles/8792828-chatgpt-business-overview, linked L65), read 2026-12-10, under D45: starts at one seat, up to 200; standard seat US$25 a month or US$20 billed yearly (\"For most countries, pricing (USD) is $25 per user per month if billed monthly and $20 per user per month if billed annually\"); premium seat with no five-hour limit US$125 a month or US$100 billed yearly; Enterprise by sales; no mention of GST (L65). Corrected by Jordan on 2026-12-10 from NZ$ prices that chatgpt.com/pricing didn't show (D76)",
     "Grok (xAI) Teams plan, from Grok's pricing page (https://grok.com/pricing, linked L67), December 2026, under D45: Premium $30 a seat a month, Super $100, Ultra $200; Enterprise by sales; the page names no currency and says taxes are excluded (L67)",
-    "Anthropic's statement that it gives one general agent skills rather than building a separate agent per job: its own blog post, linked inline (https://claude.com/blog/building-agents-with-skills-equipping-agents-for-specialized-work, L55)",
+    "Anthropic's statement that it gives one general agent skills rather than building a separate agent per job: its own blog post, linked inline (https://claude.com/resources/articles/building-agents-with-skills-equipping-agents-for-specialized-work, L55)",
     "Third-party product facts stated by Jordan, not Flow State claims: what Claude, ChatGPT, Codex, Jev (TypeSafe AI), Grok, Google's Veo and Suno do (L48 to L53); OpenAI shut down Sora in 2026 (L52); Claude's four models, Haiku, Sonnet, Opus and Fable (L117 to L120); subscription limits reset roughly weekly, some also per five hours (L97)",
     "Flow State claims (builds on Claude with skills, picks the service by the client's comfort with technology, sorts builds into three kinds, sets spending caps and keeps reports, sets usage caps first with alerts, doesn't resell AI usage and sets clients up on their own business plans, recommends business plans with standard and premium seats, the token-cost tools and standards built into its setups, model and effort choice set in the plan, fresh short sessions, limits on any account an AI can spend in, having seen businesses hit with heavy API bills from other agencies (L79), many hours spent researching and testing models and effort levels (L130), getting a trade business running with AI agents quickly on Grok (L51), using ChatGPT for images and for checking code (L49, L174), showing clients how to use their plan (L81, kept as written by Jordan's ruling, D76), the services link): Jordan as co-founder, D48 (settled by Ivan 2026-11-30); D06 agrees that the client pays its own AI costs; no Flow State price or Flow State result is stated",
   ],

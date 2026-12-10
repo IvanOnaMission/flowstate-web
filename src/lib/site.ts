@@ -3,6 +3,8 @@ export const ivanLinkedIn = "https://www.linkedin.com/in/ivan-barnett-8754433b6/
 
 /** Profiles linked from the site. Empty means the About "Elsewhere" list renders nothing. */
 export const webProfiles = [
+  { href: "https://www.linkedin.com/company/146714299/", label: "Flow State on LinkedIn" },
+  { href: "https://maps.google.com/?cid=3743371768875082870", label: "Flow State on Google Maps" },
   { href: ivanLinkedIn, label: "Ivan Barnett on LinkedIn" },
 ] as const;
 
@@ -25,15 +27,10 @@ export const site = {
   booking: "/workflow-diagnostic/",
   callMinutes: 30,
   url: "https://flowstate.net.nz",
-  /** Profiles that exist and are linked from the site. Organization schema and the
-   *  About "Elsewhere on the web" list read this. Ivan's founder Person uses ivanLinkedIn.
-   *  Not linked from the site, so they stay commented:
-   *  LinkedIn company: https://www.linkedin.com/company/146714299/
-   *  Founder URL other than the LinkedIn profile below: none yet
-   *  Google Maps: https://maps.google.com/?cid=3743371768875082870
-   *  Apple Maps: none yet
-   */
-  sameAs: webProfiles.map((profile) => profile.href),
+  /** Profiles that exist and are linked from the site (About "Elsewhere on the web").
+   *  Organization schema reads this; the company LinkedIn and Google profile tie the
+   *  name to this site, not flowstate.nz (GBP audit item 14). Apple Maps: none yet. */
+  sameAs: webProfiles.map((profile) => profile.href).filter((href) => href !== ivanLinkedIn),
 } as const;
 
 /** Jordan's electrical business. Schema only; visible copy keeps the site's wording. */
