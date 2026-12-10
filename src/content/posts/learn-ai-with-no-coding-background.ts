@@ -22,7 +22,7 @@ const post: Post = {
     {
       q: "Can I learn AI without coding?",
       a: [
-        "Yes. Flow State's advice to any trade owner is the same: you don't need to understand code. You need to understand your business, and you already do.",
+        "Yes. [Flow State's advice](/guides/where-to-start-with-ai/) to any trade owner is the same: you don't need to understand code. You need to understand your business, and you already do.",
         "To be fair about my starting point, I've always been proficient with computers and software, and I have a good technical understanding of machines. But the building is the AI's job. In my own electrical business, Claude Code writes the automations, and my job is to say what I want and check the result.",
       ],
     },

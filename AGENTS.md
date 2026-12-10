@@ -14,7 +14,9 @@ Flow State (flowstate.net.nz) builds AI automation for NZ trade businesses. Joha
 | `docs/plan-jordan-gaps.md` | What from Jordan's SEO plan is done, what Johan can do now, and what waits on someone else | planning site or visibility work against Jordan's plan | changing | direct |
 | `docs/content/answers-batch-1.md` | Ivan's answers to the 20 customer questions (source material for pages) | writing site pages, LinkedIn posts, FAQ | stable | propose |
 | `docs/content/profile-copy-google-linkedin.md` | Paste-ready Google profile and LinkedIn page copy, with sources per claim | editing the Google profile or LinkedIn page, writing their posts, replying to reviews | changing | direct |
+| `docs/content/gbp-posts-*.md` | Google profile posts for one posting period (one file per period), ready to paste, with photo, date and source per post, plus review-reply templates | posting to the Google profile, replying to a review | changing | direct |
 | `docs/baseline/` | Visibility baseline: protocol, questions, raw results per engine | running or comparing the "after" run | stable | propose |
+| `docs/plans/after-run-2026-12-21/` | Run sheet and blank result sheets (one CSV per engine) for the 21 Dec "after" visibility run; the method is `docs/baseline/protocol.md` | running the 21 Dec after run, comparing it with the baseline | changing | direct |
 | `docs/audits/` | Dated audits of external profiles (Google Business Profile first) with proposed fixes | editing the Google profile or planning local or AI-visibility work | changing | direct |
 | `docs/backlog.md` | Ranked page backlog: scores, evidence, Johan's triage | choosing the next pages, writing a brief | changing | direct |
 | `docs/briefs/` | One brief per approved backlog row, with its question pack; template in its README | drafting a page, preparing an interview | changing | direct |

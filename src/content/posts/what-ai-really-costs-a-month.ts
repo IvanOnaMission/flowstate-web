@@ -155,7 +155,7 @@ const post: Post = {
     },
     {
       q: "Who pays for usage-based AI, and is there a cap?",
-      a: "With Flow State, the client does, on their own plan, so it's theirs. Flow State doesn't resell AI usage. A subscription has usage limits. The API doesn't unless you set one, so Flow State sets one.",
+      a: "With Flow State, the client does, [on their own plan](/ai-automation-cost/), so it's theirs. Flow State doesn't resell AI usage. A subscription has usage limits. The API doesn't unless you set one, so Flow State sets one.",
     },
     {
       q: "Is one all-in-one AI subscription better than paying for several?",
