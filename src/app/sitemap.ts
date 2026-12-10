@@ -10,7 +10,8 @@ import { pageDates } from "@/lib/page-dates";
  * /workflow-diagnostic/ is a hand-written page under public/ but it explains the current offer, so
  * it is listed. The other parked pages under public/ are deliberately absent: /private/p/* are
  * unlisted offer links that exist to be emailed, and /audit* is parked
- * pending a rewrite. Listing either would advertise pages we don't want found.
+ * pending a rewrite. /playbook/ is the workbook player (noindex, for readers of the workbook).
+ * Listing any of these would advertise pages we don't want found.
  */
 export const dynamic = "force-static";
 

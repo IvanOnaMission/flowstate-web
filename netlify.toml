@@ -81,6 +81,30 @@
   [headers.values]
     X-Robots-Tag = "noindex, nofollow"
 
+# Workbook player. The pages also send noindex. Readers get the link; search does not.
+[[headers]]
+  for = "/playbook"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+
+[[headers]]
+  for = "/playbook/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+
+# The films are small enough to self-host. A week is long enough to replay
+# without re-downloading, and short enough that a replaced file does not stick.
+[[headers]]
+  for = "/playbook/*.mp4"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
+
+[[headers]]
+  for = "/playbook/videos/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+    Cache-Control = "public, max-age=604800"
+
 # Parked landing pages from old offers: reachable, kept out of search (audit 2026-12-10, Johan).
 [[headers]]
   for = "/quote-machine/*"
