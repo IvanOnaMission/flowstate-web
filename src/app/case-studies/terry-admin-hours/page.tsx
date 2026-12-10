@@ -1,7 +1,7 @@
 import CaseStudy, { caseMetadata } from "@/components/CaseStudy";
 
 const title = "Over 10 hours a week back for a one-man electrical business";
-const description = "Terry runs a one-man electrical business. Flow State has helped him save over 10 hours a week of admin.";
+const description = "Terry runs a one-man electrical business. Flow State has helped him save over 10 hours a week of admin, time that came on top of his days on the tools.";
 const path = "/case-studies/terry-admin-hours/";
 
 export const metadata = caseMetadata(title, description, path);
