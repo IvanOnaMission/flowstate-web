@@ -499,7 +499,8 @@ export default function PlaybookFunnel() {
   const answered = asking ? qi + (justChose ? 1 : 0) : 0;
   const left = questions.length - answered;
   const countText = asking ? (left === 1 ? "1 question left" : `${left} questions left`) : "";
-  const pct = asking ? Math.max(3, (answered / questions.length) * 100) : 100;
+  const onThanks = screen === "vsl";
+  const pct = onThanks ? 100 : asking ? Math.max(3, (answered / questions.length) * 100) : 0;
   const qualified = isQualified(answers);
   const screenClass = [styles.screen, fromLeft ? styles.fromLeft : "", leaving ? styles.leaving : ""].join(" ");
 
@@ -517,8 +518,8 @@ export default function PlaybookFunnel() {
               {asking ? <SoundButton on={quizSound} onToggle={toggleQuizSound} /> : null}
             </span>
           </div>
-          <div className={`${styles.bar} ${duo.bar} ${asking ? "" : styles.barHide}`} aria-hidden="true">
-            <i className={`${styles.fill} ${duo.fill}`} style={{ width: `${pct}%` }} />
+          <div className={`${styles.bar} ${duo.bar} ${asking || onThanks ? "" : styles.barHide}`} aria-hidden="true">
+            <i className={`${styles.fill} ${duo.fill} ${onThanks ? page.full : ""}`} style={{ width: `${pct}%` }} />
           </div>
         </header>
         <div className={`${styles.stage} ${duo.stage}`}>
@@ -529,7 +530,7 @@ export default function PlaybookFunnel() {
           ) : null}
           <div
             ref={vslBlock}
-            className={screen === "vsl" ? `${page.vsl} ${styles.screen}` : page.parked}
+            className={screen === "vsl" ? page.vsl : page.parked}
             aria-hidden={screen !== "vsl"}
             inert={screen !== "vsl"}
             data-fit={qualified ? "qualified" : "nurture"}
