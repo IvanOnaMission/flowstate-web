@@ -50,7 +50,7 @@ const post: Post = {
     "For an electrical office, switch on Simpro JustDo first and leave the approval step on. JustAsk answers questions. The field tools can wait until the inbox drafts are normal. Flow State connects the rest of the office around Simpro, and trains the team.",
   faq: [
     {
-      q: "What is Simpro AI?",
+      q: "What is Simpro AI, and what is Simpro JustDo?",
       a: "Simpro Lightning is the AI package. JustDo is the office assistant that drafts jobs, customers and quotes from a plain instruction or a file. JustAsk is the separate tool for questions. Last checked 7 December 2026.",
     },
     {
