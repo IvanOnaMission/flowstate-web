@@ -60,9 +60,9 @@ Q6. On price: what should an owner count beyond the monthly fee? (Their publishe
 Q7. When would you say neither, or "stay on what you have"?
 Q8. One real job, from your own business or one you've seen, that shows the difference.
 
-## Draft message to Jordan (not sent)
+## Message to Jordan (sent 2026-12-10)
 
-Johan reviews and sends it himself, or gives the go in a session. Slack DM to Jordan:
+Sent as written by Claude from Johan's Slack on his go in session ("send it"), Slack DM to Jordan, 2026-12-10: https://flowstatelab.slack.com/archives/D0CMGPRD6AY/p1796879018990709
 
 > Hi Jordan, the Fergus or Tradify post (row 3 from the 30 Nov list) is now set for January, because December is full. Since then your job-software post and the Fergus AI and Tradify AI posts have gone live, so this one shouldn't repeat the API table or the built-in AI. Its angle is the choice itself: what each leaves room to automate, what switching costs, and when neither matters.
 >
