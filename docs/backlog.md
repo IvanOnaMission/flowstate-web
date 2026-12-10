@@ -97,7 +97,7 @@ Score = D x G x F (maximum 125). Triage: Johan writes build, park or reject in t
 |---|---|---|---|---|---|---|---|---|
 | 1 | Which job software can you automate? (built as Jordan's post `/blog/which-job-software-can-you-automate/`) | 5 | 5 | 5 | 125 | 1 | sourced | built, released 1 Dec (D61); linked from the Fergus, Simpro and questions pages 10 Dec |
 | 2 | AI phone answering for electricians (`/ai-answering-for-electricians/`) | 5 | 4 | 3 | 60 | 1 | sourced | park |
-| 3 | Fergus or Tradify: what you can automate (`/guides/fergus-or-tradify-automation/`) | 3 | 3 | 5 | 45 | 1 | sourced | build (January: December cap full, Johan 2026-12-01) |
+| 3 | Fergus or Tradify: what you can automate (`/guides/fergus-or-tradify-automation/`) | 3 | 3 | 5 | 45 | 1 | sourced | build (January: December cap full, Johan 2026-12-01); brief updated and Jordan's questions drafted 2026-12-10 (`docs/briefs/fergus-or-tradify-automation.md`) |
 | 4 | Is AI worth it for a trade business? (built as Jordan's post `/blog/is-ai-worth-it-for-trades/`) | 3 | 3 | 5 | 45 | 2 | sourced | live 2 Dec, released by hand (D62) |
 | 5 | ServiceM8 vs Simpro: what you can automate (`/guides/servicem8-vs-simpro-automation/`) | 3 | 3 | 5 | 45 | 1 | API facts only: no ServiceM8 build yet (D59) | park |
 | 6 | Fergus vs Simpro: what you can automate (`/guides/fergus-vs-simpro-automation/`) | 2 | 3 | 5 | 30 | 1 | sourced | park |
@@ -105,7 +105,7 @@ Score = D x G x F (maximum 125). Triage: Johan writes build, park or reject in t
 | 8 | Invoice follow-up automation (`/invoice-follow-up-automation/`) | 3 | 3 | 3 | 27 | 1 | partly sourced: can chase overdue invoices (D59); how, and for whom, not answered | park |
 | 9 | ServiceM8 automation (`/servicem8-automation-for-trades/`) | 3 | 3 | 3 | 27 | 1 | API facts only: no ServiceM8 build yet (D59) | park |
 | 10 | AI for plumbers in NZ (`/ai-for-plumbers/`) | 3 | 3 | 3 | 27 | 1 | none yet: no plumbing clients (D52) | park |
-| 11 | AI automation for NZ trade businesses (`/ai-for-trades-businesses/`) | 2 | 4 | 3 | 24 | 1 | sourced (D12 part pending); trades so far electrical plus a welding company (D59) | park |
+| 11 | AI automation for NZ trade businesses (`/ai-for-trades-businesses/`) | 2 | 4 | 3 | 24 | 1 | sourced (D12 part pending); trades so far electrical plus a welding company (D59) | park; brief 2026-12-10 (`docs/briefs/ai-for-trades-businesses.md`): the page is live, so this is an expansion in place, Johan's go |
 | 12 | AI automation in Auckland (`/ai-automation-auckland/`) | 2 | 4 | 3 | 24 | 1 | sourced (D12, D42 wording, D54 c); Ivan approved the page (D56) | live 4 Dec, released by hand (D67) |
 | 13 | AroFlo automation (`/aroflo-automation-for-trades/`) | 2 | 3 | 3 | 18 | 1 | sourced (API facts only: no AroFlo build yet, D59) | park |
 | 14 | Automatic review requests for tradies (`/review-requests-for-tradies/`) | 2 (estimate) | 3 | 3 | 18 | 1 | sourced (D12 figure pending) | park |

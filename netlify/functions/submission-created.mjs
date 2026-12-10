@@ -30,11 +30,14 @@ import {ANSWERS_FORM as LIVE_ANSWERS_FORM, EXTRA as LIVE_EXTRA, HEADLINE as LIVE
   liveAnswers, liveCustomerType, sessionTag, welcomeSequence} from '../lib/live-session.mjs';
 import {ANSWERS_FORM as PACK_ANSWERS_FORM, EXTRA as PACK_EXTRA, HEADLINE as PACK_HEADLINE, FORM as PACK_FORM, OFFER as PACK, SOURCE as PACK_SOURCE,
   packAnswers, packCustomerType, waitlistTag, welcomeSequence as packWelcomeSequence} from '../lib/pack-waitlist.mjs';
-const FORMS = ['ai-makeover', 'quote-machine', ESSENTIALS_FORM, LIVE_FORM, PACK_FORM];
-// The optional questions asked after a signup on /live/ or /pack/.
+import {ANSWERS_FORM as PLAYBOOK_ANSWERS_FORM, EXTRA as PLAYBOOK_EXTRA, HEADLINE as PLAYBOOK_HEADLINE, FORM as PLAYBOOK_FORM, OFFER as PLAYBOOK, SOURCE as PLAYBOOK_SOURCE,
+  playbookAnswers, playbookCustomerType, workbookTag} from '../lib/playbook.mjs';
+const FORMS = ['ai-makeover', 'quote-machine', ESSENTIALS_FORM, LIVE_FORM, PACK_FORM, PLAYBOOK_FORM];
+// The questions asked after a signup on /live/, /pack/ or /playbook-free/. Never a second lead.
 const ANSWER_FORMS = new Map([
   [LIVE_ANSWERS_FORM, {answers: liveAnswers, customerType: liveCustomerType, source: LIVE_SOURCE}],
   [PACK_ANSWERS_FORM, {answers: packAnswers, customerType: packCustomerType, source: PACK_SOURCE}],
+  [PLAYBOOK_ANSWERS_FORM, {answers: playbookAnswers, customerType: playbookCustomerType, source: PLAYBOOK_SOURCE}],
 ]);
 
 export default async (req) => {
@@ -63,7 +66,7 @@ export default async (req) => {
   }
   const answerPage = ANSWER_FORMS.get(formName);
   if (answerPage) {
-    // The optional questions after a live-session or pack signup. Never a new lead or a second alert.
+    // The questions after a live, pack or playbook signup. Never a new lead or a second alert.
     const contact = {email: cleanEmail(data.email), name: clean(data.name), phone: clean(data.phone)};
     const answers = answerPage.answers(data);
     if (!answers.length) return new Response('no answers', {status: 200});
@@ -97,20 +100,23 @@ export default async (req) => {
   const essentials = formName === ESSENTIALS_FORM;
   const live = formName === LIVE_FORM;
   const pack = formName === PACK_FORM;
-  const customerType = essentials ? essentialsCustomerType(data) : live || pack ? undefined : data.customer_type;
+  const playbook = formName === PLAYBOOK_FORM;
+  const customerType = essentials ? essentialsCustomerType(data) : live || pack || playbook ? undefined : data.customer_type;
   const lead = {email: cleanEmail(data.email), name: clean(data.name), phone: clean(data.phone),
     ...(quoteMachine ? {offer: QUOTE_MACHINE, source: sourceLine(data)} : {}),
     ...(essentials ? {offer: ESSENTIALS, quiz: essentialsAnswers(data)} : {}),
     ...(live ? {offer: LIVE, extra: LIVE_EXTRA, headline: LIVE_HEADLINE} : {}),
-    ...(pack ? {offer: PACK, extra: PACK_EXTRA, headline: PACK_HEADLINE} : {})};
+    ...(pack ? {offer: PACK, extra: PACK_EXTRA, headline: PACK_HEADLINE} : {}),
+    ...(playbook ? {offer: PLAYBOOK, extra: PLAYBOOK_EXTRA, headline: PLAYBOOK_HEADLINE} : {})};
   const contact = {email: lead.email, name: lead.name, phone: lead.phone};
   const submittedAt = payload.created_at || new Date().toISOString();
   const click = acceptedMatch({fbclid: data.fbclid, fbc: data.fbc, fbp: data.fbp}, Date.parse(submittedAt) || Date.now());
-  const source = quoteMachine ? 'Quote Machine page' : essentials ? 'Business Essentials quiz' : live ? LIVE_SOURCE : pack ? PACK_SOURCE : 'form';
+  const source = quoteMachine ? 'Quote Machine page' : essentials ? 'Business Essentials quiz' : live ? LIVE_SOURCE : pack ? PACK_SOURCE : playbook ? PLAYBOOK_SOURCE : 'form';
   // Keep the existing lead tag and automations; the separate Quote Machine tag starts its booking reminder.
-  // Every landing page uses the same lead tag. Live-session signups also get KIT_TAG_LIVE_SESSION when it's set;
-  // pack signups get the pack-waitlist tag (who to send the pack to) and its "you're on the list" email.
-  const kitTag = process.env.KIT_TAG_MAKEOVER_LEAD;
+  // Every landing page except the playbook uses the shared lead tag. Live-session signups also get
+  // KIT_TAG_LIVE_SESSION when it's set; pack signups get the pack-waitlist tag and its welcome email.
+  // Playbook signups get KIT_TAG_WORKBOOK_LEAD only. If that var is missing they are not tagged.
+  const kitTag = playbook ? workbookTag() : process.env.KIT_TAG_MAKEOVER_LEAD;
   const extraTags = quoteMachine ? [process.env.KIT_TAG_QUOTE_MACHINE_LEAD] : live ? [sessionTag()] : pack ? [waitlistTag()] : [];
   const sequenceIds = live ? [welcomeSequence()] : pack ? [packWelcomeSequence()] : [];
   await Promise.all([
