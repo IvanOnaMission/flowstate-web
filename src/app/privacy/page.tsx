@@ -48,6 +48,12 @@ const sections = [
     ],
   },
   {
+    h: "Visits to this website",
+    p: [
+      "This website uses Google Analytics to count visits: which pages are opened, roughly where in the world a visitor is, what kind of device they use and which site sent them. It does not collect your name, email address or phone number, and we do not use it for advertising. Some of our campaign pages also use the Meta pixel to measure how our own ads perform.",
+    ],
+  },
+  {
     h: "Your choices",
     p: [
       "A client can disconnect their Google account at any time from their Google account settings (Security → Third-party connections). You can ask us what information we hold about you, ask us to correct it, or ask us to delete it, by emailing " +
@@ -66,7 +72,7 @@ export default function Privacy() {
         <section className="shell pb-[clamp(3rem,6vw,5rem)] pt-[clamp(3rem,6vw,4.5rem)]">
           <p className="eyebrow mb-5 text-atlantic">Privacy</p>
           <h1 className="h-hero max-w-[18ch] text-ink">Privacy policy</h1>
-          <p className="mt-4 text-mute">Last updated 12 October 2026</p>
+          <p className="mt-4 text-mute">Last updated 10 December 2026</p>
 
           <div className="mt-10 max-w-[64ch] space-y-8">
             {sections.map((s) => (
