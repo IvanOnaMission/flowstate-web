@@ -14,7 +14,10 @@ Flow State (flowstate.net.nz) builds AI automation for NZ trade businesses. Joha
 | `docs/plan-jordan-gaps.md` | What from Jordan's SEO plan is done, what Johan can do now, and what waits on someone else | planning site or visibility work against Jordan's plan | changing | direct |
 | `docs/content/answers-batch-1.md` | Ivan's answers to the 20 customer questions (source material for pages) | writing site pages, LinkedIn posts, FAQ | stable | propose |
 | `docs/content/profile-copy-google-linkedin.md` | Paste-ready Google profile and LinkedIn page copy, with sources per claim | editing the Google profile or LinkedIn page, writing their posts, replying to reviews | changing | direct |
+| `docs/content/listings-copy-bing-nzbn-apple-yellow.md` | Paste-ready fields, links and steps for the Bing Places, NZBN, Apple Business Connect and Yellow NZ listings, from the Google profile facts | creating or editing one of those four listings | changing | direct |
+| `docs/content/gbp-posts-*.md` | Google profile posts for one posting period (one file per period), ready to paste, with photo, date and source per post, plus review-reply templates | posting to the Google profile, replying to a review | changing | direct |
 | `docs/baseline/` | Visibility baseline: protocol, questions, raw results per engine | running or comparing the "after" run | stable | propose |
+| `docs/plans/after-run-2026-12-21/` | Run sheet and blank result sheets (one CSV per engine) for the 21 Dec "after" visibility run; the method is `docs/baseline/protocol.md` | running the 21 Dec after run, comparing it with the baseline | changing | direct |
 | `docs/audits/` | Dated audits of external profiles (Google Business Profile first) with proposed fixes | editing the Google profile or planning local or AI-visibility work | changing | direct |
 | `docs/backlog.md` | Ranked page backlog: scores, evidence, Johan's triage | choosing the next pages, writing a brief | changing | direct |
 | `docs/briefs/` | One brief per approved backlog row, with its question pack; template in its README | drafting a page, preparing an interview | changing | direct |
@@ -26,7 +29,7 @@ Flow State (flowstate.net.nz) builds AI automation for NZ trade businesses. Joha
 | `docs/sweeps/` | Dated monthly checks (index check, visibility sweep) | the monthly sweep, indexing questions | changing | direct |
 | `docs/data/` | Raw exports by month (Search Console, Bing, autocomplete) | scoring the backlog, checking an evidence line | stable | propose (new months are added directly) |
 | `.claude/agents/flowstate-seo.md`, `.claude/commands/seo-interview.md`, `.claude/commands/seo-draft.md` | SEO agent rules, the interview command and the post formatter | research or drafting sessions, running an interview, formatting a post | stable | propose |
-| Jordan's SEO plan (tasks T1...), Project only | Original plan and task ids | checking task ids or original scope | stable | propose (owned by Jordan, not edited here) |
+| Jordan's SEO plan: his SEO report in Slack #mktg-seo, 2026-11-10 ([message](https://flowstatelab.slack.com/archives/C0CEPPXUK8U/p1794258788673839), linked, never copied here, D29), the source of the plan's scope; the task ids (T1...) are in the Claude Team Project version | Original scope; task ids | checking task ids or original scope | stable | propose (owned by Jordan, not edited here) |
 | Jordan's playbook: `marketing/seo/claude-seo-aio-playbook.md` in the private repo `IvanOnaMission/flowstate-business` (linked, never copied here: this repo is public, D29) | Full method for SEO and AI-answer work: agent setup, question data, interview, page rules, Google profile, measurement, mistakes log. Where it differs from our decisions, see D29 to D35 | planning pages, the Google profile, measurement or the monthly sweep | stable | propose (owned by Jordan, not edited here) |
 
 ## Rules

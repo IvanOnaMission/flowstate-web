@@ -21,6 +21,32 @@ const page = {
         "One rule Flow State sticks to: never ask for a 5-star review and never only ask the happy customers. Google bans both, and it can get reviews taken down.",
       ],
     },
+    // Added 2026-12-08 for D30 (issue 190). Sources: Q13 (D25 g); Q5 (D25 k); D59 (a, b); Q14 (D25 b, d).
+    {
+      q: "Will the follow-ups sound like me?",
+      a: [
+        "Flow State builds a voice profile from your meetings, emails and text messages, so the drafts match how you actually talk to customers. The profile can change with who you're replying to, so a supplier gets a different tone from a new customer.",
+        "You can also tell it which words, phrases and symbols to use and which to never use. Everything still goes out from your own email or phone, signed by you.",
+      ],
+    },
+    {
+      q: "Can AI answer the phone and book the job?",
+      a: [
+        "It can answer and take the details, and then you or the office call back and book it. Flow State doesn't have the AI book jobs straight into your diary on its own, because customers don't trust that yet and you lose control of the diary.",
+      ],
+    },
+    {
+      q: "Is it only for quotes and leads?",
+      a: [
+        "No. Flow State's AI can help with all areas of a trade business, from marketing to client management, admin and retention, and it can chase overdue invoices too.",
+      ],
+    },
+    {
+      q: "What happens if the AI gets something wrong?",
+      a: [
+        "Anything it isn't sure about gets marked CHECK rather than guessed, and every helper is tested on real past jobs before it goes live.",
+      ],
+    },
   ],
 } as const;
 

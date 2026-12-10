@@ -42,7 +42,7 @@ export default function JordanDifferentiator({ embedded = false }: { embedded?: 
   const body = (
     <>
       <p className="eyebrow mb-4 text-atlantic">Why Flow State</p>
-      <h2 className="h-sec max-w-[28ch] text-ink">Over 35 hours a week back with Flow State.</h2>
+      <h2 className="h-sec max-w-[28ch] text-ink">Over 35 hours a week back in Jordan Statham's own electrical business.</h2>
       <ul className="mt-6 grid gap-3 sm:grid-cols-2">
         {["Over 35 hours a week of manual admin back", "Quotes come back almost fully built", "An AI assistant with its own email and phone", "150 reviews added in three months"].map((item) => (
           <li key={item} className="rounded-2xl border border-hair bg-white px-5 py-4 text-[1.0625rem] font-semibold leading-snug text-ink">{item}</li>
