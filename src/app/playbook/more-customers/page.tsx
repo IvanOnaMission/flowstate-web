@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { QUOTE_TIP, mailLink } from "../../../../public/assets/plan/model.js";
+import CopyPrompt from "./CopyPrompt";
 import { FLOW, PAGE, PLAYS, type Play } from "./plays";
 
 const title = "Getting more customers from the same lead volume | Flow State";
@@ -14,8 +16,10 @@ export const metadata: Metadata = {
   openGraph: { title, description, url: PAGE.path },
 };
 
-const gold =
-  "press inline-flex min-h-14 w-full items-center justify-center rounded-full bg-gold px-8 text-center text-base font-extrabold text-ink shadow-[0_12px_28px_-16px_rgba(6,40,61,0.7)] hover:bg-[#e9bb2f] sm:w-auto sm:min-w-[18rem]";
+const call =
+  "press inline-flex min-h-14 w-full items-center justify-center rounded-full bg-atlantic px-8 text-center text-base font-extrabold text-white shadow-[0_12px_28px_-16px_rgba(15,75,112,0.8)] hover:bg-[#1a6fa3] sm:w-auto sm:min-w-[16rem]";
+const mail =
+  "press inline-flex min-h-14 w-full items-center justify-center rounded-full border-[1.5px] border-atlantic bg-white px-8 text-center text-base font-extrabold text-atlantic hover:bg-[#f3f8fb] sm:w-auto sm:min-w-[16rem]";
 
 function Icon({ name }: { name: Play["icon"] }) {
   const common = { className: "h-full w-full", viewBox: "0 0 24 24", fill: "none", stroke: "currentColor", strokeWidth: 1.75, strokeLinecap: "round" as const, strokeLinejoin: "round" as const, "aria-hidden": true as const };
@@ -78,7 +82,7 @@ export default function Page() {
           <ol className="mt-10 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6" aria-label="From the enquiry to the next referral">
             {FLOW.map((label, i) => (
               <li key={label} className="relative rounded-2xl border border-hair bg-[#f6f8fa] px-3 py-4">
-                <span className="grid size-8 place-items-center rounded-full bg-gold text-sm font-extrabold text-ink">{i + 1}</span>
+                <span className="grid size-8 place-items-center rounded-full bg-atlantic text-sm font-extrabold text-white">{i + 1}</span>
                 <span className="mt-3 block text-sm font-bold leading-tight">{label}</span>
                 {i < FLOW.length - 1 ? (
                   <span aria-hidden="true" className="absolute -right-2 top-5 hidden text-sm font-bold text-mute lg:block">→</span>
@@ -112,12 +116,21 @@ export default function Page() {
                     <p className="mt-1 text-base font-semibold leading-snug">{play.before}</p>
                   </div>
                   <span aria-hidden="true" className="hidden items-center justify-center text-lg font-bold text-mute sm:flex">→</span>
-                  <div className="rounded-2xl bg-white px-4 py-3 shadow-[inset_3px_0_0_#f5cc47] ring-1 ring-[#e7c96a]">
+                  <div className="rounded-2xl bg-white px-4 py-3 shadow-[inset_3px_0_0_#0f4b70] ring-1 ring-[#b7cfe0]">
                     <p className="text-label font-bold tracking-[0.12em] text-atlantic">After</p>
                     <p className="mt-1 text-base font-semibold leading-snug">{play.after}</p>
                   </div>
                 </div>
                 <p className="mt-4 max-w-[62ch] text-base leading-relaxed text-mute">{play.detail}</p>
+                {play.icon === "quote" ? (
+                  <div className="mt-5 rounded-2xl border border-[#b7cfe0] bg-white p-4 shadow-[inset_3px_0_0_#0f4b70] sm:p-5">
+                    <p className="eyebrow text-atlantic">{QUOTE_TIP.kicker}</p>
+                    <h3 className="mt-2 text-[1.2rem] font-extrabold leading-tight tracking-[-0.03em]">{QUOTE_TIP.title}</h3>
+                    <p className="mt-2 max-w-[62ch] text-base leading-relaxed text-mute">{QUOTE_TIP.body}</p>
+                    <pre className="mt-3 whitespace-pre-wrap rounded-2xl border border-hair bg-[#f6f8fa] p-4 font-sans text-[0.9375rem] font-semibold leading-relaxed text-ink">{QUOTE_TIP.prompt}</pre>
+                    <CopyPrompt text={QUOTE_TIP.prompt} />
+                  </div>
+                ) : null}
               </article>
             ))}
           </div>
@@ -129,9 +142,14 @@ export default function Page() {
             <p className="mt-3 max-w-[42ch] text-base leading-relaxed text-mute">
               Free 30-minute call. We&apos;ll look at the leads you already get, and the one job to fix first.
             </p>
-            <a className={`${gold} mt-5`} href={PAGE.calendly}>
-              Book a free 30-minute call
-            </a>
+            <div className="mt-5 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+              <a className={call} href={PAGE.calendly}>
+                Book a free 30-minute call
+              </a>
+              <a className={mail} href={mailLink("The more customers playbook")}>
+                Send me an email
+              </a>
+            </div>
           </section>
         </div>
       </div>

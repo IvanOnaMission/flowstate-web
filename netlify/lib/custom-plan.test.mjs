@@ -6,9 +6,12 @@ import {FLOW, PAGE, PLAYS} from '../../src/app/playbook/more-customers/plays.ts'
 import {
   STAGES,
   TIME_SINKS,
+  PROMPTS_LINE,
+  QUOTE_PROMPT,
   buildView,
   calendlyLink,
   demoInput,
+  mailLink,
   emailDomain,
   firstName,
   isFreeEmailDomain,
@@ -118,6 +121,22 @@ test('lesson cards match the playbook, and the sample is labelled as a sample', 
     assert.equal(lesson.duration, stage.duration);
   }
   const demo = buildView(demoInput());
+  assert.deepEqual(demo.steps[0].nodes.map(node => node.title), ['Organisation', 'Instructions', 'Connect the brain, then the software']);
+  assert.match(demo.steps[0].nodes[0].text, /organised/);
+  assert.equal(demo.quoting, true);
+  assert.equal(demo.workbook.line, PROMPTS_LINE);
+  assert.equal(demo.workbook.pdf.href, '/playbook/Flowstate-AI-Setup-Workbook.pdf');
+  assert.equal(demo.workbook.course.href, '/playbook/');
+  assert.match(QUOTE_PROMPT, /past quotes/);
+  assert.match(QUOTE_PROMPT, /CHECK/);
+  assert.equal(banned.test(QUOTE_PROMPT), false);
+  const mail = new URL(mailLink('My Flow State plan', 'Sam Ngata'));
+  assert.equal(mail.protocol, 'mailto:');
+  assert.equal(mail.pathname, 'ivan@flowstate.net.nz');
+  assert.match(mail.searchParams.get('subject'), /My Flow State plan/);
+  assert.match(mail.searchParams.get('subject'), /Sam/);
+  const emails = buildView({...demoInput(), timeSink: 'Emails', sample: false});
+  assert.equal(emails.quoting, false);
   assert.equal(demo.sample, true);
   assert.match(demo.headline, /^Sam,/);
   assert.equal(demo.company, 'Sample Electrical');

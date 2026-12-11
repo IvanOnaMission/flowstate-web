@@ -9,6 +9,8 @@
 
 export const PLAN_ORIGIN = "https://flowstate.net.nz";
 export const CALENDLY = "https://calendly.com/ivan-flowstate/30min";
+export const IVAN_EMAIL = "ivan@flowstate.net.nz";
+export const PROMPTS_LINE = "There are prompts and templates you can use.";
 export const KIT_PLAN_FIELD = "custom_plan_url";
 export const KIT_PLAN_LABEL = "Custom plan URL";
 export const BONUS_PATH = "/playbook/more-customers/";
@@ -254,6 +256,35 @@ export function staffBucket(value) {
   return "large";
 }
 
+/** A ready-to-paste prompt. It uses the owner's own quotes and invents no figures. */
+export const QUOTE_PROMPT = `Look through my past quotes in my job software and reverse-engineer how I quote.
+
+Show me, from those quotes only:
+- how labour is charged
+- how materials are marked up
+- what is usually included and what is left out
+- how the work is grouped on the quote
+- the wording I use
+
+Then list the blanks I still need to confirm, as questions, one at a time.
+Do not invent figures. Mark anything you are not sure of as CHECK.
+Wait for me to correct you before you draft a new quote.`;
+
+export const QUOTE_TIP = {
+  kicker: "Tips & Tricks",
+  title: "Reverse-engineering your quoting",
+  body: "Once your job software is connected (Fergus, Simpro, Tradify or ServiceM8), ask your AI to reverse-engineer how you quote, using your past quotes. It shows how it thinks you price and structure a job. You fill in the blanks and correct anything it missed.",
+  prompt: QUOTE_PROMPT,
+};
+
+export function mailLink(subject, name = "") {
+  const who = firstName(name);
+  const url = new URL(`mailto:${IVAN_EMAIL}`);
+  url.searchParams.set("subject", who ? `${subject} — ${who}` : subject);
+  url.searchParams.set("body", "Hi Ivan,\n\n");
+  return url.toString();
+}
+
 export function calendlyLink({ name = "", email = "" } = {}) {
   const url = new URL(CALENDLY);
   url.searchParams.set("utm_source", "flowstate");
@@ -330,11 +361,11 @@ export function buildView(input) {
         kind: "foundation",
         strip: "Foundation",
         title: "Nail the foundation",
-        body: "Stages 1 to 3 of the playbook. Brief the AI on your business, then connect it to your email and your job software. Until that's done, every draft is a guess.",
+        body: "Stages 1 to 3 of the playbook, in this order. Until this is done, every draft is a guess.",
         nodes: [
-          { title: "Brief it", text: "Stages 1 and 2. How you work, in its own words.", href: "/playbook/stage-1/" },
-          { title: "Connect email", text: "Stage 3. So it can see the threads.", href: "/playbook/stage-3/" },
-          { title: "Connect job software", text: "Stage 3. The quotes, jobs and invoices.", href: "/playbook/stage-3/" },
+          { n: "1", title: "Organisation", text: "Get your business context, files and info organised, so the AI isn't guessing.", href: "/playbook/stage-1/" },
+          { n: "2", title: "Instructions", text: "Give it clear rules, your tone, and how you want the work done.", href: "/playbook/stage-2/" },
+          { n: "3", title: "Connect the brain, then the software", text: "Set up the central AI brain first. Then plug it into your email, files and job management software.", href: "/playbook/stage-3/" },
         ],
       },
       {
@@ -367,8 +398,15 @@ export function buildView(input) {
       line: "Same enquiries. A better run from the first reply through to the review.",
       flow: ["Enquiry", "Same-day quote", "Follow-up", "Handover", "Review", "Referral"],
     },
-    pdf: { href: PDF_PATH, label: "Or download the workbook (PDF)" },
+    quoting: input.timeSink === "Quoting",
+    quoteTip: QUOTE_TIP,
+    workbook: {
+      line: PROMPTS_LINE,
+      course: { href: "/playbook/", label: "Open the workbook" },
+      pdf: { href: PDF_PATH, label: "Download the workbook (PDF)" },
+    },
     calendly: calendlyLink({ name, email: input.email || "" }),
+    mail: mailLink("My Flow State plan", name),
   };
 }
 
@@ -407,5 +445,5 @@ export function planRecord(input) {
 }
 
 export function visibleText(view) {
-  return JSON.stringify(view, (key, value) => (key === "calendly" || key === "logoUrl" || key === "href" || key === "poster" ? undefined : value));
+  return JSON.stringify(view, (key, value) => (key === "calendly" || key === "mail" || key === "logoUrl" || key === "href" || key === "poster" ? undefined : value));
 }

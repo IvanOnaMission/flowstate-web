@@ -1,4 +1,4 @@
-import { buildView, demoInput, planStorageKey, slugFromPath, validSlug } from "/assets/plan/model.js?v=1";
+import { buildView, demoInput, planStorageKey, slugFromPath, validSlug } from "/assets/plan/model.js?v=2";
 
 const ICONS = {
   layers: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 3 8l9 5 9-5-9-5Z"/><path d="m3 12 9 5 9-5"/><path d="m3 16 9 5 9-5"/></svg>',
@@ -98,14 +98,69 @@ function roadmap(steps) {
 
 function foundation(step) {
   const row = el("ol", "nodes");
+  row.setAttribute("aria-label", "Nail the foundation");
   for (const node of step.nodes) {
     const item = el("li");
-    const a = link(node.href, "node");
-    a.append(el("span", "nodeTitle", node.title), el("span", "nodeText", node.text));
-    item.append(a);
+    const card = node.href ? link(node.href, "node") : el("div", "node");
+    const num = el("span", "nodeNum", node.n || "");
+    num.setAttribute("aria-hidden", "true");
+    card.append(num, el("span", "nodeTitle", node.title), el("span", "nodeText", node.text));
+    item.append(card);
     row.append(item);
   }
   return row;
+}
+
+function copyButton(text) {
+  const btn = el("button", "copy", "Copy");
+  btn.type = "button";
+  btn.addEventListener("click", async () => {
+    let copied = false;
+    try {
+      await navigator.clipboard.writeText(text);
+      copied = true;
+    } catch { /* Fall through to a selected field. */ }
+    if (!copied) {
+      try {
+        const area = document.createElement("textarea");
+        area.value = text;
+        area.setAttribute("readonly", "");
+        area.style.position = "fixed";
+        area.style.left = "-9999px";
+        document.body.append(area);
+        area.select();
+        copied = document.execCommand("copy");
+        area.remove();
+      } catch { copied = false; }
+    }
+    if (!copied) return;
+    btn.textContent = "Copied";
+    window.setTimeout(() => { btn.textContent = "Copy"; }, 2000);
+  });
+  return btn;
+}
+
+function quoteTip(view, hot) {
+  const card = el("section", hot ? "tip tipHot" : "tip");
+  card.append(el("p", "eyebrow", view.quoteTip.kicker));
+  card.append(el("h2", "", view.quoteTip.title));
+  card.append(el("p", "", view.quoteTip.body));
+  const prompt = el("pre", "prompt");
+  prompt.textContent = view.quoteTip.prompt;
+  card.append(prompt, copyButton(view.quoteTip.prompt));
+  return card;
+}
+
+function workbook(view) {
+  const card = el("section", "workbook");
+  card.append(el("p", "eyebrow", "Workbook"));
+  card.append(el("h2", "", "The workbook is included"));
+  card.append(el("p", "", view.workbook.line));
+  const links = el("div", "workbookLinks");
+  links.append(link(view.workbook.course.href, "quiet", view.workbook.course.label));
+  links.append(link(view.workbook.pdf.href, "quiet", view.workbook.pdf.label));
+  card.append(links);
+  return card;
 }
 
 function compare(step) {
@@ -192,11 +247,14 @@ function cta(view) {
   const section = el("section", "cta");
   section.append(el("h2", "", "Want this set up in the business?"));
   section.append(el("p", "", "Free 30-minute call. We'll look at the one job that's eating the week, and whether this is the way to take it on."));
-  const button = link(view.calendly, "gold");
+  const actions = el("div", "actions");
+  const button = link(view.calendly, "call");
   button.textContent = "Book a free 30-minute call";
   button.target = "_blank";
   button.rel = "noopener noreferrer";
-  section.append(button);
+  const mail = link(view.mail, "mail", "Send me an email");
+  actions.append(button, mail);
+  section.append(actions);
   return section;
 }
 
@@ -215,10 +273,13 @@ function paint(view) {
   }
   page.append(identity(view), el("p", "opener", view.opener), chips(view.chips), roadmap(view.steps));
   const steps = el("div", "steps");
-  for (const step of view.steps) steps.append(stepCard(step));
-  page.append(steps, episodes(view.stages), bonus(view), cta(view));
-  const quiet = link(view.pdf.href, "quiet", view.pdf.label);
-  page.append(quiet);
+  for (const step of view.steps) {
+    steps.append(stepCard(step));
+    if (view.quoting && step.kind === "sink") steps.append(quoteTip(view, true));
+  }
+  page.append(steps, workbook(view));
+  if (!view.quoting) page.append(quoteTip(view, false));
+  page.append(episodes(view.stages), bonus(view), cta(view));
   const foot = el("footer", "foot");
   foot.append(el("p", "", "Flow State · Auckland"));
   const privacy = link("/quoting-privacy/", "", "Privacy notice");

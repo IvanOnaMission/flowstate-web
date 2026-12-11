@@ -31,11 +31,15 @@ Your plan link isn't in this email yet. Start the playbook here, and reply if yo
 https://flowstate.net.nz/playbook/intro/
 {% endif %}
 
-The playbook is eight short videos. Start at the intro, then stage 1. You can watch them on your phone:
-https://flowstate.net.nz/playbook/intro/
+The workbook is included. There are prompts and templates you can use.
 
-There's a PDF if you want it on paper:
+Open it here:
+https://flowstate.net.nz/playbook/
+
+Or download the PDF:
 https://flowstate.net.nz/playbook/Flowstate-AI-Setup-Workbook.pdf
+
+One prompt to try once your job software is connected: ask it to reverse-engineer how you quote from your past quotes, then fill in the blanks. It's on your plan page, and on the bonus.
 
 And a separate bonus, Getting More Customers From the Same Lead Volume. Same enquiries, a better run from the first reply through to the review:
 https://flowstate.net.nz/playbook/more-customers/
