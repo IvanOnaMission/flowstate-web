@@ -103,6 +103,19 @@
   [headers.values]
     X-Robots-Tag = "noindex, nofollow"
 
+# Personal plan pages. The shell also sends noindex. Not in the sitemap or nav.
+[[headers]]
+  for = "/plan"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+    Cache-Control = "no-store"
+
+[[headers]]
+  for = "/plan/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+    Cache-Control = "no-store"
+
 # The films are small enough to self-host. A week is long enough to replay
 # without re-downloading, and short enough that a replaced file does not stick.
 [[headers]]

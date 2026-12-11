@@ -32,6 +32,8 @@ import {ANSWERS_FORM as PACK_ANSWERS_FORM, EXTRA as PACK_EXTRA, HEADLINE as PACK
   packAnswers, packCustomerType, waitlistTag, welcomeSequence as packWelcomeSequence} from '../lib/pack-waitlist.mjs';
 import {ANSWERS_FORM as PLAYBOOK_ANSWERS_FORM, EXTRA as PLAYBOOK_EXTRA, HEADLINE as PLAYBOOK_HEADLINE, FORM as PLAYBOOK_FORM, OFFER as PLAYBOOK, SOURCE as PLAYBOOK_SOURCE,
   playbookAnswers, playbookCustomerType, workbookTag} from '../lib/playbook.mjs';
+import {planUrl} from '../../public/assets/plan/model.js';
+import {saveCustomPlan} from '../lib/custom-plan-store.mjs';
 const FORMS = ['ai-makeover', 'quote-machine', ESSENTIALS_FORM, LIVE_FORM, PACK_FORM, PLAYBOOK_FORM];
 // The questions asked after a signup on /live/, /pack/ or /playbook-free/. Never a second lead.
 const ANSWER_FORMS = new Map([
@@ -70,6 +72,15 @@ export default async (req) => {
     const contact = {email: cleanEmail(data.email), name: clean(data.name), phone: clean(data.phone)};
     const answers = answerPage.answers(data);
     if (!answers.length) return new Response('no answers', {status: 200});
+    // The personal plan is a page, not a second lead. A logo or Kit miss still leaves the quiz saved.
+    if (formName === PLAYBOOK_ANSWERS_FORM) {
+      try {
+        const plan = await saveCustomPlan(data);
+        if (plan?.slug) answers.push({question: 'Plan', answer: planUrl(plan.slug)});
+      } catch (err) {
+        console.error('custom plan:', err.message);
+      }
+    }
     const customerType = answerPage.customerType(data);
     let linked = false;
     await Promise.all([

@@ -35,3 +35,6 @@
 /playbook/stage-5-walkthrough  /playbook/stage-5/  301
 /playbook/stage-6-walkthrough/ /playbook/stage-6/  301
 /playbook/stage-6-walkthrough  /playbook/stage-6/  301
+# Personal plans. The shell is public/plan/index.html. Assets live under /assets/plan/ so this does not shadow them.
+# A file at the path wins; only unknown /plan/<slug>/ URLs rewrite here.
+/plan/*   /plan/index.html   200
