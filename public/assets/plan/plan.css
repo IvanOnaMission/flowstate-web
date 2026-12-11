@@ -515,6 +515,8 @@ h1 {
 .lessonKicker { color: var(--atlantic); font-size: 0.75rem; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; }
 .lessonTitle { font-weight: 800; }
 .lessonTime { color: var(--mute); font-size: 0.875rem; font-weight: 700; }
+.film { margin-top: 0.75rem; }
+.filmLabel { margin: 0 0 0.45rem; color: var(--atlantic); font-size: 0.9375rem; font-weight: 800; }
 .stageFilm { display: block; width: 100%; aspect-ratio: 16 / 9; background: #03101a; border-radius: 16px; }
 .lessonGets { margin: 0.65rem 0 0; color: var(--mute); }
 .tipHot { border-color: #b7cfe0; box-shadow: inset 3px 0 0 var(--blue); background: #f3f8fb; }

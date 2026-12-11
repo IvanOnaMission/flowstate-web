@@ -1,4 +1,4 @@
-import { buildView, demoInput, planStorageKey, slugFromPath, validSlug } from "/assets/plan/model.js?v=6";
+import { buildView, demoInput, planStorageKey, slugFromPath, validSlug } from "/assets/plan/model.js?v=7";
 
 const app = document.getElementById("app");
 
@@ -132,6 +132,27 @@ function copyButton(text) {
   return btn;
 }
 
+function filmPlayer(film) {
+  const wrap = el("div", "film");
+  wrap.append(el("p", "filmLabel", film.label));
+  const video = document.createElement("video");
+  video.className = "stageFilm";
+  video.controls = true;
+  video.playsInline = true;
+  video.preload = "metadata";
+  video.poster = film.poster;
+  video.src = film.src;
+  video.style.aspectRatio = film.aspect || "16 / 9";
+  video.setAttribute("aria-label", film.label);
+  video.addEventListener("play", () => {
+    document.querySelectorAll("video").forEach((other) => {
+      if (other !== video) other.pause();
+    });
+  });
+  wrap.append(video);
+  return wrap;
+}
+
 function stageList(stages) {
   const list = el("ol", "tipStages");
   for (const stage of stages) {
@@ -142,6 +163,7 @@ function stageList(stages) {
     copy.append(el("h3", "", `Stage ${stage.n}. ${stage.title}`));
     if (stage.note) copy.append(el("p", "tipNote", stage.note));
     copy.append(el("p", "", stage.body));
+    if (stage.film) copy.append(filmPlayer(stage.film));
     if (stage.prompt) {
       const prompt = el("pre", "prompt");
       prompt.textContent = stage.prompt;
@@ -236,6 +258,7 @@ function lessonList(view) {
     video.pause();
     video.poster = stage.poster || "";
     video.src = stage.video || "";
+    video.style.aspectRatio = stage.aspect || "16 / 9";
     video.setAttribute("aria-label", `${stage.kicker}: ${stage.title}`);
     caption.textContent = stage.gets || "";
     for (const other of buttons) other.setAttribute("aria-selected", other === btn ? "true" : "false");

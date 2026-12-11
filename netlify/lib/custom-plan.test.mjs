@@ -141,6 +141,12 @@ test('lesson cards match the playbook, and the sample is labelled as a sample', 
   assert.equal(QUOTE_TIP.stages[1].prompt, QUOTE_PROMPT);
   assert.equal(demo.stages.filter(stage => stage.n > 0).length, 8);
   assert.equal(demo.stages[1].video, '/playbook/videos/stage-1.mp4');
+  assert.equal(demo.stages[0].slug, 'intro');
+  assert.equal(demo.stages[4].slug, 'connect-jms-mcp');
+  assert.equal(demo.stages[4].title, 'Connect your JMS (Custom MCP)');
+  assert.equal(demo.stages[4].duration, '5:35');
+  assert.equal(demo.steps[1].stages[0].film.src, '/playbook/videos/connect-jms-mcp.mp4');
+  assert.equal(demo.steps[1].stages[0].film.aspect, '1280 / 828');
   const mail = new URL(mailLink('My Flow State plan', 'Sam Ngata'));
   assert.equal(mail.protocol, 'mailto:');
   assert.equal(mail.pathname, 'ivan@flowstate.net.nz');

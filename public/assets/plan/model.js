@@ -273,6 +273,18 @@ Wait for me to correct you before you draft a new quote.`;
 
 export const API_NOTE = "For best performance and long-term consistency, connect your AI to your job management software through an API key. Claude in Chrome works to test it out, but for reliable day-to-day results you want an API key.";
 
+export const JMS_WALKTHROUGH = {
+  slug: "connect-jms-mcp",
+  title: "Connect your JMS (Custom MCP)",
+  kicker: "Walkthrough",
+  duration: "5:35",
+  poster: "/playbook/posters/connect-jms-mcp.jpg",
+  video: "/playbook/videos/connect-jms-mcp.mp4",
+  aspect: "1280 / 828",
+  gets: "Connect your job management software as a custom MCP.",
+  label: "Walkthrough: Connect your job management software as a custom MCP (5:35)",
+};
+
 export const QUOTE_TIP = {
   kicker: "Tips & Tricks",
   title: "Reverse-engineering your quoting",
@@ -283,6 +295,12 @@ export const QUOTE_TIP = {
       title: "Connect your job management software",
       note: "API key recommended",
       body: API_NOTE,
+      film: {
+        label: JMS_WALKTHROUGH.label,
+        src: JMS_WALKTHROUGH.video,
+        poster: JMS_WALKTHROUGH.poster,
+        aspect: JMS_WALKTHROUGH.aspect,
+      },
     },
     {
       n: "2",
@@ -353,6 +371,13 @@ function opener({ trade, sink, growth, role }) {
  * @param {object} input
  * @returns {object | null}
  */
+function insertJmsWalkthrough(stages) {
+  const next = stages.slice();
+  const at = next.findIndex((stage) => stage.slug === "stage-3");
+  next.splice(at + 1, 0, { ...JMS_WALKTHROUGH, n: 0 });
+  return next;
+}
+
 export function buildView(input) {
   const sink = SINKS[input?.timeSink];
   if (!sink || !input?.trade) return null;
@@ -401,11 +426,11 @@ export function buildView(input) {
         week: ["Mon", "Tue", "Wed", "Thu", "Fri"],
       },
     ],
-    stages: STAGES.map((stage) => ({
+    stages: insertJmsWalkthrough(STAGES.map((stage) => ({
       ...stage,
       href: `/playbook/${stage.slug}/`,
       kicker: stage.n === 0 ? "Intro" : `Stage ${stage.n}`,
-    })),
+    }))),
     review: {
       title: "This messaging works really well for Google reviews.",
       script: REVIEW_SCRIPT,
