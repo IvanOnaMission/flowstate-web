@@ -1,11 +1,4 @@
-import { buildView, demoInput, planStorageKey, slugFromPath, validSlug } from "/assets/plan/model.js?v=3";
-
-const ICONS = {
-  layers: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 3 8l9 5 9-5-9-5Z"/><path d="m3 12 9 5 9-5"/><path d="m3 16 9 5 9-5"/></svg>',
-  target: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"><circle cx="12" cy="12" r="7.5"/><circle cx="12" cy="12" r="3"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2"/></svg>',
-  people: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="2.6"/><path d="M3.5 18.5c.5-2.7 2.6-4 5.5-4s5 .1 5.5 4"/><circle cx="16.5" cy="9" r="2"/><path d="M15.2 14.6c1.8.3 3.2 1.3 3.8 3.4"/></svg>',
-  play: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 7.5v9l8-4.5-8-4.5Z"/></svg>',
-};
+import { buildView, demoInput, planStorageKey, slugFromPath, validSlug } from "/assets/plan/model.js?v=4";
 
 const app = document.getElementById("app");
 
@@ -13,13 +6,6 @@ function el(tag, className, text) {
   const node = document.createElement(tag);
   if (className) node.className = className;
   if (text != null) node.textContent = text;
-  return node;
-}
-
-function icon(name) {
-  const node = el("span", "icon");
-  node.setAttribute("aria-hidden", "true");
-  node.innerHTML = ICONS[name] || "";
   return node;
 }
 
@@ -104,7 +90,13 @@ function foundation(step) {
     const card = node.href ? link(node.href, "node") : el("div", "node");
     const num = el("span", "nodeNum", node.n || "");
     num.setAttribute("aria-hidden", "true");
-    card.append(num, el("span", "nodeTitle", node.title), el("span", "nodeText", node.text));
+    card.append(num, el("span", "nodeTitle", node.title));
+    if (node.text) card.append(el("span", "nodeText", node.text));
+    if (node.points) {
+      const points = el("ul", "points");
+      for (const point of node.points) points.append(el("li", "", point));
+      card.append(points);
+    }
     item.append(card);
     row.append(item);
   }
@@ -140,64 +132,9 @@ function copyButton(text) {
   return btn;
 }
 
-function graphic(html, label) {
-  const fig = el("figure", "illus");
-  fig.innerHTML = html;
-  const svg = fig.querySelector("svg");
-  if (svg && label) {
-    svg.setAttribute("role", "img");
-    svg.setAttribute("aria-label", label);
-  }
-  return fig;
-}
-
-const BRAIN = `<svg viewBox="0 0 640 210" fill="none">
-  <rect x="28" y="28" width="150" height="52" rx="16" fill="#fff" stroke="#d6e4ec"/>
-  <text x="103" y="59" text-anchor="middle" fill="#0f4b70" font-size="15" font-weight="700" font-family="Plus Jakarta Sans, ui-sans-serif, sans-serif">Organisation</text>
-  <rect x="28" y="130" width="150" height="52" rx="16" fill="#fff" stroke="#d6e4ec"/>
-  <text x="103" y="161" text-anchor="middle" fill="#0f4b70" font-size="15" font-weight="700" font-family="Plus Jakarta Sans, ui-sans-serif, sans-serif">Instructions</text>
-  <path d="M178 54h54M178 156h54" stroke="#0f4b70" stroke-width="1.5"/>
-  <path d="M232 54v102" stroke="#0f4b70" stroke-width="1.5"/>
-  <path d="M232 105h48" stroke="#0f4b70" stroke-width="1.5"/>
-  <circle cx="320" cy="105" r="46" fill="#f3f8fb" stroke="#0f4b70" stroke-width="1.75"/>
-  <path d="M304 98c2-10 10-16 16-16 8 0 12 6 16 6 6 0 10-8 16-6 4 8 2 18-2 24-6 8-14 12-22 14-10 2-20-4-24-12-2-6-2-8 0-10z" stroke="#0f4b70" stroke-width="1.6" fill="none"/>
-  <path d="M312 104h16M320 96v16" stroke="#0f4b70" stroke-width="1.6" stroke-linecap="round"/>
-  <text x="320" y="168" text-anchor="middle" fill="#06283d" font-size="13" font-weight="700" font-family="Plus Jakarta Sans, ui-sans-serif, sans-serif">AI brain</text>
-  <path d="M366 105h42" stroke="#0f4b70" stroke-width="1.5"/>
-  <path d="M408 105v-36M408 105v36" stroke="#0f4b70" stroke-width="1.5"/>
-  <path d="M408 69h28M408 105h28M408 141h28" stroke="#0f4b70" stroke-width="1.5"/>
-  <rect x="436" y="48" width="168" height="40" rx="14" fill="#fff" stroke="#d6e4ec"/>
-  <text x="520" y="73" text-anchor="middle" fill="#06283d" font-size="14" font-weight="700" font-family="Plus Jakarta Sans, ui-sans-serif, sans-serif">Email</text>
-  <rect x="436" y="86" width="168" height="40" rx="14" fill="#fff" stroke="#d6e4ec"/>
-  <text x="520" y="111" text-anchor="middle" fill="#06283d" font-size="14" font-weight="700" font-family="Plus Jakarta Sans, ui-sans-serif, sans-serif">Files</text>
-  <rect x="436" y="124" width="168" height="40" rx="14" fill="#fff" stroke="#0f4b70"/>
-  <text x="520" y="149" text-anchor="middle" fill="#0f4b70" font-size="14" font-weight="700" font-family="Plus Jakarta Sans, ui-sans-serif, sans-serif">Job software</text>
-</svg>`;
-
-const FOCUS = `<svg viewBox="0 0 280 88" fill="none">
-  <rect x="8" y="16" width="108" height="56" rx="14" fill="#fff" stroke="#d6e4ec"/>
-  <text x="62" y="48" text-anchor="middle" fill="#3f5f73" font-size="13" font-weight="700" font-family="Plus Jakarta Sans, ui-sans-serif, sans-serif">Before</text>
-  <path d="M128 44h24" stroke="#0f4b70" stroke-width="1.75"/>
-  <path d="M146 36l8 8-8 8" stroke="#0f4b70" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="164" y="16" width="108" height="56" rx="14" fill="#f3f8fb" stroke="#0f4b70"/>
-  <text x="218" y="48" text-anchor="middle" fill="#0f4b70" font-size="13" font-weight="700" font-family="Plus Jakarta Sans, ui-sans-serif, sans-serif">After</text>
-</svg>`;
-
-const TEAM = `<svg viewBox="0 0 280 88" fill="none">
-  <circle cx="58" cy="36" r="14" fill="#fff" stroke="#d6e4ec" stroke-width="1.5"/>
-  <path d="M36 70c2-12 10-16 22-16s20 4 22 16" stroke="#d6e4ec" stroke-width="1.5" stroke-linecap="round"/>
-  <circle cx="140" cy="32" r="16" fill="#0f4b70"/>
-  <path d="M116 70c2-14 12-18 24-18s22 4 24 18" stroke="#0f4b70" stroke-width="1.75" stroke-linecap="round"/>
-  <circle cx="222" cy="36" r="14" fill="#fff" stroke="#d6e4ec" stroke-width="1.5"/>
-  <path d="M200 70c2-12 10-16 22-16s20 4 22 16" stroke="#d6e4ec" stroke-width="1.5" stroke-linecap="round"/>
-</svg>`;
-
-function quoteTip(view, hot) {
-  const card = el("section", hot ? "tip tipHot" : "tip");
-  card.append(el("p", "eyebrow", view.quoteTip.kicker));
-  card.append(el("h2", "", view.quoteTip.title));
+function stageList(stages) {
   const list = el("ol", "tipStages");
-  for (const stage of view.quoteTip.stages) {
+  for (const stage of stages) {
     const item = el("li", "tipStage");
     const num = el("span", "nodeNum", stage.n);
     num.setAttribute("aria-hidden", "true");
@@ -213,56 +150,43 @@ function quoteTip(view, hot) {
     item.append(num, copy);
     list.append(item);
   }
-  card.append(list);
-  return card;
+  return list;
 }
 
-function compare(step) {
-  const row = el("div", "compare");
-  const before = el("div", "compareCard");
-  before.append(el("p", "compareLabel", "Before"), el("p", "compareText", step.before));
-  const after = el("div", "compareCard compareAfter");
-  after.append(el("p", "compareLabel", "After"), el("p", "compareText", step.after));
-  const arrow = el("span", "compareArrow", "→");
-  arrow.setAttribute("aria-hidden", "true");
-  row.append(before, arrow, after);
-  return row;
-}
-
-function sizes(step) {
-  const row = el("ul", "sizes");
-  for (const size of step.sizes) {
-    const item = el("li", size.on ? "size sizeOn" : "size");
-    if (size.on) item.setAttribute("aria-current", "true");
-    item.append(el("span", "sizeLabel", size.label), el("span", "sizeLine", size.line));
-    row.append(item);
-  }
+function weekBar(days) {
+  const row = el("div", "week");
+  row.setAttribute("aria-hidden", "true");
+  days.forEach((day, i) => row.append(el("span", i === 2 ? "on" : "", day)));
   return row;
 }
 
 function stepCard(step) {
-  const card = el("article", "step");
+  const card = el("article", step.kind === "foundation" ? "step stepFoundation" : "step");
   const head = el("div", "stepHead");
   const num = el("span", "stepNum", String(step.n));
   num.setAttribute("aria-hidden", "true");
   const titles = el("div");
   const kicker = el("p", "stepKicker", step.kind === "foundation" ? "Step 1" : step.kind === "sink" ? "Step 2" : "Step 3");
   titles.append(kicker, el("h2", "", step.title));
-  const glyph = step.kind === "foundation" ? "layers" : step.kind === "sink" ? "target" : "people";
-  head.append(num, titles, icon(glyph));
-  card.append(head);
-  if (step.kind === "foundation") card.append(graphic(BRAIN, "The AI brain in the middle. Organisation and instructions feed it. It connects to email, files and job software."));
-  if (step.kind === "sink") card.append(graphic(FOCUS, "From the old way to the new way."));
-  if (step.kind === "rollout") card.append(graphic(TEAM, "One person in the middle owns it and brings the others with them."));
-  card.append(el("p", "stepBody", step.body));
+  head.append(num, titles);
   if (step.kind === "foundation") {
-    card.classList.add("stepFoundation");
-    card.append(foundation(step));
+    const hero = el("div", "stepHero");
+    hero.append(head, el("p", "stepBody", step.body));
+    const img = document.createElement("img");
+    img.src = "/images/ai-brain.jpg";
+    img.alt = "White and blue model of a brain";
+    img.width = 640;
+    img.height = 640;
+    hero.append(img);
+    card.append(hero, foundation(step));
+    return card;
   }
-  if (step.kind === "sink") card.append(compare(step));
-  if (step.kind === "rollout") {
-    card.append(sizes(step));
-    if (step.note) card.append(el("p", "stepNote", step.note));
+  card.append(head);
+  if (step.body) card.append(el("p", "stepBody", step.body));
+  if (step.stages) card.append(stageList(step.stages));
+  if (step.week) {
+    card.append(el("p", "weekLabel", "One block, the same time each week"));
+    card.append(weekBar(step.week));
   }
   return card;
 }
@@ -273,7 +197,7 @@ function homeNav() {
   const items = [
     ["#game-plan", "1. Your Game Plan"],
     ["#workbook", "2. Workbook & Videos"],
-    ["#bonus", "3. More Customers Bonus"],
+    ["#reviews", "3. Google Reviews"],
   ];
   for (const [href, label] of items) {
     const a = link(href, "homeLink", label);
@@ -324,20 +248,14 @@ function lessonList(view) {
   return section;
 }
 
-function bonus(view) {
-  const a = link(view.bonus.href, "bonus");
-  a.append(el("p", "eyebrow", "Bonus playbook"));
-  a.append(el("h2", "", view.bonus.title));
-  a.append(el("p", "bonusLine", view.bonus.line));
-  const flow = el("ol", "miniFlow");
-  flow.setAttribute("aria-label", "The bonus, in order");
-  view.bonus.flow.forEach((label, i) => {
-    const item = el("li");
-    item.append(el("span", "miniNum", String(i + 1)), el("span", "", label));
-    flow.append(item);
-  });
-  a.append(flow, el("span", "bonusGo", "Open the bonus"));
-  return a;
+function reviewCard(view) {
+  const section = el("section", "section review");
+  section.id = "reviews";
+  section.append(el("h2", "", view.review.title));
+  const prompt = el("pre", "prompt");
+  prompt.textContent = view.review.script;
+  section.append(prompt, copyButton(view.review.script));
+  return section;
 }
 
 function cta(view) {
@@ -376,14 +294,7 @@ function paint(view) {
   const steps = el("div", "steps");
   for (const step of view.steps) steps.append(stepCard(step));
   game.append(steps);
-  if (view.quoting) game.append(quoteTip(view, true));
-  page.append(game);
-  if (!view.quoting) page.append(quoteTip(view, false));
-  page.append(lessonList(view));
-  const bonusBlock = el("section", "section");
-  bonusBlock.id = "bonus";
-  bonusBlock.append(bonus(view), cta(view));
-  page.append(bonusBlock);
+  page.append(game, lessonList(view), reviewCard(view), cta(view));
   const foot = el("footer", "foot");
   foot.append(el("p", "", "Flow State · Auckland"));
   const privacy = link("/quoting-privacy/", "", "Privacy notice");
@@ -443,7 +354,7 @@ const slug = slugFromPath(location.pathname);
 if (!slug) {
   paintMessage("Your plan", "Every lead who finishes the quiz gets a page like the sample. Open that to review the layout.", [
     { href: "/plan/demo/", label: "Open the sample plan" },
-    { href: "/playbook/more-customers/", label: "Open the bonus playbook" },
+    { href: "/playbook/", label: "Open the workbook" },
   ]);
 } else if (!validSlug(slug)) {
   missing();

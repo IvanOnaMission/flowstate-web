@@ -107,7 +107,7 @@ test('every time sink, growth line and team size renders without a price or a cl
   assert.match(stressed.opener, /evenings back/);
   const grow = buildView({name: 'Sam', trade: 'Electrical', timeSink: 'Emails', adminStaff: '8', growth: GROWTH_GROW, role: ROLE_MANAGER});
   assert.match(grow.opener, /room to grow/);
-  assert.equal(grow.steps[2].sizes.find(size => size.on).id, 'large');
+  assert.match(grow.steps[2].body, /champion/);
   assert.equal(staffBucket("None, it's just me"), 'solo');
   assert.equal(staffBucket('1'), 'small');
   assert.equal(staffBucket('4'), 'small');
@@ -123,8 +123,12 @@ test('lesson cards match the playbook, and the sample is labelled as a sample', 
     assert.equal(lesson.duration, stage.duration);
   }
   const demo = buildView(demoInput());
-  assert.deepEqual(demo.steps[0].nodes.map(node => node.title), ['Organisation', 'Instructions', 'Connect the brain, then the software']);
-  assert.match(demo.steps[0].nodes[0].text, /organised/);
+  assert.deepEqual(demo.steps[0].nodes.map(node => node.title), ['Organisation', 'Connecting the AI brain', 'Connecting your software']);
+  assert.deepEqual(demo.steps[0].nodes[0].points, ['Organisation instructions', 'Personal instructions', 'Project instructions']);
+  assert.equal(demo.steps[1].title, 'Tips & Tricks: Reverse-engineering your quoting');
+  assert.equal(demo.steps[1].before, undefined);
+  assert.equal(demo.steps[2].title, 'Pick your AI champion');
+  assert.equal(demo.review.title, 'Use this for your Google reviews');
   assert.equal(demo.quoting, true);
   assert.equal(demo.workbook.line, PROMPTS_LINE);
   assert.equal(demo.workbook.pdf.href, '/playbook/Flowstate-AI-Setup-Workbook.pdf');

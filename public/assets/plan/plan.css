@@ -243,7 +243,37 @@ h1 {
 .step h2 { margin: 0.1rem 0 0; font-size: 1.25rem; font-weight: 800; letter-spacing: -0.03em; line-height: 1.15; }
 .icon { display: grid; place-items: center; width: 2rem; height: 2rem; color: var(--atlantic); }
 .icon svg { width: 1.5rem; height: 1.5rem; }
+.stepHero {
+  display: grid;
+  gap: 0.5rem 1.5rem;
+  align-items: center;
+}
+.stepHero img {
+  display: block;
+  width: min(100%, 16rem);
+  height: auto;
+  margin: 0.5rem auto 0;
+  background: #fff;
+}
 .stepBody { margin: 0.85rem 0 0; }
+.points { grid-column: 2; margin: 0.35rem 0 0; padding: 0; list-style: none; }
+.points li { margin: 0; padding: 0.15rem 0; font-weight: 700; }
+.weekLabel { margin: 1rem 0 0; color: var(--atlantic); font-size: 0.875rem; font-weight: 800; }
+.week { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 0.4rem; margin-top: 0.55rem; }
+.week span {
+  display: grid;
+  place-items: center;
+  min-height: 44px;
+  border-radius: 12px;
+  border: 1px solid var(--hair);
+  background: #fff;
+  color: var(--mute);
+  font-size: 0.75rem;
+  font-weight: 800;
+  box-shadow: inset 0 1px 0 #fff;
+}
+.week .on { background: var(--blue); border-color: var(--blue); color: #fff; }
+.review { margin-top: 1.5rem; padding: 1.2rem 1.1rem 1.3rem; }
 .stepNote { margin: 0.85rem 0 0; color: var(--mute); }
 .nodes, .sizes {
   display: grid;
@@ -505,6 +535,10 @@ h1 {
   .compareArrow { display: grid; place-items: center; color: var(--mute); font-weight: 800; }
   .miniFlow { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .actions { flex-direction: row; flex-wrap: wrap; }
+  .stepHero { grid-template-columns: minmax(0, 1fr) 15rem; }
+  .stepHero .stepHead { grid-column: 1; grid-row: 1; }
+  .stepHero .stepBody { grid-column: 1; grid-row: 2; margin-top: 0.75rem; }
+  .stepHero img { grid-column: 2; grid-row: 1 / span 2; margin: 0; width: 100%; align-self: center; }
   .call, .mail { width: auto; min-width: 16rem; }
   .cta { text-align: left; }
 }

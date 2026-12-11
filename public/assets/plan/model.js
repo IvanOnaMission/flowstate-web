@@ -83,52 +83,56 @@ const SINKS = {
   Quoting: {
     short: "Quoting",
     noun: "quoting",
-    title: "Attack quoting first",
-    before: "Quote written three nights later",
-    after: "Draft from the site notes, you check it and send",
-    body: "After a site visit, get the notes into a draft quote the same day, in your format, from your price list. You check the numbers. Anything it can't price is marked for you, not guessed, and it stops being a quote you rebuild at 9pm.",
+    title: "Tips & Tricks: Reverse-engineering your quoting",
   },
   Invoicing: {
     short: "Invoicing",
     noun: "invoicing",
     title: "Attack invoicing first",
-    before: "Invoice pile for Sunday",
-    after: "Draft ready when the job is marked done",
-    body: "When the job is done, the invoice should already be a draft: the job, the variations, the materials. You approve it and it goes out the same day. It stops sitting in a pile until Sunday.",
+    stages: [
+      { n: "1", title: "Connect the finished job", body: "Connect the job software so a completed job, the variations and the materials can become a draft invoice." },
+      { n: "2", title: "Send it the same day", body: "When the job is marked done, read the draft and send it. It stops sitting in a pile until Sunday." },
+    ],
   },
   "Scheduling and dispatch": {
     short: "Scheduling",
     noun: "scheduling and dispatch",
     title: "Attack scheduling first",
-    before: "7am phone puzzle",
-    after: "Tomorrow's run drafted before knock-off",
-    body: "The board changes all day. Once it can see the jobs and the crew, it drafts tomorrow's run and the who's-where note before knock-off. You move the pieces. It stops being a 7am puzzle on the phone.",
+    stages: [
+      { n: "1", title: "Connect the board", body: "Connect the job list and the crew, so tomorrow's run can be drafted from what's actually booked." },
+      { n: "2", title: "Check it before knock-off", body: "Read the draft, move the pieces, and send the who's-where note. You still decide who goes where." },
+    ],
   },
   Emails: {
     short: "Emails",
     noun: "emails",
     title: "Attack the inbox first",
-    before: "Inbox after the kids are in bed",
-    after: "Draft replies from the job, you send",
-    body: "Most of the inbox is the same few questions. Brief it on how you reply, and it drafts the answer from the job and the last thread. You send the ones that are right. The inbox stops being the thing you open after the kids are in bed.",
+    stages: [
+      { n: "1", title: "Show it how you reply", body: "Give it a few real threads and the way you write, so the draft sounds like you." },
+      { n: "2", title: "You send the right ones", body: "It drafts the reply from the job and the last thread. You send the ones that are right." },
+    ],
   },
   "Compliance and paperwork": {
     short: "Compliance",
     noun: "compliance and paperwork",
     title: "Attack the paperwork first",
-    before: "Forms finished in the ute",
-    after: "Site pack drafted from your template, you sign it off",
-    body: "Give it your templates and the job, and it drafts the site pack. You check it, and you sign it off. It can't do that part. It stops being a folder you finish in the ute at 6am.",
+    stages: [
+      { n: "1", title: "Give it your templates", body: "Hand it the forms you already use, and one real job, so the pack matches your site." },
+      { n: "2", title: "You sign it off", body: "It drafts the site pack. You check it, and you sign it off. It can't do that part." },
+    ],
   },
   "Chasing payments": {
     short: "Chasing payments",
     noun: "chasing payments",
     title: "Attack chasing payments first",
-    before: "Who hasn't paid, living in your head",
-    after: "A polite chase drafted when an invoice goes quiet",
-    body: "The reminder should go out when an invoice goes quiet, not when you remember. It drafts a polite chase in your voice. You send it, unless you've switched that follow-up on to send itself.",
+    stages: [
+      { n: "1", title: "Connect the invoices", body: "Connect invoicing so a quiet invoice shows up without you having to remember it." },
+      { n: "2", title: "A polite chase, in your voice", body: "It drafts the chase. You send it, unless you've switched that follow-up on to send itself." },
+    ],
   },
 };
+
+export const REVIEW_SCRIPT = "Hey [Name], thanks for taking us on. We're on a mission to get to [e.g. 100] Google reviews. It really helps out a small local business. If you've got 30 seconds, here's the link: [Google review link]";
 
 export const TIME_SINKS = Object.keys(SINKS);
 
@@ -147,16 +151,13 @@ export const STAGES = [
 
 const ROLLOUT = {
   solo: {
-    title: "Roll it out on your own",
-    body: "Don't roll this out to a team you don't have. You run the one job yourself for a week. When the draft is good enough that you only fix it, add the next job.",
+    body: "You are the champion. Block one slot each week, the same time, and use it on a real job. That weekly time is what makes it stick.",
   },
   small: {
-    title: "Roll it out with a small office",
-    body: "Pick a keen champion in the office, the one who already gets annoyed when this job sits there. They own it. You back them. They pull the rest of the office along once the first job works.",
+    body: "Pick one person in the office to own it. Give them a set block each week to learn the technology and use it on real jobs. That time is what brings the rest of the team along.",
   },
   large: {
-    title: "Roll it out with a bigger team",
-    body: "Don't announce it to everyone on day one. Pick a keen champion, someone the others already ask for help. They own the setup and the first job, then pull the team along once it's actually saving time.",
+    body: "Pick one keen person to be the champion. Give them a set block each week to learn the technology and pull the rest of the team along. Don't announce it to everyone on day one.",
   },
 };
 
@@ -376,11 +377,11 @@ export function buildView(input) {
         kind: "foundation",
         strip: "Foundation",
         title: "Nail the foundation",
-        body: "Stages 1 to 3 of the playbook, in this order. Until this is done, every draft is a guess.",
+        body: "Three parts, in this order. Until this is done, every draft is a guess.",
         nodes: [
-          { n: "1", title: "Organisation", text: "Get your business context, files and info organised, so the AI isn't guessing.", href: "/playbook/stage-1/" },
-          { n: "2", title: "Instructions", text: "Give it clear rules, your tone, and how you want the work done.", href: "/playbook/stage-2/" },
-          { n: "3", title: "Connect the brain, then the software", text: "Set up the central AI brain first. Then plug it into your email, files and job management software.", href: "/playbook/stage-3/" },
+          { n: "1", title: "Organisation", points: ["Organisation instructions", "Personal instructions", "Project instructions"] },
+          { n: "2", title: "Connecting the AI brain", text: "Connect the brain through GitHub, and put in how your business runs." },
+          { n: "3", title: "Connecting your software", text: "Connect it to your emails, calendar, job management software, and any other software you use." },
         ],
       },
       {
@@ -388,18 +389,16 @@ export function buildView(input) {
         kind: "sink",
         strip: sink.short,
         title: sink.title,
-        body: sink.body,
-        before: sink.before,
-        after: sink.after,
+        quoting: input.timeSink === "Quoting",
+        stages: input.timeSink === "Quoting" ? QUOTE_TIP.stages : sink.stages,
       },
       {
         n: 3,
         kind: "rollout",
-        strip: "Your team",
-        title: rollout.title,
+        strip: "Champion",
+        title: "Pick your AI champion",
         body: rollout.body,
-        note: sizeNote(input.turnover || ""),
-        sizes: SIZES.map((size) => ({ ...size, on: size.id === bucket })),
+        week: ["Mon", "Tue", "Wed", "Thu", "Fri"],
       },
     ],
     stages: STAGES.map((stage) => ({
@@ -407,11 +406,9 @@ export function buildView(input) {
       href: `/playbook/${stage.slug}/`,
       kicker: stage.n === 0 ? "Intro" : `Stage ${stage.n}`,
     })),
-    bonus: {
-      href: BONUS_PATH,
-      title: "Getting more customers from the same lead volume",
-      line: "Same enquiries. A better run from the first reply through to the review.",
-      flow: ["Enquiry", "Same-day quote", "Follow-up", "Handover", "Review", "Referral"],
+    review: {
+      title: "Use this for your Google reviews",
+      script: REVIEW_SCRIPT,
     },
     quoting: input.timeSink === "Quoting",
     quoteTip: QUOTE_TIP,
