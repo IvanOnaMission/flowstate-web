@@ -5,7 +5,7 @@ import { usePathname } from "next/navigation";
 import CallButton from "./CallButton";
 
 /** Pages that are themselves the booking step: the bar would only repeat them. */
-const HIDDEN_ON = ["/contact", "/contact/thanks"];
+const HIDDEN_ON = ["/contact", "/contact/thanks", "/playbook/more-customers"];
 
 /**
  * Phones only: a full-width "Book a free call" bar in the thumb zone (D64,

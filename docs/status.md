@@ -72,6 +72,7 @@ Thanks Ivan, all logged.
 3. When you have a minute: a prospect asks "does it only do quoting, or can it help with emails and invoicing too?" What do you tell them? And have we built on ServiceM8 or AroFlo, chased overdue invoices for anyone, and which trades have we built for so far?
 
 ## Changes since last update
+2026-12-11: Personal plan pages for `/playbook-free/` leads (`/plan/<slug>/`, sample `/plan/demo/`) and the bonus playbook `/playbook/more-customers/`. Both noindex, not in the nav or sitemap. The quiz page is unchanged apart from a plan link on the thank-you step. Kit field `custom_plan_url` is set when the quiz is finished. Delivery email draft: `docs/content/playbook-custom-url-email-draft.md`. Nothing sent.
 2026-12-11: Ivan said yes to all four partner directories (D79). Johan signs up to AroFlo and ServiceM8 himself; Xero waits on two named client references, Tradify on asking Tradify in writing about browser automation first.
 2026-12-10: `/playbook-free/` thank-you step links to the workbook course (`/playbook/intro/`) and the PDF (`/playbook/Flowstate-AI-Setup-Workbook.pdf`). Playbook signups are tagged with `KIT_TAG_WORKBOOK_LEAD` only, not the shared makeover tag. The tag is not set in Netlify yet; until it is, the signup is saved without a Kit tag.
 2026-12-10: Partner directories questions sent to Ivan by Slack DM on Johan's go (see Questions for Ivan). Before sending, Slack was checked: none of them had been asked before.
