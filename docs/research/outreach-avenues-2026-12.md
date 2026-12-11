@@ -46,7 +46,9 @@ Read: business.govt.nz pages on becoming a service provider, the Management Capa
 
 **Rules if Flow State ever registers:** only the wording "This training is registered with the Regional Business Partner Network". Never "approved", "accredited", "authorised" or "endorsed", no RBP or government logos, and never imply a business will get funding. A breach can get the service removed. Nothing from this goes on the site: D06 and the public-claims rule still apply.
 
-**Questions for Ivan (draft, not sent).** The pilot's roadmap stage is a paid plan before the build. D38 says no paid diagnostic, so it conflicts unless Ivan treats a co-funded roadmap differently.
+**Shared with Ivan 2026-12-11** as information only, both funds summarised, no questions asked ([Slack DM](https://flowstatelab.slack.com/archives/D0CKRFBL3C3/p1796949382391699)). The questions below are on hold at Johan's call.
+
+**Questions for Ivan (draft, on hold, not sent).** The pilot's roadmap stage is a paid plan before the build. D38 says no paid diagnostic, so it conflicts unless Ivan treats a co-funded roadmap differently.
 
 > The government's AI Advisory Pilot co-funds half the cost for small businesses (under 50 staff) setting up AI, for both the plan and the build, until 30 June 2027. It's run through the Regional Business Partner Network, and the work has to be done by an "approved AI service provider". The pages don't say how a provider gets approved.
 > 1. Do you want me to email the RBP Network and ask how Flow State could become an approved provider?
