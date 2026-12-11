@@ -22,7 +22,7 @@ export const pageDates: Record<string, PageDate> = {
   "/guides/ai-industrial-electrical-business/": { published: "2026-09-09", modified: "2026-12-03" },
   "/guides/ai-for-builders-nz/": { published: "2026-11-25", modified: "2026-11-27" },
   "/blog/": { published: "2026-11-27", modified: "2026-12-07" },
-  "/questions/": { published: "2026-11-25", modified: "2026-12-07" },
+  "/questions/": { published: "2026-11-25", modified: "2026-12-11" },
   "/jordan-statham/": { published: "2026-12-06", modified: "2026-12-06" },
   "/case-studies/": { published: "2026-12-06", modified: "2026-12-06" },
   "/case-studies/35-hours-a-week-back/": { published: "2026-12-06", modified: "2026-12-06" },
