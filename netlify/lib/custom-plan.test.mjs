@@ -129,7 +129,7 @@ test('lesson cards match the playbook, and the sample is labelled as a sample', 
   assert.match(demo.steps[0].body, /every job you get the AI to do is a guess/);
   assert.equal(demo.steps[1].before, undefined);
   assert.equal(demo.steps[2].title, 'Pick your AI champion');
-  assert.equal(demo.review.title, 'Use this for your Google reviews');
+  assert.equal(demo.review.title, 'This messaging works really well for Google reviews.');
   assert.equal(demo.quoting, true);
   assert.equal(demo.workbook.line, PROMPTS_LINE);
   assert.equal(demo.workbook.pdf.href, '/playbook/Flowstate-AI-Setup-Workbook.pdf');

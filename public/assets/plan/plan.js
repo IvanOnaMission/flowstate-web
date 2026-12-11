@@ -1,4 +1,4 @@
-import { buildView, demoInput, planStorageKey, slugFromPath, validSlug } from "/assets/plan/model.js?v=5";
+import { buildView, demoInput, planStorageKey, slugFromPath, validSlug } from "/assets/plan/model.js?v=6";
 
 const app = document.getElementById("app");
 
@@ -218,36 +218,53 @@ function lessonList(view) {
   links.append(link(view.workbook.course.href, "quiet", view.workbook.course.label));
   links.append(link(view.workbook.pdf.href, "quiet", "Download PDF"));
   section.append(links);
-  const list = el("div", "lessons");
+
+  const player = el("div", "player");
+  const list = el("div", "lessonList");
+  list.setAttribute("role", "tablist");
+  list.setAttribute("aria-label", "Workbook videos");
+  const screen = el("div", "screen");
+  const video = document.createElement("video");
+  video.controls = true;
+  video.playsInline = true;
+  video.preload = "auto";
+  video.className = "stageFilm";
+  const caption = el("p", "lessonGets");
+  const buttons = [];
+
+  function show(stage, btn) {
+    video.pause();
+    video.poster = stage.poster || "";
+    video.src = stage.video || "";
+    video.setAttribute("aria-label", `${stage.kicker}: ${stage.title}`);
+    caption.textContent = stage.gets || "";
+    for (const other of buttons) other.setAttribute("aria-selected", other === btn ? "true" : "false");
+    video.load();
+  }
+
   for (const stage of view.stages) {
-    const item = document.createElement("details");
-    item.className = "lesson";
-    const summary = document.createElement("summary");
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "lessonBtn";
+    btn.setAttribute("role", "tab");
+    btn.setAttribute("aria-selected", "false");
     const num = el("span", "nodeNum", stage.n === 0 ? "•" : String(stage.n));
     num.setAttribute("aria-hidden", "true");
     const text = el("span", "lessonText");
     text.append(el("span", "lessonKicker", stage.kicker), el("span", "lessonTitle", stage.title));
-    summary.append(num, text, el("span", "lessonTime", stage.duration));
-    item.append(summary);
-    if (stage.video) {
-      const video = document.createElement("video");
-      video.controls = true;
-      video.playsInline = true;
-      video.preload = "none";
-      video.poster = stage.poster;
-      video.src = stage.video;
-      video.setAttribute("aria-label", `${stage.kicker}: ${stage.title}`);
-      video.addEventListener("play", () => {
-        document.querySelectorAll("video").forEach((other) => {
-          if (other !== video) other.pause();
-        });
-      });
-      item.append(video);
-    }
-    item.append(el("p", "lessonGets", stage.gets));
-    list.append(item);
+    btn.append(num, text, el("span", "lessonTime", stage.duration));
+    btn.addEventListener("click", () => show(stage, btn));
+    buttons.push(btn);
+    list.append(btn);
   }
-  section.append(list);
+
+  const intro = view.stages.find((stage) => stage.n === 0) || view.stages[0];
+  const introBtn = buttons[view.stages.indexOf(intro)] || buttons[0];
+  if (intro && introBtn) show(intro, introBtn);
+
+  screen.append(video, caption);
+  player.append(list, screen);
+  section.append(player);
   return section;
 }
 

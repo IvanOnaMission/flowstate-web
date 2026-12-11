@@ -407,7 +407,7 @@ export function buildView(input) {
       kicker: stage.n === 0 ? "Intro" : `Stage ${stage.n}`,
     })),
     review: {
-      title: "Use this for your Google reviews",
+      title: "This messaging works really well for Google reviews.",
       script: REVIEW_SCRIPT,
     },
     quoting: input.timeSink === "Quoting",
