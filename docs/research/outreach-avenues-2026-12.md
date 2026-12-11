@@ -18,7 +18,7 @@ Already covered elsewhere, so not repeated here: general listings (`business-lis
 
 | # | Avenue | Why it fits | What's known (source) | Who decides | First step |
 |---|---|---|---|---|---|
-| 1 | Regional Business Partner (RBP) Network, and the MBIE AI Advisory Pilot it runs | Government co-funding for small businesses adopting AI. A business that is offered co-funding has a strong reason to go ahead, and RBP growth advisors refer businesses to providers | Pilot launched 19 Jan 2026. Co-funds up to half of eligible costs, capped at $15,000 per business, including up to $2,500 for an AI roadmap. Providers for the first round were picked by a closed request for quotes, from providers the network recommended (MBIE, business.govt.nz, iStart). Interest.co.nz reports the pilot extended to mid-2027, with 150 businesses through it; not checked against an MBIE release. Separately, registered RBP service providers can be co-funded through the Management Capability Development Fund, but services must be management training that meets that fund's criteria (business.govt.nz) | Ivan (scope, budget, public claims). Flow State builds rather than trains, and D38 rules out a paid diagnostic, so an "AI roadmap" product would be new scope | Johan reads the pilot page and the service-provider criteria on business.govt.nz. Then he asks Ivan two questions: should Flow State try to become a provider the network recommends, and does any Flow State offer (the build, the weekly session, D51 training) fit the criteria? Auckland's RBP is run through the Auckland Business Chamber (aucklandchamber.co.nz/rbp-service-providers) |
+| 1 | MBIE AI Advisory Pilot, run through the Regional Business Partner (RBP) Network | Government co-funding for small businesses that are setting up AI, for both the plan and the build. Flow State's target clients (electrical, 2 to 20 staff) fit its business criteria | Pages read 2026-12-11, details in the section below. The pilot runs to 30 June 2027 and co-funds half of the roadmap and implementation work, done by "an approved AI service provider". No page says how a provider gets approved. The general RBP provider route funds training only and excludes implementation and consulting, so it doesn't fit Flow State's build work | Ivan (scope, budget, public claims) | Ask Ivan whether to apply. If yes, Johan emails the RBP Network to ask how to become an approved AI service provider (drafted below, not sent) |
 | 2 | The Puzzle Factory podcast (NZ Trade Group) | Hosted by NZ Trade Group, aimed at NZ electrical business owners. Guests are electrical business owners and suppliers to them (Creditworks, Tradie HR). Show notes on Apple, Spotify and Podbean give a mention and often a link | "Real Talk for NZ Electricians and Trade Businesses", season 2 ran to at least episode 12; hosts Tait and Alex (Apple Podcasts, Podbean) | Ivan or Jordan as the guest; Ivan approves what's said about clients | Johan drafts a short pitch with Jordan as the guest: an electrician who runs AI in his own business, the angle of the 11 Dec post. Johan shows it to Jordan and Ivan, and sends nothing without Johan's go in session |
 | 3 | NZ Trade Group itself | Reported as a membership group of 128 trade businesses, mostly electrical, with buying power, software, training and a members' Supplier of the Year award. It partners with n3 TRADE (NZ Business, n3 TRADE) | Membership count undated. No supplier list found; nztradegroup.co.nz not read | Ivan (scope, any fee or commission) | Read nztradegroup.co.nz for a supplier or training-partner route. If one exists, it becomes a question for Ivan, worded the way D79's were |
 | 4 | Behind the Tools podcast (Tradify) | Tradify's own show, which features NZ trade businesses and The Trades Coach. Guests apply by email | Guest applications to behindthetools@tradifyhq.com (search summary of tradifyhq.com) | Ivan or Jordan as the guest | Hold until Tradify answers the D79(b) question about browser automation. Pitching Tradify's show while that question is open mixes the two |
@@ -28,9 +28,45 @@ Already covered elsewhere, so not repeated here: general listings (`business-lis
 | 8 | NZBusiness magazine guest column | Publishes guest columnists, and ran a special tech issue on practical AI for SMEs. Its articles are the kind AI answers cite | Submissions curated by editor David Nothling-Demmer; no submission guide found (nzbusiness.co.nz) | Johan for the pitch (D03); Ivan if it names clients | Read nzbusiness.co.nz's contact page. Pitch one column built from a published post, with figures limited to what D45 allows |
 | 9 | Business Mentors NZ, Ivan or Jordan as a volunteer mentor | MBIE and BMNZ trained mentors to help businesses use AI, and BMNZ is building AI matching tools. A mentor with real AI build experience fits a stated need | Apply through businessmentors.org.nz; delivered through 18 regional agencies (search summaries). Conflict rules on mentors selling to mentees not checked | Ivan or Jordan (their own time) | Low priority: it gives no direct leads and may bar selling. Only worth it if one of them wants to mentor anyway |
 
+## Row 1 in detail: RBP and the AI Advisory Pilot (pages read 2026-12-11)
+
+Read: business.govt.nz pages on becoming a service provider, the Management Capability Development Fund, the AI Advisory Pilot (the funding explorer page and the programme page), information for registered providers, and the communications guidelines; Interest.co.nz on the extension. The MBIE news page came back empty. The Auckland Business Chamber page refused the fetch (403).
+
+**AI Advisory Pilot: a fit, but the provider route is unknown.**
+- Funds two stages: an AI roadmap (needs, opportunities, plan) and implementation (putting AI into processes, supporting staff). Co-funds up to 50% of eligible costs: up to $2,500 for the roadmap and up to $12,500 for implementation. The business pays at least half (funding explorer page).
+- The pilot's own pages say it is "Open until 30 June 2027". Interest.co.nz (22 Sep 2026) reports a six-month extension, with 150 businesses through and another 120 joining.
+- Businesses must have an NZBN, fewer than 50 FTE, GST registration and active trading, and must register with the RBP Network. Not covered: AI products for sale, general software, stand-alone AI training, hardware. Funding is limited, so early registration is advised. Meeting the criteria doesn't guarantee a place.
+- Route for a business: register with the RBP Network, meet a growth advisor, do an AI readiness assessment, then a provider scopes and prices the work.
+- Providers: the pages only say "an approved AI service provider". They don't say how approval works or whether new providers can join. Earlier reporting (iStart, January) said the first providers were picked by a closed request for quotes, from providers the network recommended.
+
+**The general RBP provider route (Management Capability Development Fund): not a fit today.**
+- Funds management training only (one-on-one or group), up to 50% and at most $5,000 a year per business. It wants organisations that "build capability by teaching and upskilling others", not "hands-on implementation or consulting services".
+- Providers need a New Zealand base, an NZBN, Professional Indemnity insurance of $1 million or more renewed yearly, and a track record of delivering business training to small businesses (course descriptions, case studies, trainer profiles). Registration is online at web.regionalbusinesspartners.co.nz/provider/. Each service is reviewed before it shows.
+- Flow State could only use it by offering a training service, such as a paid workshop, which is new scope for Ivan. The free weekly session (D55) is free, so it has nothing to co-fund.
+
+**Rules if Flow State ever registers:** only the wording "This training is registered with the Regional Business Partner Network". Never "approved", "accredited", "authorised" or "endorsed", no RBP or government logos, and never imply a business will get funding. A breach can get the service removed. Nothing from this goes on the site: D06 and the public-claims rule still apply.
+
+**Questions for Ivan (draft, not sent).** The pilot's roadmap stage is a paid plan before the build. D38 says no paid diagnostic, so it conflicts unless Ivan treats a co-funded roadmap differently.
+
+> The government's AI Advisory Pilot co-funds half the cost for small businesses (under 50 staff) setting up AI, for both the plan and the build, until 30 June 2027. It's run through the Regional Business Partner Network, and the work has to be done by an "approved AI service provider". The pages don't say how a provider gets approved.
+> 1. Do you want me to email the RBP Network and ask how Flow State could become an approved provider?
+> 2. The pilot funds a roadmap stage (up to $2,500, half paid by the government) before the build. We've said no paid diagnostic (D38). Would you offer a co-funded roadmap, or only the build?
+> 3. The other RBP fund only covers training, not builds, and needs $1m of professional indemnity insurance. Is that worth looking at, or leave it?
+
+**Email to the RBP Network (draft, not sent; to info@regionalbusinesspartners.co.nz, only after Ivan's yes to question 1 and Johan's go):**
+
+> Subject: Becoming an approved provider for the AI Advisory Pilot
+>
+> Kia ora,
+>
+> I work with Flow State, an Auckland business that sets up AI automation for New Zealand trade businesses, mostly electrical firms with 2 to 20 staff. The AI Advisory Pilot pages say the roadmap and implementation work is done by an approved AI service provider. How does a provider become approved for the pilot, and is the list open to new providers before it closes on 30 June 2027?
+>
+> Thanks,
+> Johan, Flow State, flowstate.net.nz
+
 ## What I'd do first
 
-1. Row 1, the reading. It needs no one's yes, and if Flow State can become a provider the network recommends, the co-funding is the biggest lever on this list. Then one question to Ivan.
+1. Row 1: the pages are read (section above). Next step: the three questions to Ivan.
 2. Row 2: draft the Puzzle Factory pitch with Jordan as the guest, and show it to him and Ivan.
 3. Row 7: Johan sets up the free SourceBottle profile.
 
@@ -42,6 +78,9 @@ Rows 4 to 6 and 8 wait on Ivan, Tradify's answer, or January's event calendars. 
 - business.govt.nz, AI Advisory Pilot funding page: https://www.business.govt.nz/browse-our-resource-library/funding-explorer/ai-advisory-pilot
 - business.govt.nz, becoming an RBP service provider: https://www.business.govt.nz/strategy-and-performance/regional-business-partner-network/becoming-a-service-provider
 - iStart, "From hype to hands on: NZ govt launches AI Advisory pilot": https://istart.com.au/news-items/from-hype-to-hands-on-nz-govt-launches-ai-advisory-pilot/
+- business.govt.nz, AI Advisory Pilot programme page: https://www.business.govt.nz/strategy-and-performance/regional-business-partner-network/ai-advisory-pilot-programme-explore-ai-for-your-business
+- business.govt.nz, Management Capability Development Fund: https://www.business.govt.nz/strategy-and-performance/regional-business-partner-network/management-capability-fund-for-businesses
+- business.govt.nz, communications guidelines: https://www.business.govt.nz/strategy-and-performance/regional-business-partner-network/communications-guidelines
 - Interest.co.nz, pilot extended to mid-2027: https://www.interest.co.nz/technology/140363/govt-extends-15000-ai-grants-pilot-small-businesses-6-months-mid-2027
 - Auckland Business Chamber, RBP service providers: https://aucklandchamber.co.nz/rbp-service-providers/
 - The Puzzle Factory: https://podcasts.apple.com/podcast/id1792076875, https://nztradegroup.podbean.com
