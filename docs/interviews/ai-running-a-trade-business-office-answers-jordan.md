@@ -10,7 +10,7 @@ owner: Johan
 supersedes: none
 ---
 
-Interviewee: Jordan Statham. Sent on 2026-12-11 as his approved upload file (a finished post, not a Q&A interview), saved below exactly as sent, between the two rules. Read-back: yes (Jordan wrote and approved every line himself on 2026-12-11). Flow State lines, including the one-person electrical business Flow State set an assistant up for (L124 to L128), rest on D48; his own business's systems, staff and costs on D42 and D45. Not a backlog row: Jordan's own question. Held for January: it goes live in the 2027-01-04 Weekly release, because December is over D30's cap of four new pages.
+Interviewee: Jordan Statham. Sent on 2026-12-11 as his approved upload file (a finished post, not a Q&A interview), saved below exactly as sent, between the two rules. Read-back: yes (Jordan wrote and approved every line himself on 2026-12-11). Flow State lines, including the one-person electrical business Flow State set an assistant up for (L124 to L128), rest on D48; his own business's systems, staff and costs on D42 and D45. Not a backlog row: Jordan's own question. Corrected by Jordan on 2026-12-11, before publishing: L120 says Flow State gets a one-person owner started on the initial brain (it said "train you to use it"), the same reading as D75 and D76, so it doesn't conflict with D41; L112 and L150 (and the schema copy at L225) say how AI built into job software differs (built the same way for every business) instead of calling it "one-size-fits-all" and "a weak system", as D54(b) asks. The file below is the corrected approved file. Held for January: it goes live in the 2027-01-04 Weekly release, because December is over D30's cap of four new pages.
 
 Line references: cite as `docs/interviews/ai-running-a-trade-business-office-answers-jordan.md, L<n>`, where n is the line number in the original file (add 17 for the line in this file).
 
@@ -126,7 +126,7 @@ Beyond that, it hurts when the people selling it have never built it into a real
 
 The most common failure Flow State sees is simple. A system goes in, it doesn't work the way staff want, and they stop using it. Then you've paid a lot for something nobody uses. So get the core of it right before it goes live, and tell staff to expect a teething period and stick with it. Flow State tests every system it deploys and gets the core right first.
 
-AI bought inside your job management software can hurt too. Flow State has found those are one-size-fits-all features. They work in some cases, but they aren't built around your business, and people end up frustrated after spending a lot on a weak system. More on that in [built-in AI against connected AI](https://flowstate.net.nz/built-in-ai-vs-connected-ai/).
+AI built into your job management software is a different case. Flow State has found it's built the same way for every business, so it can't fit yours the way a custom setup does. It works in some cases, but it isn't shaped around how you work. More on that in [built-in AI against connected AI](https://flowstate.net.nz/built-in-ai-vs-connected-ai/).
 
 **Where it wins.** Nearly everywhere else, when it's built for your business and solving your real problems. I've seen that in my own business, and Flow State has seen it in other businesses it has set systems up in. Done right, it makes a huge difference to your workflow and how efficiently the business runs.
 
@@ -134,7 +134,7 @@ AI bought inside your job management software can hurt too. Flow State has found
 
 Yes, but the upfront cost may put you off. AI can't speed up your tools work. It can speed up all the admin around it.
 
-The best value for a one-person business is for Flow State to set up what it calls the initial brain, then train you to use it, so you learn the rest yourself. That's how you get the most for your money.
+The best value for a one-person business is for Flow State to set up what it calls the initial brain, then get you started on it, so you learn the rest yourself. That's how you get the most for your money.
 
 Bigger businesses get more back, because the systems scale. Automations for a one-person business help one person. The same kind of automations in a business with five admin staff help five times over, or more. So the return is much bigger for a larger business.
 
@@ -164,7 +164,7 @@ Running a trade business's office with AI comes down to code-based automations f
 
 ### What AI is actually working for contractors right now?
 
-From my own electrical business and the businesses Flow State has set systems up in, code-based automation of the repeat admin works best: data entry, invoicing, and collecting feedback. So does AI that helps estimators get quotes out faster. What works least well is voice agents, and one-size-fits-all AI bought inside job software.
+From my own electrical business and the businesses Flow State has set systems up in, code-based automation of the repeat admin works best: data entry, invoicing, and collecting feedback. So does AI that helps estimators get quotes out faster. What works least well is voice agents. AI built into job software works in some cases, but it's built the same way for every business, so it can't fit yours the way a custom setup does.
 
 ### Can AI really take over most of an owner's office work?
 
@@ -239,7 +239,7 @@ Jordan Statham is Partner, Business Strategy at Flow State. He is a registered e
       "name": "What AI is actually working for contractors right now?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "From my own electrical business and the businesses Flow State has set systems up in, code-based automation of the repeat admin works best: data entry, invoicing, and collecting feedback. So does AI that helps estimators get quotes out faster. What works least well is voice agents, and one-size-fits-all AI bought inside job software."
+        "text": "From my own electrical business and the businesses Flow State has set systems up in, code-based automation of the repeat admin works best: data entry, invoicing, and collecting feedback. So does AI that helps estimators get quotes out faster. What works least well is voice agents. AI built into job software works in some cases, but it's built the same way for every business, so it can't fit yours the way a custom setup does."
       }
     },
     {
