@@ -125,7 +125,8 @@ test('lesson cards match the playbook, and the sample is labelled as a sample', 
   const demo = buildView(demoInput());
   assert.deepEqual(demo.steps[0].nodes.map(node => node.title), ['Organisation', 'Connecting the AI brain', 'Connecting your software']);
   assert.deepEqual(demo.steps[0].nodes[0].points, ['Organisation instructions', 'Personal instructions', 'Project instructions']);
-  assert.equal(demo.steps[1].title, 'Tips & Tricks: Reverse-engineering your quoting');
+  assert.equal(demo.steps[1].title, 'Reverse-engineering your quoting');
+  assert.match(demo.steps[0].body, /every job you get the AI to do is a guess/);
   assert.equal(demo.steps[1].before, undefined);
   assert.equal(demo.steps[2].title, 'Pick your AI champion');
   assert.equal(demo.review.title, 'Use this for your Google reviews');

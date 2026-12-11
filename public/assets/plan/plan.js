@@ -1,4 +1,4 @@
-import { buildView, demoInput, planStorageKey, slugFromPath, validSlug } from "/assets/plan/model.js?v=4";
+import { buildView, demoInput, planStorageKey, slugFromPath, validSlug } from "/assets/plan/model.js?v=5";
 
 const app = document.getElementById("app");
 
@@ -166,17 +166,20 @@ function stepCard(step) {
   const num = el("span", "stepNum", String(step.n));
   num.setAttribute("aria-hidden", "true");
   const titles = el("div");
-  const kicker = el("p", "stepKicker", step.kind === "foundation" ? "Step 1" : step.kind === "sink" ? "Step 2" : "Step 3");
+  const kicker = el("p", "stepKicker", step.quoting ? "Step 2 · Tips & Tricks" : step.kind === "foundation" ? "Step 1" : step.kind === "sink" ? "Step 2" : "Step 3");
   titles.append(kicker, el("h2", "", step.title));
   head.append(num, titles);
+  if (step.quoting) card.classList.add("stepQuote");
   if (step.kind === "foundation") {
     const hero = el("div", "stepHero");
-    hero.append(head, el("p", "stepBody", step.body));
+    const intro = el("div", "stepIntro");
+    intro.append(head, el("p", "stepBody", step.body));
+    hero.append(intro);
     const img = document.createElement("img");
     img.src = "/images/ai-brain.jpg";
     img.alt = "White and blue model of a brain";
-    img.width = 640;
-    img.height = 640;
+    img.width = 862;
+    img.height = 748;
     hero.append(img);
     card.append(hero, foundation(step));
     return card;

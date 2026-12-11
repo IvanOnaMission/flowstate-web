@@ -83,7 +83,7 @@ const SINKS = {
   Quoting: {
     short: "Quoting",
     noun: "quoting",
-    title: "Tips & Tricks: Reverse-engineering your quoting",
+    title: "Reverse-engineering your quoting",
   },
   Invoicing: {
     short: "Invoicing",
@@ -377,7 +377,7 @@ export function buildView(input) {
         kind: "foundation",
         strip: "Foundation",
         title: "Nail the foundation",
-        body: "Three parts, in this order. Until this is done, every draft is a guess.",
+        body: "Three parts, in this order. Until this is done, every job you get the AI to do is a guess.",
         nodes: [
           { n: "1", title: "Organisation", points: ["Organisation instructions", "Personal instructions", "Project instructions"] },
           { n: "2", title: "Connecting the AI brain", text: "Connect the brain through GitHub, and put in how your business runs." },
