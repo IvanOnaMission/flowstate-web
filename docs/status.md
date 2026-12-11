@@ -2,7 +2,7 @@
 title: Status
 purpose: Current phase, this week's focus, blockers and recent changes
 read_when: starting a session, planning the week
-updated: 2026-12-10
+updated: 2026-12-11
 audience: [Ivan, Johan, agents]
 status: active
 stability: changing
@@ -72,6 +72,7 @@ Thanks Ivan, all logged.
 3. When you have a minute: a prospect asks "does it only do quoting, or can it help with emails and invoicing too?" What do you tell them? And have we built on ServiceM8 or AroFlo, chased overdue invoices for anyone, and which trades have we built for so far?
 
 ## Changes since last update
+2026-12-11: Agency directories and client reviews drafted (Johan's go, "both"), `docs/listings/agency-directories-2026-12.md`. GoodFirms and Clutch sign-up pages read live: both have a free tier. GoodFirms free (research-checked, links our site) goes first; Clutch Basic is optional (no link from directory pages, ranked below verified firms). Slack DM to Ivan (Johan's wording, sent on his go) asks whether he has asked former clients for Google reviews: https://flowstatelab.slack.com/archives/D0CKRFBL3C3/p1796963238527139. Waiting on his answer. GoodFirms: Johan created the account; step 1 (General Information) saved, with the required AI tool "Grokbot, implementation and automation" (Johan). Step 2 needs a street address and postcode, against D28, so a Slack DM asked Ivan (https://flowstatelab.slack.com/archives/D0CKRFBL3C3/p1796975332070799); steps 2 to 4 wait on his answer. Clutch not signed up. Also checked: IndexNow (PR 163) is live, key file served and matching, submitting the sitemap after each production deploy.
 2026-12-10: `/playbook-free/` thank-you step links to the workbook course (`/playbook/intro/`) and the PDF (`/playbook/Flowstate-AI-Setup-Workbook.pdf`). Playbook signups are tagged with `KIT_TAG_WORKBOOK_LEAD` only, not the shared makeover tag. The tag is not set in Netlify yet; until it is, the signup is saved without a Kit tag.
 2026-12-10: Partner directories questions sent to Ivan by Slack DM on Johan's go (see Questions for Ivan). Before sending, Slack was checked: none of them had been asked before.
 2026-12-10: Off-site and briefs pass (Johan's go, "do all of these"). Nothing signed up, submitted or sent. (1) Partner directories researched in `docs/research/partner-directories-2026-12.md`: Flow State is in none; realistic routes are the Xero App Store Development partners list (only if Ivan confirms two Xero API projects with client references), the AroFlo Partner Network and the ServiceM8 Partner Directory; every agreement is outside D26, so each needs Ivan's yes; a UK "FlowState" is already on ServiceM8's list. (2) Row 11 brief `docs/briefs/ai-for-trades-businesses.md`: `/ai-for-trades-businesses/` is already live, so row 11 is an expansion in place (outside D30's cap); it names only electrical and welding (D59); its two live lines naming plumbers now name electrical and welding instead (D52, D59; Johan's go, same PR); Q1 to Q8 for Ivan. (3) Row 3 brief updated for January (similarity with the row 1, Fergus AI and Tradify AI posts; Jordan's session builds it, D75) with eight questions for Jordan, sent by Slack DM 2026-12-10 on Johan's go; waiting on his answers. (4) AI Forum capability map entry drafted in `docs/listings/ai-forum-capability-map.md`; Johan confirms it's free on the form and submits.
