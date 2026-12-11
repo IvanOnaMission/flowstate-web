@@ -7,7 +7,9 @@ import {
   STAGES,
   TIME_SINKS,
   PROMPTS_LINE,
+  API_NOTE,
   QUOTE_PROMPT,
+  QUOTE_TIP,
   buildView,
   calendlyLink,
   demoInput,
@@ -130,6 +132,10 @@ test('lesson cards match the playbook, and the sample is labelled as a sample', 
   assert.match(QUOTE_PROMPT, /past quotes/);
   assert.match(QUOTE_PROMPT, /CHECK/);
   assert.equal(banned.test(QUOTE_PROMPT), false);
+  assert.equal(QUOTE_TIP.stages[0].body, API_NOTE);
+  assert.equal(QUOTE_TIP.stages[1].prompt, QUOTE_PROMPT);
+  assert.equal(demo.stages.filter(stage => stage.n > 0).length, 8);
+  assert.equal(demo.stages[1].video, '/playbook/videos/stage-1.mp4');
   const mail = new URL(mailLink('My Flow State plan', 'Sam Ngata'));
   assert.equal(mail.protocol, 'mailto:');
   assert.equal(mail.pathname, 'ivan@flowstate.net.nz');

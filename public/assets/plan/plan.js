@@ -1,4 +1,4 @@
-import { buildView, demoInput, planStorageKey, slugFromPath, validSlug } from "/assets/plan/model.js?v=2";
+import { buildView, demoInput, planStorageKey, slugFromPath, validSlug } from "/assets/plan/model.js?v=3";
 
 const ICONS = {
   layers: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 3 8l9 5 9-5-9-5Z"/><path d="m3 12 9 5 9-5"/><path d="m3 16 9 5 9-5"/></svg>',
@@ -140,26 +140,80 @@ function copyButton(text) {
   return btn;
 }
 
+function graphic(html, label) {
+  const fig = el("figure", "illus");
+  fig.innerHTML = html;
+  const svg = fig.querySelector("svg");
+  if (svg && label) {
+    svg.setAttribute("role", "img");
+    svg.setAttribute("aria-label", label);
+  }
+  return fig;
+}
+
+const BRAIN = `<svg viewBox="0 0 640 210" fill="none">
+  <rect x="28" y="28" width="150" height="52" rx="16" fill="#fff" stroke="#d6e4ec"/>
+  <text x="103" y="59" text-anchor="middle" fill="#0f4b70" font-size="15" font-weight="700" font-family="Plus Jakarta Sans, ui-sans-serif, sans-serif">Organisation</text>
+  <rect x="28" y="130" width="150" height="52" rx="16" fill="#fff" stroke="#d6e4ec"/>
+  <text x="103" y="161" text-anchor="middle" fill="#0f4b70" font-size="15" font-weight="700" font-family="Plus Jakarta Sans, ui-sans-serif, sans-serif">Instructions</text>
+  <path d="M178 54h54M178 156h54" stroke="#0f4b70" stroke-width="1.5"/>
+  <path d="M232 54v102" stroke="#0f4b70" stroke-width="1.5"/>
+  <path d="M232 105h48" stroke="#0f4b70" stroke-width="1.5"/>
+  <circle cx="320" cy="105" r="46" fill="#f3f8fb" stroke="#0f4b70" stroke-width="1.75"/>
+  <path d="M304 98c2-10 10-16 16-16 8 0 12 6 16 6 6 0 10-8 16-6 4 8 2 18-2 24-6 8-14 12-22 14-10 2-20-4-24-12-2-6-2-8 0-10z" stroke="#0f4b70" stroke-width="1.6" fill="none"/>
+  <path d="M312 104h16M320 96v16" stroke="#0f4b70" stroke-width="1.6" stroke-linecap="round"/>
+  <text x="320" y="168" text-anchor="middle" fill="#06283d" font-size="13" font-weight="700" font-family="Plus Jakarta Sans, ui-sans-serif, sans-serif">AI brain</text>
+  <path d="M366 105h42" stroke="#0f4b70" stroke-width="1.5"/>
+  <path d="M408 105v-36M408 105v36" stroke="#0f4b70" stroke-width="1.5"/>
+  <path d="M408 69h28M408 105h28M408 141h28" stroke="#0f4b70" stroke-width="1.5"/>
+  <rect x="436" y="48" width="168" height="40" rx="14" fill="#fff" stroke="#d6e4ec"/>
+  <text x="520" y="73" text-anchor="middle" fill="#06283d" font-size="14" font-weight="700" font-family="Plus Jakarta Sans, ui-sans-serif, sans-serif">Email</text>
+  <rect x="436" y="86" width="168" height="40" rx="14" fill="#fff" stroke="#d6e4ec"/>
+  <text x="520" y="111" text-anchor="middle" fill="#06283d" font-size="14" font-weight="700" font-family="Plus Jakarta Sans, ui-sans-serif, sans-serif">Files</text>
+  <rect x="436" y="124" width="168" height="40" rx="14" fill="#fff" stroke="#0f4b70"/>
+  <text x="520" y="149" text-anchor="middle" fill="#0f4b70" font-size="14" font-weight="700" font-family="Plus Jakarta Sans, ui-sans-serif, sans-serif">Job software</text>
+</svg>`;
+
+const FOCUS = `<svg viewBox="0 0 280 88" fill="none">
+  <rect x="8" y="16" width="108" height="56" rx="14" fill="#fff" stroke="#d6e4ec"/>
+  <text x="62" y="48" text-anchor="middle" fill="#3f5f73" font-size="13" font-weight="700" font-family="Plus Jakarta Sans, ui-sans-serif, sans-serif">Before</text>
+  <path d="M128 44h24" stroke="#0f4b70" stroke-width="1.75"/>
+  <path d="M146 36l8 8-8 8" stroke="#0f4b70" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="164" y="16" width="108" height="56" rx="14" fill="#f3f8fb" stroke="#0f4b70"/>
+  <text x="218" y="48" text-anchor="middle" fill="#0f4b70" font-size="13" font-weight="700" font-family="Plus Jakarta Sans, ui-sans-serif, sans-serif">After</text>
+</svg>`;
+
+const TEAM = `<svg viewBox="0 0 280 88" fill="none">
+  <circle cx="58" cy="36" r="14" fill="#fff" stroke="#d6e4ec" stroke-width="1.5"/>
+  <path d="M36 70c2-12 10-16 22-16s20 4 22 16" stroke="#d6e4ec" stroke-width="1.5" stroke-linecap="round"/>
+  <circle cx="140" cy="32" r="16" fill="#0f4b70"/>
+  <path d="M116 70c2-14 12-18 24-18s22 4 24 18" stroke="#0f4b70" stroke-width="1.75" stroke-linecap="round"/>
+  <circle cx="222" cy="36" r="14" fill="#fff" stroke="#d6e4ec" stroke-width="1.5"/>
+  <path d="M200 70c2-12 10-16 22-16s20 4 22 16" stroke="#d6e4ec" stroke-width="1.5" stroke-linecap="round"/>
+</svg>`;
+
 function quoteTip(view, hot) {
   const card = el("section", hot ? "tip tipHot" : "tip");
   card.append(el("p", "eyebrow", view.quoteTip.kicker));
   card.append(el("h2", "", view.quoteTip.title));
-  card.append(el("p", "", view.quoteTip.body));
-  const prompt = el("pre", "prompt");
-  prompt.textContent = view.quoteTip.prompt;
-  card.append(prompt, copyButton(view.quoteTip.prompt));
-  return card;
-}
-
-function workbook(view) {
-  const card = el("section", "workbook");
-  card.append(el("p", "eyebrow", "Workbook"));
-  card.append(el("h2", "", "The workbook is included"));
-  card.append(el("p", "", view.workbook.line));
-  const links = el("div", "workbookLinks");
-  links.append(link(view.workbook.course.href, "quiet", view.workbook.course.label));
-  links.append(link(view.workbook.pdf.href, "quiet", view.workbook.pdf.label));
-  card.append(links);
+  const list = el("ol", "tipStages");
+  for (const stage of view.quoteTip.stages) {
+    const item = el("li", "tipStage");
+    const num = el("span", "nodeNum", stage.n);
+    num.setAttribute("aria-hidden", "true");
+    const copy = el("div");
+    copy.append(el("h3", "", `Stage ${stage.n}. ${stage.title}`));
+    if (stage.note) copy.append(el("p", "tipNote", stage.note));
+    copy.append(el("p", "", stage.body));
+    if (stage.prompt) {
+      const prompt = el("pre", "prompt");
+      prompt.textContent = stage.prompt;
+      copy.append(prompt, copyButton(stage.prompt));
+    }
+    item.append(num, copy);
+    list.append(item);
+  }
+  card.append(list);
   return card;
 }
 
@@ -196,8 +250,15 @@ function stepCard(step) {
   titles.append(kicker, el("h2", "", step.title));
   const glyph = step.kind === "foundation" ? "layers" : step.kind === "sink" ? "target" : "people";
   head.append(num, titles, icon(glyph));
-  card.append(head, el("p", "stepBody", step.body));
-  if (step.kind === "foundation") card.append(foundation(step));
+  card.append(head);
+  if (step.kind === "foundation") card.append(graphic(BRAIN, "The AI brain in the middle. Organisation and instructions feed it. It connects to email, files and job software."));
+  if (step.kind === "sink") card.append(graphic(FOCUS, "From the old way to the new way."));
+  if (step.kind === "rollout") card.append(graphic(TEAM, "One person in the middle owns it and brings the others with them."));
+  card.append(el("p", "stepBody", step.body));
+  if (step.kind === "foundation") {
+    card.classList.add("stepFoundation");
+    card.append(foundation(step));
+  }
   if (step.kind === "sink") card.append(compare(step));
   if (step.kind === "rollout") {
     card.append(sizes(step));
@@ -206,24 +267,60 @@ function stepCard(step) {
   return card;
 }
 
-function episodes(stages) {
-  const section = el("section", "episodesBlock");
-  section.append(el("h2", "sectionTitle", "Watch the playbook"));
-  section.append(el("p", "sectionLead", "Each stage opens the video, so you can watch it on your phone."));
-  const row = el("div", "episodes");
-  for (const stage of stages) {
-    const a = link(stage.href, stage.foundation ? "episode foundation" : "episode");
-    const still = el("span", "still");
-    const img = document.createElement("img");
-    img.src = stage.poster;
-    img.alt = "";
-    img.loading = "lazy";
-    img.addEventListener("error", () => img.remove());
-    still.append(img, icon("play"));
-    a.append(still, el("span", "episodeKicker", stage.kicker), el("span", "episodeTitle", stage.title), el("span", "episodeTime", stage.duration));
-    row.append(a);
+function homeNav() {
+  const nav = el("nav", "home");
+  nav.setAttribute("aria-label", "On this page");
+  const items = [
+    ["#game-plan", "1. Your Game Plan"],
+    ["#workbook", "2. Workbook & Videos"],
+    ["#bonus", "3. More Customers Bonus"],
+  ];
+  for (const [href, label] of items) {
+    const a = link(href, "homeLink", label);
+    nav.append(a);
   }
-  section.append(row);
+  return nav;
+}
+
+function lessonList(view) {
+  const section = el("section", "section");
+  section.id = "workbook";
+  section.append(el("h2", "sectionTitle", "Workbook and videos"));
+  section.append(el("p", "sectionLead", view.workbook.line));
+  const links = el("div", "workbookLinks");
+  links.append(link(view.workbook.course.href, "quiet", view.workbook.course.label));
+  links.append(link(view.workbook.pdf.href, "quiet", "Download PDF"));
+  section.append(links);
+  const list = el("div", "lessons");
+  for (const stage of view.stages) {
+    const item = document.createElement("details");
+    item.className = "lesson";
+    const summary = document.createElement("summary");
+    const num = el("span", "nodeNum", stage.n === 0 ? "•" : String(stage.n));
+    num.setAttribute("aria-hidden", "true");
+    const text = el("span", "lessonText");
+    text.append(el("span", "lessonKicker", stage.kicker), el("span", "lessonTitle", stage.title));
+    summary.append(num, text, el("span", "lessonTime", stage.duration));
+    item.append(summary);
+    if (stage.video) {
+      const video = document.createElement("video");
+      video.controls = true;
+      video.playsInline = true;
+      video.preload = "none";
+      video.poster = stage.poster;
+      video.src = stage.video;
+      video.setAttribute("aria-label", `${stage.kicker}: ${stage.title}`);
+      video.addEventListener("play", () => {
+        document.querySelectorAll("video").forEach((other) => {
+          if (other !== video) other.pause();
+        });
+      });
+      item.append(video);
+    }
+    item.append(el("p", "lessonGets", stage.gets));
+    list.append(item);
+  }
+  section.append(list);
   return section;
 }
 
@@ -262,24 +359,31 @@ function paint(view) {
   document.title = `${view.name ? `${view.name.split(" ")[0]}, your plan` : "Your plan"} | Flow State`;
   app.replaceChildren();
   const page = el("div", "wrap");
-  page.append(brand());
+  const bar = el("div", "topbar");
+  bar.append(brand(), homeNav());
+  page.append(bar);
+  const game = el("section", "section");
+  game.id = "game-plan";
   if (view.sample) {
     const note = el("p", "sample");
     note.append(
       el("strong", "", "Sample, for review. "),
       document.createTextNode("The logo is ours, so you can see the layout. A real lead sees their own company logo when the email is a work address and we can find a clean one. If we can't, that slot is left out."),
     );
-    page.append(note);
+    game.append(note);
   }
-  page.append(identity(view), el("p", "opener", view.opener), chips(view.chips), roadmap(view.steps));
+  game.append(identity(view), el("p", "opener", view.opener), chips(view.chips), roadmap(view.steps));
   const steps = el("div", "steps");
-  for (const step of view.steps) {
-    steps.append(stepCard(step));
-    if (view.quoting && step.kind === "sink") steps.append(quoteTip(view, true));
-  }
-  page.append(steps, workbook(view));
+  for (const step of view.steps) steps.append(stepCard(step));
+  game.append(steps);
+  if (view.quoting) game.append(quoteTip(view, true));
+  page.append(game);
   if (!view.quoting) page.append(quoteTip(view, false));
-  page.append(episodes(view.stages), bonus(view), cta(view));
+  page.append(lessonList(view));
+  const bonusBlock = el("section", "section");
+  bonusBlock.id = "bonus";
+  bonusBlock.append(bonus(view), cta(view));
+  page.append(bonusBlock);
   const foot = el("footer", "foot");
   foot.append(el("p", "", "Flow State · Auckland"));
   const privacy = link("/quoting-privacy/", "", "Privacy notice");

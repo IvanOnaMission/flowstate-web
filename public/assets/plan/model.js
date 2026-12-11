@@ -134,15 +134,15 @@ export const TIME_SINKS = Object.keys(SINKS);
 
 /** Lesson cards. Titles and durations match src/content/playbook.ts. */
 export const STAGES = [
-  { slug: "intro", n: 0, title: "Start here", duration: "1:31", poster: "/playbook/intro-poster.jpg", foundation: false },
-  { slug: "stage-1", n: 1, title: "Context", duration: "8:44", poster: "/playbook/posters/stage-1.jpg", foundation: true },
-  { slug: "stage-2", n: 2, title: "The AI Brain", duration: "6:56", poster: "/playbook/posters/stage-2.jpg", foundation: true },
-  { slug: "stage-3", n: 3, title: "Connect Your Tools", duration: "9:50", poster: "/playbook/posters/stage-3.jpg", foundation: true },
-  { slug: "stage-4", n: 4, title: "Focus", duration: "4:03", poster: "/playbook/posters/stage-4.jpg", foundation: false },
-  { slug: "stage-5", n: 5, title: "Skills", duration: "5:33", poster: "/playbook/posters/stage-5.jpg", foundation: false },
-  { slug: "stage-6", n: 6, title: "Automations", duration: "4:37", poster: "/playbook/posters/stage-6.jpg", foundation: false },
-  { slug: "stage-7", n: 7, title: "Team Adoption", duration: "7:03", poster: "/playbook/posters/stage-7.jpg", foundation: false },
-  { slug: "stage-8", n: 8, title: "Map Your Business", duration: "6:51", poster: "/playbook/posters/stage-8.jpg", foundation: false },
+  { slug: "intro", n: 0, title: "Start here", duration: "1:31", poster: "/playbook/intro-poster.jpg", video: "/playbook/intro.mp4", gets: "Ivan's welcome. Watch this first, then take the stages in order.", foundation: false },
+  { slug: "stage-1", n: 1, title: "Context", duration: "8:44", poster: "/playbook/posters/stage-1.jpg", video: "/playbook/videos/stage-1.mp4", gets: "The background it needs, so it works the way you do.", foundation: true },
+  { slug: "stage-2", n: 2, title: "The AI Brain", duration: "6:56", poster: "/playbook/posters/stage-2.jpg", video: "/playbook/videos/stage-2.mp4", gets: "How it is set up to think.", foundation: true },
+  { slug: "stage-3", n: 3, title: "Connect Your Tools", duration: "9:50", poster: "/playbook/posters/stage-3.jpg", video: "/playbook/videos/stage-3.mp4", gets: "Link the tools it should be able to use.", foundation: true },
+  { slug: "stage-4", n: 4, title: "Focus", duration: "4:03", poster: "/playbook/posters/stage-4.jpg", video: "/playbook/videos/stage-4.mp4", gets: "Pick the work to do first.", foundation: false },
+  { slug: "stage-5", n: 5, title: "Skills", duration: "5:33", poster: "/playbook/posters/stage-5.jpg", video: "/playbook/videos/stage-5.mp4", gets: "The jobs you teach it to do your way.", foundation: false },
+  { slug: "stage-6", n: 6, title: "Automations", duration: "4:37", poster: "/playbook/posters/stage-6.jpg", video: "/playbook/videos/stage-6.mp4", gets: "Repeatable jobs set up to run.", foundation: false },
+  { slug: "stage-7", n: 7, title: "Team Adoption", duration: "7:03", poster: "/playbook/posters/stage-7.jpg", video: "/playbook/videos/stage-7.mp4", gets: "How the team starts using it.", foundation: false },
+  { slug: "stage-8", n: 8, title: "Map Your Business", duration: "6:51", poster: "/playbook/posters/stage-8.jpg", video: "/playbook/videos/stage-8.mp4", gets: "Map the business. This is the last stage.", foundation: false },
 ];
 
 const ROLLOUT = {
@@ -270,11 +270,26 @@ Then list the blanks I still need to confirm, as questions, one at a time.
 Do not invent figures. Mark anything you are not sure of as CHECK.
 Wait for me to correct you before you draft a new quote.`;
 
+export const API_NOTE = "For best performance and long-term consistency, connect your AI to your job management software through an API key. Claude in Chrome works to test it out, but for reliable day-to-day results you want an API key.";
+
 export const QUOTE_TIP = {
   kicker: "Tips & Tricks",
   title: "Reverse-engineering your quoting",
-  body: "Once your job software is connected (Fergus, Simpro, Tradify or ServiceM8), ask your AI to reverse-engineer how you quote, using your past quotes. It shows how it thinks you price and structure a job. You fill in the blanks and correct anything it missed.",
   prompt: QUOTE_PROMPT,
+  stages: [
+    {
+      n: "1",
+      title: "Connect your job management software",
+      note: "API key recommended",
+      body: API_NOTE,
+    },
+    {
+      n: "2",
+      title: "Run the reverse-engineer prompt",
+      body: "Paste this in. It pulls the patterns from your past quotes, shows how it thinks you quote a job, and leaves the blanks for you to fill.",
+      prompt: QUOTE_PROMPT,
+    },
+  ],
 };
 
 export function mailLink(subject, name = "") {

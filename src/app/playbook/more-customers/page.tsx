@@ -123,12 +123,27 @@ export default function Page() {
                 </div>
                 <p className="mt-4 max-w-[62ch] text-base leading-relaxed text-mute">{play.detail}</p>
                 {play.icon === "quote" ? (
-                  <div className="mt-5 rounded-2xl border border-[#b7cfe0] bg-white p-4 shadow-[inset_3px_0_0_#0f4b70] sm:p-5">
+                  <div className="mt-5 rounded-2xl border border-[#b7cfe0] bg-white p-4 shadow-[inset_0_1px_0_#fff,inset_3px_0_0_#0f4b70,0_10px_24px_-18px_rgba(15,75,112,0.45)] sm:p-5">
                     <p className="eyebrow text-atlantic">{QUOTE_TIP.kicker}</p>
                     <h3 className="mt-2 text-[1.2rem] font-extrabold leading-tight tracking-[-0.03em]">{QUOTE_TIP.title}</h3>
-                    <p className="mt-2 max-w-[62ch] text-base leading-relaxed text-mute">{QUOTE_TIP.body}</p>
-                    <pre className="mt-3 whitespace-pre-wrap rounded-2xl border border-hair bg-[#f6f8fa] p-4 font-sans text-[0.9375rem] font-semibold leading-relaxed text-ink">{QUOTE_TIP.prompt}</pre>
-                    <CopyPrompt text={QUOTE_TIP.prompt} />
+                    <ol className="mt-4 grid gap-4">
+                      {QUOTE_TIP.stages.map((stage) => (
+                        <li key={stage.n} className="grid grid-cols-[2rem_minmax(0,1fr)] gap-x-3">
+                          <span className="grid size-8 place-items-center rounded-full bg-atlantic text-sm font-extrabold text-white">{stage.n}</span>
+                          <div>
+                            <h4 className="text-base font-extrabold leading-snug">Stage {stage.n}. {stage.title}</h4>
+                            {stage.note ? <p className="mt-1 text-sm font-bold text-atlantic">{stage.note}</p> : null}
+                            <p className="mt-2 text-base leading-relaxed text-mute">{stage.body}</p>
+                            {stage.prompt ? (
+                              <>
+                                <pre className="mt-3 whitespace-pre-wrap rounded-2xl border border-hair bg-[#f6f8fa] p-4 font-sans text-[0.9375rem] font-semibold leading-relaxed text-ink">{stage.prompt}</pre>
+                                <CopyPrompt text={stage.prompt} />
+                              </>
+                            ) : null}
+                          </div>
+                        </li>
+                      ))}
+                    </ol>
                   </div>
                 ) : null}
               </article>

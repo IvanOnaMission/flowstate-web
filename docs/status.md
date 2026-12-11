@@ -72,6 +72,7 @@ Thanks Ivan, all logged.
 3. When you have a minute: a prospect asks "does it only do quoting, or can it help with emails and invoicing too?" What do you tell them? And have we built on ServiceM8 or AroFlo, chased overdue invoices for anyone, and which trades have we built for so far?
 
 ## Changes since last update
+2026-12-11: Plan page home screen: sticky jumps for the game plan, the workbook videos, and the bonus. Step 1 shows the AI brain, then Organisation, Instructions, and connecting the software as equal cards. The quoting tip is two stages, with the API-key note. 
 2026-12-11: Ivan's review of the plan and bonus pages: blue call buttons (the site's atlantic, not the quiz gold), a "Send me an email" button, the workbook called out with "There are prompts and templates you can use.", and a copyable quoting prompt. Step 1 is Organisation, Instructions, then the AI brain and the software. `/playbook-free/` stays gold.
 2026-12-11: Personal plan pages for `/playbook-free/` leads (`/plan/<slug>/`, sample `/plan/demo/`) and the bonus playbook `/playbook/more-customers/`. Both noindex, not in the nav or sitemap. The quiz page is unchanged apart from a plan link on the thank-you step. Kit field `custom_plan_url` is set when the quiz is finished. Delivery email draft: `docs/content/playbook-custom-url-email-draft.md`. Nothing sent.
 2026-12-11: Ivan said yes to all four partner directories (D79). Johan signs up to AroFlo and ServiceM8 himself; Xero waits on two named client references, Tradify on asking Tradify in writing about browser automation first.
