@@ -30,7 +30,7 @@ Owners of NZ trade businesses, electricians first, then nearby trades (D05), who
 
 1. Every page answers a real question with something only Flow State can say, in Ivan's or Jordan's words, each claim traced to a row in `docs/decisions.md`.
 2. No prices or percentages on public pages (D06), except as D45 allows in blog posts.
-3. At most 4 new pages a week, counted by the Monday Weekly release, each passing the similarity check (D30, D80).
+3. At most 4 new pages a week (Monday to Sunday, each counted in the week it went live), each passing the similarity check (D30, D80).
 4. Pages are indexed on Google and Bing, listed in the sitemap and `llms.txt`, and linked from live pages.
 5. External profiles (Google Business Profile, LinkedIn, third-party listings) match the site and the brand name "Flow State" (D43).
 6. Changes ship through PRs into `staging`, released weekly (D47).

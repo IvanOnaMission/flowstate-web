@@ -10,7 +10,7 @@ owner: Johan
 supersedes: none
 ---
 
-Fifteen candidate pages, ranked. The top row scores 125 and the bottom three 18. No page gets written until Johan marks it "build" (D03), and December took at most four (D30, settled 2026-11-30), except the Auckland page as a fifth, released 4 Dec (D67). From 2026-12-12 the cap is four new pages a week, counted by the Monday Weekly release (D80). Most demand evidence is autocomplete strings, because Search Console data is thin and mostly brand searches.
+Fifteen candidate pages, ranked. The top row scores 125 and the bottom three 18. No page gets written until Johan marks it "build" (D03), and December took at most four (D30, settled 2026-11-30), except the Auckland page as a fifth, released 4 Dec (D67). From 2026-12-12 the cap is four new pages a week, Monday to Sunday, each counted in the week it went live (D80). Most demand evidence is autocomplete strings, because Search Console data is thin and mostly brand searches.
 
 ## Method and inputs
 
