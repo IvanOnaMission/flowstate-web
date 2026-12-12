@@ -10,7 +10,7 @@ owner: Johan
 supersedes: none
 ---
 
-Interviewee: Jordan Statham. Sent on 2026-12-12 as his upload file (a finished post, not a Q&A interview), saved below exactly as sent, between the two rules. Read-back: pending. The post is in a draft PR for Jordan's review on the Netlify preview, and is not approved to publish until he says yes. Flow State lines rest on D48; his own business data on D42 and D45; Simpro's and Anthropic's published prices on D45, from each company's linked page, read 2026-12-12; the credit allowances, add-on price and contract term come from a Simpro sales demo of 11 December 2026 that Jordan attended (L155). Not a backlog row: Jordan's own question. Corrected on 2026-12-12, before publishing, to match Simpro's own pages: the 15% rate is described as a launch rate that ended on 31 May 2026 (L26, L39, L43, L128, and the schema copy at L212), and "Just Ask" is spelt "JustAsk" (L32, L51, L124, L132, L204, L220). The file below is the corrected file.
+Interviewee: Jordan Statham. Sent on 2026-12-12 as his upload file (a finished post, not a Q&A interview), saved below exactly as sent, between the two rules. Read-back: pending. The post is in a draft PR for Jordan's review on the Netlify preview, and is not approved to publish until he says yes. Flow State lines rest on D48; his own business data on D42 and D45; Simpro's and Anthropic's published prices on D45, from each company's linked page, read 2026-12-12; the credit allowances, add-on price and contract term come from a Simpro sales demo of Lightning on 11 December 2026 (L155). Not a backlog row: Jordan's own question. Corrected on 2026-12-12, before publishing, to match Simpro's own pages: the 15% rate is described as a launch rate that ended on 31 May 2026 (L26, L39, L43, L128, and the schema copy at L212), and "Just Ask" is spelt "JustAsk" (L32, L51, L124, L132, L204, L220). Corrected again by Jordan on 2026-12-12: the two demo lines are written neutrally (L24, L45); and, as D54(b) asks, the comparison says how a connected setup differs rather than ranking it (L24, L110, L112, L118). The file below is the corrected file.
 
 Line references: cite as `docs/interviews/simpro-lightning-built-in-or-connected-answers-jordan.md, L<n>`, where n is the line number in the original file (add 17 for the line in this file).
 
@@ -38,7 +38,7 @@ hero_alt: "A tradie at a laptop comparing two job management screens"
 
 # Built-in or connected? What trades get from Simpro Lightning
 
-Simpro Lightning puts AI inside the job management system many trades businesses already use, and that convenience is real. But for the same monthly spend, a connected AI setup can usually do far more: answer questions across every system you run, look things up on the web, and handle hundreds of requests a day without a credit meter. Here is how the two compare, based on Simpro's own materials and a live sales demo I sat in on in December 2026.
+Simpro Lightning puts AI inside the job management system many trades businesses already use, and that convenience is real. For the same monthly spend, a connected AI setup works differently: it can answer questions across every system you run, look things up on the web, and handle hundreds of requests a day without a credit meter. Here is how the two compare, based on Simpro's own materials and a Simpro sales demo of Lightning in December 2026.
 
 **Flow State's view: Lightning suits light AI use, and a connected setup suits daily use. Lightning adds 25% to your Simpro subscription and limits use with credits. A connected setup reaches every system you run, plus the web, with no credit meter.**
 
@@ -59,7 +59,7 @@ Flow State's reading of what that means in practice:
 
 - A business paying $3,000 a month for Simpro would pay about $750 a month more for Lightning at the standard rate. At the launch rate, which has ended, it was $450.
 - The same AI costs a bigger business far more than a smaller one.
-- In the demo I attended, the offer came with a 36-month term, and leaving early meant paying out the rest of the term. Several recent [Capterra](https://capterra.com.au/reviews/10529/simpro-enterprise) and [Software Advice](https://www.softwareadvice.com/cafm/simpro-enterprise-profile/reviews/) reviews raise the same point.
+- The offer in the Simpro sales demo came with a 36-month term, and leaving early meant paying out the rest of the term. Several recent [Capterra](https://capterra.com.au/reviews/10529/simpro-enterprise) and [Software Advice](https://www.softwareadvice.com/cafm/simpro-enterprise-profile/reviews/) reviews raise the same point.
 
 ## The credit limits
 
@@ -124,15 +124,15 @@ Flow State sees real strengths in Lightning, and for some businesses it will be 
 
 If you ask a handful of questions a week and want AI to tidy up notes and quotes inside Simpro, Lightning may be all you need.
 
-## Where a connected setup wins
+## Where a connected setup fits
 
-If AI is part of how your business runs every day, the gap is large. A connected setup can draft a reply using the job, the client's email history, and a supplier's datasheet together. It can check your accounts, spot an overdue invoice, and update the job in one step. And it does this without a monthly meter or a three-year lock-in tied to your software subscription.
+If AI is part of how your business runs every day, this is where the two differ most. A connected setup can draft a reply using the job, the client's email history, and a supplier's datasheet together. It can check your accounts, spot an overdue invoice, and update the job in one step. And it does this without a monthly meter or a three-year lock-in tied to your software subscription.
 
 At Flow State, we build these setups for trades businesses, connected to the tools our clients already use.
 
 ## In short
 
-Simpro Lightning puts AI inside Simpro, with a monthly credit allowance and a price set as a percentage of your subscription. Flow State's view is that it suits a business that asks a handful of questions a week. A connected AI setup reaches every system you run, plus the web, and charges by use instead of by credit. For a business that uses AI every day, Flow State expects a connected setup to usually do far more for the same monthly spend.
+Simpro Lightning puts AI inside Simpro, with a monthly credit allowance and a price set as a percentage of your subscription. Flow State's view is that it suits a business that asks a handful of questions a week. A connected AI setup reaches every system you run, plus the web, and charges by use instead of by credit. For a business that uses AI every day, Flow State's view is that a connected setup suits that kind of use, for the same monthly spend.
 
 ## FAQ
 
