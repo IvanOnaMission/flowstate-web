@@ -13,7 +13,7 @@ const post: Post = {
   author: "jordan",
   published: "2026-12-12",
   intro: "Simpro Lightning puts AI inside the job management system many trades businesses already use, and that convenience is real. But for the same monthly spend, a connected AI setup can usually do far more: answer questions across every system you run, look things up on the web, and handle hundreds of requests a day without a credit meter. Here is how the two compare, based on Simpro's own materials and a live sales demo I sat in on in December 2026.",
-  directAnswer: "Flow State's view: Lightning suits light AI use, and a connected setup suits daily use. Lightning adds 15 to 25% to your Simpro subscription and limits use with credits. A connected setup reaches every system you run, plus the web, with no credit meter.",
+  directAnswer: "Flow State's view: Lightning suits light AI use, and a connected setup suits daily use. Lightning adds 25% to your Simpro subscription and limits use with credits. A connected setup reaches every system you run, plus the web, with no credit meter.",
   sections: [
     {
       q: "What Simpro Lightning is",
@@ -21,7 +21,7 @@ const post: Post = {
         "Lightning is Simpro's AI layer, launched in May 2026 for Simpro, AroFlo, and BigChange, as Flow State read it in Simpro's own materials. At its centre is an assistant called Cooper, with two main tools:",
         {
           list: [
-            "Just Ask: ask questions about your business in plain language, build live reports and dashboards, and export the answers.",
+            "JustAsk: ask questions about your business in plain language, build live reports and dashboards, and export the answers.",
             "JustDo: tell it what to do in Simpro, such as raise a quote, create a client and site, book or reschedule work, or draft a client update. Every change is shown for your approval before it happens.",
           ],
         },
@@ -31,11 +31,11 @@ const post: Post = {
     {
       q: "What it costs",
       a: [
-        "Simpro prices Lightning as a percentage of your existing subscription, not as a flat fee. Its [launch announcement](https://www.simprogroup.com/company/press/simpro-group-unveils-lightning) set the standard uplift at 25%, with a 15% promotional rate. In return, Simpro offers a Price Lock Guarantee that caps yearly increases at CPI plus 3%.",
+        "Simpro prices Lightning as a percentage of your existing subscription, not as a flat fee. Its [launch announcement](https://www.simprogroup.com/company/press/simpro-group-unveils-lightning) set the standard uplift at 25%, with a 15% launch rate that ended on 31 May 2026. In return, Simpro offers a Price Lock Guarantee that caps yearly increases at CPI plus 3%.",
         "Flow State's reading of what that means in practice:",
         {
           list: [
-            "A business paying $3,000 a month for Simpro would pay about $750 a month more for Lightning at the standard rate, or $450 at the promotional rate.",
+            "A business paying $3,000 a month for Simpro would pay about $750 a month more for Lightning at the standard rate. At the launch rate, which has ended, it was $450.",
             "The same AI costs a bigger business far more than a smaller one.",
             "In the demo I attended, the offer came with a 36-month term, and leaving early meant paying out the rest of the term. Several recent [Capterra](https://capterra.com.au/reviews/10529/simpro-enterprise) and [Software Advice](https://www.softwareadvice.com/cafm/simpro-enterprise-profile/reviews/) reviews raise the same point.",
           ],
@@ -48,7 +48,7 @@ const post: Post = {
         "This is where the difference shows most. In the demo, the Simpro rep described the included allowance as:",
         {
           list: [
-            "about 75 to 80 Just Ask questions a month, refreshed monthly, with unused credits lost;",
+            "about 75 to 80 JustAsk questions a month, refreshed monthly, with unused credits lost;",
             "about 350 to 400 JustDo conversations a month;",
             "extra credits at $300 for 15, worth about 85 to 90 more questions, which roll over for three months.",
           ],
@@ -114,9 +114,9 @@ const post: Post = {
   ],
   inShort: "Simpro Lightning puts AI inside Simpro, with a monthly credit allowance and a price set as a percentage of your subscription. Flow State's view is that it suits a business that asks a handful of questions a week. A connected AI setup reaches every system you run, plus the web, and charges by use instead of by credit. For a business that uses AI every day, Flow State expects a connected setup to usually do far more for the same monthly spend.",
   faq: [
-    { q: "What is Simpro Lightning?", a: "Simpro's AI layer, launched in May 2026 for Simpro, AroFlo, and BigChange. Flow State's summary: an assistant called Cooper has Just Ask for questions and reports, and JustDo for actions in Simpro, with every change shown for your approval first." },
-    { q: "How much does Simpro Lightning cost?", a: "Simpro prices it as a percentage of your existing subscription: 25% at the standard rate and 15% at the promotional rate. Flow State's example: on $3,000 a month, that is about $750 or $450 more, and the offer in the demo came with a 36-month term." },
-    { q: "How many questions does Simpro Lightning include?", a: "About 75 to 80 Just Ask questions and 350 to 400 JustDo conversations a month, as the Simpro rep described it in the demo. Flow State works out extra credits at roughly $3.40 a question." },
+    { q: "What is Simpro Lightning?", a: "Simpro's AI layer, launched in May 2026 for Simpro, AroFlo, and BigChange. Flow State's summary: an assistant called Cooper has JustAsk for questions and reports, and JustDo for actions in Simpro, with every change shown for your approval first." },
+    { q: "How much does Simpro Lightning cost?", a: "Simpro prices it as a percentage of your existing subscription: 25% at the standard rate, and 15% at a launch rate that ended on 31 May 2026. Flow State's example: on $3,000 a month, that is about $750 more at the standard rate, or $450 at the launch rate, which has ended. The offer in the demo came with a 36-month term." },
+    { q: "How many questions does Simpro Lightning include?", a: "About 75 to 80 JustAsk questions and 350 to 400 JustDo conversations a month, as the Simpro rep described it in the demo. Flow State works out extra credits at roughly $3.40 a question." },
     { q: "Can Simpro Lightning search the web?", a: "No. Simpro's rep was clear that it only reads data inside Simpro, plus Xero data that comes through Simpro's own integration. Flow State's view is that a connected setup can allow web access in a controlled way, with you choosing which tools can reach it." },
     { q: "What is a connected AI setup?", a: "A leading model, such as Claude, linked to the systems you already use: your job management software through its API, your accounting, email, calendar, phone system, documents, and the web. Flow State builds these setups for trades businesses." },
     { q: "Is Simpro Lightning worth it for a small trade business?", a: "If you ask a handful of questions a week and want AI to tidy up notes and quotes inside Simpro, Lightning may be all you need. Flow State's view is that a business using AI every day will find the allowance goes quickly." },
@@ -131,11 +131,11 @@ const post: Post = {
     { label: "Software Advice reviews of Simpro", href: "https://www.softwareadvice.com/cafm/simpro-enterprise-profile/reviews/" },
   ],
   claims: [
-    "Every line of the post: Jordan's copy, docs/interviews/simpro-lightning-built-in-or-connected-answers-jordan.md (his upload file, 2026-12-12), as written; only formatting changed: the summary (L12) is the /blog/ card; the opening paragraph (L24) is the intro; bold is removed, since the renderer has none, from the direct answer (L26), the list lead-ins (L32, L33), \"$3.40 a question\" (L55), the three model lines (L63, L65, L67) and the seven comparison labels (L85 to L97); the call to action (L146) is the closing line, its link written as the site path /services/; the sixth source (L155, the Simpro sales demo of 11 December 2026) has no web address, so it isn't in the rendered Sources list and is recorded here instead; the schema blocks (L167 to L249) aren't pasted, as the page builds BlogPosting and FAQPage from the same data; published date set by the team for L10's PUBLISH_DATE; no hero photo (L14 says \"to choose\")",
+    "Every line of the post: Jordan's copy, docs/interviews/simpro-lightning-built-in-or-connected-answers-jordan.md (his upload file, 2026-12-12, corrected the same day: L26, L32, L39, L43, L51, L124, L128, L132), as written; only formatting changed: the summary (L12) is the /blog/ card; the opening paragraph (L24) is the intro; bold is removed, since the renderer has none, from the direct answer (L26), the list lead-ins (L32, L33), \"$3.40 a question\" (L55), the three model lines (L63, L65, L67) and the seven comparison labels (L85 to L97); the call to action (L146) is the closing line, its link written as the site path /services/; the sixth source (L155, the Simpro sales demo of 11 December 2026) has no web address, so it isn't in the rendered Sources list and is recorded here instead; the schema blocks (L167 to L249) aren't pasted, as the page builds BlogPosting and FAQPage from the same data; published date set by the team for L10's PUBLISH_DATE; no hero photo (L14 says \"to choose\")",
     "Byline, title and author bio: D46 (the bio in the copy, L161, matches it word for word); author photo: the one already on /about/ (L9)",
-    "Simpro Group's published facts, another company's published price under D45: launched 13 May 2026 for Simpro, AroFlo and BigChange, with Cooper at its centre; standard uplift 25% and promotional rate 15% (the release says the promotional window ran to 31 May 2026); Price Lock Guarantee capping yearly increases at CPI + 3%, written CPI plus 3% in the post: launch release https://www.simprogroup.com/company/press/simpro-group-unveils-lightning, read 2026-12-12 (L30, L39, L124, L128); the four agents (FieldReady, JobReady, JobScribe, JobBrief), JustAsk and GPS Time Tracking: https://www.simprogroup.com/lightning, read 2026-12-12 (L30 to L35)",
-    "Simpro sales demo of Lightning, 11 December 2026, attended by Jordan (L24, L45, L49 to L55, L75, L105, L132, L136, L155): about 75 to 80 Just Ask questions and 350 to 400 JustDo conversations a month, unused credits lost; extra credits at $300 for 15, about 85 to 90 questions, rolling over for three months; most clients stay within the allowance; a 36-month term, with early exit paying out the term; no web search, Simpro data plus Xero data through Simpro's own integration; GPS time tracking uses no credits",
-    "Flow State's own arithmetic on Simpro's prices, not Flow State prices (L43, L55, L128, L132): on an example $3,000 a month subscription, $750 a month more at 25% and $450 at 15%; $3.40 a question from $300 for about 85 to 90 questions",
+    "Simpro Group's published facts, another company's published price under D45: launched 13 May 2026 for Simpro, AroFlo and BigChange, with Cooper at its centre; standard uplift 25%, and a 15% launch rate that the release says ran to 31 May 2026; Price Lock Guarantee capping yearly increases at CPI + 3%, written CPI plus 3% in the post: launch release https://www.simprogroup.com/company/press/simpro-group-unveils-lightning, read 2026-12-12 (L30, L39, L124, L128); the four agents (FieldReady, JobReady, JobScribe, JobBrief), JustAsk and GPS Time Tracking: https://www.simprogroup.com/lightning, read 2026-12-12 (L30 to L35)",
+    "Simpro sales demo of Lightning, 11 December 2026, attended by Jordan (L24, L45, L49 to L55, L75, L105, L132, L136, L155): about 75 to 80 JustAsk questions and 350 to 400 JustDo conversations a month, unused credits lost; extra credits at $300 for 15, about 85 to 90 questions, rolling over for three months; most clients stay within the allowance; a 36-month term, with early exit paying out the term; no web search, Simpro data plus Xero data through Simpro's own integration; GPS time tracking uses no credits",
+    "Flow State's own arithmetic on Simpro's prices, not Flow State prices (L43, L55, L128, L132): on an example $3,000 a month subscription, $750 a month more at 25%, and $450 at the 15% launch rate, which has ended; $3.40 a question from $300 for about 85 to 90 questions",
     "Anthropic API prices in US dollars, another company's published prices under D45, from https://platform.claude.com/docs/en/about-claude/pricing (linked L61), read 2026-12-12: Claude Haiku 5.5 $0.10 in and $0.50 out per million tokens (prompts up to 100,000 tokens); Claude Sonnet 5.5 $2 and $10; Claude Opus 5.5 $4 and $20; web search $10 per 1,000 searches, about 1 cent each (L63 to L69). The per-question costs are Flow State's arithmetic at 20,000 to 30,000 tokens in and 1,000 to 2,000 out (L61)",
     "Capterra AU and Software Advice reviews raising the early-exit term: linked inline (L45)",
     "Jordan's own electrical business, named as his own, never a client (D42), its data under D45: often passing 80 AI requests before 10am (L55)",

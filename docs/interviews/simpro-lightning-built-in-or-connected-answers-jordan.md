@@ -10,7 +10,7 @@ owner: Johan
 supersedes: none
 ---
 
-Interviewee: Jordan Statham. Sent on 2026-12-12 as his upload file (a finished post, not a Q&A interview), saved below exactly as sent, between the two rules. Read-back: pending. The post is in a draft PR for Jordan's review on the Netlify preview, and is not approved to publish until he says yes. Flow State lines rest on D48; his own business data on D42 and D45; Simpro's and Anthropic's published prices on D45, from each company's linked page, read 2026-12-12; the credit allowances, add-on price and contract term come from a Simpro sales demo of 11 December 2026 that Jordan attended (L155). Not a backlog row: Jordan's own question.
+Interviewee: Jordan Statham. Sent on 2026-12-12 as his upload file (a finished post, not a Q&A interview), saved below exactly as sent, between the two rules. Read-back: pending. The post is in a draft PR for Jordan's review on the Netlify preview, and is not approved to publish until he says yes. Flow State lines rest on D48; his own business data on D42 and D45; Simpro's and Anthropic's published prices on D45, from each company's linked page, read 2026-12-12; the credit allowances, add-on price and contract term come from a Simpro sales demo of 11 December 2026 that Jordan attended (L155). Not a backlog row: Jordan's own question. Corrected on 2026-12-12, before publishing, to match Simpro's own pages: the 15% rate is described as a launch rate that ended on 31 May 2026 (L26, L39, L43, L128, and the schema copy at L212), and "Just Ask" is spelt "JustAsk" (L32, L51, L124, L132, L204, L220). The file below is the corrected file.
 
 Line references: cite as `docs/interviews/simpro-lightning-built-in-or-connected-answers-jordan.md, L<n>`, where n is the line number in the original file (add 17 for the line in this file).
 
@@ -40,24 +40,24 @@ hero_alt: "A tradie at a laptop comparing two job management screens"
 
 Simpro Lightning puts AI inside the job management system many trades businesses already use, and that convenience is real. But for the same monthly spend, a connected AI setup can usually do far more: answer questions across every system you run, look things up on the web, and handle hundreds of requests a day without a credit meter. Here is how the two compare, based on Simpro's own materials and a live sales demo I sat in on in December 2026.
 
-**Flow State's view: Lightning suits light AI use, and a connected setup suits daily use. Lightning adds 15 to 25% to your Simpro subscription and limits use with credits. A connected setup reaches every system you run, plus the web, with no credit meter.**
+**Flow State's view: Lightning suits light AI use, and a connected setup suits daily use. Lightning adds 25% to your Simpro subscription and limits use with credits. A connected setup reaches every system you run, plus the web, with no credit meter.**
 
 ## What Simpro Lightning is
 
 Lightning is Simpro's AI layer, launched in May 2026 for Simpro, AroFlo, and BigChange, as Flow State read it in Simpro's own materials. At its centre is an assistant called Cooper, with two main tools:
 
-- **Just Ask:** ask questions about your business in plain language, build live reports and dashboards, and export the answers.
+- **JustAsk:** ask questions about your business in plain language, build live reports and dashboards, and export the answers.
 - **JustDo:** tell it what to do in Simpro, such as raise a quote, create a client and site, book or reschedule work, or draft a client update. Every change is shown for your approval before it happens.
 
 It also includes field agents in the mobile app: JobScribe turns a tech's spoken notes into tidy job notes, a job preparation agent builds a daily site summary, a client summary agent writes up completed jobs, and a training agent builds step-by-step guides. A GPS time tracking feature clocks techs in and out when they arrive at and leave a site.
 
 ## What it costs
 
-Simpro prices Lightning as a percentage of your existing subscription, not as a flat fee. Its [launch announcement](https://www.simprogroup.com/company/press/simpro-group-unveils-lightning) set the standard uplift at 25%, with a 15% promotional rate. In return, Simpro offers a Price Lock Guarantee that caps yearly increases at CPI plus 3%.
+Simpro prices Lightning as a percentage of your existing subscription, not as a flat fee. Its [launch announcement](https://www.simprogroup.com/company/press/simpro-group-unveils-lightning) set the standard uplift at 25%, with a 15% launch rate that ended on 31 May 2026. In return, Simpro offers a Price Lock Guarantee that caps yearly increases at CPI plus 3%.
 
 Flow State's reading of what that means in practice:
 
-- A business paying $3,000 a month for Simpro would pay about $750 a month more for Lightning at the standard rate, or $450 at the promotional rate.
+- A business paying $3,000 a month for Simpro would pay about $750 a month more for Lightning at the standard rate. At the launch rate, which has ended, it was $450.
 - The same AI costs a bigger business far more than a smaller one.
 - In the demo I attended, the offer came with a 36-month term, and leaving early meant paying out the rest of the term. Several recent [Capterra](https://capterra.com.au/reviews/10529/simpro-enterprise) and [Software Advice](https://www.softwareadvice.com/cafm/simpro-enterprise-profile/reviews/) reviews raise the same point.
 
@@ -65,7 +65,7 @@ Flow State's reading of what that means in practice:
 
 This is where the difference shows most. In the demo, the Simpro rep described the included allowance as:
 
-- about 75 to 80 Just Ask questions a month, refreshed monthly, with unused credits lost;
+- about 75 to 80 JustAsk questions a month, refreshed monthly, with unused credits lost;
 - about 350 to 400 JustDo conversations a month;
 - extra credits at $300 for 15, worth about 85 to 90 more questions, which roll over for three months.
 
@@ -138,15 +138,15 @@ Simpro Lightning puts AI inside Simpro, with a monthly credit allowance and a pr
 
 ### What is Simpro Lightning?
 
-Simpro's AI layer, launched in May 2026 for Simpro, AroFlo, and BigChange. Flow State's summary: an assistant called Cooper has Just Ask for questions and reports, and JustDo for actions in Simpro, with every change shown for your approval first.
+Simpro's AI layer, launched in May 2026 for Simpro, AroFlo, and BigChange. Flow State's summary: an assistant called Cooper has JustAsk for questions and reports, and JustDo for actions in Simpro, with every change shown for your approval first.
 
 ### How much does Simpro Lightning cost?
 
-Simpro prices it as a percentage of your existing subscription: 25% at the standard rate and 15% at the promotional rate. Flow State's example: on $3,000 a month, that is about $750 or $450 more, and the offer in the demo came with a 36-month term.
+Simpro prices it as a percentage of your existing subscription: 25% at the standard rate, and 15% at a launch rate that ended on 31 May 2026. Flow State's example: on $3,000 a month, that is about $750 more at the standard rate, or $450 at the launch rate, which has ended. The offer in the demo came with a 36-month term.
 
 ### How many questions does Simpro Lightning include?
 
-About 75 to 80 Just Ask questions and 350 to 400 JustDo conversations a month, as the Simpro rep described it in the demo. Flow State works out extra credits at roughly $3.40 a question.
+About 75 to 80 JustAsk questions and 350 to 400 JustDo conversations a month, as the Simpro rep described it in the demo. Flow State works out extra credits at roughly $3.40 a question.
 
 ### Can Simpro Lightning search the web?
 
@@ -218,7 +218,7 @@ Jordan Statham is Partner, Business Strategy at Flow State. He is a registered e
       "name": "What is Simpro Lightning?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Simpro's AI layer, launched in May 2026 for Simpro, AroFlo, and BigChange. Flow State's summary: an assistant called Cooper has Just Ask for questions and reports, and JustDo for actions in Simpro, with every change shown for your approval first."
+        "text": "Simpro's AI layer, launched in May 2026 for Simpro, AroFlo, and BigChange. Flow State's summary: an assistant called Cooper has JustAsk for questions and reports, and JustDo for actions in Simpro, with every change shown for your approval first."
       }
     },
     {
@@ -226,7 +226,7 @@ Jordan Statham is Partner, Business Strategy at Flow State. He is a registered e
       "name": "How much does Simpro Lightning cost?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Simpro prices it as a percentage of your existing subscription: 25% at the standard rate and 15% at the promotional rate. Flow State's example: on $3,000 a month, that is about $750 or $450 more, and the offer in the demo came with a 36-month term."
+        "text": "Simpro prices it as a percentage of your existing subscription: 25% at the standard rate, and 15% at a launch rate that ended on 31 May 2026. Flow State's example: on $3,000 a month, that is about $750 more at the standard rate, or $450 at the launch rate, which has ended. The offer in the demo came with a 36-month term."
       }
     },
     {
@@ -234,7 +234,7 @@ Jordan Statham is Partner, Business Strategy at Flow State. He is a registered e
       "name": "How many questions does Simpro Lightning include?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "About 75 to 80 Just Ask questions and 350 to 400 JustDo conversations a month, as the Simpro rep described it in the demo. Flow State works out extra credits at roughly $3.40 a question."
+        "text": "About 75 to 80 JustAsk questions and 350 to 400 JustDo conversations a month, as the Simpro rep described it in the demo. Flow State works out extra credits at roughly $3.40 a question."
       }
     },
     {
