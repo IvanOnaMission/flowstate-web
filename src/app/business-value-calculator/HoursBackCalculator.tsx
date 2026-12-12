@@ -14,6 +14,7 @@ import {
   typeText,
   verdict,
 } from "./calc";
+import CallButton from "@/components/CallButton";
 import s from "./calculator.module.css";
 
 /** Net profit as a share of revenue on the squeezed bar; two pins once hours come off. */
@@ -340,6 +341,12 @@ export default function HoursBackCalculator() {
         <span className={s.gain}>{o.gain}</span>
         <p>{o.perHour}</p>
       </section>
+
+      {/* Jordan, 13 Dec 2026: the call goes straight under the result. Same destination as every
+          other call button on the site (site.booking). */}
+      <CallButton tone="gold" className="self-start">
+        Book a free 30-minute call
+      </CallButton>
 
       <button className={s.reset} type="button" onClick={() => setSt(load())}>
         Reset to the example figures
