@@ -2,7 +2,7 @@
 title: Brief, AI for trades businesses (all trades, row 11)
 purpose: What the expanded all-trades page must answer, which trades it may name, what it feeds, and what Ivan supplies
 read_when: expanding `/ai-for-trades-businesses/`, or interviewing Ivan for it
-updated: 2026-12-10
+updated: 2026-12-12
 audience: [Johan, agents]
 status: draft
 stability: changing
@@ -19,7 +19,7 @@ Linked from: already linked from `/ai-automation-cost/`, `/ai-for-electricians/`
 Demand evidence: string exists: autocomplete, 26 Nov ("ai automation for tradies", "best ai for tradies", "ai tools for tradies", "best ai for tradesmen"; no volume). Q2 is a baseline question, so the 21 Dec after run measures it.
 Scores: D 2 G 4 F 3 = 24        Proof gate: pass for the trades named below (D13, D53, D59); fail for any other trade
 Gate likely to fail: 3, similarity with `/ai-for-tradies-nz/` and `/ai-consultant-for-trades-nz/` (see Dedupe); 1, retrieval (unmeasured)
-Publishing: an improvement to a live page, so outside D30's cap of four new pages a month. Johan's call when (D03). Before the 21 Dec after run only if Ivan's answers are in by about 16 Dec; otherwise January. Lives at the existing URL; no new route, no redirect.
+Publishing: an improvement to a live page, so outside D30's cap of four new pages a week (D80). Johan's call when (D03). Before the 21 Dec after run only if Ivan's answers are in by about 16 Dec; otherwise January. Lives at the existing URL; no new route, no redirect.
 
 **The pasted premise was stale.** The request said Q2 has "no page" and the page waits for January. `/ai-for-trades-businesses/` has been live since November, is indexed (sweep 7 Dec) and is already the all-trades page, at about 250 words. Row 11 is therefore an expansion of that page, not a new one. Backlog A1 (delete the old redirect if row 11 is built at that slug) needs no action: the page lives at the slug already.
 
