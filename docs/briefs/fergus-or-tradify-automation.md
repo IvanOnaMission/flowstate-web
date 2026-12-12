@@ -2,7 +2,7 @@
 title: Brief, Fergus or Tradify: what can you automate?
 purpose: What the post must answer, what it feeds, and what Jordan supplies
 read_when: drafting this post, or sending Jordan its questions
-updated: 2026-12-10
+updated: 2026-12-12
 audience: [Johan, Jordan, agents]
 status: draft
 stability: changing
@@ -19,7 +19,7 @@ Linked from: `/blog/` (automatic); one inline link each from `/fergus-automation
 Demand evidence: string exists: autocomplete, 26 Nov (no volume)
 Scores: D 3 G 3 F 5 = 45        Proof gate: pass (answers come from Jordan's own work; a Flow State claim from him goes under D48)
 Gate likely to fail: 3, similarity (three live posts now cover parts of it, see Dedupe); 1, retrieval (unmeasured). Fit risk: the reader is choosing software, so stay on the automation angle
-Publishing: a Monday Weekly release in January, first slot after Jordan's answers are in (5 Jan at the earliest; it counts against January's cap of four). Never in the same month as rows 5 or 6. Lives at `/blog/<slug>/` (D44), author Jordan (D46). Under D75 Jordan's own session builds it from his approved answers file and opens the PR into `staging`, following `docs/sops/blog-posts.md` steps 2 to 5.
+Publishing: a Monday Weekly release in January, first slot after Jordan's answers are in (5 Jan at the earliest; it counts against the cap of four new pages in the week it goes live, D80). Never in the same month as rows 5 or 6. Lives at `/blog/<slug>/` (D44), author Jordan (D46). Under D75 Jordan's own session builds it from his approved answers file and opens the PR into `staging`, following `docs/sops/blog-posts.md` steps 2 to 5.
 
 ## What changed since 30 November
 
