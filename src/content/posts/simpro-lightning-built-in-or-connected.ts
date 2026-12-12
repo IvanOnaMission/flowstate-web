@@ -2,7 +2,7 @@ import type { Post } from "@/lib/post-rules";
 
 /**
  * Jordan's post, built from his upload file (docs/interviews/simpro-lightning-built-in-or-connected-answers-jordan.md).
- * Draft PR: awaiting Jordan's yes. Flow State lines rest on Jordan as co-founder (D48); Simpro's and Anthropic's prices on D45. No hero photo yet.
+ * Approved by Jordan on 2026-12-12 for the 2026-12-14 Weekly release. Flow State lines rest on Jordan as co-founder (D48); Simpro's and Anthropic's prices on D45. No hero photo yet.
  */
 const post: Post = {
   slug: "simpro-lightning-built-in-or-connected",
@@ -11,7 +11,7 @@ const post: Post = {
   description: "Jordan Statham compares Simpro Lightning's built-in AI with a connected AI setup for trades businesses: what each can see, what each costs, and where each fits.",
   card: "What trades businesses get from Simpro Lightning's built-in AI, what it costs, and how a connected AI setup compares.",
   author: "jordan",
-  published: "2026-12-12",
+  published: "2026-12-14",
   intro: "Simpro Lightning puts AI inside the job management system many trades businesses already use, and that convenience is real. For the same monthly spend, a connected AI setup works differently: it can answer questions across every system you run, look things up on the web, and handle hundreds of requests a day without a credit meter. Here is how the two compare, based on Simpro's own materials and a Simpro sales demo of Lightning in December 2026.",
   directAnswer: "Flow State's view: Lightning suits light AI use, and a connected setup suits daily use. Lightning adds 25% to your Simpro subscription and limits use with credits. A connected setup reaches every system you run, plus the web, with no credit meter.",
   sections: [
@@ -140,6 +140,7 @@ const post: Post = {
     "Capterra AU and Software Advice reviews raising the early-exit term: linked inline (L45)",
     "Jordan's own electrical business, named as his own, never a client (D42), its data under D45: often passing 80 AI requests before 10am (L55)",
     "Flow State claims (its view of where Lightning and a connected setup each fit, what a connected setup is and what it can reach, that it builds these setups for trade businesses connected to the tools its clients already use, a set-up fee then usage, the offer to walk a business through a connected setup) (L26, L41, L59, L77, L81, L83, L101, L114, L118, L140, L146): Jordan as co-founder, D48; how the setup differs from built-in AI, worded as a difference, not a ranking, D54(b); the client paying its own AI usage, D06; no Flow State price or result is stated",
+    "D30: goes out in the 2026-12-14 Weekly release on Jordan's go of 2026-12-12 (\"Merge for Monday 14 Dec\"). December is over D30's monthly cap; Jordan changed the cap to 4 new pages a week on 2026-12-12 (D80, in review), and this is the second new page in the week of 14 December",
   ],
 };
 
