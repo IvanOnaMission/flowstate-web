@@ -2,7 +2,7 @@
 title: Business listings and maps, December 2026
 purpose: Which general business listings and maps Flow State should be on for reach in search and AI answers, whether each is free, what it needs, and whether Flow State is already on it
 read_when: before any directory or map sign-up, claiming a profile, or planning listing work; picking the next outreach targets
-updated: 2026-12-10
+updated: 2026-12-11
 audience: [Ivan, Johan, agents]
 status: draft
 stability: changing
@@ -58,8 +58,8 @@ Nothing here is started. Every item that needs a login is Johan's to do, and not
 - [ ] 3. Apple Business Connect: add Flow State as a service-area business in Auckland with the website. Stop if it demands a street address.
 - [ ] 4. Yellow NZ: find out whether a listing already exists, then create or claim the free base profile. No Premium, no ads.
 - [ ] 5. NZ AI Forum AI Capability register: confirm on the form that it's free, then submit.
-- [ ] 6. Ask Ivan (D11) whether a free Clutch Basic profile is wanted. Do not buy Clutch Verified, DesignRush sponsored or any paid tier.
-- [ ] 7. Read GoodFirms' get-listed page (blocked here) and report its cost.
+- [ ] 6. Clutch Basic profile: free, so it's Johan's call, not Ivan's (D11 covers paid tools). Drafted as optional on 2026-12-11 in `docs/listings/agency-directories-2026-12.md`. Do not buy Clutch Verified, DesignRush sponsored or any paid tier.
+- [x] 7. Read GoodFirms' get-listed page (blocked here) and report its cost. Read 2026-12-11: free listing exists; profiles drafted in `docs/listings/agency-directories-2026-12.md`.
 - [ ] 8. On 21 Dec, in the after run, note whether any AI engine names Bing, Apple, Yellow or an agency directory when answering the baseline questions; that is the only real test of "cited by AI".
 
 Copy to reuse for every listing: name "Flow State"; Auckland; website https://flowstate.net.nz/; category "AI automation / business consultant"; description from `docs/content/profile-copy-google-linkedin.md`. No prices or percentages on any profile (D06). Descriptions need the same sourcing as the Google profile.
