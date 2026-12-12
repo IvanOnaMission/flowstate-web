@@ -1,4 +1,5 @@
 import { assertPosts, type Post } from "@/lib/post-rules";
+import simproLightningBuiltInOrConnected from "@/content/posts/simpro-lightning-built-in-or-connected";
 import aiRunningATradeBusinessOffice from "@/content/posts/ai-running-a-trade-business-office";
 import aiReceptionistWhenItGetsItWrong from "@/content/posts/ai-receptionist-when-it-gets-it-wrong";
 import whatAiReallyCostsAMonth from "@/content/posts/what-ai-really-costs-a-month";
@@ -22,7 +23,7 @@ import keyPersonRiskInAiAutomations from "@/content/posts/key-person-risk-in-ai-
  * To add a post, follow docs/sops/blog-posts.md (or run /seo-draft): write
  * src/content/posts/<slug>.ts and import it here, at the top.
  */
-export const posts: readonly Post[] = [aiRunningATradeBusinessOffice, aiReceptionistWhenItGetsItWrong, whatAiReallyCostsAMonth, learnAiWithNoCodingBackground, tradifyAiWhatsStillManual, servicem8AiWhatsStillManual, simproAiWhatToSwitchOn, fergusAiWhatsStillManual, whenAutomationsBreakSilently, isAiWorthItForATradeBusiness, whichJobSoftwareCanYouAutomate, aiElectricalCertificatesAndTradePaperwork, keyPersonRiskInAiAutomations, aiReceptionistForTradies];
+export const posts: readonly Post[] = [aiRunningATradeBusinessOffice, simproLightningBuiltInOrConnected, aiReceptionistWhenItGetsItWrong, whatAiReallyCostsAMonth, learnAiWithNoCodingBackground, tradifyAiWhatsStillManual, servicem8AiWhatsStillManual, simproAiWhatToSwitchOn, fergusAiWhatsStillManual, whenAutomationsBreakSilently, isAiWorthItForATradeBusiness, whichJobSoftwareCanYouAutomate, aiElectricalCertificatesAndTradePaperwork, keyPersonRiskInAiAutomations, aiReceptionistForTradies];
 
 /** The one place a post's URL is built. A post with its own path does not also live under /blog/. */
 export const postPath = (slug: string) => `/blog/${slug}/`;
