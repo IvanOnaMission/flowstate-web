@@ -33,13 +33,6 @@ export const site = {
   sameAs: webProfiles.map((profile) => profile.href).filter((href) => href !== ivanLinkedIn),
 } as const;
 
-/** Jordan's electrical business. Schema only; visible copy keeps the site's wording. */
-export const conductionCompany = {
-  "@type": "Organization",
-  name: "The Conduction Company",
-  url: "https://tcco.co.nz",
-} as const;
-
 /**
  * The 25 Aug workshop. A one-off, so this is deliberately a single switch:
  * set `live: false` after it runs and the announcement bar disappears

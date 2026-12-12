@@ -5,7 +5,7 @@ import SiteNav from "@/components/SiteNav";
 import CallButton from "@/components/CallButton";
 import StructuredData from "@/components/StructuredData";
 import { FreeAssetCards, FreeQuizLink } from "@/components/JordanDifferentiator";
-import { callPromise, conductionCompany, site } from "@/lib/site";
+import { callPromise, site } from "@/lib/site";
 import { postHref, posts } from "@/lib/posts";
 
 const path = "/jordan-statham/";
@@ -51,10 +51,7 @@ export default function Page() {
         url: `${site.url}${path}`,
         image: `${site.url}/assets/team/jordan.jpg`,
         description,
-        worksFor: [
-          { "@id": `${site.url}/#organization` },
-          conductionCompany,
-        ],
+        worksFor: { "@id": `${site.url}/#organization` },
         knowsAbout: ["Electrical contracting", "Simpro", "AI automation for trade businesses"],
       }} />
       <StructuredData data={{

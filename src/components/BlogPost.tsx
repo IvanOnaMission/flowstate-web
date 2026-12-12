@@ -6,7 +6,7 @@ import StructuredData from "@/components/StructuredData";
 import Rich from "@/components/Rich";
 import Reveal from "@/components/Reveal";
 import { FreeQuizLink } from "@/components/JordanDifferentiator";
-import { callPromise, conductionCompany, site } from "@/lib/site";
+import { callPromise, site } from "@/lib/site";
 import { authors, plain, type Author, type Block, type Post } from "@/lib/post-rules";
 import { posts, postHref } from "@/lib/posts";
 
@@ -101,10 +101,7 @@ export default function BlogPost({ post }: { post: Post }) {
               jobTitle: author.title,
               url: `${site.url}/jordan-statham/`,
               ...(author.photo ? { image: `${site.url}${author.photo.src}` } : {}),
-              worksFor: [
-                { "@id": `${site.url}/#organization` },
-                conductionCompany,
-              ],
+              worksFor: { "@id": `${site.url}/#organization` },
             }
           : {
               "@type": "Person",

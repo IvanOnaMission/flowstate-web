@@ -1,6 +1,6 @@
 import StructuredData from "@/components/StructuredData";
 import { pageDates } from "@/lib/page-dates";
-import { conductionCompany, site } from "@/lib/site";
+import { site } from "@/lib/site";
 
 export type PageAuthor = "ivan" | "jordan";
 
@@ -23,7 +23,7 @@ export function articleFields(path: string, who: PageAuthor = "ivan") {
         name: "Jordan Statham",
         jobTitle: "Partner, Business Strategy",
         url: `${site.url}/jordan-statham/`,
-        worksFor: conductionCompany,
+        worksFor: { "@id": `${site.url}/#organization` },
       }
     : {
         "@type": "Person",
