@@ -72,6 +72,7 @@ Thanks Ivan, all logged.
 3. When you have a minute: a prospect asks "does it only do quoting, or can it help with emails and invoicing too?" What do you tell them? And have we built on ServiceM8 or AroFlo, chased overdue invoices for anyone, and which trades have we built for so far?
 
 ## Changes since last update
+2026-12-14: LinkedIn Monday metrics: 28 followers (3 new in 12 Nov to 11 Dec, 17 in NZ); last 7 days (5 to 11 Dec, the latest LinkedIn offers) 218 impressions, 8 reactions, 4 comments, 1 repost; per post (impr/clicks/reactions/comments, LinkedIn dates 7 to 13 Dec): li-05 7/0/0/0, li-v17 46/7/2/1, li-v08 34/4/1/1, li-v06 25/1/2/0, li-04 60/6/1/1. Raw numbers in `docs/data/2026-12/linkedin-2026-12-14.md`.
 2026-12-11: Ivan said yes to all four partner directories (D79). Johan signs up to AroFlo and ServiceM8 himself; Xero waits on two named client references, Tradify on asking Tradify in writing about browser automation first.
 2026-12-10: `/playbook-free/` thank-you step links to the workbook course (`/playbook/intro/`) and the PDF (`/playbook/Flowstate-AI-Setup-Workbook.pdf`). Playbook signups are tagged with `KIT_TAG_WORKBOOK_LEAD` only, not the shared makeover tag. The tag is not set in Netlify yet; until it is, the signup is saved without a Kit tag.
 2026-12-10: Partner directories questions sent to Ivan by Slack DM on Johan's go (see Questions for Ivan). Before sending, Slack was checked: none of them had been asked before.
