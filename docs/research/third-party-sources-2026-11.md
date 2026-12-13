@@ -113,7 +113,7 @@ Not third-party, but larger than any target: getting the 7 uncrawled pages onto 
 - [x] levystreet.com: Claude drafts one "tell us" note covering both pages; Johan sends it. (picked 2026-12-02 (Claude, at Johan's request); drafts in `docs/listings/third-party-outreach-2026-12.md`, nothing sent)
 - [x] tradeflow.org.nz: Claude drafts one editorial email; Johan sends it, or skips it. (picked 2026-12-02 (Claude, at Johan's request); drafts in `docs/listings/third-party-outreach-2026-12.md`, nothing sent)
 - [x] T17: keep going; ask Fergus about the Certified requirement for the directory. (picked 2026-12-02 (Claude, at Johan's request); drafts in `docs/listings/third-party-outreach-2026-12.md`, nothing sent)
-- [ ] cofounderbase.com: recheck in the week of 14 Dec; act only if free.
+- [ ] cofounderbase.com: recheck in the week of 14 Dec; act only if free. Rechecked 14 Dec: site back up, not listed; free tier exists (unverified, website as plain text, needs an account), so it waits on Johan's go. Paid tiers (US$29 once, US$99 a month) are Ivan's (D11).
 
 Decision C (directory pause): new sign-ups were paused until this list existed. It exists now, so once Johan picks, the pause lifts for the picked items only.
 

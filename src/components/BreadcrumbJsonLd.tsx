@@ -37,6 +37,7 @@ const labels: Record<string, string> = {
   "/quote-and-lead-follow-up/": "Quote and lead follow-up",
   "/ai-quoting-for-electricians/": "AI quoting for electricians",
   "/jordan-statham/": "Jordan Statham",
+  "/business-value-calculator/": "Business value calculator",
   "/case-studies/35-hours-a-week-back/": "35 hours a week back",
   "/case-studies/terry-admin-hours/": "Terry admin hours",
   "/case-studies/dry-electrical/": "Dry Electrical",
