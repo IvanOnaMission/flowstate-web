@@ -2,7 +2,7 @@
 title: New outreach and traction avenues, December 2026
 purpose: Avenues beyond the listings, partner directories and LinkedIn work already under way that could bring Flow State mentions, links and enquiries from NZ trade businesses, ranked, with who decides each and the first step
 read_when: planning outreach, choosing the next traction work after the 21 Dec run, or working the "industry bodies and events" line of the client acquisition plan (W2)
-updated: 2026-12-11
+updated: 2026-12-14
 audience: [Ivan, Johan, agents]
 status: draft
 stability: changing
@@ -66,15 +66,47 @@ Read: business.govt.nz pages on becoming a service provider, the Management Capa
 > Thanks,
 > Johan, Flow State, flowstate.net.nz
 
+## Rows 2, 3, 5 and 6: pages read 2026-12-14
+
+Read by the web-fetch agent on 2026-12-14. Facts only, each from the page named.
+
+- **Row 2, The Puzzle Factory.** NZ Trade Group's homepage says the show is "Hosted by Alex Hulme" and links it on Spotify. None of the pages read gives a way to pitch a guest or topic, so the only route is NZ Trade Group's general contact, info@nztradegroup.co.nz, or its enquiry form (nztradegroup.co.nz/contact-us). The Podbean page redirected to a login and was not read, so the latest episodes are not known, nor whether one already covered AI.
+- **Row 3, NZ Trade Group.** The membership is larger than the 128 reported earlier. The about page says "we support 500+ electrical companies nationwide", the timeline says membership "surpassed 500" in 2026, and the homepage says "475+". The "Who we work with" page has a "Become a partner" button for suppliers and service providers. It leads to the contact page and gives no form, criteria or fee. The only criterion stated is shared values and support for the trade. Its coaching partner is Trade Business Training, and the page gives no route for other training providers.
+- **Row 5, Master Electricians.** Its 12 November 2026 Electrical Summit at Eden Park had a 30-minute "Explore: AI in the Trade" session, which confirms the topic is wanted. No 2027 dates are listed, there is no call for speakers, and no breakfast or conference page was found. events@masterelectricians.org.nz is given for trade stands. The media contact is listed on the contact page.
+- **Row 6, Livewire.** Ideal's homepage and contact page don't mention Livewire, an editor or contributions. The issuu link from the earlier search is the only lead. This row stays a search task.
+
+Effect on the plan: the pitch below goes to info@nztradegroup.co.nz, because no podcast-specific contact was found. Row 3's partner enquiry could go in the same email, but a partner enquiry is a scope question for Ivan, so it stays out of the draft.
+
+### Draft pitch for row 2 (draft, not sent)
+
+Drafted 2026-12-14. First Jordan agrees to be the guest, and Ivan agrees to the pitch. Then Johan sends it, only after his own go. To: info@nztradegroup.co.nz. Everything in it comes from Jordan's published posts: the office post (quoting first, then the office; data entry, invoicing and feedback) and the Simpro Lightning post. It has no prices or client names (D06, D53).
+
+> Subject: Guest idea for The Puzzle Factory: an electrician who runs his office on AI
+>
+> Hi Alex and the NZ Trade Group team,
+>
+> I couldn't find a guest contact for The Puzzle Factory, so I'm sending this here. Could you pass it to whoever books the show?
+>
+> Jordan Statham runs his own electrical business and has moved much of its office work to AI and automation. He started with quoting, then moved on to office work such as data entry, invoicing and collecting feedback, and he's open about where it hurts. He also works with Flow State, which builds AI automation for NZ trade businesses.
+>
+> Jordan could talk your listeners through what's worth automating first in an electrical business, and where AI still gets things wrong. He'd also explain whether the AI built into job software like Simpro is enough, and when it pays to connect your systems. He writes about this at flowstate.net.nz/blog/ai-running-a-trade-business-office/.
+>
+> He's happy to keep it practical and sparky-specific. If this fits a coming episode, I can set up a time with him.
+>
+> Thanks,
+> Johan, Flow State, flowstate.net.nz
+
 ## What I'd do first
 
 1. Row 1: the pages are read (section above). Next step: the three questions to Ivan.
-2. Row 2: draft the Puzzle Factory pitch with Jordan as the guest, and show it to him and Ivan.
+2. Row 2: the pitch is drafted (above). Show it to Jordan and Ivan, then Johan sends it.
 3. Row 7: Johan sets up the free SourceBottle profile.
 
 Rows 4 to 6 and 8 wait on Ivan, Tradify's answer, or January's event calendars. Row 9 only happens if Ivan or Jordan wants to mentor.
 
 ## Sources (searched 2026-12-11)
+
+- Read 2026-12-14: https://nztradegroup.co.nz/, https://nztradegroup.co.nz/who-we-work-with, https://nztradegroup.co.nz/about-us, https://nztradegroup.co.nz/training, https://nztradegroup.co.nz/contact-us, https://www.masterelectricians.org.nz/for-industry/events/new-zealand-electrical-summit-2026/, https://www.masterelectricians.org.nz/about-us/contact/, https://www.ideal.co.nz/pages/contact
 
 - MBIE, "More practical AI support for small businesses" and "AI-powered tools to support small business growth": https://www.mbie.govt.nz/about/news/more-practical-ai-support-for-small-businesses, https://www.mbie.govt.nz/about/news/ai-powered-tools-to-support-small-business-growth
 - business.govt.nz, AI Advisory Pilot funding page: https://www.business.govt.nz/browse-our-resource-library/funding-explorer/ai-advisory-pilot
