@@ -59,7 +59,7 @@ Answered 2026-12-07 17:27 (Ivan, Slack DM) and applied 2026-12-08 (D70 to D74): 
 
 Sent 2026-12-10 (Slack DM, Johan's go, https://flowstatelab.slack.com/archives/D0CKRFBL3C3/p1796880030619909): the partner directories questions from `docs/research/partner-directories-2026-12.md` (Xero development partners: two client projects that connect to Xero, with references? AroFlo Partner Network, ServiceM8 Partner Directory, Tradify referral scheme: join or skip?). Ivan answered 2026-12-10 18:21, "yep all of them will be good": yes to all four (D79). Still to ask him: which two Xero clients would be references. Nothing signed yet.
 
-Still to ask (not sent): D82, may the live `/business-value-calculator/` show its third-party benchmark percentages (8 to 12% margin, Stats NZ about 10%) under D06? If no, they come off or the page is pulled. And may the 8 to 12% band also be credited to the trades businesses Flow State works with (cut from the page until sourced)?
+Sent 2026-12-14 (Slack DM, Johan's go, https://flowstatelab.slack.com/archives/D0CKRFBL3C3/p1797203467375719): D82, may the live `/business-value-calculator/` show its third-party benchmark percentages (8 to 12% margin, Stats NZ about 10%) under D06? If no, they come off or the page is pulled. And may the 8 to 12% band also be credited to the trades businesses Flow State works with (cut from the page until sourced)?
 
 Still open: which client is the 60-person business (D72), only if a page needs to name it. TradeFlow's affiliate offer is answered: Ivan declined it (Slack DM, 2026-12-08 19:48: "nah im not gna do a comission deal"). Johan writes the personal reply to their editor himself; nothing sent yet.
 
