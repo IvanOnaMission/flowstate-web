@@ -59,3 +59,20 @@ Other not-indexed reasons, none new: noindex 3, page with redirect 3, alternate 
 
 - Johan's Gmail was searched for messages since 8 Dec from Fergus or PartnerStack, Simpro, Levy Street and TradeFlow (read only). There were **no replies**, only GitHub notifications. Johan's chaser to Levy Street went on 8 Dec (Gmail, sent) and has had no answer. Logged in `docs/listings/third-party-pitches-2026-11.md`.
 - **cofounderbase.com is back up** (200). Flow State isn't listed (no `/agency/flowstate…` profile). `/join/` offers three tiers. **Free, $0:** no card, an unverified profile with the website shown as plain text, not a link. It goes live within 90 days, or about 48 hours with a link to proof of work. **Verified:** US$29 one-time. **Growth:** US$99 a month. The submission form takes the agency name, website and a contact email, which becomes a dashboard login. So the free listing creates an account. It wasn't submitted, because account creation needs Johan's own go. If Johan wants it: submit the free tier only, and give `/case-studies/` as the proof link to speed it up. The paid tiers are Ivan's call (D11). The site also runs "AI Agency Awards 2026", with free nominations and voting from 16 Dec. Not acted on.
+
+## 6. After the release (14 Dec, afternoon)
+
+The Weekly release ran by hand once `main` and `staging` were reconciled (PR 243). `main` is at 14e7e80. On production, all four new pages return 200: `/business-value-calculator/`, `/blog/ai-running-a-trade-business-office/`, `/blog/simpro-lightning-built-in-or-connected/` and `/blog/chatgpt-privacy-act-nz-tradies/`. The calculator shows the cut wording (D81) and is in the sitemap.
+
+**Google sitemap resubmitted.** `https://flowstate.net.nz/sitemap.xml` showed "Sitemap submitted successfully". Before resubmitting it showed "last read 11 Dec, Success, 52 discovered"; afterwards it showed 56 discovered.
+
+| Page | URL Inspection, 14 Dec | Request indexing |
+|---|---|---|
+| `/business-value-calculator/` | URL is unknown to Google | confirmed "Indexing requested" |
+| `/blog/ai-running-a-trade-business-office/` | Discovered - currently not indexed (via sitemap; referring page `/blog/chatgpt-privacy-act-nz-tradies/`) | confirmed "Indexing requested" |
+| `/blog/simpro-lightning-built-in-or-connected/` | URL is unknown to Google | confirmed "Indexing requested" |
+| `/blog/chatgpt-privacy-act-nz-tradies/` | URL is unknown to Google | confirmed "Indexing requested" |
+
+Inspect all four, plus the two 10 Dec posts, again from 17 Dec.
+
+**Bing: still not done.** Bing Webmaster Tools is still on its signed-out landing page. Section 3's steps for Johan now also cover these four URLs: resubmit the sitemap, then use URL Submission for any of them that aren't indexed.
