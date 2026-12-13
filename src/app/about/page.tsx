@@ -11,9 +11,9 @@ import { callPromise, site, webProfiles } from "@/lib/site";
 export const metadata: Metadata = {
   alternates: { canonical: "/about/" },
   openGraph: { url: "/about/", images: ["/assets/hero/workshop-hook.jpg"] },
-  title: "About",
+  title: "Who you'd be working with",
   description:
-    "Flow State is an Auckland company building AI automation for NZ trade businesses. Ivan builds the systems, Jordan handles strategy. Both came out of the trades.",
+    "Ivan Barnett builds the systems. Jordan Statham, a Flow State partner, owns Conduction Company. Flow State is an Auckland AI partner for New Zealand trade businesses.",
 };
 
 /**
