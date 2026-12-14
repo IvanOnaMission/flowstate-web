@@ -4,8 +4,15 @@ import { useEffect, useState } from "react";
 import { usePathname } from "next/navigation";
 import CallButton from "./CallButton";
 
-/** Pages that are themselves the booking step: the bar would only repeat them. */
-const HIDDEN_ON = ["/contact", "/contact/thanks", "/playbook/more-customers"];
+/** Pages that are themselves the booking step, plus the bonus playbook and
+ *  the cybersecurity checklist (its own audit button and a sticky score the
+ *  bar would cover). */
+const HIDDEN_ON = [
+  "/contact",
+  "/contact/thanks",
+  "/playbook/more-customers",
+  "/playbook/cybersecurity",
+];
 
 /**
  * Phones only: a full-width "Book a free call" bar in the thumb zone (D64,
