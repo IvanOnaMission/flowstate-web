@@ -101,8 +101,8 @@ The yes names the posts: "Publish now: <slug>, <slug>". Johan says it in the ses
 ## How many, how often
 
 - **Jordan can write as fast as he likes.** Approved drafts wait in their PR. Nothing is lost by queueing.
-- **Publishing: no more than 4 new pages a week (D30, changed from 4 a month by D80 on 2026-12-12).** A week is Monday to Sunday, and a page counts in the week of the day it actually went live, so a page released early by hand counts in its own week, not the next Monday's. Every batch still passes the similarity check (D30), and the monthly sweep still checks the last batches were indexed and are clean.
-- Why 4 a week? Jordan's own playbook says publishing cadence is SEO-neutral ("Drip-feeding is better" is folklore, section 11, theme L). The playbook's cap of 4 a month (12.5) was the starting rule; Jordan changed it to 4 a week on 2026-12-12 (D80). On a new site, the risk is thin or near-duplicate pages (scaled content abuse), not too few posts, so the similarity check and the 300-word floor stay. Weekly releases also keep Netlify production deploys to about four a month.
+- **Publishing: no more than 4 new pages a week (D30, changed from 4 a month by D80 on 2026-12-14, Johan adopting Jordan's proposal).** A week is Monday to Sunday, and a page counts in the week of the day it actually went live, so a page released early by hand counts in its own week, not the next Monday's. Every batch still passes the similarity check (D30), and the monthly sweep still checks the last batches were indexed and are clean.
+- Why 4 a week? Jordan's own playbook says publishing cadence is SEO-neutral ("Drip-feeding is better" is folklore, section 11, theme L). The playbook's cap of 4 a month (12.5) was the starting rule; Jordan proposed 4 a week on 2026-12-12 and Johan adopted it on 2026-12-14 (D80). On a new site, the risk is thin or near-duplicate pages (scaled content abuse), not too few posts, so the similarity check and the 300-word floor stay. Weekly releases also keep Netlify production deploys to about four a month.
 
 ## Photos
 

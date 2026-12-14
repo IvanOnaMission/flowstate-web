@@ -16,7 +16,7 @@ The first cycle runs from the baseline (week of 2026-11-23) to the "after" run o
 
 In:
 - Answer pages from Ivan's answers (`/questions/` and the focused pages), the about page, Organization schema and `llms.txt`.
-- December's new pages, at most four (D30; from 2026-12-12 the cap is four a week, D80): blog post 2, the Auckland page (D56), backlog row 1 and row 4 (`docs/backlog.md`). Row 3 moves to January.
+- December's new pages, at most four (D30; from 2026-12-14 the cap is four a week, D80): blog post 2, the Auckland page (D56), backlog row 1 and row 4 (`docs/backlog.md`). Row 3 moves to January.
 - Site lines Ivan has cleared (D51, D54, D55).
 - Google Business Profile and LinkedIn page fixes (`docs/audits/`, `docs/content/profile-copy-google-linkedin.md`), paced as D31 proposes.
 - Bing and Google indexing for every sitemap URL; third-party listings and pitches (`docs/research/`, `docs/listings/`).
