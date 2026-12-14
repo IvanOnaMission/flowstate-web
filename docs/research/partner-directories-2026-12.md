@@ -2,7 +2,7 @@
 title: Partner directories of job software and Xero, December 2026
 purpose: Which job-software and Xero partner directories a tradie could use to find someone to connect their software, whether Flow State can honestly be listed today, what each costs and needs, and the route on
 read_when: before applying to any software partner programme or directory, planning listing work, or answering "should we join the ServiceM8, AroFlo, Tradify or Xero programme"
-updated: 2026-12-11
+updated: 2026-12-14
 audience: [Ivan, Johan, agents]
 status: draft
 stability: changing
@@ -62,6 +62,25 @@ Ivan said yes to all four on 2026-12-10 (D79, "yep all of them will be good"). H
 - [ ] 6. Tradify (yes, D79, on condition): First email partners@tradifyhq.com and ask whether partner status allows automating Tradify through the browser. No application before that answer.
 - [ ] 7. Skip rows 5, 6 and 7 (add-on store, Xero app listing, Xero advisor directory). Not open to us.
 - [ ] 8. On 21 Dec, in the after run, note whether any AI engine names a partner directory (ServiceM8, AroFlo, Xero) when answering the baseline questions. That is the only test of whether these directories feed AI answers.
+
+### Draft email to Tradify for item 6 (D79(b); draft, not sent)
+
+Drafted 2026-12-14 while Johan was away. Johan sends it from his own account only after he has read it; nothing goes before his go. To: partners@tradifyhq.com.
+
+> Subject: Partner programme: automating Tradify for a shared client
+>
+> Hi Tradify partner team,
+>
+> Flow State builds AI automation for New Zealand trade businesses (flowstate.net.nz). Some of the businesses we talk to run on Tradify, and we're looking at your partner programme.
+>
+> Before we apply, one question. As far as we can see, Tradify has no public API, so the way we would automate work for a shared client, such as setting up jobs or updating them, is through the browser, logged in with the client's own account and with their permission. Your terms restrict automated access, so we'd rather ask than assume.
+>
+> Does partner status allow that kind of browser automation on a client's account? If not, is there an approved route instead, such as API or integration access for partners?
+>
+> Thanks,
+> Johan, Flow State
+
+If the answer rules browser automation out, Johan goes back to Ivan before joining (D79(b)). If it allows it, keep the reply: it is the source for anything public about automating Tradify.
 
 ### Draft description for a free-text "about" field
 

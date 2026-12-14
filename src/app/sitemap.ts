@@ -52,6 +52,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/case-studies/terry-admin-hours/",
     "/case-studies/dry-electrical/",
     "/case-studies/leck-electricals/",
+    "/business-value-calculator/",
     ...answerPages.map((p) => p.href),
     ...posts.map((p) => postHref(p)),
   ])];
