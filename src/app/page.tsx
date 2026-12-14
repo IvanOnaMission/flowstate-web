@@ -12,7 +12,7 @@ import { callPromise, rungs, site } from "@/lib/site";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/" },
-  title: { absolute: "AI consultant for NZ electricians and trades | Flow State" },
+  title: { absolute: "Flow State | AI consultant for NZ electricians and trades" },
   description: "Flow State builds AI automation for NZ electricians and other trades, around the tools you already use. A free 30-minute call, with no pitch deck.",
 };
 
