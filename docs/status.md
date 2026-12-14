@@ -2,7 +2,7 @@
 title: Status
 purpose: Current phase, this week's focus, blockers and recent changes
 read_when: starting a session, planning the week
-updated: 2026-12-11
+updated: 2026-12-14
 audience: [Ivan, Johan, agents]
 status: active
 stability: changing
@@ -72,6 +72,7 @@ Thanks Ivan, all logged.
 3. When you have a minute: a prospect asks "does it only do quoting, or can it help with emails and invoicing too?" What do you tell them? And have we built on ServiceM8 or AroFlo, chased overdue invoices for anyone, and which trades have we built for so far?
 
 ## Changes since last update
+2026-12-14: GoodFirms profile submitted and in GoodFirms review (`docs/listings/agency-directories-2026-12.md`). Ivan gave the address (8a Rowe Street, Onehunga; postcode 1061 looked up), so it shows on the GoodFirms profile: a proposed exception to D28. Services: Artificial Intelligence, AI Integration & Implementation; clients: Small Business; no client names. Still waiting on Ivan's answer about Google reviews from former clients.
 2026-12-11: Agency directories and client reviews drafted (Johan's go, "both"), `docs/listings/agency-directories-2026-12.md`. GoodFirms and Clutch sign-up pages read live: both have a free tier. GoodFirms free (research-checked, links our site) goes first; Clutch Basic is optional (no link from directory pages, ranked below verified firms). Slack DM to Ivan (Johan's wording, sent on his go) asks whether he has asked former clients for Google reviews: https://flowstatelab.slack.com/archives/D0CKRFBL3C3/p1796963238527139. Waiting on his answer. GoodFirms: Johan created the account; step 1 (General Information) saved, with the required AI tool "Grokbot, implementation and automation" (Johan). Step 2 needs a street address and postcode, against D28, so a Slack DM asked Ivan (https://flowstatelab.slack.com/archives/D0CKRFBL3C3/p1796975332070799); steps 2 to 4 wait on his answer. Clutch not signed up. Also checked: IndexNow (PR 163) is live, key file served and matching, submitting the sitemap after each production deploy.
 2026-12-11: Ivan said yes to all four partner directories (D79). Johan signs up to AroFlo and ServiceM8 himself; Xero waits on two named client references, Tradify on asking Tradify in writing about browser automation first.
 2026-12-10: `/playbook-free/` thank-you step links to the workbook course (`/playbook/intro/`) and the PDF (`/playbook/Flowstate-AI-Setup-Workbook.pdf`). Playbook signups are tagged with `KIT_TAG_WORKBOOK_LEAD` only, not the shared makeover tag. The tag is not set in Netlify yet; until it is, the signup is saved without a Kit tag.

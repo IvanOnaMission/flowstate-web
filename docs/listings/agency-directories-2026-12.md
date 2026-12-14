@@ -3,7 +3,7 @@ title: Agency directories (GoodFirms, Clutch) and client reviews
 purpose: Paste-ready free profiles for GoodFirms and Clutch, and the Slack ask to Ivan about client reviews, checked against the live sign-up pages
 read_when: creating the GoodFirms or Clutch profile, or asking clients for reviews
 updated: 2026-12-11
-status: GoodFirms step 1 saved 2026-12-11, steps 2 to 4 wait on Ivan (address); Clutch not submitted
+status: GoodFirms profile submitted 2026-12-14, in GoodFirms review; Clutch not submitted
 owner: Johan
 ---
 
@@ -63,3 +63,5 @@ If he says yes, send him the ready text and the review link from item 13 of `pro
 | 2026-12-11 | Ivan | review DM sent as drafted, Slack DM: https://flowstatelab.slack.com/archives/D0CKRFBL3C3/p1796963238527139 | Claude, Johan's go |
 | 2026-12-11 | GoodFirms | account created by Johan; step 1 (General Information) saved as in section 1, plus 3 reasons ("Works with Xero, Fergus and Simpro"; "You approve the drafts before they go out"; "Runs on your own accounts, so you own it") and the required AI tool: Other, "Grokbot", "Implementation and automation" (Johan, 2026-12-11: "we mainly use grokbot for implementation and automation"). Logo: circle mark on #06283d, 500 px PNG. Stopped at step 2: it requires a street address and postcode, and D28 says no street address, so this is Ivan's call | Claude, Johan's go |
 | 2026-12-11 | Ivan | address question sent, Slack DM: https://flowstatelab.slack.com/archives/D0CKRFBL3C3/p1796975332070799. Waiting on his answer; GoodFirms steps 2 to 4 wait on it | Claude, Johan's go |
+| 2026-12-11 | Ivan | answered in the same DM (21:32 NZDT): "8a rowe street, onehunga". No postcode given | Ivan |
+| 2026-12-14 | GoodFirms | steps 2 to 4 saved and the profile submitted ("Your company has been successfully registered", now in GoodFirms review, 62% complete). Step 2: 8a Rowe Street, Onehunga, Auckland 1061 (postcode looked up by Claude, not given by Ivan), phone +64 27 200 6121; this address shows publicly, an exception to D28 on Ivan's answer. Step 3: Artificial Intelligence, focus AI Integration & Implementation (both 100%, GoodFirms requires splits to total 100%). Step 4: client focus Small Business 100%, industry Other Industries 100% (no trades or construction option), no key clients (D53). Portfolios and reviews left empty | Claude, Johan's go on each step |
