@@ -2,8 +2,8 @@
 title: Google Business Profile posts, 14 to 24 December 2026
 purpose: Six paste-ready Google posts (Jordan's plan item 2.8) with dates, buttons, photos and a source for every claim, plus three review-reply templates
 read_when: posting to the Google profile, replying to a review, planning the next fortnight of posts
-updated: 2026-12-10
-status: drafted, nothing posted. Johan pastes by hand
+updated: 2026-12-15
+status: restarted 2026-12-15 on the schedule below; nothing from this file posted yet. Live on the profile: gbp-01 and gbp-02 only (checked 2026-12-15)
 owner: Johan
 ---
 
@@ -17,7 +17,22 @@ Continues `docs/content/profile-copy-google-linkedin.md` (rules, link format, ph
 - Client claims: none used. Jordan's business is "his own electrical business" or "the proving ground, not a client" (D42, D54c).
 - Button URL format: `https://flowstate.net.nz/<page>/?utm_source=google&utm_medium=organic&utm_campaign=gbp-post&utm_content=<post-id>`. URLs below show the page path only; add the tags.
 
-## Schedule
+## Restart schedule (2026-12-15)
+
+Posting stopped after gbp-02 (about 8 Dec); gbp-03 to gbp-10 never went up, and gbp-10's 14 Dec date passed. The restart keeps Mon/Wed/Fri plus Thu 24 Dec, and starts today with gbp-03 from the profile copy file, so the queue opens with the core offer before the software posts.
+
+| id | date | from |
+|---|---|---|
+| gbp-03 (follow-up) | Tue 15 Dec | `profile-copy-google-linkedin.md` |
+| gbp-11 (Fergus API) | Wed 16 Dec | this file |
+| gbp-12 (job software) | Fri 18 Dec | this file |
+| gbp-13 (Simpro AI) | Mon 21 Dec | this file |
+| gbp-14 (learn AI, no coding) | Wed 23 Dec | this file |
+| gbp-15 (AI costs a month) | Thu 24 Dec | this file |
+
+Held: gbp-10 (AI receptionist). The profile copy rules say never the AI receptionist (D16); the post's take is honest, but a Google post reads as an offer. Post it only if Johan decides that rule covers the services list, not posts. Skipped as overlapping: gbp-05 (gbp-11 covers Fergus), gbp-06 (gbp-13 covers Simpro), gbp-09 (gbp-12 covers job software). Next after 24 Dec, from the profile copy file: gbp-04, gbp-07, gbp-08.
+
+## Original schedule (10 Dec draft)
 
 | id | date | page (button: Learn more) | search it matches |
 |---|---|---|---|
