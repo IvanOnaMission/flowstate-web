@@ -7,7 +7,7 @@ status: draft, not set up in Kit, nothing sent
 owner: Johan
 ---
 
-Ivan sets this up in Kit and pastes the copy; nothing here has been sent. It matches the workbook in PR 166 (`public/playbook/Flowstate-AI-Setup-Workbook.pdf`, lesson player at `/playbook/`) and the funnel in PR 168 (`/playbook-free/`). Every claim about Flow State traces to a decision, listed under Claims used. Merge fields are in Kit's format: `{{ subscriber.first_name }}`, plus two placeholders Ivan replaces with real links: `{{workbook_link}}` (the PDF) and `{{calendly_link}}` (`https://calendly.com/ivan-flowstate/30min`).
+Ivan sets this up in Kit and pastes the copy; nothing here has been sent. The delivery email (email 1) now has a newer draft with the personal plan link and the bonus playbook: `docs/content/playbook-custom-url-email-draft.md`. Emails 2 to 5 below are unchanged. It matches the workbook in PR 166 (`public/playbook/Flowstate-AI-Setup-Workbook.pdf`, lesson player at `/playbook/`) and the funnel in PR 168 (`/playbook-free/`). Every claim about Flow State traces to a decision, listed under Claims used. Merge fields are in Kit's format: `{{ subscriber.first_name }}`, plus two placeholders Ivan replaces with real links: `{{workbook_link}}` (the PDF) and `{{calendly_link}}` (`https://calendly.com/ivan-flowstate/30min`).
 
 Stage names follow the PDF (Set up, Brain, Connect, Focus, Skills, Automations, Team, Automate everything). The lesson player titles some stages differently (Stage 1 "Context", Stage 8 "Map Your Business"); the emails link to lessons by number, so either set of names works.
 
