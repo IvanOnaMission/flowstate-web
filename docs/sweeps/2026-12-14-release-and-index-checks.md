@@ -75,4 +75,13 @@ The Weekly release ran by hand once `main` and `staging` were reconciled (PR 243
 
 Inspect all four, plus the two 10 Dec posts, again from 17 Dec.
 
-**Bing: still not done.** Bing Webmaster Tools is still on its signed-out landing page. Section 3's steps for Johan now also cover these four URLs: resubmit the sitemap, then use URL Submission for any of them that aren't indexed.
+**Bing: done (14 Dec, afternoon, after Johan signed in).**
+
+- **Sitemap:** resubmitted `sitemap.xml`. It was last submitted 6 Dec and crawled 12 Dec with 52 URLs. After resubmitting it showed crawled 14 Dec, Success, 56 URLs.
+- **URL Inspection:** checked 24 sitemap URLs (the December pages plus `/fergus-automation/`, `/simpro-automation/` and `/questions/`). Five show "Indexed successfully": `/blog/what-ai-really-costs-a-month/`, `/ai-for-electricians/`, `/blog/servicem8-ai-whats-still-manual/`, `/blog/tradify-ai-whats-still-manual/` and `/simpro-automation/`.
+- **Not indexed, "Discovered but not crawled":** the calculator and the three 14 Dec posts (discovered 14 Dec); `/blog/learn-ai-with-no-coding-background/` (10 Dec); `/blog/ai-receptionist-when-it-gets-it-wrong/` (11 Dec); `/ai-receptionist-for-tradies/` (13 Dec); `/ai-for-a-first-admin-hire/`, `/ai-for-a-growing-office/`, `/ai-for-five-plus-admin/`, `/ai-for-sole-traders/`, `/ai-for-ten-plus-admin/`, `/ai-for-tradies-nz/`, `/blog/fergus-ai-whats-still-manual/` and `/blog/simpro-ai-what-to-switch-on/` (7 Dec); `/blog/which-job-software-can-you-automate/` (1 Dec); `/fergus-automation/` and `/questions/` (25 Nov).
+- **Stale redirect:** `/ai-for-trades-businesses/` shows "Not indexed as this page is a redirect", from a crawl on 2 Dec. It returns 200 today, so Bing's record is out of date.
+- **URL Submission:** submitted all 19 not-indexed URLs above (quota 100 a day). Both submissions confirmed "submitted successfully". Bing had `/questions/` and `/blog/which-job-software-can-you-automate/` from earlier submissions (4 Dec and 2 Dec) but still hadn't crawled them, so they are resubmitted.
+- **Not checked:** `/guides/` and `/services/`.
+
+Re-inspect in Bing from 17 Dec, together with the Google recheck. Bing has crawled only a few of the December pages, which matters for the 21 Dec run because Copilot and ChatGPT search draw on Bing's index. If URL Submission doesn't move them, consider IndexNow (a key file at the site root, so a site PR) as a follow-up.
