@@ -157,7 +157,7 @@ test('lesson cards match the playbook, and the sample is labelled as a sample', 
   assert.equal(demo.sample, true);
   assert.match(demo.headline, /^Sam,/);
   assert.equal(demo.company, 'Sample Electrical');
-  assert.equal(demo.logoUrl, '/assets/live/flowstate-logo-light.svg');
+  assert.equal(demo.logoUrl, '');
   assert.equal(banned.test(visibleText(demo)), false);
   const link = new URL(calendlyLink({name: 'Sam Ngata', email: 'sam@northwind.co.nz'}));
   assert.equal(link.hostname, 'calendly.com');

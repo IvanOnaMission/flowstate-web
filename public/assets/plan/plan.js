@@ -1,4 +1,4 @@
-import { buildView, demoInput, planStorageKey, slugFromPath, validSlug } from "/assets/plan/model.js?v=7";
+import { buildView, demoInput, planStorageKey, slugFromPath, validSlug } from "/assets/plan/model.js?v=8";
 
 const app = document.getElementById("app");
 
@@ -42,21 +42,9 @@ function brand() {
 
 function identity(view) {
   const block = el("div", "identity");
-  if (view.logoUrl) {
-    const slot = el("div", "logoSlot");
-    const img = document.createElement("img");
-    img.className = "logo";
-    img.alt = "";
-    img.src = view.logoUrl;
-    img.addEventListener("error", () => slot.remove());
-    slot.append(img);
-    block.append(slot);
-  }
-  const copy = el("div", "identityCopy");
-  copy.append(el("p", "eyebrow", view.sample ? "Sample plan" : "Your plan"));
-  copy.append(el("h1", "", view.headline));
-  if (view.company) copy.append(el("p", "company", view.company));
-  block.append(copy);
+  block.append(el("p", "eyebrow", view.sample ? "Sample plan" : "Your plan"));
+  block.append(el("h1", "", view.headline));
+  if (view.company) block.append(el("p", "company", view.company));
   return block;
 }
 
@@ -329,7 +317,7 @@ function paint(view) {
     const note = el("p", "sample");
     note.append(
       el("strong", "", "Sample, for review. "),
-      document.createTextNode("The logo is ours, so you can see the layout. A real lead sees their own company logo when the email is a work address and we can find a clean one. If we can't, that slot is left out."),
+      document.createTextNode("This is the layout a lead sees after the quiz."),
     );
     game.append(note);
   }

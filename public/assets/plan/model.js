@@ -454,7 +454,7 @@ export function demoInput() {
     name: "Sam",
     email: "",
     company: "Sample Electrical",
-    logoUrl: "/assets/live/flowstate-logo-light.svg",
+    logoUrl: "",
     trade: "Electrical",
     timeSink: "Quoting",
     adminStaff: "2",
