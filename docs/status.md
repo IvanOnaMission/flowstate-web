@@ -72,6 +72,7 @@ Thanks Ivan, all logged.
 3. When you have a minute: a prospect asks "does it only do quoting, or can it help with emails and invoicing too?" What do you tell them? And have we built on ServiceM8 or AroFlo, chased overdue invoices for anyone, and which trades have we built for so far?
 
 ## Changes since last update
+2026-12-14: Plan page header logo is back on the left. The lead's own logo slot beside the plan title is removed.
 2026-12-11: The plan page includes Ivan's 5:35 walkthrough on connecting job software as a custom MCP, in Step 2 and in the video list after Connect Your Tools. Start here still loads first.
 2026-12-11: Workbook on the plan page plays the intro on the right, with the lesson list on the left. Google reviews opens with "This messaging works really well for Google reviews."
 2026-12-11: Plan page spacing: the Step 1 line sits under the heading, beside the brain, with the three cards straight underneath. Step 2 leads with "Reverse-engineering your quoting".
