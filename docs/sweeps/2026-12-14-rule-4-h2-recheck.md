@@ -9,7 +9,7 @@ Search Console, web search, last 28 days (15 Nov to 12 Dec): 38 clicks, 855 impr
 
 | new or grown query | page | matching H2, title or FAQ | change |
 |---|---|---|---|
-| simpro lightning (4, 6.2) | `/blog/simpro-lightning-ai/` (live 13 Dec) | the post's title names it | none |
+| simpro lightning (4, 6.2) | `/blog/simpro-lightning-built-in-or-connected/` (live 13 Dec) | the post's title names it | none |
 | simpro justdo (5, 9.0); simpro just do (6, 10.2) | `/simpro-automation/`, Simpro AI post | FAQ "What is Simpro AI, and what is Simpro JustDo?" (10 Dec) | none |
 | fergus api (8, 6.6) | `/fergus-automation/` | title "Fergus API: what it can and can't do"; FAQ "What can the Fergus API and webhooks do?" | none |
 | electrical certificate software (3, 35.0) | `/blog/ai-electrical-certificates-and-trade-paperwork/` | FAQ "Is there AI software for electrical certificates and trade paperwork?" | none; the gap is position |
