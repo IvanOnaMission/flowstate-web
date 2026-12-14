@@ -2,7 +2,7 @@
 title: 21 Dec after-run sheet
 purpose: Run sheet and blank result sheets for the 21 Dec "after" visibility run (issue 189), so the morning goes straight to asking questions
 read_when: the 21 Dec after run, or planning it
-updated: 2026-12-10
+updated: 2026-12-11
 status: ready
 owner: Johan
 ---
@@ -13,6 +13,8 @@ The method is `docs/baseline/protocol.md`, unchanged: 12 questions word for word
 - [ ] Block 21 Dec morning in the calendar: the baseline took most of two days, partly because of the Gemini limit.
 - [ ] Johan is logged in to ChatGPT, Gemini, Google, Perplexity, Claude and Bing Webmaster Tools in Chrome.
 - [ ] Gemini free tier stopped the baseline after 54 checks ("Limit reached"). Start Gemini first, so a limit hit leaves time to finish after the reset; record any check run late, as the baseline did.
+- [ ] 21 Dec has a hard stop in the late afternoon, and the baseline took most of two days. Start by 8:00, not at the scheduled task's 10:30, and keep every check on the same NZ connection: a check run later from outside NZ isn't comparable (answers and google.co.nz results depend on location). If checks are left at the stop, record them as not run rather than run them elsewhere.
+- [ ] Decide D32 (open: keep or revisit the 30-of-360 threshold) and D33 (proposed: an optional, separate brand and job-software question set) before the day. Neither changes the 360 protocol checks; the D33 set, if run, goes after them and in its own file, never in the D17 count.
 
 ## On the day
 1. Per engine, set the mode in the protocol's table (Temporary Chat with personalisation off, Temporary chat, normal search on google.co.nz, logged in, incognito with web search, Bing AI answer).
