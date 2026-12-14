@@ -96,8 +96,7 @@ export default function BusinessValueCalculator() {
                 Where the benchmark comes from
               </h2>
               <p>
-                <strong>Benchmark:</strong> 8-12% is based on the average figures Flow State sees in the well running trades
-                businesses we work with, but is also backed by figures given by Dan Pollard, in his book <em>Unleashed</em>{" "}
+                <strong>Benchmark:</strong> 8-12% comes from figures given by Dan Pollard, in his book <em>Unleashed</em>{" "}
                 (2017). Dan built and sold an Auckland plumbing business, then went on to found Fergus, the job management
                 software.
               </p>
