@@ -11,13 +11,19 @@
 name: Weekly release
 
 on:
+  # GitHub delays or drops scheduled runs at busy times, most often on the hour: the 6 Dec run
+  # started 5.5 hours late and the 13 Dec run never started. So the main run sits off the hour,
+  # and a backup run three hours later releases only if the first one didn't (it finds nothing
+  # to release otherwise, and the concurrency group below keeps the two from overlapping).
   schedule:
-    - cron: "0 20 * * 0" # Sunday 20:00 UTC = Monday 9:00 in NZ summer, 8:00 in NZ winter
+    - cron: "17 20 * * 0" # Sunday 20:17 UTC = Monday 9:17 in NZ summer, 8:17 in NZ winter
+    - cron: "17 23 * * 0" # backup: Monday 12:17 in NZ summer, 11:17 in NZ winter
   workflow_dispatch:
 
 permissions:
   contents: write
   pull-requests: write
+  issues: write # the failure issue at the end
 
 concurrency:
   group: weekly-release
@@ -91,3 +97,19 @@ jobs:
           git fetch origin main
           git push origin origin/main:refs/heads/staging \
             || echo "::warning::Released, but staging could not be moved to main; merge main into staging through a PR."
+
+      # A failed release is easy to miss (Actions emails go to whoever last edited the schedule),
+      # so it opens an issue. One issue a day at most: the backup run adds no second one.
+      - name: Open an issue if the release failed
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          title="Weekly release failed $(date -u +%F)"
+          if gh issue list --state open --search "\"$title\" in:title" --json number -q '.[0].number' | grep -q .; then
+            echo "An open issue already reports today's failure."
+            exit 0
+          fi
+          gh issue create --title "$title" --body "The Weekly release run failed: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID
+
+          Read the failed step in the log. If it failed before the publish step, main is unchanged and production still shows last week's site. Usual cause: a merge conflict between staging and main, from a change merged straight into main. Fix: merge main into staging through a PR, then run this workflow by hand (Actions > Weekly release > Run workflow)."

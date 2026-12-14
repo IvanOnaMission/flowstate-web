@@ -97,3 +97,4 @@ Sources: the CHECK rule, drafts and approval, and the software list (D25, as use
 | 2026-12-04 | Fergus | replied: complete the partner training in the PartnerStack portal first (accept the partner terms, then the Training tab); Johan's step (D26), issue 196 | Johan's Gmail, read 2026-12-08 |
 | 2026-12-08 | TradeFlow | Ivan declined the affiliate arrangement (Slack DM, 19:48: "nah im not gna do a comission deal"). Johan replies to their editor himself; nothing sent yet | Ivan, Slack DM |
 | 2026-12-08 | Levy Street, Simpro | no reply in Johan's Gmail (the Simpro form and chaser may have used another address) | agent |
+| 2026-12-14 | Fergus, Simpro, Levy Street, TradeFlow | no reply in Johan's Gmail since 8 Dec (Levy Street chaser of 8 Dec unanswered) | agent |

@@ -13,7 +13,7 @@ export default function CallButton({
   children = "Book a call",
   className = "",
 }: {
-  tone?: "sky" | "atlantic" | "ghost";
+  tone?: "sky" | "atlantic" | "ghost" | "gold";
   children?: React.ReactNode;
   className?: string;
 }) {
@@ -31,6 +31,8 @@ export default function CallButton({
       "bg-atlantic text-white hover:brightness-112 hover:shadow-[0_16px_32px_-14px_rgba(15,75,112,.6)]",
     ghost:
       "bg-white/[.08] text-white border border-white/30 backdrop-blur-[10px] hover:bg-white/[.17]",
+    // Booking gold (globals.css): ink on gold is 9.87:1. Used on light ground.
+    gold: "bg-gold text-ink hover:brightness-105 hover:shadow-[0_16px_32px_-14px_rgba(6,40,61,.45)]",
   } as const;
 
   return (
