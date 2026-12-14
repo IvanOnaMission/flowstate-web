@@ -24,7 +24,7 @@ import { useQuizSound } from "../essentials/duo";
 import SoundButton from "../essentials/SoundButton";
 import MorphSubmit from "../essentials/MorphSubmit";
 import { questions } from "./questions";
-import { fitLabel, isQualified } from "./qualify";
+import { fitLabel, isMetaQualified, isQualified } from "./qualify";
 import { ANSWERS_FORM, CALENDLY, CAMPAIGN, COURSE_PATH, FORM_NAME, OFFER, VIDEO, VIDEO_POSTER, WORKBOOK_PDF } from "./playbook";
 import page from "./playbook.module.css";
 
@@ -132,6 +132,7 @@ export default function PlaybookFunnel() {
   const busy = useRef(false);
   const sent = useRef(false);
   const answersSent = useRef(false);
+  const qualifiedEventId = useRef("");
   const answersRef = useRef<Record<string, string>>({});
   const detailsRef = useRef<Details>(EMPTY);
   const navigated = useRef(false);
@@ -192,12 +193,17 @@ export default function PlaybookFunnel() {
     if (!production()) return;
     const d = detailsRef.current;
     const complete = questions.every((q) => given[q.field]);
+    const click = metaClick();
     const body = new URLSearchParams({
       "form-name": ANSWERS_FORM,
       "bot-field": "",
       ...d,
       ...given,
       fit: fitLabel(given, complete),
+      fbclid: click.fbclid || "",
+      fbc: click.fbc || "",
+      fbp: click.fbp || "",
+      qualified_event_id: qualifiedEventId.current,
     });
     if (beacon && navigator.sendBeacon) {
       navigator.sendBeacon(location.pathname, body);
@@ -292,6 +298,13 @@ export default function PlaybookFunnel() {
         // Drop inert first so the off-screen player can start with sound.
         vslBlock.current?.removeAttribute("inert");
         startVideo();
+        // Owner with 3+ admin staff, once the quiz is complete. The id is posted
+        // with the answers so the Conversions API can send the same QualifiedLead.
+        if (isMetaQualified(next) && !qualifiedEventId.current) {
+          const id = typeof window.crypto?.randomUUID === "function" ? window.crypto.randomUUID() : String(Date.now());
+          qualifiedEventId.current = `qualified-${id}`;
+          fbq("trackCustom", "QualifiedLead", { content_name: OFFER }, { eventID: qualifiedEventId.current });
+        }
         sendAnswers();
         busy.current = false;
         navigated.current = true;

@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { fitLabel, isNurture, isQualified } from "./qualify.ts";
+import { fitLabel, isMetaQualified, isNurture, isQualified, officeStaffAtLeast3 } from "./qualify.ts";
 import {
   GROWTH_GROW,
   GROWTH_HAPPY,
@@ -53,6 +53,22 @@ test("just looking and happy together is nurture; either one alone is not", () =
 
 test("depends on the cost can still book", () => {
   assert.equal(isQualified({ ...good, invest: INVEST_DEPENDS }), true);
+});
+
+test("QualifiedLead is an owner with 3 or more admin staff, and does not change the booking rule", () => {
+  assert.equal(officeStaffAtLeast3("3"), true);
+  assert.equal(officeStaffAtLeast3("20"), true);
+  assert.equal(officeStaffAtLeast3("20+"), true);
+  assert.equal(officeStaffAtLeast3("2"), false);
+  assert.equal(officeStaffAtLeast3("1"), false);
+  assert.equal(officeStaffAtLeast3("None, it's just me"), false);
+  assert.equal(officeStaffAtLeast3("3-5"), false);
+  assert.equal(isMetaQualified({ role: ROLE_OWNER, admin_staff: "3" }), true);
+  assert.equal(isMetaQualified({ role: ROLE_OWNER, admin_staff: "20+" }), true);
+  assert.equal(isMetaQualified({ role: ROLE_OWNER, admin_staff: "2" }), false);
+  assert.equal(isMetaQualified({ role: ROLE_PARTNER, admin_staff: "6" }), false);
+  assert.equal(isMetaQualified({ role: ROLE_MANAGER, admin_staff: "10" }), false);
+  assert.equal(isQualified({ ...good, role: ROLE_PARTNER }), true);
 });
 
 test("fit label stays incomplete until every rule field is in", () => {

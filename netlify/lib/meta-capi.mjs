@@ -220,6 +220,77 @@ export async function sendCrmEvent(input, {fetchImpl = fetch, env = process.env,
   return {sent: true, reason: 'sent', eventId: built.eventId, eventName: built.event.event_name};
 }
 
+// Browser QualifiedLead on /playbook-free/, deduped with the pixel by event_id.
+// action_source is website, not the CRM system_generated path above, because
+// that path is documented as not deduped with the pixel. The id is required:
+// the browser minted it, and a server-only id would not match.
+const QUALIFIED_EVENT_ID = /^qualified-[A-Za-z0-9-]{8,80}$/;
+
+export function buildQualifiedLeadEvent(input, {now = Date.now()} = {}) {
+  if (isInternalLead(input)) return {ok: false, reason: 'test'};
+  const eventId = QUALIFIED_EVENT_ID.test(String(input.eventId || '')) ? String(input.eventId) : '';
+  if (!eventId) return {ok: false, reason: 'event_id'};
+  const email = String(input.email || '').trim().toLowerCase();
+  const em = hashEmail(email);
+  const ph = hashPhone(input.phone);
+  const match = acceptedMatch(input, now);
+  const userData = {};
+  if (em) userData.em = [em];
+  if (ph) userData.ph = [ph];
+  if (match.fbc) userData.fbc = match.fbc;
+  if (match.fbp) userData.fbp = match.fbp;
+  if (!Object.keys(userData).length) return {ok: false, reason: 'unmatchable', eventId};
+  const eventTime = eventTimeSeconds(input.eventTime, now);
+  if (Math.floor(now / 1000) - eventTime > WEEK_MS / 1000) return {ok: false, reason: 'stale', eventId};
+  return {
+    ok: true,
+    eventId,
+    event: {
+      event_name: 'QualifiedLead',
+      event_time: eventTime,
+      event_id: eventId,
+      action_source: 'website',
+      event_source_url: 'https://flowstate.net.nz/playbook-free/',
+      user_data: userData,
+    },
+  };
+}
+
+export async function sendQualifiedLead(input, {fetchImpl = fetch, env = process.env, now = Date.now()} = {}) {
+  const token = env.META_CAPI_TOKEN || '';
+  const datasetId = env.META_CAPI_DATASET_ID || '';
+  if (!token || !/^\d{8,30}$/.test(datasetId)) {
+    if (!loggedUnconfigured) {
+      loggedUnconfigured = true;
+      console.log('meta-capi: META_CAPI_TOKEN or META_CAPI_DATASET_ID unset; QualifiedLead not sent');
+    }
+    return {sent: false, reason: 'unconfigured'};
+  }
+  const built = buildQualifiedLeadEvent(input, {now});
+  if (!built.ok) return {sent: false, reason: built.reason, eventId: built.eventId};
+  const payload = {data: [built.event]};
+  const testCode = env.META_CAPI_TEST_EVENT_CODE || '';
+  if (/^[A-Za-z0-9_-]{1,64}$/.test(testCode)) payload.test_event_code = testCode;
+  const url = `https://graph.facebook.com/v26.0/${datasetId}/events`;
+  let response;
+  let parsed = {};
+  try {
+    response = await fetchImpl(url, {
+      method: 'POST',
+      headers: {authorization: `Bearer ${token}`, 'content-type': 'application/json'},
+      body: stringifyCrmPayload(payload),
+      signal: AbortSignal.timeout(15000),
+      redirect: 'error',
+    });
+    parsed = await response.json().catch(() => ({}));
+  } catch {
+    throw new Error('Meta QualifiedLead request failed');
+  }
+  if (!response.ok || parsed.error) throw new Error(`Meta QualifiedLead failed (${parsed.error?.code || response.status})`);
+  console.log(`meta-capi: sent QualifiedLead${payload.test_event_code ? ' (test event)' : ''}`);
+  return {sent: true, reason: 'sent', eventId: built.eventId, eventName: 'QualifiedLead'};
+}
+
 function snapshotOf(op) {
   return {
     stage: String(op.stage || '').toUpperCase(),

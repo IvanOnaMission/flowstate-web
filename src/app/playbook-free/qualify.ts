@@ -5,7 +5,7 @@
  * Nurture (playbook and video only, no booking button) when ANY rule matches.
  * "I'm too stressed to think about growing" is a good lead: it is not listed.
  */
-import { GROWTH_HAPPY, INVEST_NO, PRIORITY_LOOKING, ROLE_MANAGER, ROLE_OTHER, TURNOVER_UNDER } from "./questions.ts";
+import { GROWTH_HAPPY, INVEST_NO, PRIORITY_LOOKING, ROLE_MANAGER, ROLE_OTHER, ROLE_OWNER, TURNOVER_UNDER } from "./questions.ts";
 
 export const NURTURE = {
   roles: [ROLE_MANAGER, ROLE_OTHER],
@@ -39,4 +39,22 @@ export function isQualified(answers: Answers) {
 export function fitLabel(answers: Answers, complete: boolean) {
   if (!complete) return "Incomplete";
   return isQualified(answers) ? "Qualified for the audit" : "Playbook only";
+}
+
+/**
+ * Meta custom event QualifiedLead. Separate from isQualified, which only
+ * decides whether the discovery-call button shows.
+ * Owner is the existing role "Owner or director".
+ * 3+ office staff is the existing admin_staff grid: 3 to 20, or 20+.
+ */
+export function officeStaffAtLeast3(answer: string | undefined) {
+  const text = (answer || "").trim();
+  if (text === "20+") return true;
+  if (!/^\d{1,2}$/.test(text)) return false;
+  const n = Number(text);
+  return n >= 3 && n <= 20;
+}
+
+export function isMetaQualified(answers: { role?: string; admin_staff?: string }) {
+  return answers.role === ROLE_OWNER && officeStaffAtLeast3(answers.admin_staff);
 }
