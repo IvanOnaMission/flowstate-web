@@ -22,5 +22,5 @@ The GoodFirms profile (submitted 2026-12-14, `docs/listings/agency-directories-2
 
 ## Checks before applying
 
-- D83: Ivan's reply gives the street, not an explicit "yes, publish it"; it answers a question that asked for a public address for GoodFirms, so it reads as consent for listings. If in doubt, ask Ivan in one line before using it on a second listing.
+- D83: the question Ivan answered said "it looks like it shows on the public profile. OK to use one? If so, which address?", so his reply is consent for GoodFirms. Whether it covers other listings is an inference: ask Ivan in one line before a second listing shows it.
 - D84: check whether "Grokbot" is the product's public spelling before it goes on a second listing.
