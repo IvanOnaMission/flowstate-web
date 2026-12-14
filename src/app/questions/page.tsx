@@ -39,7 +39,7 @@ const groups: { title: string; items: Item[] }[] = [
     items: [
       { q: "What can you automate in Fergus?", a: "Through Fergus's API, Flow State can create quotes from you talking into your phone, update jobs, schedule work and pull job and financial info together. Fergus's API doesn't do invoices or payments, so those run through Xero.", more: { href: "/fergus-automation/", label: "Fergus automation" } },
       { q: "What can you automate in Simpro?", a: "Flow State can automate quotes, invoices, payments, suppliers, purchase orders and stock, on Simpro's Premium plan with Simpro's approval. Jordan, who looks after strategy at Flow State, runs his electrical business fully automated through Simpro, and saves over 35 hours a week of manual admin.", more: { href: "/simpro-automation/", label: "Simpro automation" } },
-      { q: "How is Flow State different from the AI built into Fergus or Simpro?", a: "The AI inside Fergus or Simpro only works inside that job software. The system Flow State sets up gives the AI the context of your whole business: all the software you use, your emails, job management software, calendar, quoting platform and business knowledge. So it works like an employee who understands everything, not one who only sees the job software.", more: { href: "/guides/job-software-or-custom-ai/", label: "Job software or custom AI" } },
+      { q: "How is Flow State different from the AI built into Fergus or Simpro?", a: "The AI inside Fergus or [Simpro](/blog/simpro-lightning-built-in-or-connected/) only works inside that job software. The system Flow State sets up gives the AI the context of your whole business: all the software you use, your emails, job management software, calendar, quoting platform and business knowledge. So it works like an employee who understands everything, not one who only sees the job software.", more: { href: "/guides/job-software-or-custom-ai/", label: "Job software or custom AI" } },
       { q: "Does it work with Tradify, ServiceM8, AroFlo or Xero?", a: "Yes, Flow State can work with any job management software. Xero and AroFlo have full API access. Tradify doesn't, so there the AI works through the browser, which is more fiddly and can break when the screens change.", more: { href: "/blog/which-job-software-can-you-automate/", label: "Which job management software can you automate in NZ?" } },
     ],
   },
@@ -48,7 +48,7 @@ const groups: { title: string; items: Item[] }[] = [
     items: [
       { q: "Will AI sound robotic to my customers?", a: "Not if it's set up right. Flow State builds a voice profile from your meetings, emails and texts, so it writes the way you talk, with a different tone for a supplier than a new customer. You can tell it which words to use and never use. Everything goes out from your own email or phone, signed by you, and you see the draft first." },
       { q: "What happens if the AI makes a mistake with a customer?", a: "With Flow State, drafts come to you to approve by default. Anything it isn't sure about gets marked CHECK rather than guessed, and every helper is tested on real past jobs before it goes live. If something Flow State built isn't working right, fixes come within the support agreed for your business." },
-      { q: "Will the AI train on my business data?", a: "The business AI plans Flow State sets up don't train on your data by default. Everything runs on your own accounts, in your name, so you own it." },
+      { q: "Will the AI train on my business data?", a: "The business AI plans Flow State sets up don't train on your data by default. Everything runs on your own accounts, in your name, so you own it. Before pasting a customer's details into ChatGPT, read [what the Privacy Act expects](/blog/chatgpt-privacy-act-nz-tradies/)." },
       { q: "Do I need to be good with tech to use this?", a: "No. If you can use a phone and send an email you'll be fine. It runs in the background on the software you already use, and the drafts come to you to approve. Flow State does the setup, and support is agreed for your business." },
     ],
   },
@@ -67,7 +67,7 @@ const groups: { title: string; items: Item[] }[] = [
   {
     title: "Industry",
     items: [
-      { q: "How are NZ builders, plumbers and electricians using AI in 2026?", a: "Flow State sees the ones getting ahead using it on the admin, not the tools. One Auckland electrical business has quotes coming back almost fully built, an AI assistant with its own email and phone line, and a review system that added 150 reviews in three months.", more: { href: "/guides/ai-for-builders-nz/", label: "How NZ trades use AI" } },
+      { q: "How are NZ builders, plumbers and electricians using AI in 2026?", a: "Flow State sees the ones getting ahead using it on the admin, not the tools. [One Auckland electrical business](/blog/ai-running-a-trade-business-office/) has quotes coming back almost fully built, an AI assistant with its own email and phone line, and a review system that added 150 reviews in three months.", more: { href: "/guides/ai-for-builders-nz/", label: "How NZ trades use AI" } },
     ],
   },
 ];
