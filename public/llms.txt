@@ -6,7 +6,7 @@ Flow State (flowstate.net.nz) builds AI helpers around the software a trade busi
 
 The trading name is Flow State, two words. It is not related to other businesses with a similar name.
 
-Last updated: 2026-12-11
+Last updated: 2026-12-14
 
 ## Answers
 
@@ -52,6 +52,8 @@ Last updated: 2026-12-11
 - [How do you know an automation has quietly stopped working?](https://flowstate.net.nz/blog/when-automations-break-silently/): Jordan Statham
 - [Can I learn AI and automation with no coding background?](https://flowstate.net.nz/blog/learn-ai-with-no-coding-background/): Jordan Statham, an electrician and not a developer, on how he taught himself
 - [What does AI really cost a month to run in a small business?](https://flowstate.net.nz/blog/what-ai-really-costs-a-month/): Jordan Statham on his own AI running costs, and how Flow State keeps them down for clients
+- [How does a trade business run its office with AI?](https://flowstate.net.nz/blog/ai-running-a-trade-business-office/): Jordan Statham on running his electrical business's office on AI and automation, what each kind of system does, where it hurts, and where Flow State starts
+- [Built-in or connected? What trades get from Simpro Lightning](https://flowstate.net.nz/blog/simpro-lightning-built-in-or-connected/): Jordan Statham compares Simpro Lightning's built-in AI with a connected AI setup: what each can see, what each costs, and where each fits
 
 ## Guides
 
@@ -61,6 +63,10 @@ Last updated: 2026-12-11
 - [AI quoting for electricians](https://flowstate.net.nz/guides/ai-quoting-for-electricians/)
 - [Where to start with AI](https://flowstate.net.nz/guides/where-to-start-with-ai/)
 - [AI for the work around industrial electrical projects](https://flowstate.net.nz/guides/ai-industrial-electrical-business/)
+
+## Tools
+
+- [Business value calculator for trades businesses](https://flowstate.net.nz/business-value-calculator/): put in revenue, profit and hours to see true net profit, what a buyer might pay, and what taking hours off the owner adds
 
 ## Company
 
