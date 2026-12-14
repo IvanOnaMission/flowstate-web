@@ -12,6 +12,9 @@
  *
  * These pages are noindex. They are not in the nav, the footer, the sitemap
  * or llms.txt. Descriptions are one-line orientation, not results or prices.
+ *
+ * /playbook/cybersecurity/ is a separate checklist, not a lesson. Do not add
+ * a lesson with the slug "cybersecurity".
  */
 
 export const playbookTitle = "Building Your Best Employee Playbook";
