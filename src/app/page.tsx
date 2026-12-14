@@ -7,7 +7,8 @@ import CallButton from "@/components/CallButton";
 import Reveal from "@/components/Reveal";
 import Rail from "@/components/Rail";
 import JordanDifferentiator from "@/components/JordanDifferentiator";
-import { callPromise, rungs } from "@/lib/site";
+import StructuredData from "@/components/StructuredData";
+import { callPromise, rungs, site } from "@/lib/site";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/" },
@@ -22,6 +23,18 @@ export const metadata: Metadata = {
 export default function Home() {
   return (
     <>
+      {/* Site name for search results: Google reads WebSite name and alternateName
+          from the home page only. Same spellings as the Organization schema (D43). */}
+      <StructuredData data={{
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "@id": `${site.url}/#website`,
+        name: site.name,
+        alternateName: site.alternateName,
+        url: `${site.url}/`,
+        publisher: { "@id": `${site.url}/#organization` },
+        inLanguage: "en-NZ",
+      }} />
       {/* ── The hero ──────────────────────────────────────────────────
           Full bleed, full viewport height. Desktop keeps the existing
           left-to-right scrim. Below 768px the portrait crop sits in a
