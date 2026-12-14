@@ -2,7 +2,7 @@
 title: 21 Dec after-run sheet
 purpose: Run sheet and blank result sheets for the 21 Dec "after" visibility run (issue 189), so the morning goes straight to asking questions
 read_when: the 21 Dec after run, or planning it
-updated: 2026-12-11
+updated: 2026-12-14
 status: ready
 owner: Johan
 ---
@@ -29,11 +29,13 @@ The method is `docs/baseline/protocol.md`, unchanged: 12 questions word for word
 ## Scoring (D17)
 Pass: Flow State named (`y`) in at least 30 of 360 checks, on at least 3 of the 6 engines. Baseline: 0 of 360, plus 4 name only on Gemini.
 
-Quick count once all six sheets are filled (Git Bash, from the repo root):
+Score once all six sheets are filled (from the repo root):
 
 ```bash
-for f in docs/plans/after-run-2026-12-21/*.csv; do printf "%s %s\n" "$(basename $f .csv)" "$(cut -d, -f4 $f | grep -cx y)"; done
+node scripts/score-after-run.mjs
 ```
+
+It checks every sheet first (60 rows, `flowstate_named` only `y`, `name only` or `n`, a note on every `y`) and lists any problem at the top, with exit code 1. Then it prints the D17 result, a per-engine table, the Flow State pages cited, every check that named Flow State, and the competitors and source sites named most. Paste the tables into `docs/sweeps/2026-12-21-after-run.md`. It reads quoted CSV fields, so commas in `note` or `sources` are safe (the old `cut -d,` count was not).
 
 ## Same day
 - Bing Webmaster Tools, AI Performance: Copilot citations (before: 0 over 3 months, 7 Dec).
