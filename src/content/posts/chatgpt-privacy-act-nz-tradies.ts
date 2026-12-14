@@ -42,7 +42,7 @@ const post: Post = {
         {
           h3: "ChatGPT",
         },
-        "[OpenAI's data controls](https://help.openai.com/en/articles/7730893-data-controls-faq) say that on personal workspaces, ChatGPT Free, Plus and Pro, sharing for model training is on by default. The control is called Improve the model for everyone, under Settings, then Data controls. Turning it off does not delete the chats. Temporary chats are not used to improve the models, and may be kept for up to 30 days for safety. The same page says OpenAI does not, by default, use content from ChatGPT Business, Enterprise, Edu, or ChatGPT for Healthcare to train its models. [OpenAI's enterprise privacy page](https://openai.com/enterprise-privacy/), updated 8 January 2026, says the same for business data, unless you explicitly opt in, and that API inputs and outputs after 1 March 2023 are not used for training unless you opt in. Deleted or unsaved ChatGPT Business conversations are removed within 30 days, unless the law or harm prevention requires longer. Admins can set how long data is kept.",
+        "[OpenAI's data controls](https://help.openai.com/en/articles/7730893-data-controls-in-chatgpt) say that on personal workspaces, ChatGPT Free, Plus and Pro, sharing for model training is on by default. The control is called Improve the model for everyone, under Settings, then Data controls. Turning it off does not delete the chats. Temporary chats are not used to improve the models, and may be kept for up to 30 days for safety. The same page says OpenAI does not, by default, use content from ChatGPT Business, Enterprise, Edu, or ChatGPT for Healthcare to train its models. [OpenAI's enterprise privacy page](https://openai.com/enterprise-privacy/), updated 8 January 2026, says the same for business data, unless you explicitly opt in, and that API inputs and outputs after 1 March 2023 are not used for training unless you opt in. Deleted or unsaved ChatGPT Business conversations are removed within 30 days, unless the law or harm prevention requires longer. Admins can set how long data is kept.",
         {
           h3: "Claude",
         },
@@ -95,7 +95,7 @@ const post: Post = {
   sources: [
     { label: "Privacy Commissioner: generative AI, 15 June 2023, read 14 December 2026", href: "https://www.privacy.org.nz/resources-and-learning/a-z-topics/ai/generative-artificial-intelligence/" },
     { label: "Privacy Commissioner: AI and the information privacy principles (PDF)", href: "https://www.privacy.org.nz/assets/New-order/Resources-/Publications/Guidance-resources/AI-Guidance-Resources-/AI-and-the-Information-Privacy-Principles.pdf" },
-    { label: "OpenAI: data controls in ChatGPT, read 14 December 2026", href: "https://help.openai.com/en/articles/7730893-data-controls-faq" },
+    { label: "OpenAI: data controls in ChatGPT, read 14 December 2026", href: "https://help.openai.com/en/articles/7730893-data-controls-in-chatgpt" },
     { label: "OpenAI: enterprise privacy, updated 8 January 2026", href: "https://openai.com/enterprise-privacy/" },
     { label: "Anthropic privacy policy, read 14 December 2026", href: "https://www.anthropic.com/legal/privacy" },
     { label: "Microsoft: privacy for Microsoft 365 Copilot, updated 9 December 2026", href: "https://learn.microsoft.com/en-us/copilot/plan/microsoft-365-copilot-privacy" },
