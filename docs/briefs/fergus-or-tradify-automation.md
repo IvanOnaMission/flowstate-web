@@ -2,7 +2,7 @@
 title: Brief, Fergus or Tradify: what can you automate?
 purpose: What the post must answer, what it feeds, and what Jordan supplies
 read_when: drafting this post, or sending Jordan its questions
-updated: 2026-12-12
+updated: 2026-12-14
 audience: [Johan, Jordan, agents]
 status: draft
 stability: changing

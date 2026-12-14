@@ -2,7 +2,7 @@
 title: Brief, AI for trades businesses (all trades, row 11)
 purpose: What the expanded all-trades page must answer, which trades it may name, what it feeds, and what Ivan supplies
 read_when: expanding `/ai-for-trades-businesses/`, or interviewing Ivan for it
-updated: 2026-12-12
+updated: 2026-12-14
 audience: [Johan, agents]
 status: draft
 stability: changing

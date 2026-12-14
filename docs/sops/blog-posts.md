@@ -2,7 +2,7 @@
 title: SOP, blog posts from Jordan's answers
 purpose: The repeatable path from a searched question to a live, indexed guide post, with who does what and the gates in between
 read_when: Jordan sends answers or copy, drafting or publishing a post, planning the publishing week
-updated: 2026-12-12
+updated: 2026-12-14
 audience: [Johan, Jordan, agents]
 status: active
 stability: changing

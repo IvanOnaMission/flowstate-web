@@ -2,7 +2,7 @@
 title: Brief
 purpose: The problem, the people and the requirements of the SEO and AI-visibility work
 read_when: scoping new work
-updated: 2026-12-12
+updated: 2026-12-14
 audience: [Ivan, Johan, Jordan, agents]
 status: active
 stability: stable

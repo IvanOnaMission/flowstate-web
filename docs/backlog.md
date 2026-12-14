@@ -2,7 +2,7 @@
 title: Page backlog, ranked
 purpose: The ranked list of pages to write next, scored Demand x Gap x Fit with evidence, for Johan to triage row by row (playbook-gaps step 3, issue 76)
 read_when: choosing the next pages, writing a brief, planning an interview with Ivan
-updated: 2026-12-12
+updated: 2026-12-14
 audience: [Johan, Ivan, agents]
 status: triaged 2026-11-30 (Johan): build rows 1, 4, 3; the rest parked, none rejected
 stability: changing
