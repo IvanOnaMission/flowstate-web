@@ -100,4 +100,5 @@ export const TRACKING = ["ad_id", "utm_source", "utm_medium", "utm_campaign", "u
 export const contactFields = ["name", "email", "phone", ...TRACKING] as const;
 
 /** Quiz form, posted after the contact form and matched on email. `fit` is qualified or playbook only. */
-export const answerFields = ["name", "email", "phone", ...questions.map((q) => q.field), "fit"] as const;
+/** qualified_event_id is the browser pixel id, echoed to the Conversions API. Click ids match the signup. */
+export const answerFields = ["name", "email", "phone", ...questions.map((q) => q.field), "fit", "qualified_event_id", "fbclid", "fbc", "fbp"] as const;

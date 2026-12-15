@@ -47,6 +47,30 @@ export function playbookAnswers(data = {}) {
   return answers;
 }
 
+// Meta QualifiedLead. Same rule as isMetaQualified in src/app/playbook-free/qualify.ts.
+// Owner is "Owner or director". 3+ is the admin_staff grid: 3 to 20, or 20+.
+// The event id is minted in the browser and must match the pixel, so a missing
+// or odd id means no server event rather than a new one that would not dedupe.
+const QUALIFIED_EVENT_ID = /^qualified-[A-Za-z0-9-]{8,80}$/;
+
+export function officeStaffAtLeast3(value) {
+  const text = clean(value);
+  if (text === '20+') return true;
+  if (!/^\d{1,2}$/.test(text)) return false;
+  const n = Number(text);
+  return n >= 3 && n <= 20;
+}
+
+export function isMetaQualifiedLead(data = {}) {
+  return clean(data.role) === 'Owner or director' && officeStaffAtLeast3(data.admin_staff);
+}
+
+export function qualifiedEventId(data = {}) {
+  const id = clean(data.qualified_event_id);
+  if (!isMetaQualifiedLead(data) || !QUALIFIED_EVENT_ID.test(id)) return '';
+  return id;
+}
+
 // Owners and partners map like the essentials quiz. Manager and Other stay "other".
 // Blank until they've said a role, so the signup itself doesn't set a type.
 export function playbookCustomerType(data = {}) {
