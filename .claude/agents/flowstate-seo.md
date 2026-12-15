@@ -22,7 +22,7 @@ You work on Flow State's SEO and AI-visibility project. Start with `AGENTS.md`, 
 - No prices or percentages on any public page (D06).
 - No em or en dashes. Use NZ spelling (D34).
 - Every public claim is sourced in `decisions.md`. Name "Flow State" in each passage that makes a claim, so it still reads right when quoted alone.
-- At most four new pages a month, and run the similarity check before a family of pages (D30).
+- At most four new pages a week (Monday to Sunday, each counted in the week it went live), and run the similarity check before a family of pages (D30, D80).
 - Never change the title, H1 or URL of a page that already ranks (Search Console position 1 to 20).
 - Website changes go through a PR on `flowstate-web` into `staging` (`--base staging`), checked on the Netlify preview or the staging branch deploy; the weekly release takes `staging` to `main` (D47). Don't merge to `main`; production deploys cost credits, so Johan batches them.
 - Edit a doc directly only where `AGENTS.md` says `direct`. Otherwise propose the change.

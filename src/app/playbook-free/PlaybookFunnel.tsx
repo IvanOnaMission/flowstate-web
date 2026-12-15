@@ -24,7 +24,7 @@ import { useQuizSound } from "../essentials/duo";
 import SoundButton from "../essentials/SoundButton";
 import MorphSubmit from "../essentials/MorphSubmit";
 import { questions } from "./questions";
-import { fitLabel, isQualified } from "./qualify";
+import { fitLabel, isMetaQualified, isQualified } from "./qualify";
 import { ANSWERS_FORM, CALENDLY, CAMPAIGN, COURSE_PATH, FORM_NAME, OFFER, VIDEO, VIDEO_POSTER, WORKBOOK_PDF } from "./playbook";
 import page from "./playbook.module.css";
 
@@ -132,6 +132,7 @@ export default function PlaybookFunnel() {
   const busy = useRef(false);
   const sent = useRef(false);
   const answersSent = useRef(false);
+  const qualifiedEventId = useRef("");
   const answersRef = useRef<Record<string, string>>({});
   const detailsRef = useRef<Details>(EMPTY);
   const navigated = useRef(false);
@@ -192,12 +193,17 @@ export default function PlaybookFunnel() {
     if (!production()) return;
     const d = detailsRef.current;
     const complete = questions.every((q) => given[q.field]);
+    const click = metaClick();
     const body = new URLSearchParams({
       "form-name": ANSWERS_FORM,
       "bot-field": "",
       ...d,
       ...given,
       fit: fitLabel(given, complete),
+      fbclid: click.fbclid || "",
+      fbc: click.fbc || "",
+      fbp: click.fbp || "",
+      qualified_event_id: qualifiedEventId.current,
     });
     if (beacon && navigator.sendBeacon) {
       navigator.sendBeacon(location.pathname, body);
@@ -292,6 +298,13 @@ export default function PlaybookFunnel() {
         // Drop inert first so the off-screen player can start with sound.
         vslBlock.current?.removeAttribute("inert");
         startVideo();
+        // Owner with 3+ admin staff, once the quiz is complete. The id is posted
+        // with the answers so the Conversions API can send the same QualifiedLead.
+        if (isMetaQualified(next) && !qualifiedEventId.current) {
+          const id = typeof window.crypto?.randomUUID === "function" ? window.crypto.randomUUID() : String(Date.now());
+          qualifiedEventId.current = `qualified-${id}`;
+          fbq("trackCustom", "QualifiedLead", { content_name: OFFER }, { eventID: qualifiedEventId.current });
+        }
         sendAnswers();
         busy.current = false;
         navigated.current = true;
@@ -392,14 +405,14 @@ export default function PlaybookFunnel() {
       return (
         <div className={page.landing}>
           <div className={page.hero}>
-          <p className={page.eyebrow}>Free workbook for trades businesses</p>
-          <h1 ref={heading} tabIndex={-1} className={live.title}>Admin is running the day.</h1>
+          <p className={page.eyebrow}>Free eight-step playbook</p>
+          <h1 ref={heading} tabIndex={-1} className={live.title}>Electricians, stop using AI like an advisor.</h1>
           <picture className={page.preview}>
             <source srcSet="/playbook/workbook-preview.webp" type="image/webp" />
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src="/playbook/workbook-preview.png"
-              alt="Cover of the free Building Your Best Employee Playbook workbook"
+              alt="Cover of the free eight-step AI playbook"
               width={1200}
               height={1484}
               loading="eager"
@@ -407,8 +420,7 @@ export default function PlaybookFunnel() {
             />
           </picture>
           <p className={live.sub}>
-            Quoting, invoicing, scheduling, emails, chasing payments. It piles up in a trades business, and it still lands on you.
-            The Building Your Best Employee Playbook is a free workbook on setting up AI to take that repeat admin on, with a short video walkthrough.
+            For electrical business owners. It takes you from setting up the foundation to building real automations, with a video at each stage. Answer a few questions and it lands in your inbox.
           </p>
           <form onSubmit={submit} noValidate className={live.form}>
             <h2 className={live.formTitle}>Get the playbook</h2>
@@ -419,7 +431,7 @@ export default function PlaybookFunnel() {
             </div>
             <MorphSubmit
               state={doneText ? "done" : sending ? "sending" : "idle"}
-              label="Send me the playbook"
+              label="Send it to my inbox"
               sendingLabel="Sending…"
               done={doneText}
               wide
@@ -440,7 +452,7 @@ export default function PlaybookFunnel() {
             </details>
             <details>
               <summary>Who is it for?</summary>
-              <p>People running a trades business who are buried in admin. You don&apos;t need to be technical.</p>
+              <p>Electrical business owners. You don&apos;t need to be technical.</p>
             </details>
           </div>
         </div>
@@ -505,7 +517,7 @@ export default function PlaybookFunnel() {
   const screenClass = [styles.screen, fromLeft ? styles.fromLeft : "", leaving ? styles.leaving : ""].join(" ");
 
   return (
-    <section ref={root} className={`${styles.quiz} ${live.page} ${page.funnel} ${duo.duo}`} aria-label="Free playbook for trades businesses">
+    <section ref={root} className={`${styles.quiz} ${live.page} ${page.funnel} ${duo.duo}`} aria-label="Free eight-step AI playbook for electrical business owners">
       <div className={`${styles.inner} ${live.inner} ${screen === "signup" ? `${live.wide} ${page.signup}` : ""}`}>
         <header className={styles.top}>
           <div className={styles.topRow}>
@@ -535,9 +547,9 @@ export default function PlaybookFunnel() {
             inert={screen !== "vsl"}
             data-fit={qualified ? "qualified" : "nurture"}
           >
-            <p className={page.sentNote}>Your playbook is on its way.</p>
-            <Link className={page.course} href={COURSE_PATH}>Start the workbook course</Link>
-            <a className={page.download} href={WORKBOOK_PDF} download>Download the workbook (PDF)</a>
+            <p className={page.sentNote}>The playbook is on its way to your inbox.</p>
+            <Link className={page.course} href={COURSE_PATH}>Start the playbook</Link>
+            <a className={page.download} href={WORKBOOK_PDF} download>Download the playbook (PDF)</a>
             <h2 ref={screen === "vsl" ? heading : undefined} tabIndex={-1}>Before you go, watch this.</h2>
             <div className={page.frame}>
               <video

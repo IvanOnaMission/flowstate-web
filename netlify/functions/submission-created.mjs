@@ -24,14 +24,14 @@ import {OFFER as QUOTE_MACHINE, sourceLine} from '../lib/quote-machine.mjs';
 import {sendAlert, sendContact} from '../lib/telegram.mjs';
 import {recordFormLead} from '../lib/ads-tracking.mjs';
 import {trackingDatabase} from '../lib/tracking-server.mjs';
-import {acceptedMatch, sendCrmEvent} from '../lib/meta-capi.mjs';
+import {acceptedMatch, sendCrmEvent, sendQualifiedLead} from '../lib/meta-capi.mjs';
 import {FORM as ESSENTIALS_FORM, OFFER as ESSENTIALS, essentialsAnswers, essentialsCustomerType} from '../lib/essentials-quiz.mjs';
 import {ANSWERS_FORM as LIVE_ANSWERS_FORM, EXTRA as LIVE_EXTRA, HEADLINE as LIVE_HEADLINE, FORM as LIVE_FORM, OFFER as LIVE, SOURCE as LIVE_SOURCE,
   liveAnswers, liveCustomerType, sessionTag, welcomeSequence} from '../lib/live-session.mjs';
 import {ANSWERS_FORM as PACK_ANSWERS_FORM, EXTRA as PACK_EXTRA, HEADLINE as PACK_HEADLINE, FORM as PACK_FORM, OFFER as PACK, SOURCE as PACK_SOURCE,
   packAnswers, packCustomerType, waitlistTag, welcomeSequence as packWelcomeSequence} from '../lib/pack-waitlist.mjs';
 import {ANSWERS_FORM as PLAYBOOK_ANSWERS_FORM, EXTRA as PLAYBOOK_EXTRA, HEADLINE as PLAYBOOK_HEADLINE, FORM as PLAYBOOK_FORM, OFFER as PLAYBOOK, SOURCE as PLAYBOOK_SOURCE,
-  playbookAnswers, playbookCustomerType, workbookTag} from '../lib/playbook.mjs';
+  playbookAnswers, playbookCustomerType, qualifiedEventId, workbookTag} from '../lib/playbook.mjs';
 const FORMS = ['ai-makeover', 'quote-machine', ESSENTIALS_FORM, LIVE_FORM, PACK_FORM, PLAYBOOK_FORM];
 // The questions asked after a signup on /live/, /pack/ or /playbook-free/. Never a second lead.
 const ANSWER_FORMS = new Map([
@@ -71,6 +71,7 @@ export default async (req) => {
     const answers = answerPage.answers(data);
     if (!answers.length) return new Response('no answers', {status: 200});
     const customerType = answerPage.customerType(data);
+    const qualifiedId = formName === PLAYBOOK_ANSWERS_FORM ? qualifiedEventId(data) : '';
     let linked = false;
     await Promise.all([
       safely('signup answers alert', () => updateHeldLead(contact, {quiz: answers})),
@@ -81,6 +82,19 @@ export default async (req) => {
           linked = await crmQuiz({email: contact.email, answers, submissionId: payload.id});
         }
       }),
+      // Same event id as the pixel. Unqualified quizzes and odd ids send nothing.
+      qualifiedId
+        ? safely('meta qualified lead', () => sendQualifiedLead({
+            eventId: qualifiedId,
+            eventTime: payload.created_at,
+            email: contact.email,
+            phone: contact.phone,
+            name: contact.name,
+            fbclid: data.fbclid,
+            fbc: data.fbc,
+            fbp: data.fbp,
+          }))
+        : Promise.resolve(),
     ]);
     return new Response(linked ? 'answers linked' : 'answers saved in Netlify Forms', {status: 200});
   }

@@ -59,3 +59,29 @@ Other not-indexed reasons, none new: noindex 3, page with redirect 3, alternate 
 
 - Johan's Gmail was searched for messages since 8 Dec from Fergus or PartnerStack, Simpro, Levy Street and TradeFlow (read only). There were **no replies**, only GitHub notifications. Johan's chaser to Levy Street went on 8 Dec (Gmail, sent) and has had no answer. Logged in `docs/listings/third-party-pitches-2026-11.md`.
 - **cofounderbase.com is back up** (200). Flow State isn't listed (no `/agency/flowstate…` profile). `/join/` offers three tiers. **Free, $0:** no card, an unverified profile with the website shown as plain text, not a link. It goes live within 90 days, or about 48 hours with a link to proof of work. **Verified:** US$29 one-time. **Growth:** US$99 a month. The submission form takes the agency name, website and a contact email, which becomes a dashboard login. So the free listing creates an account. It wasn't submitted, because account creation needs Johan's own go. If Johan wants it: submit the free tier only, and give `/case-studies/` as the proof link to speed it up. The paid tiers are Ivan's call (D11). The site also runs "AI Agency Awards 2026", with free nominations and voting from 16 Dec. Not acted on.
+
+## 6. After the release (14 Dec, afternoon)
+
+The Weekly release ran by hand once `main` and `staging` were reconciled (PR 243). `main` is at 14e7e80. On production, all four new pages return 200: `/business-value-calculator/`, `/blog/ai-running-a-trade-business-office/`, `/blog/simpro-lightning-built-in-or-connected/` and `/blog/chatgpt-privacy-act-nz-tradies/`. The calculator shows the cut wording (D81) and is in the sitemap.
+
+**Google sitemap resubmitted.** `https://flowstate.net.nz/sitemap.xml` showed "Sitemap submitted successfully". Before resubmitting it showed "last read 11 Dec, Success, 52 discovered"; afterwards it showed 56 discovered.
+
+| Page | URL Inspection, 14 Dec | Request indexing |
+|---|---|---|
+| `/business-value-calculator/` | URL is unknown to Google | confirmed "Indexing requested" |
+| `/blog/ai-running-a-trade-business-office/` | Discovered - currently not indexed (via sitemap; referring page `/blog/chatgpt-privacy-act-nz-tradies/`) | confirmed "Indexing requested" |
+| `/blog/simpro-lightning-built-in-or-connected/` | URL is unknown to Google | confirmed "Indexing requested" |
+| `/blog/chatgpt-privacy-act-nz-tradies/` | URL is unknown to Google | confirmed "Indexing requested" |
+
+Inspect all four, plus the two 10 Dec posts, again from 17 Dec.
+
+**Bing: done (14 Dec, afternoon, after Johan signed in).**
+
+- **Sitemap:** resubmitted `sitemap.xml`. It was last submitted 6 Dec and crawled 12 Dec with 52 URLs. After resubmitting it showed crawled 14 Dec, Success, 56 URLs.
+- **URL Inspection:** checked 24 sitemap URLs (the December pages plus `/fergus-automation/`, `/simpro-automation/` and `/questions/`). Five show "Indexed successfully": `/blog/what-ai-really-costs-a-month/`, `/ai-for-electricians/`, `/blog/servicem8-ai-whats-still-manual/`, `/blog/tradify-ai-whats-still-manual/` and `/simpro-automation/`.
+- **Not indexed, "Discovered but not crawled":** the calculator and the three 14 Dec posts (discovered 14 Dec); `/blog/learn-ai-with-no-coding-background/` (10 Dec); `/blog/ai-receptionist-when-it-gets-it-wrong/` (11 Dec); `/ai-receptionist-for-tradies/` (13 Dec); `/ai-for-a-first-admin-hire/`, `/ai-for-a-growing-office/`, `/ai-for-five-plus-admin/`, `/ai-for-sole-traders/`, `/ai-for-ten-plus-admin/`, `/ai-for-tradies-nz/`, `/blog/fergus-ai-whats-still-manual/` and `/blog/simpro-ai-what-to-switch-on/` (7 Dec); `/blog/which-job-software-can-you-automate/` (1 Dec); `/fergus-automation/` and `/questions/` (25 Nov).
+- **Stale redirect:** `/ai-for-trades-businesses/` shows "Not indexed as this page is a redirect", from a crawl on 2 Dec. It returns 200 today, so Bing's record is out of date.
+- **URL Submission:** submitted all 19 not-indexed URLs above (quota 100 a day). Both submissions confirmed "submitted successfully". Bing had `/questions/` and `/blog/which-job-software-can-you-automate/` from earlier submissions (4 Dec and 2 Dec) but still hadn't crawled them, so they are resubmitted.
+- **Not checked:** `/guides/` and `/services/`.
+
+Re-inspect in Bing from 17 Dec, together with the Google recheck. Bing has crawled only a few of the December pages, which matters for the 21 Dec run because Copilot and ChatGPT search draw on Bing's index. IndexNow was already in place, which this note first missed: `netlify/plugins/indexnow` runs `scripts/submit-indexnow.mjs` after every production deploy and pings the whole sitemap (PR 163, live since 6 Dec). The plugin ran on the 14 Dec 10:50 release, and it fails the build on anything but HTTP 200 or 202. Bing's IndexNow report shows submissions on 25 and 26 Nov and 6, 7 and 10 Dec. At 17:32 the same day the sitemap (56 URLs) was pinged by hand, to api.indexnow.org and to www.bing.com/indexnow; both returned 200 and Bing listed 112 URLs received in the last 4 hours. So Bing has been told about every page; what is left is its crawl lag. Nothing more to build.

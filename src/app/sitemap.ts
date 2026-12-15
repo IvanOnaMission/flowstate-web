@@ -11,6 +11,7 @@ import { pageDates } from "@/lib/page-dates";
  * it is listed. The other parked pages under public/ are deliberately absent: /private/p/* are
  * unlisted offer links that exist to be emailed, and /audit* is parked
  * pending a rewrite. /playbook/ is the workbook player (noindex, for readers of the workbook).
+ * /playbook/cybersecurity/ is the checklist (noindex). Do not add either.
  * Listing any of these would advertise pages we don't want found.
  */
 export const dynamic = "force-static";
