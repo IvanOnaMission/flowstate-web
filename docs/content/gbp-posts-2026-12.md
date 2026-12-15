@@ -3,7 +3,7 @@ title: Google Business Profile posts, 14 to 24 December 2026
 purpose: Six paste-ready Google posts (Jordan's plan item 2.8) with dates, buttons, photos and a source for every claim, plus three review-reply templates
 read_when: posting to the Google profile, replying to a review, planning the next fortnight of posts
 updated: 2026-12-15
-status: restarted 2026-12-15 on the schedule below; nothing from this file posted yet. Live on the profile: gbp-01 and gbp-02 only (checked 2026-12-15)
+status: restarted 2026-12-15 on the schedule below; gbp-03 posted 2026-12-15 (pending Google review, no photo). Live before that: gbp-01 and gbp-02 only
 owner: Johan
 ---
 
@@ -23,7 +23,7 @@ Posting stopped after gbp-02 (about 8 Dec); gbp-03 to gbp-10 never went up, and 
 
 | id | date | from |
 |---|---|---|
-| gbp-03 (follow-up) | Tue 15 Dec | `profile-copy-google-linkedin.md` |
+| gbp-03 (follow-up) | Tue 15 Dec: posted 2026-12-15 by Claude in Chrome, no photo (the photo picker was out of reach) | `profile-copy-google-linkedin.md` |
 | gbp-11 (Fergus API) | Wed 16 Dec | this file |
 | gbp-12 (job software) | Fri 18 Dec | this file |
 | gbp-13 (Simpro AI) | Mon 21 Dec | this file |
