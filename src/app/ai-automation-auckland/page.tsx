@@ -52,6 +52,7 @@ const page = {
       q: "How do I get started?",
       a: [
         "Book a free 30-minute call. Bring a recent example of work that came back to you: a quote that took too long, an enquiry that slipped through, a job you had to chase. Ivan uses it to work out where to start.",
+        "If missed calls are the problem, read [an AI answering service for tradies and electricians](/ai-receptionist-for-tradies/) first. More on [AI for NZ electricians](/ai-for-electricians/).",
       ],
     },
   ],
