@@ -2,8 +2,8 @@
 title: Google and LinkedIn Profile Copy
 purpose: Paste-ready copy for the Google Business Profile and the LinkedIn company page, built from Ivan's answers (batch 1)
 read_when: editing the Google profile or LinkedIn page, writing their posts, replying to reviews
-updated: 2026-12-04
-status: Google profile fields pasted 2026-11-25 (categories, description, website, LinkedIn link, services); Google posts gbp-01 and gbp-02 and all three review replies done; logo, cover and team photo added 2026-12-04; work screenshots not done
+updated: 2026-12-15
+status: Google profile fields pasted 2026-11-25 (categories, description (re-pasted 2026-12-15), website, LinkedIn link, services); Google posts gbp-01 and gbp-02 and all three review replies done; logo, cover and team photo added 2026-12-04; work screenshots not done
 owner: Johan
 ---
 
@@ -42,13 +42,13 @@ The tags only count once the site has analytics (D22). They do no harm before th
 
 ## Business description (item 5)
 
-Limit 750 characters, and Google allows no URLs or prices. This draft is 737 characters.
+Limit 750 characters, and Google allows no URLs or prices. This text is 716 characters. Pasted into the profile 2026-12-15 (Johan), replacing the 25 Nov text, which still said "across different trades" (D52) and "six years" (D71).
 
 ```
-Flow State is an Auckland company that builds AI automation for New Zealand trade businesses. Electricians first, plus plumbing and HVAC businesses. We take the admin off the owner: AI drafts quotes and invoices from your price list and job notes, drafts replies to new enquiries within minutes, follows up quotes nobody answered, and writes emails in your own voice. You approve the drafts, until you choose to let follow-ups send on their own. It runs on the software you already use, like Xero, Fergus, Simpro, AroFlo, Tradify and ServiceM8. Flow State has delivered for 10+ clients across different trades and is backed by an electrical company that has been automating its own business for five years. Start with a free 30-minute call.
+Flow State is an Auckland company that builds AI automation for New Zealand trade businesses. Electricians first, plus plumbing and HVAC businesses. We take the admin off the owner: AI drafts quotes and invoices from your price list and job notes, drafts replies to new enquiries within minutes, follows up quotes nobody answered, and writes emails in your own voice. You approve the drafts, until you choose to let follow-ups send on their own. It runs on the software you already use, like Xero, Fergus, Simpro, AroFlo, Tradify and ServiceM8. Flow State has delivered for 10+ clients and is backed by an electrical company that has been automating its own business for five years. Start with a free 30-minute call.
 ```
 
-Sources: entity sentence (D23 / `site.entity`); trades D05; quotes and invoices D25(c); enquiries and follow-up D25(e); voice D25(g); approval D25(a); tools Q10 to Q12 with D14; 10+ clients and six years D13; free 30-minute call D25(p) and the site's call button.
+Sources: entity sentence (D23 / `site.entity`); trades D05; quotes and invoices D25(c); enquiries and follow-up D25(e); voice D25(g); approval D25(a); tools Q10 to Q12 with D14; 10+ clients D13, five years D71; "across different trades" cut 2026-12-15 so it does not imply plumbing or HVAC clients (D52); free 30-minute call D25(p) and the site's call button.
 
 ## Services (item 6)
 
@@ -111,7 +111,7 @@ One a week, in this order. Post type "Update", with button "Learn more" pointing
 ```
 Same team, now two words: Flow State.
 
-Flow State is an Auckland company that builds AI automation for New Zealand trade businesses. We're backed by an electrical company that has been automating its own business for five years, and we've delivered for 10+ clients across different trades.
+Flow State is an Auckland company that builds AI automation for New Zealand trade businesses. We're backed by an electrical company that has been automating its own business for five years, and we've delivered for 10+ clients.
 
 We build on the software you already use. And if AI isn't the answer for something, we'll tell you straight.
 ```
@@ -268,7 +268,7 @@ AI drafts, you approve, until you choose to let follow-ups send on their own. Ev
 
 It runs on the software you already use: Xero, Fergus, Simpro, AroFlo, Tradify, ServiceM8. Flow State can work with any job management software.
 
-Flow State is backed by an electrical company that has been automating its own business for five years, and has delivered for 10+ clients across different trades. Electricians first, plus plumbing and HVAC businesses. If AI isn't the answer for something, we'll tell you straight.
+Flow State is backed by an electrical company that has been automating its own business for five years, and has delivered for 10+ clients. Electricians first, plus plumbing and HVAC businesses. If AI isn't the answer for something, we'll tell you straight.
 
 The goal: to be New Zealand's go-to for AI in trade businesses.
 
@@ -304,7 +304,7 @@ So we put AI on the admin:
 
 AI drafts, you approve, on the software you already use.
 
-Behind us is an electrical company that's been automating its own business for five years. We've delivered for 10+ clients across different trades. Our goal is to be New Zealand's go-to for AI in trade businesses, and if AI isn't the answer for something, we'll tell you straight.
+Behind us is an electrical company that's been automating its own business for five years. We've delivered for 10+ clients. Our goal is to be New Zealand's go-to for AI in trade businesses, and if AI isn't the answer for something, we'll tell you straight.
 
 Over the coming weeks we'll share what's working in NZ trade businesses: real examples, the tools, and what we'd skip.
 
