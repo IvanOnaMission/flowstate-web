@@ -2,7 +2,7 @@
 title: Status
 purpose: Current phase, this week's focus, blockers and recent changes
 read_when: starting a session, planning the week
-updated: 2026-12-14
+updated: 2026-12-16
 audience: [Ivan, Johan, agents]
 status: active
 stability: changing
@@ -74,6 +74,7 @@ Thanks Ivan, all logged.
 3. When you have a minute: a prospect asks "does it only do quoting, or can it help with emails and invoicing too?" What do you tell them? And have we built on ServiceM8 or AroFlo, chased overdue invoices for anyone, and which trades have we built for so far?
 
 ## Changes since last update
+2026-12-16: Re-crawl requests from `docs/research/ai-answer-sources-2026-12.md`, actions 1 and 2, made in Johan's Chrome on Johan's go. Google Search Console: Request indexing confirmed ("Indexing requested") for all 8 pages: `/`, `/ai-automation-cost/`, `/ai-consultant-for-trades-nz/`, `/ai-for-tradies-nz/`, `/built-in-ai-vs-connected-ai/`, `/services/`, `/guides/`, `/ai-for-sole-traders/`; all 8 were already indexed. Bing URL Submission: the same 8 submitted successfully. Brave: only `/` submitted ("Success", up to 3 days to show). Its form runs a human check, so Johan submits the rest by hand at search.brave.com/submit-url: `/ai-for-electricians/`, `/ai-receptionist-for-tradies/`, `/fergus-automation/`, `/simpro-automation/`, `/services/`, and `/ai-automation-auckland/` after the 21 Dec release. None of these pages' live HTML held the old NZ$6,000 when checked the same day. Recheck Brave with `site:flowstate.net.nz` from 23 Dec.
 2026-12-15: AI answer source study, `docs/research/ai-answer-sources-2026-12.md` (raw rows in `docs/research/data/`). Three new prompts (not baseline Q1–Q12) on ChatGPT, Perplexity, Gemini, Google AI Overviews, Bing AI Mode and Claude: Flow State named in 12 of 17 answers. Gaps: the Auckland calls-and-bookings question (missing on Gemini, Bing, Claude), Claude (missing on all three; Brave Search holds only `/about/`), and the stale NZ$6,000, still quoted by Google's AI Overview and Gemini. Johan's next steps are actions 1 and 2 there: request re-indexing of the pages that had the price, and submit the main pages at search.brave.com/submit-url. `/ai-automation-auckland/` now links to the answering-service page and `/ai-for-electricians/`.
 2026-12-15: gbp-03 (follow-up) posted to the Google profile through Claude in Chrome, with its Learn more link to `/quote-and-lead-follow-up/`; it was pending Google review when last checked, and has no photo yet (add `public/assets/real/v4-cta_04.jpg` by editing the post). Next: gbp-11 on 16 Dec, per `docs/content/gbp-posts-2026-12.md` (PR 264).
 2026-12-15: Google profile description re-pasted by Johan (716 characters): "across different trades" cut (D52) and "six years" now "five years" (D71); same fixes made to the LinkedIn and gbp-01 copy in `docs/content/profile-copy-google-linkedin.md` (the live LinkedIn page and gbp-01 still carry the old wording). Google posts restarted: only gbp-01 and gbp-02 were live; new schedule gbp-03 (15 Dec), gbp-11, 12, 13, 14, 15 (16 to 24 Dec) in `docs/content/gbp-posts-2026-12.md`, gbp-10 held (D16). Business Profile Manager shows one pending "Google update" to review.
