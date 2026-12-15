@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import {dialable} from './telegram.mjs';
 import {
   hashEmail, hashPhone, normalizePhone, acceptedMatch, isInternalLead, crmEventId,
-  buildCrmEvent, stringifyCrmPayload, sendCrmEvent, funnelEventNames, syncCrmStageEvents,
+  buildCrmEvent, stringifyCrmPayload, sendCrmEvent, buildQualifiedLeadEvent, sendQualifiedLead, funnelEventNames, syncCrmStageEvents,
 } from './meta-capi.mjs';
 
 const originalFetch = globalThis.fetch;
@@ -121,6 +121,38 @@ test('a missing token does not call Meta, and a live post keeps the token out of
   await assert.rejects(sendCrmEvent({
     eventName: 'Won', eventTime: '2026-11-02T00:00:00.000Z', email: 'private.person@example.test',
   }, {env, now, fetchImpl: async () => Response.json({error: {code: 100, message: 'private.person@example.test secret-token-xyz'}}, {status: 400})}), /Meta CRM event failed \(100\)/);
+});
+
+test('QualifiedLead uses the browser event id and website action source', async () => {
+  const now = Date.parse('2026-11-02T00:00:00.000Z');
+  const eventId = 'qualified-11111111-2222-4333-8444-555555555555';
+  const built = buildQualifiedLeadEvent({
+    eventId, email: 'Jane@Example.com', phone: '021 123 4567', eventTime: '2026-11-02T00:00:00.000Z',
+  }, {now});
+  assert.equal(built.ok, true);
+  assert.equal(built.event.event_name, 'QualifiedLead');
+  assert.equal(built.event.event_id, eventId);
+  assert.equal(built.event.action_source, 'website');
+  assert.equal(built.event.event_source_url, 'https://flowstate.net.nz/playbook-free/');
+  assert.deepEqual(built.event.user_data.em, [EMAIL_HASH]);
+  assert.equal(buildQualifiedLeadEvent({eventId: 'lead-other', email: 'jane@example.com'}, {now}).reason, 'event_id');
+  assert.equal(buildQualifiedLeadEvent({eventId, email: 'ivan@flowstate.net.nz'}, {now}).reason, 'test');
+  let seen;
+  const env = {META_CAPI_TOKEN: 'secret-token-xyz', META_CAPI_DATASET_ID: '3159317364459626'};
+  const sent = await sendQualifiedLead({
+    eventId, email: 'jane@example.com', phone: '021 123 4567', eventTime: '2026-11-02T00:00:00.000Z',
+  }, {env, now, fetchImpl: async (url, options) => {
+    seen = {url, body: options.body};
+    return Response.json({events_received: 1});
+  }});
+  assert.equal(sent.sent, true);
+  assert.equal(sent.eventId, eventId);
+  assert.equal(seen.url, 'https://graph.facebook.com/v26.0/3159317364459626/events');
+  assert.match(seen.body, /"event_name":"QualifiedLead"/);
+  assert.match(seen.body, new RegExp(`"event_id":"${eventId}"`));
+  assert.match(seen.body, /"action_source":"website"/);
+  assert.doesNotMatch(seen.body, /system_generated/);
+  assert.doesNotMatch(seen.body, /jane@example.com/);
 });
 
 test('funnel names follow the booked, attended and won stages without inferring attendance from a sale', () => {

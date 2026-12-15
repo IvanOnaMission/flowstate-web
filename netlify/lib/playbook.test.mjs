@@ -1,6 +1,6 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
-import {EXTRA, HEADLINE, OFFER, playbookAnswers, playbookCustomerType, workbookTag} from './playbook.mjs';
+import {EXTRA, HEADLINE, OFFER, isMetaQualifiedLead, playbookAnswers, playbookCustomerType, qualifiedEventId, workbookTag} from './playbook.mjs';
 import {formLeadMessage} from './messages.mjs';
 import {holdLead, updateHeldLead} from './pending.mjs';
 
@@ -19,6 +19,21 @@ test('playbook answers keep the question order and skip blanks', () => {
     {question: 'Role', answer: 'Owner or director'},
   ]);
   assert.deepEqual(playbookAnswers({}), []);
+});
+
+test('QualifiedLead id is kept only for an owner with 3 or more admin staff', () => {
+  const id = 'qualified-11111111-2222-4333-8444-555555555555';
+  assert.equal(qualifiedEventId({role: 'Owner or director', admin_staff: '3', qualified_event_id: id}), id);
+  assert.equal(qualifiedEventId({role: 'Owner or director', admin_staff: '20+', qualified_event_id: id}), id);
+  assert.equal(qualifiedEventId({role: 'Owner or director', admin_staff: '2', qualified_event_id: id}), '');
+  assert.equal(qualifiedEventId({role: 'Owner or director', admin_staff: "None, it's just me", qualified_event_id: id}), '');
+  assert.equal(qualifiedEventId({role: 'Business partner', admin_staff: '6', qualified_event_id: id}), '');
+  assert.equal(qualifiedEventId({role: 'Owner or director', admin_staff: '4', qualified_event_id: 'lead-not-this'}), '');
+  assert.equal(isMetaQualifiedLead({role: 'Owner or director', admin_staff: '3'}), true);
+  assert.deepEqual(playbookAnswers({role: 'Owner or director', admin_staff: '3', qualified_event_id: id}), [
+    {question: 'Admin staff', answer: '3'},
+    {question: 'Role', answer: 'Owner or director'},
+  ]);
 });
 
 test('customer type only once a role is given', () => {
