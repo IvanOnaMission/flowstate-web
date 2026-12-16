@@ -64,8 +64,8 @@ export type Post = {
 
 /**
  * Real people only (playbook 5.4: no invented author or persona byline). Add a person only with their yes.
- * `title` is the job title alone; the byline adds " at Flow State". Jordan's name, title and bio are the
- * ones he wrote in his first post (2026-11-27), approved by Ivan (D46).
+ * `title` is the job title alone; the byline adds " of Flow State". Both are "Co-founder" (D84). Jordan's bio is the
+ * one he wrote for his first post (2026-11-27), approved by Ivan (D46), with the title updated.
  */
 export type Author = {
   name: string;

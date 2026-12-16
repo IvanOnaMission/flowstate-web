@@ -122,7 +122,7 @@ Sources: D25(h), D25(q), D57. Scheduled 2026-12-10 7:30 am NZDT as written here,
 
 **li-v09: Talk 19, Go to Ivan** (link: `/contact/`)
 ```
-Jordan, a partner at Flow State looking after business strategy, on who to talk to if you want AI set up properly in your trade business.
+Jordan, co-founder of Flow State, on who to talk to if you want AI set up properly in your trade business.
 
 It starts with a free 30 minute call.
 

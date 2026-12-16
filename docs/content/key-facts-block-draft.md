@@ -20,7 +20,7 @@ The live copy is `keyFacts` in `src/lib/site.ts`; change it there, then here.
 |---|---|---|
 | Where | Based in Auckland. Works with trade businesses across New Zealand. | live on `/about/`; D28 (service area) |
 | Who for | Trade businesses, mostly electrical so far. | D05, D59(c) |
-| Connects | Any job management software, most often Fergus and Simpro. Also Xero, plus the email, files and calendar you already use. | D83, D14, D25, D54(b) |
+| Works with | Any job management software, most often Fergus and Simpro. Also Xero, plus the email, files and calendar you already use. | D83, D14, D25, D54(b) |
 | Pricing | Priced by the size of the business and the scope, from what the problem is costing you. | D06, D70 |
 | First step | A free call, about 30 minutes. | D38 |
 

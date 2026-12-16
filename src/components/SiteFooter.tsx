@@ -41,7 +41,7 @@ export default function SiteFooter() {
             across New Zealand.
           </p>
           <p className="mt-3 max-w-[36ch] text-small leading-relaxed text-mute">
-            Flow State is an Auckland-based AI consultancy helping New Zealand trades businesses, founded by Ivan Barnett.
+            Flow State is an Auckland-based AI consultancy helping New Zealand trades businesses, founded by Ivan Barnett and Jordan Statham.
           </p>
         </div>
 
