@@ -1,0 +1,30 @@
+# Runs the test suite on every pull request into `staging` or `main`.
+# Changes to this file go straight into `main` with "[skip netlify]" in the squash title (D47).
+name: Tests
+
+on:
+  pull_request:
+    branches: [staging, main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: tests-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    name: npm test
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22 # same as NODE_VERSION in netlify.toml
+          cache: npm
+      - run: npm ci
+      - run: npm test
