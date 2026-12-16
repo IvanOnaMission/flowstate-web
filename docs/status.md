@@ -2,7 +2,7 @@
 title: Status
 purpose: Current phase, this week's focus, blockers and recent changes
 read_when: starting a session, planning the week
-updated: 2026-12-16
+updated: 2026-12-17
 audience: [Ivan, Johan, agents]
 status: active
 stability: changing
@@ -74,6 +74,7 @@ Thanks Ivan, all logged.
 3. When you have a minute: a prospect asks "does it only do quoting, or can it help with emails and invoicing too?" What do you tell them? And have we built on ServiceM8 or AroFlo, chased overdue invoices for anyone, and which trades have we built for so far?
 
 ## Changes since last update
+2026-12-17: Index recheck, section 7 of `docs/sweeps/2026-12-14-release-and-index-checks.md`. Google: all 24 pages checked are indexed, including the six that were not on 14 Dec. Bing: still 5 of 24; none of the 19 URLs submitted on 14 Dec is indexed (18 discovered but not crawled, and `/ai-for-trades-businesses/` still held as an old redirect, so it was resubmitted). `/guides/` and `/services/` are indexed on Bing. Inspect the 19 again on 21 Dec before the after run and note any still missing next to the results.
 2026-12-16: Three page PRs opened into `staging`, none merged: 268 (Auckland, receptionist and electricians pages: calls, quotes and bookings), 269 (Simpro API and webhooks, from Simpro's own docs) and 270 (tradie index page and its footer label). All three are to be merged after the 21 Dec Weekly release, so they go live on 28 Dec and not on the day of the after run. Key-facts wording for Ivan drafted in `docs/content/key-facts-block-draft.md` and sent to him on Slack (DM, 2026-12-16) with three questions; waiting for his answer.
 2026-12-16: Re-crawl requests from `docs/research/ai-answer-sources-2026-12.md`, actions 1 and 2, made in Johan's Chrome on Johan's go. Google Search Console: Request indexing confirmed ("Indexing requested") for all 8 pages: `/`, `/ai-automation-cost/`, `/ai-consultant-for-trades-nz/`, `/ai-for-tradies-nz/`, `/built-in-ai-vs-connected-ai/`, `/services/`, `/guides/`, `/ai-for-sole-traders/`; all 8 were already indexed. Bing URL Submission: the same 8 submitted successfully. Brave: only `/` submitted ("Success", up to 3 days to show). Its form runs a human check, so Johan submits the rest by hand at search.brave.com/submit-url: `/ai-for-electricians/`, `/ai-receptionist-for-tradies/`, `/fergus-automation/`, `/simpro-automation/`, `/services/`, and `/ai-automation-auckland/` after the 21 Dec release. None of these pages' live HTML held the old NZ$6,000 when checked the same day. Recheck Brave with `site:flowstate.net.nz` from 23 Dec.
 2026-12-15: AI answer source study, `docs/research/ai-answer-sources-2026-12.md` (raw rows in `docs/research/data/`). Three new prompts (not baseline Q1–Q12) on ChatGPT, Perplexity, Gemini, Google AI Overviews, Bing AI Mode and Claude: Flow State named in 12 of 17 answers. Gaps: the Auckland calls-and-bookings question (missing on Gemini, Bing, Claude), Claude (missing on all three; Brave Search holds only `/about/`), and the stale NZ$6,000, still quoted by Google's AI Overview and Gemini. Johan's next steps are actions 1 and 2 there: request re-indexing of the pages that had the price, and submit the main pages at search.brave.com/submit-url. `/ai-automation-auckland/` now links to the answering-service page and `/ai-for-electricians/`.
