@@ -57,6 +57,6 @@ export const pageDates: Record<string, PageDate> = {
   "/blog/servicem8-ai-whats-still-manual/": { published: "2026-12-07", modified: "2026-12-07" },
   "/blog/tradify-ai-whats-still-manual/": { published: "2026-12-07", modified: "2026-12-07" },
   "/ai-consultant-for-trades-nz/": { published: "2026-12-06", modified: "2026-12-06" },
-  "/ai-for-tradies-nz/": { published: "2026-12-06", modified: "2026-12-07" },
+  "/ai-for-tradies-nz/": { published: "2026-12-06", modified: "2026-12-16" },
 };
 
