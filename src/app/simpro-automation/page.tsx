@@ -17,7 +17,7 @@ const page = {
     {
       q: "Who can automate Simpro for an electrical contractor in NZ?",
       a: [
-        "Flow State does. Jordan Statham, a Flow State partner, owns Conduction Company. That business runs on Simpro, and he has been automating it for about 5 years. The write-up is [35 hours a week back](/case-studies/35-hours-a-week-back/). He has his AI pulling supplier pricing into his catalogue and building pre-builds.",
+        "Flow State does. Jordan Statham, co-founder of Flow State, owns Conduction Company. That business runs on Simpro, and he has been automating it for about 5 years. The write-up is [35 hours a week back](/case-studies/35-hours-a-week-back/). He has his AI pulling supplier pricing into his catalogue and building pre-builds.",
         "So what Flow State builds for Simpro is already running in his own electrical business, not in a paying client's.",
       ],
     },

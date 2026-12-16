@@ -89,19 +89,29 @@ export default function RootLayout({
             postalCode: "1061",
             addressCountry: "NZ",
           },
-          openingHours: "Mo-Fr 09:00-17:00",
+          openingHours: "Mo-Su 00:00-23:59",
           areaServed: [
             { "@type": "Country", name: "New Zealand" },
             { "@type": "City", name: "Auckland" },
           ],
-          founder: {
-            "@type": "Person",
-            "@id": `${site.url}/about/#ivan`,
-            name: "Ivan Barnett",
-            jobTitle: "Founder",
-            description: "Founder of Flow State. Spent four years in the trades, most recently as an electrical apprentice.",
-            sameAs: [ivanLinkedIn],
-          },
+          founder: [
+            {
+              "@type": "Person",
+              "@id": `${site.url}/about/#ivan`,
+              name: "Ivan Barnett",
+              jobTitle: "Co-founder",
+              description: "Co-founder of Flow State. Spent four years in the trades, most recently as an electrical apprentice.",
+              sameAs: [ivanLinkedIn],
+            },
+            {
+              "@type": "Person",
+              "@id": `${site.url}/jordan-statham/#person`,
+              name: "Jordan Statham",
+              jobTitle: "Co-founder",
+              description: "Co-founder of Flow State. Registered electrician and electrical inspector who runs his own Auckland electrical business.",
+              url: `${site.url}/jordan-statham/`,
+            },
+          ],
           knowsAbout: ["Fergus", "Simpro", "AroFlo", "ServiceM8", "Tradify", "Xero", "Claude", "ChatGPT", "AI automation for trades"],
           makesOffer: {
             "@type": "Offer",

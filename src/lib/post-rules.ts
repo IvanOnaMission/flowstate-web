@@ -76,12 +76,12 @@ export type Author = {
   photo?: { src: string; alt: string; width: number; height: number };
 };
 export const authors = {
-  ivan: { name: "Ivan Barnett", title: "Founder", url: "/about/" },
+  ivan: { name: "Ivan Barnett", title: "Co-founder", url: "/about/" },
   jordan: {
     name: "Jordan Statham",
-    title: "Partner, Business Strategy",
+    title: "Co-founder",
     url: "/jordan-statham/",
-    bio: "Jordan Statham is Partner, Business Strategy at Flow State. He is a registered electrician and electrical inspector who runs an Auckland electrical contracting business, and he built its office automations himself.",
+    bio: "Jordan Statham is a co-founder of Flow State. He is a registered electrician and electrical inspector who runs an Auckland electrical contracting business, and he built its office automations himself.",
     photo: { src: "/assets/team/jordan.jpg", alt: "Jordan Statham", width: 900, height: 1200 },
   },
 } as const satisfies Record<string, Author>;

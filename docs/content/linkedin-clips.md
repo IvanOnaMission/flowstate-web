@@ -2,7 +2,7 @@
 title: LinkedIn video clips, post texts and tracker
 purpose: Paste-ready post text for each of Jordan's clips, with sources, and one tracker row per clip
 read_when: posting a clip, checking which clips are ready, the monthly sweep
-updated: 2026-12-04
+updated: 2026-12-17
 audience: [Johan, Ivan, agents]
 status: draft
 stability: changing
@@ -12,7 +12,7 @@ supersedes: none
 
 Plan and triage: `docs/plans/2026-11-27-linkedin-clips-plan.md`. Video files live on Drive ("LinkedIn ready"), never in this repo. Build notes, transcripts and QA live in Johan's local `flowstate-clips` folder (`notes/qa.md`, `notes/interview-notes.md`).
 
-Rules for every post (D06, D34, D42, D43): "Flow State", two words. No "$" or "%", no "best", "leading" or "#1", no dashes, NZ spelling. Jordan is "Partner, Business Strategy at Flow State" (D46); his electrical business is his own, never "a client". Every line traces to a D-row below it. What Jordan says in the clip itself is covered by the clearance row D57 (settled 2026-11-30 for the eight picks only); the post text only repeats what a D-row backs.
+Rules for every post (D06, D34, D42, D43): "Flow State", two words. No "$" or "%", no "best", "leading" or "#1", no dashes, NZ spelling. Jordan is "co-founder of Flow State" (D84, replacing the title in D46); his electrical business is his own, never "a client". Every line traces to a D-row below it. What Jordan says in the clip itself is covered by the clearance row D57 (settled 2026-11-30 for the eight picks only); the post text only repeats what a D-row backs.
 
 Link format (as in `profile-copy-google-linkedin.md`):
 `https://flowstate.net.nz/<page>/?utm_source=linkedin&utm_medium=social&utm_campaign=li-post&utm_content=li-vNN`
