@@ -63,7 +63,7 @@ const post: Post = {
       q: "How much does ongoing maintenance on an AI automation really cost?",
       a: [
         "Very little, in AI spend. Flow State uses AI to write the code an automation runs on. Then it's tested, and tweaked until it works properly. Once it's set, it runs as ordinary code, not AI, so the ongoing AI cost is minimal.",
-        "The real maintenance cost is people's time. Now and then a piece of software the automation connects to gets an update, or its servers go down, and part of the automation stops working as it should. Someone has to go in and sort it out. That's labour, not AI.",
+        "The real maintenance cost is people's time. Now and then a piece of software the automation connects to gets an update, or its servers go down, and part of [the automation stops working as it should](/blog/when-automations-break-silently/). Someone has to go in and sort it out. That's labour, not AI.",
       ],
     },
     {

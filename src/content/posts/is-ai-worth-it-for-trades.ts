@@ -22,7 +22,7 @@ const post: Post = {
       q: "Is AI actually worth it for a small business?",
       a: [
         "The answer is unequivocally yes.",
-        "Small businesses can move faster with it than big ones, and in a trade business the owner's time is the most valuable thing there is. Flow State's view is that for a trade business, AI is absolutely key to getting that time back. The rest of this post is why, and how to check it on your own numbers.",
+        "Small businesses can move faster with it than big ones, and in a trade business [the owner's time is the most valuable thing there is](/business-value-calculator/). Flow State's view is that for a trade business, AI is absolutely key to getting that time back. The rest of this post is why, and how to check it on your own numbers.",
       ],
     },
     {
@@ -117,7 +117,7 @@ const post: Post = {
             "The physical work. A plumber still has to change the pipes. The robots that could do it are a way off yet.",
             "Experience. AI reasons well, but it can't replace someone with many years in the trade, and it shouldn't make the big decisions on its own.",
             "Checking itself. It's good at catching its own mistakes in the detail, but sometimes it can't zoom out far enough to see the core mistakes. Every system needs a person checking at the key points.",
-            "The licence. Licensed work stays with a licensed person. Software can draft the quote and keep the records, but it can't hold a licence, test an installation, or sign the certificate. The [Electrical Workers Registration Board](https://www.ewrb.govt.nz/about-us/news-and-notices/what-happens-if-i-cant-finish-a-job-how-can-i-certify-that-work/) and the [Plumbers, Gasfitters and Drainlayers Board](https://www.pgdb.co.nz/for-industry/self-certification/self-certify-work) set out who signs off the work.",
+            "The licence. Licensed work stays with a licensed person. Software can draft the quote and keep the records, but it can't hold a licence, test an installation, or [sign the certificate](/blog/ai-electrical-certificates-and-trade-paperwork/). The [Electrical Workers Registration Board](https://www.ewrb.govt.nz/about-us/news-and-notices/what-happens-if-i-cant-finish-a-job-how-can-i-certify-that-work/) and the [Plumbers, Gasfitters and Drainlayers Board](https://www.pgdb.co.nz/for-industry/self-certification/self-certify-work) set out who signs off the work.",
           ],
         },
         "And when AI gets something wrong, it's still your business's mistake.",

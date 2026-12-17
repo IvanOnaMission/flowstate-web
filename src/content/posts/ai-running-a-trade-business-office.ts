@@ -81,7 +81,7 @@ const post: Post = {
       a: [
         "Whatever eats the most time. In bigger businesses with estimators, that's usually quoting. Estimators are a big overhead, and you need years in the trade to price work well. So Flow State focuses on quoting first there, with augmentation that lets each estimator get far more quotes out.",
         "After that, it depends on where your overhead sits and what will make the biggest difference.",
-        "My own business went the same way. My time mattered most, so I started with quoting automations that sped me up. Once my tedious work was automated, I moved to the office. Now our office administrator has a lot more time for other work, and our estimator uses the same tools to get far more quotes out. Then it's the other staff's workflows. You can keep going. Start with the biggest impact, but everything you speed up makes a difference.",
+        "My own business went the same way. My time mattered most, so I started with [quoting automations](/ai-quoting-for-electricians/) that sped me up. Once my tedious work was automated, I moved to the office. Now our office administrator has a lot more time for other work, and our estimator uses the same tools to get far more quotes out. Then it's the other staff's workflows. You can keep going. Start with the biggest impact, but everything you speed up makes a difference.",
       ],
     },
     {
@@ -102,7 +102,7 @@ const post: Post = {
         "Bigger businesses get more back, because the systems scale. Automations for a one-person business help one person. The same kind of automations in a business with five admin staff help five times over, or more. So the return is much bigger for a larger business.",
         "Here's an example. Flow State set up an assistant for a one-person electrical business. It's AI sessions that start up on their own, connected to everything, and the owner just talks to it on the phone while they work, with headphones in.",
         "Say a work order comes in from a property manager. Normally, they'd sort it out at night, or type it into their job software on their phone between jobs. Now the assistant does it. It can load the job into [Fergus](/fergus-automation/), order the materials from the wholesaler by email and get them delivered to site, and schedule the job into a free gap in the day. It can load the tenant details so they know who to call on the way, text and email everyone that it's in hand, and move the job along on the property manager's online platform. It can handle scheduling and invoicing, and can tell them exactly when a job is booked in.",
-        "It's like having a full-time office administrator you can call and talk to. So yes, it's worth it for a one-person business. It comes down to how much you want to spend.",
+        "It's like having a full-time office administrator you can call and talk to. So yes, [it's worth it for a one-person business](/blog/is-ai-worth-it-for-trades/). It comes down to how much you want to spend.",
       ],
     },
     {

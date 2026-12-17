@@ -50,7 +50,7 @@ const post: Post = {
       a: [
         "For me, there was one real hurdle. It was setting up a central \"brain\": one place where all the information in my electrical business lives, connected to every piece of software we use. Once that was in place, Claude and the AI community taught me the rest.",
         "I've also made some huge mistakes along the way, and some were costly. All of these happened in my own electrical business.",
-        "A nightly backup failed silently for 54 days before we noticed. Now every check we run has to shout when it fails, not just when it works.",
+        "A nightly backup [failed silently](/blog/when-automations-break-silently/) for 54 days before we noticed. Now every check we run has to shout when it fails, not just when it works.",
         "One of our content systems was built inside someone else's account. When they cancelled their subscription, it died overnight. Now everything runs on accounts we own and control.",
         "The AI once built an automation for a problem that didn't exist, because my office manager was already handling it in their inbox. Now the first question is always \"how does this work get done today?\"",
         "And the AI's instinct is to write software for everything. A lot of jobs just need an AI to make a sensible judgement call, which is far simpler and breaks less.",
