@@ -95,13 +95,15 @@ export default function About() {
         <section className="shell pb-[clamp(3rem,6vw,5rem)]">
           <ol className="space-y-[clamp(2.5rem,5vw,4rem)]">
             {people.map((p, i) => (
-              <Reveal as="li" key={p.name} delay={i * 80}>
+              <Reveal as="li" key={p.name} delay={i * 80} className={i === 0 ? "reveal--now" : ""}>
                 <div className="grid items-start gap-8 border-t border-hair pt-[clamp(1.75rem,3vw,2.5rem)] md:grid-cols-[20rem_1fr] md:gap-14">
                   <div className="relative aspect-4/5 overflow-hidden bg-atlantic">
                     <Image
                       src={p.photo}
                       alt={p.alt}
                       fill
+                      loading={i === 0 ? "eager" : "lazy"}
+                      fetchPriority={i === 0 ? "high" : undefined}
                       sizes="(max-width: 768px) 100vw, 20rem"
                       className="object-cover"
                     />
@@ -291,15 +293,13 @@ export default function About() {
                   "It runs on your own accounts, so you own it. Flow State makes sure you understand how it all fits together, and which decisions still need a person's approval.",
                 ],
               ].map(([term, def], i) => (
-                <Reveal key={term} delay={i * 70}>
-                  <div className="grid gap-1 border-t border-hair py-5 sm:grid-cols-[17rem_1fr] sm:gap-6">
-                    <dt className="text-[1.0625rem] font-[750] tracking-[-0.015em] text-ink">
-                      {term}
-                    </dt>
-                    <dd className="max-w-[56ch] text-[1.0625rem] leading-relaxed text-mute">
-                      {def}
-                    </dd>
-                  </div>
+                <Reveal key={term} delay={i * 70} className="grid gap-1 border-t border-hair py-5 sm:grid-cols-[17rem_1fr] sm:gap-6">
+                  <dt className="text-[1.0625rem] font-[750] tracking-[-0.015em] text-ink">
+                    {term}
+                  </dt>
+                  <dd className="max-w-[56ch] text-[1.0625rem] leading-relaxed text-mute">
+                    {def}
+                  </dd>
                 </Reveal>
               ))}
             </dl>

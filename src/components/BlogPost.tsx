@@ -9,6 +9,7 @@ import { FreeQuizLink } from "@/components/JordanDifferentiator";
 import { callPromise, conductionCompany, site } from "@/lib/site";
 import { authors, plain, type Author, type Block, type Post } from "@/lib/post-rules";
 import { posts, postHref } from "@/lib/posts";
+import { srcSet } from "@/lib/image-loader";
 
 const fallbackImage = "/assets/hero/workshop-hook.jpg";
 const p = "mt-5 max-w-measure text-[1.0625rem] leading-relaxed text-mute";
@@ -63,7 +64,7 @@ function AuthorBox({ author }: { author: Author }) {
       <div className="mt-6 flex items-start gap-5">
         {author.photo && (
           // eslint-disable-next-line @next/next/no-img-element -- static export, images are unoptimized
-          <img className="h-28 w-24 shrink-0 rounded-lg object-cover sm:h-36 sm:w-28" src={author.photo.src} alt={author.photo.alt} width={author.photo.width} height={author.photo.height} />
+          <img className="h-28 w-24 shrink-0 rounded-lg object-cover sm:h-36 sm:w-28" src={author.photo.src} srcSet={srcSet(author.photo.src)} sizes="7rem" loading="lazy" alt={author.photo.alt} width={author.photo.width} height={author.photo.height} />
         )}
         <p className="max-w-[60ch] text-[1.0625rem] leading-relaxed text-mute">{author.bio}</p>
       </div>
@@ -139,7 +140,7 @@ export default function BlogPost({ post }: { post: Post }) {
           <p className="mt-6 max-w-measure border-l-4 border-atlantic pl-5 text-[1.125rem] font-semibold leading-relaxed text-ink"><Rich text={post.directAnswer} /></p>
           {post.image && (
             // eslint-disable-next-line @next/next/no-img-element -- static export, images are unoptimized
-            <img className="mt-10 w-full rounded-lg" src={post.image.src} alt={post.image.alt} width={post.image.width} height={post.image.height} />
+            <img className="mt-10 w-full rounded-lg" src={post.image.src} srcSet={srcSet(post.image.src)} sizes="(max-width: 767px) 100vw, 48rem" alt={post.image.alt} width={post.image.width} height={post.image.height} />
           )}
           {post.sections.map((s) => (
             <section key={s.q}>
