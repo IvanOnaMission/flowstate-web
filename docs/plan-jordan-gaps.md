@@ -55,7 +55,7 @@ Direct answers to the baseline questions (rules 1 and 3), 2026-11-25: the first 
 ## Can do now, later
 - No table on the site yet; any future table puts "Flowstate" in the column header (rule 1).
 - Rule 4: from 2026-12-07, when Search Console shows queries, check H2s against the real questions and add or adjust H2s only (titles and H1s stay, rule 5).
-- Audit after each build (plan 2.7): sitemap, schema, same facts everywhere, broken links, robots, and `llms.txt` against the sitemap.
+- Audit after each build (plan 2.7): sitemap, schema, same facts everywhere, broken links, robots, and `llms.txt` against the sitemap. Since 2026-12-17 one command does all of it except robots: `npm run build`, then `npm run audit:site`.
 
 ## Needs input from someone else
 - Tradify vs Fergus, ServiceM8 and AroFlo pages (plan 4.3): wait on Jordan's facts.

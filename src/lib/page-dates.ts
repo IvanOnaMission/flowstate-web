@@ -31,6 +31,7 @@ export const pageDates: Record<string, PageDate> = {
   "/case-studies/leck-electricals/": { published: "2026-12-06", modified: "2026-12-06" },
   "/ai-automation-cost/": { published: "2026-11-25", modified: "2026-12-07" },
   "/simpro-automation/": { published: "2026-11-25", modified: "2026-12-14" },
+  "/business-value-calculator/": { published: "2026-12-13", modified: "2026-12-14" },
   "/blog/chatgpt-privacy-act-nz-tradies/": { published: "2026-12-14", modified: "2026-12-14" },
   "/blog/ai-receptionist-when-it-gets-it-wrong/": { published: "2026-12-11", modified: "2026-12-11" },
   "/fergus-automation/": { published: "2026-11-25", modified: "2026-12-07" },

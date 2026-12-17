@@ -90,10 +90,13 @@ export default function SiteFooter() {
         </div>
       </div>
 
-      <div className="shell border-t border-hair py-6">
+      <div className="shell flex flex-wrap items-center justify-between gap-x-8 border-t border-hair py-4">
         <p className="text-small text-mute">
           &copy; {new Date().getFullYear()} {site.name}. Built in {site.city}.
         </p>
+        <Link href="/privacy/" className={`${footerLink} text-small`}>
+          Privacy
+        </Link>
       </div>
     </footer>
   );

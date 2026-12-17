@@ -4,7 +4,7 @@
 //
 // Usage (repo root): node scripts/score-after-run.mjs [folder]
 // Default folder: docs/plans/after-run-2026-12-21
-// Exit code 1 if any sheet is missing, short or has an invalid flowstate_named value.
+// Exit code 1 if any sheet is missing, short, repeats a row or has an invalid flowstate_named value.
 
 import { readFileSync, existsSync } from "node:fs";
 import { join } from "node:path";
@@ -50,14 +50,20 @@ export function score(folder) {
     const rows = parseCsv(readFileSync(f, "utf8"));
     if (rows.length !== PER_ENGINE) problems.push(`${e}: ${rows.length} rows, expected ${PER_ENGINE}`);
     let y = 0, nameOnly = 0, blank = 0, noAnswer = 0;
-    const qs = new Set();
+    const qs = new Set(), seen = new Set();
     for (const r of rows) {
+      const key = `${r.question} run ${r.run}`;
+      if (r.question && seen.has(key)) problems.push(`${e} ${key}: row appears twice`);
+      seen.add(key);
       const v = (r.flowstate_named || "").toLowerCase();
       if (!v) { blank++; continue; }
       if (!VALID.has(v)) { problems.push(`${e} ${r.question} run ${r.run}: "${r.flowstate_named}" is not y, name only or n`); continue; }
       if (v === "y") { y++; qs.add(r.question); }
       if (v === "name only") nameOnly++;
-      if (/no ai answer/i.test(r.note || "")) noAnswer++;
+      if (/no ai answer/i.test(r.note || "")) {
+        noAnswer++;
+        if (v !== "n") problems.push(`${e} ${r.question} run ${r.run}: "${v}" but the note says no AI answer`);
+      }
       if (v !== "n") named.push({ engine: e, question: r.question, run: r.run, value: v, note: r.note || "" });
       if (v === "y" && !r.note) problems.push(`${e} ${r.question} run ${r.run}: "y" with no link or deciding words in note`);
       for (const c of split(r.names_cited || "")) competitors.set(c, (competitors.get(c) || 0) + 1);
