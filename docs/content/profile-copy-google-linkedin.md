@@ -2,7 +2,7 @@
 title: Google and LinkedIn Profile Copy
 purpose: Paste-ready copy for the Google Business Profile and the LinkedIn company page, built from Ivan's answers (batch 1)
 read_when: editing the Google profile or LinkedIn page, writing their posts, replying to reviews
-updated: 2026-12-15
+updated: 2026-12-17
 status: Google profile fields pasted 2026-11-25 (categories, description (re-pasted 2026-12-15), website, LinkedIn link, services); Google posts gbp-01 and gbp-02 and all three review replies done; logo, cover and team photo added 2026-12-04; work screenshots not done
 owner: Johan
 ---
@@ -212,14 +212,14 @@ Photos must be real. No stock shots of tradies, and no screenshots with client d
 
 ## Review-request flow (item 13)
 
-1. In the profile manager, open "Ask for reviews" and copy the short review link.
+1. Use the review link: https://g.page/r/CXZkBmLKIPMzEAE/review (copied from the profile 2026-12-17; to check it, open the profile's Reviews page and click "Get more reviews").
 2. Send it by SMS to every client when their build is finished, from Ivan's phone, signed by Ivan.
 3. Ask every client, not only the happy ones, and never ask for a star rating (Google policy, Q8).
 4. One ask per client. Keep a short list of who was asked and when, so nobody is asked twice.
 
 Template:
 ```
-Hi [first name], Ivan from Flow State here. If you've got a minute, a Google review about working with us would help other tradies find us: [review link]. Thanks, Ivan
+Hi [first name], Ivan from Flow State here. If you've got a minute, an honest Google review about working with us would help other tradies find us: https://g.page/r/CXZkBmLKIPMzEAE/review Thanks, Ivan
 ```
 
 ---
