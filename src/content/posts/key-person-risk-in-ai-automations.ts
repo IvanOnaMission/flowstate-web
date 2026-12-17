@@ -236,6 +236,7 @@ const post: Post = {
   image: { src: "/assets/blog/key-person-risk-in-ai-automations/hero.jpg", alt: "Two people at a desk with three monitors, one watching closely as the other works through a system on screen", width: 1600, height: 1066 },
   claims: [
     "Every line of the post: Jordan's copy, docs/interviews/key-person-risk-in-ai-automations-answers-jordan.md (sent 2026-11-30), published as written except the D41 cuts below",
+    "Internal links added 2026-12-17 on existing words, for navigation only; the wording is unchanged",
     "Byline, title and author bio: D46",
     "Flow State claims (offer, positioning, team, how systems are built, client examples): Jordan as co-founder, D48 (settled by Ivan 2026-11-30); checked 2026-11-30 against decisions.md and Ivan's answers batch 1, no contradiction found",
     "Monthly retainer, upkeep and building more over time: D06, answers batch 1 Q1",

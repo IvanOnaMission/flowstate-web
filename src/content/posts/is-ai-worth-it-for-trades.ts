@@ -22,7 +22,7 @@ const post: Post = {
       q: "Is AI actually worth it for a small business?",
       a: [
         "The answer is unequivocally yes.",
-        "Small businesses can move faster with it than big ones, and in a trade business [the owner's time is the most valuable thing there is](/business-value-calculator/). Flow State's view is that for a trade business, AI is absolutely key to getting that time back. The rest of this post is why, and how to check it on your own numbers.",
+        "Small businesses can move faster with it than big ones, and in a trade business the owner's time is the most valuable thing there is. Flow State's view is that for a trade business, AI is absolutely key to getting that time back. The rest of this post is why, and how to check it on your own numbers.",
       ],
     },
     {
@@ -226,6 +226,7 @@ const post: Post = {
   },
   claims: [
     "Every line of the post: Jordan's copy, docs/interviews/is-ai-worth-it-for-a-trade-business-answers-jordan.md (sent 2026-12-02), published as written; only formatting changed: the opening lines (L24, L28 to L36) are one intro paragraph before the direct answer, since the template has one intro slot and the direct answer follows it; the direct answer (L26) loses its bold; the bold lead-ins of the two lists (L163 to L167, L245 to L248) are plain text, since the renderer has no bold; the Plumbers, Gasfitters and Drainlayers Board link (L167) points at the page its old URL redirects to (https://www.pgdb.co.nz/for-industry/self-certification/self-certify-work), checked 2026-12-02; cut for D41 (training is not standard): \"That's a learning stage, and Flow State trains you through it.\" (L123), flagged to Jordan; the slug is the brief's (docs/briefs/is-ai-worth-it-for-trades.md), since Jordan's (L3) has 8 words and the template allows 3 to 7; the schema blocks (L294 to L334) aren't pasted, as the page builds BlogPosting and FAQPage from the same data",
+    "Internal links added 2026-12-17 on existing words, for navigation only; the wording is unchanged",
     "Byline, title and author bio: D46 (the bio in the copy, L292, matches it word for word)",
     "Flow State claims (its views and advice, working out savings with a client, using the National AI Centre method on larger teams, the layers model, the provider questions): Jordan as co-founder, D48 (settled by Ivan 2026-11-30)",
     "Jordan's own business data (D45, D42: named as his own business, never a client): $20,000 a year cut from overheads over one weekend (L111); 55 to 60 hours a week at a screen down to 15 to 20, as at December 2026 (L99); up to five times faster at the computer (L64)",
