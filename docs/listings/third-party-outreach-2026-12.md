@@ -212,6 +212,25 @@ Ivan declined the affiliate arrangement (Slack DM, 2026-12-08). Their editor ask
 > Johan
 > Flow State
 
+## 6. Wisely roundup, one email (drafted 18 Dec, nothing sent)
+
+From action 8 of `docs/research/ai-answer-sources-2026-12.md`. ChatGPT retrieved Wisely's "10 AI Automation Companies NZ: An Auckland Guide" (wiselyglobal.tech/blog/ai-automation-companies-nz, dated 19 April 2026), and Perplexity cited it for P2. Read 18 Dec: ten firms, Wisely ranks itself first, and the rest are enterprise, customer-experience and SME providers. None builds for trades. The page has no inclusion criteria and no corrections route. The only contacts are the site's /contact form and team@wiselyglobal.tech in the footer. The odds are low, because Wisely is a competitor ranking itself. Send only on Johan's go, and only after agencies.nz (action 3) and the P2 pages (PR 268) are done, as the study ranks it.
+
+Levy Street isn't drafted again: it has had the 2 Dec email and the 9 Dec follow-up with no reply (log below). The aiagency.nz "compare" URL from the 26 Nov data now returns AI Agency NZ's own service page, so it's no longer a roundup to pitch.
+
+> Subject: A trades entry for your AI automation companies NZ guide
+>
+> Hi Wisely team,
+>
+> Your guide "10 AI Automation Companies NZ: An Auckland Guide" covers enterprise, customer-experience and SME providers, but none that builds for trade businesses. Flow State is an Auckland company that builds AI automation for New Zealand trade businesses, starting with electrical businesses. It connects to Fergus, Simpro and Xero, and the business approves anything a customer sees.
+>
+> If you update the guide, we'd be glad to be considered as a trades entry. The key facts are at https://flowstate.net.nz/about/.
+>
+> Johan
+> Flow State
+
+Sources: Auckland (Google profile copy); starting with electrical businesses (D59); Fergus, Simpro and Xero, approval by default (D25a, c, e, h, i). No price, no client names, no numbers.
+
 ## Log
 
 | date | target | what | by |
@@ -225,3 +244,4 @@ Ivan declined the affiliate arrangement (Slack DM, 2026-12-08). Their editor ask
 | 2026-12-09 | Levy Street | follow-up 1 (5a) sent from Johan's Gmail as a reply in the 2 Dec thread | Claude, Johan's go |
 | 2026-12-09 | Simpro | follow-up 2 (5b) not sent: neither the 26 Nov form confirmation nor the 2 Dec chaser is in Johan's Gmail, so there is no thread or partner-team address to reply to | Claude |
 | 2026-12-10 | agencies.nz | listing live at https://agencies.nz/agencies/flow-state (title "Flow State, Auckland AI Agency", links flowstate.net.nz); checked with a page fetch | Claude |
+| 2026-12-18 | Wisely | roundup email drafted (section 6), nothing sent; Johan's Gmail checked since 14 Dec: no reply from Levy Street, TradeFlow, Fergus or Simpro, only GoodFirms marketing mail | Claude |
