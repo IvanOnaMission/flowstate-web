@@ -24,8 +24,8 @@ Posting stopped after gbp-02 (about 8 Dec); gbp-03 to gbp-10 never went up, and 
 | id | date | from |
 |---|---|---|
 | gbp-03 (follow-up) | Tue 15 Dec: posted 2026-12-15 by Claude in Chrome, no photo (the photo picker was out of reach) | `profile-copy-google-linkedin.md` |
-| gbp-11 (Fergus API) | Wed 16 Dec | this file |
-| gbp-12 (job software) | Fri 18 Dec | this file |
+| gbp-11 (Fergus API) | Wed 16 Dec: posted late, 2026-12-18 by Claude in Chrome on Johan's go, with its photo and Learn more link; published at once | this file |
+| gbp-12 (job software) | Fri 18 Dec: posted 2026-12-18 by Claude in Chrome on Johan's go, with its photo and Learn more link; pending Google review when last checked | this file |
 | gbp-13 (Simpro AI) | Mon 21 Dec | this file |
 | gbp-14 (learn AI, no coding) | Wed 23 Dec | this file |
 | gbp-15 (AI costs a month) | Thu 24 Dec | this file |
