@@ -3,7 +3,7 @@ import { mkdtempSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import test from "node:test";
-import { score } from "./score-after-run.mjs";
+import { compare, score } from "./score-after-run.mjs";
 
 const ENGINES = ["chatgpt", "gemini", "google-ai-overviews", "perplexity", "claude", "bing-ai-answer"];
 
@@ -49,4 +49,14 @@ test("reports a y where the note says there was no AI answer", (t) => {
 test("reports a sheet saved with semicolons", (t) => {
   const r = run(t, [], onClaude((rows) => rows.map((x) => x.replaceAll(",", ";"))));
   assert.deepEqual(r.problems, ["claude: 60 rows with flowstate_named blank"]);
+});
+
+test("before and after: baseline per engine, and competitors kept, gone and new", (t) => {
+  const r = run(t, [2], onClaude((rows) => rows.map((x, i) => (i === 1 ? x.replace('"Ez-AI; Wisely"', '"EZ AI; NewCo"') : x))));
+  const c = compare(r);
+  assert.deepEqual(c.engines[0], { e: "chatgpt", yBefore: 0, yAfter: 2, nameOnlyBefore: 0, nameOnlyAfter: 0 });
+  assert.equal(c.engines[1].nameOnlyBefore, 4);
+  assert.ok(c.kept.includes("Ez-AI (360)"));
+  assert.ok(c.gone.includes("Sophiie"));
+  assert.deepEqual(c.fresh, ["NewCo (1)"]);
 });

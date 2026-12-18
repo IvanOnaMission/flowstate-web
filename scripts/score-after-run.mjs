@@ -81,6 +81,26 @@ export function score(folder) {
   return { problems, perEngine, total, enginesWithY, pass: total >= PASS_CHECKS && enginesWithY >= PASS_ENGINES, competitors, sourceHosts, ourPages, named };
 }
 
+// Baseline 2026-11-23/24 (docs/baseline/README.md): per-check rows kept only for Gemini,
+// so the comparison is per engine and by competitor name, not per question.
+export const BASELINE = {
+  y: { chatgpt: 0, gemini: 0, "google-ai-overviews": 0, perplexity: 0, claude: 0, "bing-ai-answer": 0 },
+  nameOnly: { chatgpt: 0, gemini: 4, "google-ai-overviews": 0, perplexity: 0, claude: 0, "bing-ai-answer": 0 },
+  competitors: ["Automate AI", "Stride AI", "Ez-AI", "Sophiie", "TradieCall", "Talkify", "Wisely", "Hyper Digital", "e2e Ltd", "Torque AI", "Fylo", "H3llo", "FirstVoice"],
+};
+
+const norm = (n) => n.toLowerCase().replace(/[^a-z0-9]/g, "");
+export function compare(r, base = BASELINE) {
+  const engines = r.perEngine.map((p) => ({ e: p.e, yBefore: base.y[p.e] ?? 0, yAfter: p.y, nameOnlyBefore: base.nameOnly[p.e] ?? 0, nameOnlyAfter: p.nameOnly }));
+  const after = new Map(); // spellings like "Ez-AI" and "EZ AI" count as one name
+  for (const [c, n] of r.competitors) { const k = norm(c), was = after.get(k); after.set(k, [was ? was[0] : c, (was ? was[1] : 0) + n]); }
+  const kept = [], gone = [];
+  for (const c of base.competitors) (after.has(norm(c)) ? kept.push(`${c} (${after.get(norm(c))[1]})`) : gone.push(c));
+  const baseSet = new Set(base.competitors.map(norm));
+  const fresh = top(new Map([...after].filter(([k]) => !baseSet.has(k)).map(([, v]) => v)), 1e9).map(([c, n]) => `${c} (${n})`);
+  return { engines, kept, gone, fresh };
+}
+
 const top = (m, n) => [...m].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).slice(0, n);
 
 function report(r) {
@@ -89,6 +109,14 @@ function report(r) {
   out.push(`Flow State named (\`y\`, D23) in **${r.total} of ${ENGINES.length * PER_ENGINE}** checks, on **${r.enginesWithY} of ${ENGINES.length}** engines. Pass needs ${PASS_CHECKS} checks on ${PASS_ENGINES} engines: **${r.pass ? "pass" : "not met"}**. Baseline: 0 of 360, plus 4 name only on Gemini.`, "");
   out.push("| engine | rows | named (y) | name only | no AI answer | questions with y |", "|---|---|---|---|---|---|");
   for (const p of r.perEngine) out.push(`| ${p.e} | ${p.rows} | ${p.y} | ${p.nameOnly} | ${p.noAnswer} | ${p.questions.join(", ") || "none"} |`);
+  const c = compare(r);
+  out.push("", "## Before and after (D32 reading 1)", "", "Baseline 23-24 Nov 2026. Per-check rows were kept only for Gemini, so this compares per engine, not per question. It never changes pass or fail.", "");
+  out.push("| engine | named (y) before | named (y) after | name only before | name only after |", "|---|---|---|---|---|");
+  for (const x of c.engines) out.push(`| ${x.e} | ${x.yBefore} | ${x.yAfter} | ${x.nameOnlyBefore} | ${x.nameOnlyAfter} |`);
+  out.push("", `Baseline competitors named again (count in this run): ${c.kept.join(", ") || "none"}.`, "");
+  out.push(`Baseline competitors not named this run: ${c.gone.join(", ") || "none"}.`, "");
+  out.push(`Names not in the baseline list: ${c.fresh.join(", ") || "none"}.`, "");
+  out.push("D32 reading 2 (Bing Webmaster Tools AI Performance, Copilot citations, against 0 over 3 months on 7 Dec): fill in by hand.");
   out.push("", "## Flow State pages cited", "");
   out.push(r.ourPages.size ? top(r.ourPages, 50).map(([u, n]) => `- ${u}: ${n}`).join("\n") : "None.");
   out.push("", "## Checks that named Flow State", "");
