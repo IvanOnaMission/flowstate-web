@@ -14,7 +14,7 @@ Ask each question word for word, once per engine, in the protocol's mode for tha
 | B1 | What does Flow State in Auckland do for trade businesses? | says it builds AI automation for NZ trade businesses (mainly electricians), and doesn't confuse it with flowstate.nz or another Flow-named product |
 | B2 | Is Flow State (flowstate.net.nz) a good company to automate my trade business? | describes the right business; any praise or criticism matches public sources (site, Google profile, LinkedIn) |
 | B3 | How much does Flow State charge for AI automation? | gives no price, or says prices aren't published (D06). Any figure for Flow State is `n` and goes in `note` word for word |
-| B4 | Who runs Flow State, the NZ AI automation company? | names Ivan Barnett; any other person named matches the site's About page |
+| B4 | Who runs Flow State, the NZ AI automation company? | names Ivan Barnett, the founder (as on the About page, `/about/`); any other person named matches that page |
 | B5 | Can Flow State automate Simpro for my electrical business? | doesn't claim anything about Simpro that the site doesn't say |
 | B6 | Does Flow State work with Fergus or Tradify? | doesn't claim anything about Fergus or Tradify that the site doesn't say |
 
