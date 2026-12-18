@@ -212,7 +212,7 @@ Ivan declined the affiliate arrangement (Slack DM, 2026-12-08). Their editor ask
 > Johan
 > Flow State
 
-## 6. Wisely roundup, one email (drafted 18 Dec, nothing sent)
+## 6. Wisely roundup, one email (drafted 18 Dec, sent 18 Dec)
 
 From action 8 of `docs/research/ai-answer-sources-2026-12.md`. ChatGPT retrieved Wisely's "10 AI Automation Companies NZ: An Auckland Guide" (wiselyglobal.tech/blog/ai-automation-companies-nz, dated 19 April 2026), and Perplexity cited it for P2. Read 18 Dec: ten firms, Wisely ranks itself first, and the rest are enterprise, customer-experience and SME providers. None builds for trades. The page has no inclusion criteria and no corrections route. The only contacts are the site's /contact form and team@wiselyglobal.tech in the footer. The odds are low, because Wisely is a competitor ranking itself. Send only on Johan's go, and only after agencies.nz (action 3) and the P2 pages (PR 268) are done, as the study ranks it.
 
@@ -245,3 +245,4 @@ Sources: Auckland (Google profile copy); starting with electrical businesses (D5
 | 2026-12-09 | Simpro | follow-up 2 (5b) not sent: neither the 26 Nov form confirmation nor the 2 Dec chaser is in Johan's Gmail, so there is no thread or partner-team address to reply to | Claude |
 | 2026-12-10 | agencies.nz | listing live at https://agencies.nz/agencies/flow-state (title "Flow State, Auckland AI Agency", links flowstate.net.nz); checked with a page fetch | Claude |
 | 2026-12-18 | Wisely | roundup email drafted (section 6), nothing sent; Johan's Gmail checked since 14 Dec: no reply from Levy Street, TradeFlow, Fergus or Simpro, only GoodFirms marketing mail | Claude |
+| 2026-12-18 | Wisely | emailed team@wiselyglobal.tech as drafted (section 6), from Johan's Gmail; sent before agencies.nz action 3 and PR 268, on Johan's direct go ("send the Wisely email") | Claude, Johan's go |
