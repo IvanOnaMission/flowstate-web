@@ -20,7 +20,7 @@ In:
 - Site lines Ivan has cleared (D51, D54, D55).
 - Google Business Profile and LinkedIn page fixes (`docs/audits/`, `docs/content/profile-copy-google-linkedin.md`), paced as D31 proposes.
 - Bing and Google indexing for every sitemap URL; third-party listings and pitches (`docs/research/`, `docs/listings/`).
-- The 2026-12-21 "after" run, repeating `docs/baseline/protocol.md` exactly (D37; D33, proposed, adds an optional separate brand set).
+- The 2026-12-21 "after" run, repeating `docs/baseline/protocol.md` exactly (D37; D33 adds a separate brand set of 36 checks on 22 or 23 Dec, reported apart).
 
 Out: what the brief lists under "Outside this brief"; plumbing and HVAC pages (D52); prices.
 
@@ -39,4 +39,4 @@ Releases go out on the Monday Weekly release (D47).
 
 ## Success threshold
 
-Flow State named in at least 30 of 360 checks, on at least 3 of 6 engines, counting "named" as D23 defines it (D17). D32 (revisit that threshold before the run) is open; until it's settled, D17 stands.
+Flow State named in at least 30 of 360 checks, on at least 3 of 6 engines, counting "named" as D23 defines it (D17). D32 (settled 2026-12-18) keeps that threshold and adds two readings reported beside it: checks named and name only per engine, and Bing Copilot citations. They never change pass or fail.
