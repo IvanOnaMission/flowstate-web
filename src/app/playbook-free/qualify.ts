@@ -5,12 +5,13 @@
  * Nurture (playbook and video only, no booking button) when ANY rule matches.
  * "I'm too stressed to think about growing" is a good lead: it is not listed.
  */
-import { GROWTH_HAPPY, INVEST_NO, PRIORITY_LOOKING, ROLE_MANAGER, ROLE_OTHER, ROLE_OWNER, TURNOVER_UNDER } from "./questions.ts";
+import { GROWTH_HAPPY, INVEST_NO, INVEST_UNDER_2K, PRIORITY_LOOKING, ROLE_MANAGER, ROLE_OTHER, ROLE_OWNER, TURNOVER_UNDER } from "./questions.ts";
 
 export const NURTURE = {
   roles: [ROLE_MANAGER, ROLE_OTHER],
   turnover: [TURNOVER_UNDER],
-  invest: [INVEST_NO],
+  /** "No" is the old disqualifying answer, kept for in-flight quizzes. */
+  invest: [INVEST_UNDER_2K, INVEST_NO],
   /** Both have to be true. Either one on its own still qualifies. */
   lookingAndSettled: {
     priority: PRIORITY_LOOKING,

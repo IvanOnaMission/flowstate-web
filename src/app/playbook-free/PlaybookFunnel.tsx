@@ -23,7 +23,7 @@ import duo from "../essentials/duo.module.css";
 import { useQuizSound } from "../essentials/duo";
 import SoundButton from "../essentials/SoundButton";
 import MorphSubmit from "../essentials/MorphSubmit";
-import { questions } from "./questions";
+import { PRICE_TALK_FLAG, needsPriceTalk, questions } from "./questions";
 import { fitLabel, isMetaQualified, isQualified } from "./qualify";
 import { ANSWERS_FORM, CALENDLY, CAMPAIGN, COURSE_PATH, FORM_NAME, OFFER, VIDEO, VIDEO_POSTER, WORKBOOK_PDF } from "./playbook";
 import page from "./playbook.module.css";
@@ -200,6 +200,7 @@ export default function PlaybookFunnel() {
       ...d,
       ...given,
       fit: fitLabel(given, complete),
+      price_flag: needsPriceTalk(given.invest) ? PRICE_TALK_FLAG : "",
       fbclid: click.fbclid || "",
       fbc: click.fbc || "",
       fbp: click.fbp || "",

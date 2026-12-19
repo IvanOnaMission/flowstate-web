@@ -1,6 +1,6 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
-import {EXTRA, HEADLINE, OFFER, isMetaQualifiedLead, playbookAnswers, playbookCustomerType, qualifiedEventId, workbookTag} from './playbook.mjs';
+import {EXTRA, HEADLINE, INVEST_2K_5K, OFFER, PRICE_TALK_FLAG, isMetaQualifiedLead, needsPriceTalk, playbookAnswers, playbookCustomerType, qualifiedEventId, workbookTag} from './playbook.mjs';
 import {formLeadMessage} from './messages.mjs';
 import {holdLead, updateHeldLead} from './pending.mjs';
 
@@ -19,6 +19,31 @@ test('playbook answers keep the question order and skip blanks', () => {
     {question: 'Role', answer: 'Owner or director'},
   ]);
   assert.deepEqual(playbookAnswers({}), []);
+});
+
+test('investment ranges flow through, and $2,000 – $5,000 flags price expectations', () => {
+  assert.equal(needsPriceTalk(INVEST_2K_5K), true);
+  assert.equal(needsPriceTalk('Less than $2,000'), false);
+  assert.equal(needsPriceTalk('$5,000 – $10,000'), false);
+  assert.deepEqual(playbookAnswers({invest: 'Less than $2,000', fit: 'Playbook only'}), [
+    {question: 'Investment', answer: 'Less than $2,000'},
+    {question: 'Fit', answer: 'Playbook only'},
+  ]);
+  assert.deepEqual(playbookAnswers({invest: INVEST_2K_5K, fit: 'Qualified for the audit'}), [
+    {question: 'Investment', answer: INVEST_2K_5K},
+    {question: 'Fit', answer: 'Qualified for the audit'},
+    {question: 'Price expectations', answer: PRICE_TALK_FLAG},
+  ]);
+  for (const invest of ['$5,000 – $10,000', '$10,000 – $20,000', '$20,000+']) {
+    assert.deepEqual(playbookAnswers({invest, fit: 'Qualified for the audit'}), [
+      {question: 'Investment', answer: invest},
+      {question: 'Fit', answer: 'Qualified for the audit'},
+    ]);
+  }
+  assert.deepEqual(playbookAnswers({invest: 'Yes', fit: 'Qualified for the audit'}), [
+    {question: 'Investment', answer: 'Yes'},
+    {question: 'Fit', answer: 'Qualified for the audit'},
+  ]);
 });
 
 test('QualifiedLead id is kept only for an owner with 3 or more admin staff', () => {
@@ -67,12 +92,12 @@ test('the held alert picks up the quiz and shows the playbook line', async () =>
   const lead = {email: 'Jane@Example.com', name: 'Jane', phone: '021 123 4567', offer: OFFER, extra: EXTRA, headline: HEADLINE};
   await holdLead(lead, s);
   const heldAt = s.m.get('jane@example.com').heldAt;
-  assert.equal(await updateHeldLead({email: 'jane@example.com'}, {quiz: [{question: 'Role', answer: 'Owner or director'}, {question: 'Fit', answer: 'Qualified for the audit'}]}, s), true);
+  assert.equal(await updateHeldLead({email: 'jane@example.com'}, {quiz: playbookAnswers({role: 'Owner or director', invest: INVEST_2K_5K, fit: 'Qualified for the audit'})}, s), true);
   const held = s.m.get('jane@example.com');
   assert.equal(held.heldAt, heldAt);
   const text = formLeadMessage(held);
   assert.match(text, /^New playbook lead/);
   assert.match(text, /Building Your Best Employee Playbook/);
-  assert.match(text, /QUIZ\nRole: Owner or director\nFit: Qualified for the audit/);
+  assert.match(text, /QUIZ\nRole: Owner or director\nInvestment: \$2,000 – \$5,000\nFit: Qualified for the audit\nPrice expectations: Handle price expectations early on the call/);
   assert.equal(await updateHeldLead({email: 'nobody@example.com'}, {quiz: []}, s), false);
 });
