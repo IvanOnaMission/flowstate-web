@@ -7,8 +7,11 @@
 //
 // Kit: these signups are tagged with KIT_TAG_WORKBOOK_LEAD only. That tag starts the
 // workbook email in Kit. They are not given the shared makeover lead tag.
-// Role and trade strings match src/app/playbook-free/questions.ts.
 import {clean} from './messages.mjs';
+
+// Role, trade and investment strings match src/app/playbook-free/questions.ts.
+export const INVEST_2K_5K = '$2,000 – $5,000';
+export const PRICE_TALK_FLAG = 'Handle price expectations early on the call';
 
 export const OFFER = 'Best Employee Playbook';
 export const FORM = 'playbook-free';
@@ -34,15 +37,23 @@ export const QUIZ_FIELDS = [
   ['time_sink', 'Biggest admin time'],
   ['growth', 'Where they are at'],
   ['priority', 'Admin priority'],
-  ['invest', 'Ready to invest'],
+  ['invest', 'Investment'],
   ['fit', 'Fit'],
 ];
+
+export function needsPriceTalk(invest) {
+  return clean(invest) === INVEST_2K_5K;
+}
 
 export function playbookAnswers(data = {}) {
   const answers = [];
   for (const [key, question] of QUIZ_FIELDS) {
     const answer = clean(data[key]);
     if (answer) answers.push({question, answer});
+  }
+  // $2,000 – $5,000 still qualifies, but Ivan needs to set price expectations on the call.
+  if (needsPriceTalk(data.invest) || clean(data.price_flag) === PRICE_TALK_FLAG) {
+    answers.push({question: 'Price expectations', answer: PRICE_TALK_FLAG});
   }
   return answers;
 }
