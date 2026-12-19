@@ -4,7 +4,8 @@ import type { Post } from "@/lib/post-rules";
  * Jordan's first post, as he wrote it (docs/interviews/ai-receptionist-for-tradies-answers-jordan.md).
  * Canonical URL is /ai-receptionist-for-tradies/ (the URL Search Console ranks higher).
  * /blog/ai-receptionist-for-tradies/ 301s there. Title, one H2 and one FAQ
- * add the "answering service" wording; the body stays Jordan's.
+ * add the "answering service" wording; the body stays Jordan's. The "take the call, draft
+ * the quote and book the job" section was added 2026-12-16 from recorded answers (see claims).
  */
 const post: Post = {
   slug: "ai-receptionist-for-tradies",
@@ -16,7 +17,7 @@ const post: Post = {
   card: "An honest look at AI receptionists for trade businesses: where they help, where callers hang up, and why people still want people.",
   author: "jordan",
   published: "2026-11-27",
-  updated: "2026-12-07",
+  updated: "2026-12-16",
   intro:
     "If you're a tradie on the tools, you've probably had an AI receptionist pitched to you. I run one in my own electrical business, and Flow State has set them up for clients, though they aren't the core of what Flow State sells. The examples here come from electrical work, because that's my trade, but the problem of missing calls while you're on the tools is common to any trade. This is an honest take, including the parts the sellers leave out.",
   directAnswer:
@@ -127,6 +128,13 @@ const post: Post = {
         "That's a good way to run it. And when you're back at your desk, you can switch the AI off.",
       ],
     },
+    {
+      q: "Can AI take the call, draft the quote and book the job?",
+      a: [
+        "It can do most of the work, with a person checking. The AI takes the caller's details, then you or the office call back and book the job. It can draft the quote from your price list and job notes, and you approve it before it goes to the client.",
+        "Flow State is based in Auckland and works with trade businesses anywhere in New Zealand. If your business is in Auckland, see [how Flow State sets up calls, quotes and bookings for Auckland electrical businesses](/ai-automation-auckland/).",
+      ],
+    },
   ],
   inShort:
     "An AI receptionist is worth having for email and web enquiries. On the phone, use it as a better voicemail for the calls you genuinely can't take, and nothing more. For most small and medium trade businesses in New Zealand, Flow State's view is that going deeper isn't worth the time or the risk. The real gains are in the background work: the data entry, the paperwork, and the tasks nobody wants to do. That frees you up for the part a machine can't do, which is talking to your clients.",
@@ -166,6 +174,7 @@ const post: Post = {
   image: { src: "/assets/blog/ai-receptionist-for-tradies/hero.jpg", alt: "A tradie in a hard hat and hi-vis vest working on a box mounted to a fence post on site", width: 1600, height: 1304 },
   claims: [
     "Body of the post: Jordan's copy, docs/interviews/ai-receptionist-for-tradies-answers-jordan.md (sent 2026-11-27), published as written. On 2026-12-07 the H1, one new H2 and one new FAQ were added so the page says answering service for tradies and electricians. Those three lines restate Jordan's existing limit (take the details, a person calls back) and add no new result",
+    "Section \"Can AI take the call, draft the quote and book the job?\" (added 2026-12-16, not Jordan's words): Ivan's answers Q5 and Q6, D25(a), (c) and (k); Auckland base as on /ai-automation-auckland/; whole of New Zealand, D28. No new result",
     "Byline, title \"Partner, Business Strategy\" and the author bio (registered electrician, electrical inspector, runs an Auckland electrical contracting business, built its office automations): Jordan's own statement, D46",
     "Client lines (Flow State has set receptionists up for clients; seen clients get bad reviews; most it sets up sit inside an internet phone system; the Northland heat pump business): Jordan's copy, D46",
     "87%: Gartner survey of 3,566 customers, July 2026, linked inline; third-party research figure, D45",
