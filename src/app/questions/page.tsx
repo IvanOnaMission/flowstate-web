@@ -102,7 +102,7 @@ export default function QuestionsPage() {
         <article className="max-w-[52rem]">
           <h1 className="h-hero max-w-[24ch] text-ink">{title}</h1>
           <p className="mt-6 max-w-measure text-[1.0625rem] font-semibold leading-relaxed text-ink">{site.entity}</p>
-          <p className="mt-4 max-w-measure text-[1.0625rem] leading-relaxed text-mute">Answers from Ivan Barnett, Flow State&apos;s founder, to the questions trade business owners ask most. Each one links to a page with the full answer.</p>
+          <p className="mt-4 max-w-measure text-[1.0625rem] leading-relaxed text-mute">Answers from Ivan Barnett, co-founder of Flow State, to the questions trade business owners ask most. Each one links to a page with the full answer.</p>
           {groups.map((g) => (
             <section key={g.title}>
               <Reveal as="h2" variant="wipe" className="h-sec mt-14 border-t border-hair pt-9 text-ink">{g.title}</Reveal>

@@ -6,14 +6,14 @@ import CallButton from "@/components/CallButton";
 import Reveal from "@/components/Reveal";
 import StructuredData from "@/components/StructuredData";
 import JordanDifferentiator from "@/components/JordanDifferentiator";
-import { callPromise, site, webProfiles } from "@/lib/site";
+import { callPromise, keyFacts, site, webProfiles } from "@/lib/site";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/about/" },
   openGraph: { url: "/about/", images: ["/assets/hero/workshop-hook.jpg"] },
   title: "Who you'd be working with",
   description:
-    "Ivan Barnett builds the systems. Jordan Statham, a Flow State partner, owns Conduction Company. Flow State is an Auckland AI partner for New Zealand trade businesses.",
+    "Ivan Barnett builds the systems. Co-founder Jordan Statham owns Conduction Company. Flow State is an Auckland AI partner for New Zealand trade businesses.",
 };
 
 /**
@@ -21,16 +21,16 @@ export const metadata: Metadata = {
  * words. They are the strongest proof this business has while there are no
  * case studies, so they survive the rebuild unchanged.
  *
- * Jordan's role label is "Partner, Business Strategy": Ivan approved it on
- * 2026-11-27 with Jordan's blog byline (D46). Keep the two the same.
+ * Ivan and Jordan are both "Co-founder" (Ivan, 2026-12-17, D84). Keep these
+ * the same as their blog bylines in src/lib/post-rules.ts.
  */
 const people = [
   {
     n: "01",
-    role: "Founder",
+    role: "Co-founder",
     name: "Ivan",
     photo: "/assets/team/ivan.jpg",
-    alt: "Ivan Barnett, founder of Flow State",
+    alt: "Ivan Barnett, co-founder of Flow State",
     paras: [
       "I spent four years in the trades, most recently as an electrical apprentice. I've been on the tools and on the jobs, so I've seen up close how much time a trade business loses to everything that isn't the actual work.",
       "I'm 20. I grew up with this stuff (AI, automation, the internet). It's second nature to me, not something I crammed for a course. So you're not paying me to figure it out. You're getting someone who already lives in these tools, moves fast, and has everything to prove.",
@@ -39,10 +39,10 @@ const people = [
   },
   {
     n: "02",
-    role: "Partner, Business Strategy",
+    role: "Co-founder",
     name: "Jordan",
     photo: "/assets/team/jordan.jpg",
-    alt: "Jordan, partner, business strategy at Flow State",
+    alt: "Jordan Statham, co-founder of Flow State",
     paras: [
       "Jordan brings the good looks, the beard, and, more usefully, five years of automating his own electrical business. His actual thing is systems: building trade businesses that run efficiently without the owner having to touch everything.",
       "He's found and fixed the leaks in his own operation, so he knows exactly where the time and money go in yours. He brings the business strategy and the trades know-how.",
@@ -145,23 +145,23 @@ export default function About() {
             <h2 className="h-sec max-w-[24ch] text-ink">Flow State facts</h2>
             <dl className="mt-6 grid gap-x-10 gap-y-5 sm:grid-cols-2">
               {[
+                ...keyFacts,
                 ["Trading name", "Flow State"],
                 ["Legal name", "Barnett Digital Limited"],
                 ["NZBN", "9429053542113"],
                 ["Address", "8A Rowe Street, Onehunga, Auckland 1061"],
-                ["Hours", "Mon to Fri, 9am to 5pm"],
+                ["Hours", "Open 24 hours, 7 days"],
                 ["Phone", site.phone],
                 ["Email", site.email],
-                ["Founder", "Ivan Barnett"],
-                ["Partner", "Jordan Statham"],
+                ["Co-founders", "Ivan Barnett and Jordan Statham"],
               ].map(([label, value]) => (
                 <div key={label}>
                   <dt className="text-sm font-bold text-ink">{label}</dt>
                   <dd className="mt-1 text-[1.0625rem] leading-relaxed text-mute">
                     {label === "Phone" ? <a className="text-atlantic underline underline-offset-4" href={site.phoneHref}>{value}</a> : null}
                     {label === "Email" ? <a className="text-atlantic underline underline-offset-4" href={`mailto:${site.email}`}>{value}</a> : null}
-                    {label === "Partner" ? <Link className="text-atlantic underline underline-offset-4" href="/jordan-statham/">{value}</Link> : null}
-                    {label !== "Phone" && label !== "Email" && label !== "Partner" ? value : null}
+                    {label === "Co-founders" ? <>Ivan Barnett and <Link className="text-atlantic underline underline-offset-4" href="/jordan-statham/">Jordan Statham</Link></> : null}
+                    {label !== "Phone" && label !== "Email" && label !== "Co-founders" ? value : null}
                   </dd>
                 </div>
               ))}
