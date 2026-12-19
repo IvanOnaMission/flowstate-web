@@ -8,6 +8,7 @@ export const pageDates: Record<string, PageDate> = {
   "/about/": { published: "2026-08-14", modified: "2026-12-14" },
   "/contact/": { published: "2026-08-14", modified: "2026-12-03" },
   "/contact/thanks/": { published: "2026-08-14", modified: "2026-12-03" },
+  "/business-value-calculator/": { published: "2026-12-13", modified: "2026-12-14" },
   "/privacy/": { published: "2026-10-12", modified: "2026-11-26" },
   "/ai-for-electricians/": { published: "2026-09-07", modified: "2026-12-07" },
   "/ai-quoting-for-electricians/": { published: "2026-09-07", modified: "2026-12-03" },
