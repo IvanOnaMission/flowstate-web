@@ -43,7 +43,7 @@ node scripts/score-after-run.mjs [folder with the six filled sheets]
 It checks every sheet first (60 rows, `flowstate_named` only `y`, `name only` or `n`, a note on every `y`) and lists any problem at the top, with exit code 1. Then it prints the D17 result, a per-engine table, the Flow State pages cited, every check that named Flow State, and the competitors and source sites named most. Its **Before and after** section is reading 1 above: named and name only per engine against the baseline, and which of the baseline's 13 competitors were named again, which weren't, and which names are new. Paste the tables into `docs/sweeps/2026-12-21-after-run.md` (a fill-in copy is already there, with the baseline numbers). It reads quoted CSV fields, so commas in `note` or `sources` are safe (the old `cut -d,` count was not).
 
 ## Same day
-The Weekly release runs at 9:17 NZDT (backup 12:17), likely mid-run. It only adds one sentence with two internal links to the Auckland page's "How do I get started?" answer (checked 19 Dec), so the run carries on; note the time it went live in the results note.
+The Weekly release runs at 9:17 NZDT (backup 12:17), likely mid-run. As of 20 Dec it publishes Jordan's post `/blog/keep-your-data-safe-while-using-ai/` (PR 289), changes the noindex `/playbook-free/` quiz (PR 290) and adds one sentence with two internal links to the Auckland page. Engines won't have crawled a new post within hours, so the run carries on; note the time it went live in the results note.
 
 - Bing Webmaster Tools, AI Performance: Copilot citations (before: 0 over 3 months, 7 Dec).
 - Remind Johan to read "How did you hear about us?" in Netlify Forms (D35).
