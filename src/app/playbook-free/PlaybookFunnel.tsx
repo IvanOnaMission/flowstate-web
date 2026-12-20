@@ -24,7 +24,7 @@ import { useQuizSound } from "../essentials/duo";
 import SoundButton from "../essentials/SoundButton";
 import MorphSubmit from "../essentials/MorphSubmit";
 import { questions } from "./questions";
-import { fitLabel, isMetaQualified, isQualified } from "./qualify";
+import { fitLabel, hidesVsl, isMetaQualified, isQualified } from "./qualify";
 import { ANSWERS_FORM, CALENDLY, CAMPAIGN, COURSE_PATH, FORM_NAME, OFFER, VIDEO, VIDEO_POSTER, WORKBOOK_PDF } from "./playbook";
 import page from "./playbook.module.css";
 
@@ -296,8 +296,9 @@ export default function PlaybookFunnel() {
       if (last) {
         // In this click, before the screen swap: the tap is the user gesture.
         // Drop inert first so the off-screen player can start with sound.
+        // Under $5,000 is playbook only, so the video stays parked and silent.
         vslBlock.current?.removeAttribute("inert");
-        startVideo();
+        if (!hidesVsl(next.invest)) startVideo();
         // Owner with 3+ admin staff, once the quiz is complete. The id is posted
         // with the answers so the Conversions API can send the same QualifiedLead.
         if (isMetaQualified(next) && !qualifiedEventId.current) {
@@ -514,6 +515,7 @@ export default function PlaybookFunnel() {
   const onThanks = screen === "vsl";
   const pct = onThanks ? 100 : asking ? Math.max(3, (answered / questions.length) * 100) : 0;
   const qualified = isQualified(answers);
+  const showVsl = !hidesVsl(answers.invest);
   const screenClass = [styles.screen, fromLeft ? styles.fromLeft : "", leaving ? styles.leaving : ""].join(" ");
 
   return (
@@ -546,31 +548,42 @@ export default function PlaybookFunnel() {
             aria-hidden={screen !== "vsl"}
             inert={screen !== "vsl"}
             data-fit={qualified ? "qualified" : "nurture"}
+            data-vsl={showVsl ? "shown" : "hidden"}
           >
-            <p className={page.sentNote}>The playbook is on its way to your inbox.</p>
+            {showVsl ? (
+              <p className={page.sentNote}>The playbook is on its way to your inbox.</p>
+            ) : (
+              <h2 ref={screen === "vsl" ? heading : undefined} tabIndex={-1} className={page.sentNote}>
+                The playbook is on its way to your inbox.
+              </h2>
+            )}
             <Link className={page.course} href={COURSE_PATH}>Start the playbook</Link>
             <a className={page.download} href={WORKBOOK_PDF} download>Download the playbook (PDF)</a>
-            <h2 ref={screen === "vsl" ? heading : undefined} tabIndex={-1}>Before you go, watch this.</h2>
-            <div className={page.frame}>
-              <video
-                ref={vsl}
-                className="vsl"
-                aria-label="Walkthrough of the Building Your Best Employee Playbook"
-                data-name="Best Employee Playbook"
-                data-marks="25,50,75,100"
-                data-progress="sound-on"
-                src={VIDEO}
-                poster={VIDEO_POSTER}
-                playsInline
-                preload="metadata"
-                controls={screen === "vsl"}
-              />
-              {screen === "vsl" && needsSound ? (
-                <button type="button" className={page.tap} onClick={enableSound}>
-                  <span>Tap for sound</span>
-                </button>
-              ) : null}
-            </div>
+            {showVsl ? (
+              <>
+                <h2 ref={screen === "vsl" ? heading : undefined} tabIndex={-1}>Before you go, watch this.</h2>
+                <div className={page.frame}>
+                  <video
+                    ref={vsl}
+                    className="vsl"
+                    aria-label="Walkthrough of the Building Your Best Employee Playbook"
+                    data-name="Best Employee Playbook"
+                    data-marks="25,50,75,100"
+                    data-progress="sound-on"
+                    src={VIDEO}
+                    poster={VIDEO_POSTER}
+                    playsInline
+                    preload="metadata"
+                    controls={screen === "vsl"}
+                  />
+                  {screen === "vsl" && needsSound ? (
+                    <button type="button" className={page.tap} onClick={enableSound}>
+                      <span>Tap for sound</span>
+                    </button>
+                  ) : null}
+                </div>
+              </>
+            ) : null}
             {qualified ? (
               <a
                 className={page.book}

@@ -34,9 +34,21 @@ export const PRIORITY_NOW = "Right now";
 export const PRIORITY_SOON = "Within 3 months";
 export const PRIORITY_LOOKING = "Just looking, sometime in the next year";
 
+export const INVEST_NOT_READY = "Not ready to invest $5,000+ right now";
+export const INVEST_5K_10K = "$5,000 - $10,000";
+export const INVEST_10K_20K = "$10,000 - $20,000";
+export const INVEST_20K_PLUS = "$20,000+";
+
+/** Old Yes / Depends / No answers, kept so in-flight quizzes still qualify the same way. */
 export const INVEST_YES = "Yes";
 export const INVEST_DEPENDS = "Depends on the cost";
 export const INVEST_NO = "No";
+
+/** Earlier unreleased brackets from this PR, kept so a mid-quiz preview still maps cleanly. */
+export const INVEST_UNDER_2K = "Less than $2,000";
+export const INVEST_2K_5K = "$2,000 – $5,000";
+export const INVEST_5K_10K_EN = "$5,000 – $10,000";
+export const INVEST_10K_20K_EN = "$10,000 – $20,000";
 
 const STAFF = [...Array.from({ length: 20 }, (_, i) => String(i + 1)), "20+", "None, it's just me"];
 
@@ -88,9 +100,9 @@ export const questions: Question[] = [
   },
   {
     field: "invest",
-    summary: "Ready to invest",
-    question: "If the audit shows AI can save you real time, are you in a position to invest in setting it up?",
-    options: plain(INVEST_YES, INVEST_DEPENDS, INVEST_NO),
+    summary: "Investment",
+    question: "If we can show AI will save you real time and money, roughly what could you invest in setting it up?",
+    options: plain(INVEST_NOT_READY, INVEST_5K_10K, INVEST_10K_20K, INVEST_20K_PLUS),
   },
 ];
 
