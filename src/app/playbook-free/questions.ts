@@ -34,10 +34,13 @@ export const PRIORITY_NOW = "Right now";
 export const PRIORITY_SOON = "Within 3 months";
 export const PRIORITY_LOOKING = "Just looking, sometime in the next year";
 
-export const INVEST_NOT_READY = "Not ready to invest $5,000+ right now";
+export const INVEST_NOT_READY = "Not ready to invest";
 export const INVEST_5K_10K = "$5,000 - $10,000";
 export const INVEST_10K_20K = "$10,000 - $20,000";
 export const INVEST_20K_PLUS = "$20,000+";
+
+/** Previous first option, kept so in-flight quizzes still disqualify and hide the VSL. */
+export const INVEST_NOT_READY_5K = "Not ready to invest $5,000+ right now";
 
 /** Old Yes / Depends / No answers, kept so in-flight quizzes still qualify the same way. */
 export const INVEST_YES = "Yes";
