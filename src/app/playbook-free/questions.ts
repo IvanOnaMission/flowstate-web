@@ -34,10 +34,9 @@ export const PRIORITY_NOW = "Right now";
 export const PRIORITY_SOON = "Within 3 months";
 export const PRIORITY_LOOKING = "Just looking, sometime in the next year";
 
-export const INVEST_UNDER_2K = "Less than $2,000";
-export const INVEST_2K_5K = "$2,000 – $5,000";
-export const INVEST_5K_10K = "$5,000 – $10,000";
-export const INVEST_10K_20K = "$10,000 – $20,000";
+export const INVEST_NOT_READY = "Not ready to invest $5,000+ right now";
+export const INVEST_5K_10K = "$5,000 - $10,000";
+export const INVEST_10K_20K = "$10,000 - $20,000";
 export const INVEST_20K_PLUS = "$20,000+";
 
 /** Old Yes / Depends / No answers, kept so in-flight quizzes still qualify the same way. */
@@ -45,12 +44,11 @@ export const INVEST_YES = "Yes";
 export const INVEST_DEPENDS = "Depends on the cost";
 export const INVEST_NO = "No";
 
-/** Posted with the answers so Ivan sees it in Netlify Forms, the CRM note and the held alert. */
-export const PRICE_TALK_FLAG = "Handle price expectations early on the call";
-
-export function needsPriceTalk(invest: string | undefined) {
-  return invest === INVEST_2K_5K;
-}
+/** Earlier unreleased brackets from this PR, kept so a mid-quiz preview still maps cleanly. */
+export const INVEST_UNDER_2K = "Less than $2,000";
+export const INVEST_2K_5K = "$2,000 – $5,000";
+export const INVEST_5K_10K_EN = "$5,000 – $10,000";
+export const INVEST_10K_20K_EN = "$10,000 – $20,000";
 
 const STAFF = [...Array.from({ length: 20 }, (_, i) => String(i + 1)), "20+", "None, it's just me"];
 
@@ -104,7 +102,7 @@ export const questions: Question[] = [
     field: "invest",
     summary: "Investment",
     question: "If we can show AI will save you real time and money, roughly what could you invest in setting it up?",
-    options: plain(INVEST_UNDER_2K, INVEST_2K_5K, INVEST_5K_10K, INVEST_10K_20K, INVEST_20K_PLUS),
+    options: plain(INVEST_NOT_READY, INVEST_5K_10K, INVEST_10K_20K, INVEST_20K_PLUS),
   },
 ];
 
@@ -115,4 +113,4 @@ export const contactFields = ["name", "email", "phone", ...TRACKING] as const;
 
 /** Quiz form, posted after the contact form and matched on email. `fit` is qualified or playbook only. */
 /** qualified_event_id is the browser pixel id, echoed to the Conversions API. Click ids match the signup. */
-export const answerFields = ["name", "email", "phone", ...questions.map((q) => q.field), "fit", "price_flag", "qualified_event_id", "fbclid", "fbc", "fbp"] as const;
+export const answerFields = ["name", "email", "phone", ...questions.map((q) => q.field), "fit", "qualified_event_id", "fbclid", "fbc", "fbp"] as const;

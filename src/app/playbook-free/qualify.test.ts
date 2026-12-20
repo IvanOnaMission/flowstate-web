@@ -1,16 +1,19 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { fitLabel, isMetaQualified, isNurture, isQualified, officeStaffAtLeast3 } from "./qualify.ts";
+import { fitLabel, hidesVsl, isMetaQualified, isNurture, isQualified, officeStaffAtLeast3 } from "./qualify.ts";
 import {
   GROWTH_GROW,
   GROWTH_HAPPY,
   GROWTH_STRESSED,
   INVEST_10K_20K,
+  INVEST_10K_20K_EN,
   INVEST_20K_PLUS,
   INVEST_2K_5K,
   INVEST_5K_10K,
+  INVEST_5K_10K_EN,
   INVEST_DEPENDS,
   INVEST_NO,
+  INVEST_NOT_READY,
   INVEST_UNDER_2K,
   INVEST_YES,
   PRIORITY_LOOKING,
@@ -22,7 +25,6 @@ import {
   ROLE_PARTNER,
   TURNOVER_MID,
   TURNOVER_UNDER,
-  needsPriceTalk,
   questions,
 } from "./questions.ts";
 
@@ -34,7 +36,7 @@ const good = {
   growth: GROWTH_STRESSED,
 };
 
-test("question 8 asks for an NZD investment range", () => {
+test("question 8 asks for an NZD investment range with a $5,000 floor", () => {
   const invest = questions.find((q) => q.field === "invest");
   assert.ok(invest);
   assert.equal(
@@ -43,8 +45,11 @@ test("question 8 asks for an NZD investment range", () => {
   );
   assert.deepEqual(
     invest.options.map((o) => o.label),
-    [INVEST_UNDER_2K, INVEST_2K_5K, INVEST_5K_10K, INVEST_10K_20K, INVEST_20K_PLUS],
+    [INVEST_NOT_READY, INVEST_5K_10K, INVEST_10K_20K, INVEST_20K_PLUS],
   );
+  for (const label of invest.options.map((o) => o.label)) {
+    assert.equal(label.includes("–") || label.includes("—"), false, label);
+  }
 });
 
 test("too stressed is a good lead", () => {
@@ -56,11 +61,11 @@ test("a business partner qualifies the same way an owner does", () => {
   assert.equal(isQualified({ ...good, role: ROLE_PARTNER }), true);
 });
 
-test("manager, other, under $1M, or invest under $2,000 is nurture", () => {
+test("manager, other, under $1M, or not ready for $5,000+ is nurture", () => {
   assert.equal(isNurture({ ...good, role: ROLE_MANAGER }), true);
   assert.equal(isNurture({ ...good, role: ROLE_OTHER }), true);
   assert.equal(isNurture({ ...good, turnover: TURNOVER_UNDER }), true);
-  assert.equal(isNurture({ ...good, invest: INVEST_UNDER_2K }), true);
+  assert.equal(isNurture({ ...good, invest: INVEST_NOT_READY }), true);
 });
 
 test("just looking and happy together is nurture; either one alone is not", () => {
@@ -71,27 +76,37 @@ test("just looking and happy together is nurture; either one alone is not", () =
   assert.equal(isQualified({ ...good, priority: PRIORITY_SOON, growth: GROWTH_HAPPY }), true);
 });
 
-test("Less than $2,000 disqualifies; $2,000 – $5,000 through $20,000+ qualify", () => {
-  assert.equal(isNurture({ ...good, invest: INVEST_UNDER_2K }), true);
-  assert.equal(isQualified({ ...good, invest: INVEST_UNDER_2K }), false);
-  for (const invest of [INVEST_2K_5K, INVEST_5K_10K, INVEST_10K_20K, INVEST_20K_PLUS]) {
+test("not ready for $5,000+ disqualifies; $5,000 - $10,000 through $20,000+ qualify", () => {
+  assert.equal(isNurture({ ...good, invest: INVEST_NOT_READY }), true);
+  assert.equal(isQualified({ ...good, invest: INVEST_NOT_READY }), false);
+  for (const invest of [INVEST_5K_10K, INVEST_10K_20K, INVEST_20K_PLUS]) {
     assert.equal(isQualified({ ...good, invest }), true, invest);
     assert.equal(isNurture({ ...good, invest }), false, invest);
   }
 });
 
-test("only the $2,000 – $5,000 bracket needs a price-expectations flag", () => {
-  assert.equal(needsPriceTalk(INVEST_2K_5K), true);
-  assert.equal(needsPriceTalk(INVEST_UNDER_2K), false);
-  assert.equal(needsPriceTalk(INVEST_5K_10K), false);
-  assert.equal(needsPriceTalk(INVEST_10K_20K), false);
-  assert.equal(needsPriceTalk(INVEST_20K_PLUS), false);
+test("under $5,000 hides the VSL; qualifying brackets and other nurture answers still show it", () => {
+  assert.equal(hidesVsl(INVEST_NOT_READY), true);
+  assert.equal(hidesVsl(INVEST_5K_10K), false);
+  assert.equal(hidesVsl(INVEST_10K_20K), false);
+  assert.equal(hidesVsl(INVEST_20K_PLUS), false);
+  assert.equal(hidesVsl(INVEST_NO), false);
+  assert.equal(hidesVsl(undefined), false);
 });
 
 test("old Yes / Depends / No answers keep the previous booking rule", () => {
   assert.equal(isQualified({ ...good, invest: INVEST_YES }), true);
   assert.equal(isQualified({ ...good, invest: INVEST_DEPENDS }), true);
   assert.equal(isNurture({ ...good, invest: INVEST_NO }), true);
+});
+
+test("earlier unreleased under-$5,000 labels stay nurture and hide the VSL", () => {
+  assert.equal(isNurture({ ...good, invest: INVEST_UNDER_2K }), true);
+  assert.equal(isNurture({ ...good, invest: INVEST_2K_5K }), true);
+  assert.equal(hidesVsl(INVEST_UNDER_2K), true);
+  assert.equal(hidesVsl(INVEST_2K_5K), true);
+  assert.equal(isQualified({ ...good, invest: INVEST_5K_10K_EN }), true);
+  assert.equal(isQualified({ ...good, invest: INVEST_10K_20K_EN }), true);
 });
 
 test("QualifiedLead is an owner with 3 or more admin staff, and does not change the booking rule", () => {
@@ -113,6 +128,6 @@ test("QualifiedLead is an owner with 3 or more admin staff, and does not change 
 test("fit label stays incomplete until every rule field is in", () => {
   assert.equal(fitLabel(good, false), "Incomplete");
   assert.equal(fitLabel(good, true), "Qualified for the audit");
-  assert.equal(fitLabel({ ...good, invest: INVEST_UNDER_2K }, true), "Playbook only");
-  assert.equal(fitLabel({ ...good, invest: INVEST_2K_5K }, true), "Qualified for the audit");
+  assert.equal(fitLabel({ ...good, invest: INVEST_NOT_READY }, true), "Playbook only");
+  assert.equal(fitLabel({ ...good, invest: INVEST_5K_10K }, true), "Qualified for the audit");
 });
