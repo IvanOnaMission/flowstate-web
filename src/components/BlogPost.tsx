@@ -49,6 +49,45 @@ function Blocks({ blocks }: { blocks: readonly Block[] }) {
       <ul key={i} className="mt-5 max-w-measure list-disc space-y-3 pl-6 text-[1.0625rem] leading-relaxed text-mute">
         {b.list.map((li) => <li key={li}><Rich text={li} /></li>)}
       </ul>
+    ) : "table" in b ? (
+      <div key={i} className="mt-6">
+        <div className="grid gap-3 md:hidden">
+          {b.table.rows.map((row) => (
+            <article key={row[0]} className="rounded-2xl border border-hair bg-white p-4">
+              <h3 className="text-lg font-bold text-ink"><Rich text={row[0]} /></h3>
+              <dl className="mt-3 grid gap-2 text-[0.98rem] leading-relaxed text-mute">
+                {b.table.headers.slice(1).map((header, j) => (
+                  <div key={header}>
+                    <dt className="font-bold text-ink">{header}</dt>
+                    <dd><Rich text={row[j + 1] ?? ""} /></dd>
+                  </div>
+                ))}
+              </dl>
+            </article>
+          ))}
+        </div>
+        <div className="hidden overflow-x-auto rounded-2xl border border-hair md:block">
+          <table className="w-full min-w-[52rem] border-collapse text-left">
+            <caption className="sr-only">{b.table.caption}</caption>
+            <thead>
+              <tr className="bg-sky-50 text-sm">
+                {b.table.headers.map((header) => (
+                  <th key={header} scope="col" className="px-4 py-3 font-bold text-ink">{header}</th>
+                ))}
+              </tr>
+            </thead>
+            <tbody className="text-[0.95rem] text-mute">
+              {b.table.rows.map((row) => (
+                <tr key={row[0]} className="border-t border-hair align-top">
+                  {row.map((cell, j) => (
+                    <td key={`${row[0]}-${j}`} className={`px-4 py-3 leading-relaxed ${j === 0 ? "font-bold text-ink" : ""}`}><Rich text={cell} /></td>
+                  ))}
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </div>
     ) : (
       <h3 key={i} className="mt-9 text-lg font-bold text-ink">{b.h3}</h3>
     ),

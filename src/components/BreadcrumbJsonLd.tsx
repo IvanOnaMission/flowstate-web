@@ -11,6 +11,7 @@ const labels: Record<string, string> = {
   "/questions/": "Questions",
   "/blog/": "Blog",
   "/blog/chatgpt-privacy-act-nz-tradies/": "ChatGPT and the Privacy Act",
+  "/blog/chatgpt-claude-or-copilot-for-tradies/": "ChatGPT, Claude or Copilot",
   "/blog/fergus-ai-whats-still-manual/": "Fergus AI",
   "/guides/": "Guides",
   "/case-studies/": "Case studies",

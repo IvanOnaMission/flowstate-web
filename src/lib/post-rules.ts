@@ -13,7 +13,11 @@
  * A paragraph, a bulleted list, or an H3 subheading inside a section.
  * Any string may hold inline links written as [text](href); href is https://... or a site path.
  */
-export type Block = string | { list: readonly string[] } | { h3: string };
+export type Block =
+  | string
+  | { list: readonly string[] }
+  | { h3: string }
+  | { table: { caption: string; headers: readonly string[]; rows: readonly (readonly string[])[] } };
 
 export type Post = {
   /** URL slug: 3 to 7 words, lowercase, hyphenated, no year, no "best". */
@@ -104,7 +108,12 @@ function rawText(p: Post): string[] {
   if (p.closing) out.push(p.closing);
   for (const s of p.sections) {
     out.push(s.q);
-    for (const b of s.a) out.push(...(typeof b === "string" ? [b] : "list" in b ? b.list : [b.h3]));
+    for (const b of s.a) {
+      if (typeof b === "string") out.push(b);
+      else if ("list" in b) out.push(...b.list);
+      else if ("table" in b) out.push(b.table.caption, ...b.table.headers, ...b.table.rows.flat());
+      else out.push(b.h3);
+    }
   }
   for (const f of p.faq) out.push(f.q, f.a);
   for (const s of p.sources ?? []) out.push(s.label);
