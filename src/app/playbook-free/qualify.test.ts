@@ -14,6 +14,7 @@ import {
   INVEST_DEPENDS,
   INVEST_NO,
   INVEST_NOT_READY,
+  INVEST_NOT_READY_5K,
   INVEST_UNDER_2K,
   INVEST_YES,
   PRIORITY_LOOKING,
@@ -61,7 +62,7 @@ test("a business partner qualifies the same way an owner does", () => {
   assert.equal(isQualified({ ...good, role: ROLE_PARTNER }), true);
 });
 
-test("manager, other, under $1M, or not ready for $5,000+ is nurture", () => {
+test("manager, other, under $1M, or not ready to invest is nurture", () => {
   assert.equal(isNurture({ ...good, role: ROLE_MANAGER }), true);
   assert.equal(isNurture({ ...good, role: ROLE_OTHER }), true);
   assert.equal(isNurture({ ...good, turnover: TURNOVER_UNDER }), true);
@@ -76,7 +77,7 @@ test("just looking and happy together is nurture; either one alone is not", () =
   assert.equal(isQualified({ ...good, priority: PRIORITY_SOON, growth: GROWTH_HAPPY }), true);
 });
 
-test("not ready for $5,000+ disqualifies; $5,000 - $10,000 through $20,000+ qualify", () => {
+test("not ready to invest disqualifies; $5,000 - $10,000 through $20,000+ qualify", () => {
   assert.equal(isNurture({ ...good, invest: INVEST_NOT_READY }), true);
   assert.equal(isQualified({ ...good, invest: INVEST_NOT_READY }), false);
   for (const invest of [INVEST_5K_10K, INVEST_10K_20K, INVEST_20K_PLUS]) {
@@ -85,13 +86,20 @@ test("not ready for $5,000+ disqualifies; $5,000 - $10,000 through $20,000+ qual
   }
 });
 
-test("under $5,000 hides the VSL; qualifying brackets and other nurture answers still show it", () => {
+test("not ready to invest hides the VSL; qualifying brackets and other nurture answers still show it", () => {
   assert.equal(hidesVsl(INVEST_NOT_READY), true);
   assert.equal(hidesVsl(INVEST_5K_10K), false);
   assert.equal(hidesVsl(INVEST_10K_20K), false);
   assert.equal(hidesVsl(INVEST_20K_PLUS), false);
   assert.equal(hidesVsl(INVEST_NO), false);
   assert.equal(hidesVsl(undefined), false);
+});
+
+test("the previous first option still disqualifies and hides the VSL", () => {
+  assert.equal(isNurture({ ...good, invest: INVEST_NOT_READY_5K }), true);
+  assert.equal(isQualified({ ...good, invest: INVEST_NOT_READY_5K }), false);
+  assert.equal(hidesVsl(INVEST_NOT_READY_5K), true);
+  assert.equal(fitLabel({ ...good, invest: INVEST_NOT_READY_5K }, true), "Playbook only");
 });
 
 test("old Yes / Depends / No answers keep the previous booking rule", () => {
