@@ -33,15 +33,18 @@ Also report, beside the pass or fail and never changing it (D32):
 1. Checks named (`y`) and name only, per engine, against the baseline's 0 named and 4 name only (Gemini). The script's per-engine table has these.
 2. Bing Webmaster Tools, AI Performance: Copilot citations, against 0 over 3 months (7 Dec). See Same day.
 
-Score once all six sheets are filled (from the repo root):
+Score once all six sheets are filled (from the repo root). The scorer is on PR 278, not yet merged; until it is, switch to its branch first (the sheets are on staging, so copy the filled sheets over or point the script at their folder):
 
 ```bash
-node scripts/score-after-run.mjs
+git switch claude/site-audit-script
+node scripts/score-after-run.mjs [folder with the six filled sheets]
 ```
 
-It checks every sheet first (60 rows, `flowstate_named` only `y`, `name only` or `n`, a note on every `y`) and lists any problem at the top, with exit code 1. Then it prints the D17 result, a per-engine table, the Flow State pages cited, every check that named Flow State, and the competitors and source sites named most. Paste the tables into `docs/sweeps/2026-12-21-after-run.md`. It reads quoted CSV fields, so commas in `note` or `sources` are safe (the old `cut -d,` count was not).
+It checks every sheet first (60 rows, `flowstate_named` only `y`, `name only` or `n`, a note on every `y`) and lists any problem at the top, with exit code 1. Then it prints the D17 result, a per-engine table, the Flow State pages cited, every check that named Flow State, and the competitors and source sites named most. Its **Before and after** section is reading 1 above: named and name only per engine against the baseline, and which of the baseline's 13 competitors were named again, which weren't, and which names are new. Paste the tables into `docs/sweeps/2026-12-21-after-run.md` (a fill-in copy is already there, with the baseline numbers). It reads quoted CSV fields, so commas in `note` or `sources` are safe (the old `cut -d,` count was not).
 
 ## Same day
+The Weekly release runs at 9:17 NZDT (backup 12:17), likely mid-run. As of 20 Dec it publishes Jordan's post `/blog/keep-your-data-safe-while-using-ai/` (PR 289), changes the noindex `/playbook-free/` quiz (PR 290) and adds one sentence with two internal links to the Auckland page. Engines won't have crawled a new post within hours, so the run carries on; note the time it went live in the results note.
+
 - Bing Webmaster Tools, AI Performance: Copilot citations (before: 0 over 3 months, 7 Dec).
 - Remind Johan to read "How did you hear about us?" in Netlify Forms (D35).
 - Results note in `docs/sweeps/2026-12-21-after-run.md` (with the D32 readings next to the D17 result): what moved, which engines, which pages were cited, what changes in January; if D17 is missed, follow the end-to-end plan's "If the 21 Dec run misses D17" section.
