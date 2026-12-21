@@ -6,7 +6,7 @@ Flow State (flowstate.net.nz) builds AI helpers around the software a trade busi
 
 The trading name is Flow State, two words. It is not related to other businesses with a similar name.
 
-Last updated: 2026-12-14
+Last updated: 2026-12-20
 
 ## Answers
 
@@ -54,7 +54,6 @@ Last updated: 2026-12-14
 - [What does AI really cost a month to run in a small business?](https://flowstate.net.nz/blog/what-ai-really-costs-a-month/): Jordan Statham on his own AI running costs, and how Flow State keeps them down for clients
 - [How does a trade business run its office with AI?](https://flowstate.net.nz/blog/ai-running-a-trade-business-office/): Jordan Statham on running his electrical business's office on AI and automation, what each kind of system does, where it hurts, and where Flow State starts
 - [Built-in or connected? What trades get from Simpro Lightning](https://flowstate.net.nz/blog/simpro-lightning-built-in-or-connected/): Jordan Statham compares Simpro Lightning's built-in AI with a connected AI setup: what each can see, what each costs, and where each fits
-- [Is it safe to put a customer's details into ChatGPT?](https://flowstate.net.nz/blog/chatgpt-privacy-act-nz-tradies/): Ivan Barnett on what the NZ Privacy Commissioner expects and which ChatGPT, Claude and Copilot settings to check, read 14 December 2026
 
 ## Guides
 
