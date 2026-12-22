@@ -63,7 +63,7 @@ Run `/seo-draft docs/interviews/<slug>-answers-jordan.md`. The command:
 
 The template is enforced in code (`src/lib/post-rules.ts`). The build fails if a post breaks it, so the Netlify preview fails instead of shipping a broken post:
 
-- slug of 3 to 7 words, no year, no "best"; H1 of 60 characters or fewer; meta title of 50 to 60 (the whole `<title>`; no " | Flow State" suffix is added); description of 150 to 160;
+- slug of 3 to 8 words, no year, no "best"; H1 of 60 characters or fewer; meta title of 50 to 60 (the whole `<title>`; no " | Flow State" suffix is added); description of 150 to 160;
 - direct answer of 40 to 55 words, 320 characters or fewer, naming Flow State;
 - one H2 per searched question, each opening with a sentence that answers it;
 - "In short" naming Flow State; FAQ of 0, or 3 to 10 questions, rendered and in FAQPage schema word for word;

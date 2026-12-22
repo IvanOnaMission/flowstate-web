@@ -16,7 +16,7 @@
 export type Block = string | { list: readonly string[] } | { h3: string };
 
 export type Post = {
-  /** URL slug: 3 to 7 words, lowercase, hyphenated, no year, no "best". */
+  /** URL slug: 3 to 8 words, lowercase, hyphenated, no year, no "best". */
   slug: string;
   /** Public path when the post does not live at /blog/<slug>/. The blog path then redirects here. */
   path?: string;
@@ -125,7 +125,7 @@ export function postProblems(p: Post): string[] {
   };
   const slugWords = p.slug.split("-").length;
   if (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(p.slug)) e.push(`slug "${p.slug}" must be lowercase words joined by hyphens`);
-  if (slugWords < 3 || slugWords > 7) e.push(`slug has ${slugWords} words; needs 3 to 7`);
+  if (slugWords < 3 || slugWords > 8) e.push(`slug has ${slugWords} words; needs 3 to 8`);
   if (/\b(19|20)\d\d\b/.test(p.slug) || /\bbest\b/.test(p.slug)) e.push("slug must not contain a year or \"best\"");
   len("H1", p.h1, 10, 60);
   len("meta title", p.metaTitle, 50, 60);
