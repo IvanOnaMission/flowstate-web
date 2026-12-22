@@ -1,6 +1,6 @@
 import CaseStudy, { caseMetadata } from "@/components/CaseStudy";
 
-const title = "Using AI every day, most of all for quoting";
+const title = "How Leck Electricals uses AI for quoting";
 const description = "Leck Electricals is set up with Flow State's AI foundation, and its owner now uses AI every day, most of all for quoting.";
 const path = "/case-studies/leck-electricals/";
 
