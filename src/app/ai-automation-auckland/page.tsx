@@ -4,7 +4,7 @@ import AnswerPage, { answerMetadata } from "@/components/AnswerPage";
 // Claims: Auckland base and Ivan building the systems (as on /ai-for-electricians/), D13 "10+ clients",
 // D28 whole of NZ, D42 + D12 + D24 + D54(c) Jordan's own Auckland electrical business (never "a client",
 // no "95%"), D54(a) how it works, D54(b) built-in AI, D25(a) drafts first, D39 own accounts, D51 training line.
-// Calls, quotes and bookings section (2026-12-16): D59(c) electrical businesses so far, D25(k) and (o) calls and bookings,
+// Calls, quotes and bookings section (2026-12-16; heading and first line in Jordan's wording, 2026-12-23): D59(c) electrical businesses so far, D25(k) and (o) calls and bookings,
 // D25(a), (b), (c) quotes, D14 any job software, D25(p) first steps. The upset-caller line is Jordan's advice (D48),
 // from docs/interviews/ai-receptionist-for-tradies-answers-jordan.md. No standalone receptionist offered (D16).
 const page = {
@@ -22,9 +22,9 @@ const page = {
       ],
     },
     {
-      q: "Who can set up AI to answer calls, write quotes and book jobs for an Auckland electrical business?",
+      q: "Who can set up AI to answer calls, write quotes and book jobs for an Auckland trade business?",
       a: [
-        "Flow State can. So far it has built for electrical businesses, and a person stays in charge of all three jobs.",
+        "Flow State is an Auckland company that sets up AI to take the details of missed calls, draft quotes and line up bookings for trade businesses. So far it has built for electrical businesses, and a person stays in charge of all three jobs.",
         "Calls: when you can't pick up, AI can answer and take the details, then you or the office ring back. It's a backstop for missed calls, not a replacement for a person. If a caller is upset, Jordan's advice is to put them straight through to a person, or tell them a person will ring back. He covers the limits in [an AI answering service for tradies and electricians](/ai-receptionist-for-tradies/).",
         "Quotes: AI drafts the quote in your job software or Xero, from your price list and job notes. Anything it can't price is marked CHECK instead of guessed. You look it over and approve it before it goes out.",
         "Bookings: AI captures the job and puts it in front of you. You or the office call back and book it, so you keep control of the diary.",

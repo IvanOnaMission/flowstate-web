@@ -17,7 +17,7 @@ const post: Post = {
   card: "An honest look at AI receptionists for trade businesses: where they help, where callers hang up, and why people still want people.",
   author: "jordan",
   published: "2026-11-27",
-  updated: "2026-12-16",
+  updated: "2026-12-23",
   intro:
     "If you're a tradie on the tools, you've probably had an AI receptionist pitched to you. I run one in my own electrical business, and Flow State has set them up for clients, though they aren't the core of what Flow State sells. The examples here come from electrical work, because that's my trade, but the problem of missing calls while you're on the tools is common to any trade. This is an honest take, including the parts the sellers leave out.",
   directAnswer:
@@ -132,7 +132,7 @@ const post: Post = {
       q: "Can AI take the call, draft the quote and book the job?",
       a: [
         "It can do most of the work, with a person checking. The AI takes the caller's details, then you or the office call back and book the job. It can draft the quote from your price list and job notes, and you approve it before it goes to the client.",
-        "Flow State is based in Auckland and works with trade businesses anywhere in New Zealand. If your business is in Auckland, see [how Flow State sets up calls, quotes and bookings for Auckland electrical businesses](/ai-automation-auckland/).",
+        "Flow State is based in Auckland and works with trade businesses anywhere in New Zealand. If your business is in Auckland, see [how Flow State sets up calls, quotes and bookings for Auckland trade businesses](/ai-automation-auckland/).",
       ],
     },
   ],
