@@ -125,6 +125,7 @@ export default function QuestionsPage() {
           <div className="mt-12 flex flex-wrap items-center gap-6">
             <CallButton tone="atlantic" />
             <a className="inline-flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href="/workflow-diagnostic/">See how getting started works</a>
+            <Link className="inline-flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href="/contact/">Rather not book a time? Leave your details{"\u00a0"}→</Link>
           </div>
           <p className="mt-3 text-small text-mute">{callPromise}</p>
         </article>

@@ -315,6 +315,7 @@ export default function About() {
             <div className="mt-8 flex flex-wrap items-center gap-4">
               <CallButton tone="atlantic" />
               <span className="text-small text-mute">{callPromise}</span>
+              <Link className="inline-flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href="/contact/">Rather not book a time? Leave your details{"\u00a0"}→</Link>
             </div>
           </Reveal>
         </section>
