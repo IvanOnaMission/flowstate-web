@@ -75,4 +75,5 @@ Last updated: 2026-12-20
 - [Case studies](https://flowstate.net.nz/case-studies/)
 - [How it works](https://flowstate.net.nz/services/)
 - [How getting started works](https://flowstate.net.nz/workflow-diagnostic/)
+- [The 2-Day AI Makeover for NZ electrical businesses](https://flowstate.net.nz/ai-makeover/)
 - [Contact](https://flowstate.net.nz/contact/)
