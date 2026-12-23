@@ -9,7 +9,7 @@ import Reveal from "@/components/Reveal";
 import Rail from "@/components/Rail";
 import JordanDifferentiator from "@/components/JordanDifferentiator";
 import StructuredData from "@/components/StructuredData";
-import { callPromise, rungs, site } from "@/lib/site";
+import { callPromise, keyFacts, rungs, site } from "@/lib/site";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/" },
@@ -269,7 +269,7 @@ export default function Home() {
             <div className="relative aspect-4/5 overflow-hidden bg-atlantic">
               <Image
                 src="/assets/team/ivan.jpg"
-                alt="Ivan Barnett, founder of Flow State"
+                alt="Ivan Barnett, co-founder of Flow State"
                 fill
                 sizes="(max-width: 768px) 100vw, 16rem"
                 className="object-cover"
@@ -279,7 +279,7 @@ export default function Home() {
           <Reveal delay={90}>
             <div className="max-w-[54ch] space-y-4 text-[1.0625rem] leading-relaxed text-mute">
               <p className="text-ink">
-                I&apos;m Ivan, Flow State&apos;s founder. I build the systems myself.
+                I&apos;m Ivan, co-founder of Flow State. I build the systems myself.
               </p>
               <p>
                 I grew up around technology and computers, so this stuff is
@@ -309,6 +309,22 @@ export default function Home() {
               </p>
             </div>
           </Reveal>
+        </div>
+      </section>
+
+      {/* ── Key facts ────────────────────────────────────────────
+          Same lines as /about/, from one constant (D83). */}
+      <section className="shell pb-[clamp(3.25rem,7vw,5.75rem)]" aria-labelledby="facts-heading">
+        <div className="border-t border-hair pt-[clamp(1.75rem,3vw,2.5rem)]">
+          <h2 id="facts-heading" className="h-sec text-ink">Flow State at a glance</h2>
+          <dl className="mt-6 grid gap-x-10 gap-y-5 sm:grid-cols-2 lg:grid-cols-3">
+            {keyFacts.map(([label, value]) => (
+              <div key={label}>
+                <dt className="text-sm font-bold text-ink">{label}</dt>
+                <dd className="mt-1 text-[1.0625rem] leading-relaxed text-mute">{value}</dd>
+              </div>
+            ))}
+          </dl>
         </div>
       </section>
 

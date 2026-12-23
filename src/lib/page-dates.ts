@@ -3,9 +3,9 @@
 export type PageDate = { published: string; modified: string };
 
 export const pageDates: Record<string, PageDate> = {
-  "/": { published: "2026-08-14", modified: "2026-12-07" },
+  "/": { published: "2026-08-14", modified: "2026-12-17" },
   "/services/": { published: "2026-08-14", modified: "2026-12-07" },
-  "/about/": { published: "2026-08-14", modified: "2026-12-14" },
+  "/about/": { published: "2026-08-14", modified: "2026-12-17" },
   "/contact/": { published: "2026-08-14", modified: "2026-12-03" },
   "/contact/thanks/": { published: "2026-08-14", modified: "2026-12-03" },
   "/business-value-calculator/": { published: "2026-12-13", modified: "2026-12-14" },
@@ -24,7 +24,7 @@ export const pageDates: Record<string, PageDate> = {
   "/guides/ai-for-builders-nz/": { published: "2026-11-25", modified: "2026-11-27" },
   "/blog/": { published: "2026-11-27", modified: "2026-12-21" },
   "/questions/": { published: "2026-11-25", modified: "2026-12-20" },
-  "/jordan-statham/": { published: "2026-12-06", modified: "2026-12-06" },
+  "/jordan-statham/": { published: "2026-12-06", modified: "2026-12-17" },
   "/case-studies/": { published: "2026-12-06", modified: "2026-12-22" },
   "/case-studies/35-hours-a-week-back/": { published: "2026-12-06", modified: "2026-12-22" },
   "/case-studies/terry-admin-hours/": { published: "2026-12-06", modified: "2026-12-22" },
