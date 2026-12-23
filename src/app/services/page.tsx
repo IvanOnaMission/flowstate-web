@@ -38,6 +38,7 @@ export default function Page() {
           <p className="mt-5 max-w-measure text-[1.0625rem] leading-relaxed text-mute">{"For a quoting workflow, AI helps prepare the drafts. You check the scope, quantities and prices, and approve the final quote before it is sent."}</p>
           <p className="mt-6"><a className="inline-flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href="/workflow-diagnostic/">{"See how getting started works →"}</a></p>
           <p className="mt-8 flex flex-wrap gap-x-6 gap-y-3">
+            <a className="inline-flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href="/ai-makeover/">The 2-Day AI Makeover →</a>
             <Link className="inline-flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href="/ai-automation-cost/">AI automation cost →</Link>
             <Link className="inline-flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href="/ai-for-trades-businesses/">AI for trades →</Link>
             <Link className="inline-flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href="/ai-by-business-size/">AI by business size →</Link>
