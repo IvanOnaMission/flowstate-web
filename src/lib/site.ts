@@ -1,4 +1,4 @@
-/** Ivan Barnett's LinkedIn. On his founder Person and in webProfiles. */
+/** Ivan Barnett's LinkedIn. On his co-founder Person and in webProfiles. */
 export const ivanLinkedIn = "https://www.linkedin.com/in/ivan-barnett-8754433b6/";
 
 /** Profiles linked from the site. Empty means the About "Elsewhere" list renders nothing. */
@@ -32,6 +32,19 @@ export const site = {
    *  name to this site, not flowstate.nz (GBP audit item 14). Apple Maps: none yet. */
   sameAs: webProfiles.map((profile) => profile.href).filter((href) => href !== ivanLinkedIn),
 } as const;
+
+/**
+ * The key facts, shown word for word on the home page and /about/ (D83).
+ * Ivan approved the lines on 2026-12-17 and asked for the job software wording; don't vary the wording in one place only.
+ * Naming no job software beyond Fergus and Simpro is deliberate (D59).
+ */
+export const keyFacts = [
+  ["Where", "Based in Auckland. Works with trade businesses across New Zealand."],
+  ["Who for", "Trade businesses, mostly electrical so far."],
+  ["Works with", "Any job management software, most often Fergus and Simpro. Also Xero, plus the email, files and calendar you already use."],
+  ["Pricing", "Priced by the size of the business and the scope, from what the problem is costing you."],
+  ["First step", "A free call, about 30 minutes."],
+] as const;
 
 /** Jordan's electrical business. Schema only; visible copy keeps the site's wording. */
 export const conductionCompany = {
@@ -76,7 +89,8 @@ export const footerNav = [
   { href: "/jordan-statham/", label: "Jordan Statham" },
   { href: "/case-studies/", label: "Case studies" },
   { href: "/ai-use-cases-for-trades/", label: "Use cases" },
-  { href: "/ai-for-tradies-nz/", label: "AI for tradies" },
+  // Not "AI for tradies": that wording links to /ai-for-electricians/, the page Google shows for it.
+  { href: "/ai-for-tradies-nz/", label: "All tradie pages" },
   { href: "/ai-consultant-for-trades-nz/", label: "AI consultant" },
   { href: "/contact/", label: "Contact" },
 ] as const;

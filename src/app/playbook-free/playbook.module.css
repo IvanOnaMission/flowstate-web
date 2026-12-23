@@ -97,6 +97,16 @@
   font-size: 1.0625rem;
   line-height: 1.45;
 }
+.vsl h2.sentNote {
+  color: var(--mute);
+  font-size: 1.0625rem;
+  font-weight: 600;
+  letter-spacing: 0;
+  line-height: 1.45;
+}
+.sentNote:focus {
+  outline: none;
+}
 .course,
 .download {
   display: flex;

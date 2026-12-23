@@ -4,28 +4,28 @@ import SiteNav from "@/components/SiteNav";
 import PageFreshness from "@/components/PageFreshness";
 
 const path = "/case-studies/";
-const title = "Case studies";
+const title = "AI automation case studies for NZ electricians";
 const description = "Outcomes from Flow State: hours back, jobs in view, and quoting in daily use, including Jordan Statham's own electrical business.";
 
 const studies = [
   {
     href: "/case-studies/35-hours-a-week-back/",
-    title: "Over 35 hours a week of admin automated",
+    title: "How Jordan Statham saved over 35 hours a week on admin",
     body: "Jordan Statham's own electrical business, not a client. Quotes almost fully built, plus 150 reviews in three months.",
   },
   {
     href: "/case-studies/terry-admin-hours/",
-    title: "Over 10 hours a week back for a one-man electrical business",
+    title: "How a sole trader electrician saved over 10 hours a week",
     body: "Terry runs a one-man electrical business. Flow State has helped him save over 10 hours a week of admin.",
   },
   {
     href: "/case-studies/dry-electrical/",
-    title: "A full overview of jobs in progress",
+    title: "How Dry Electrical tracks jobs in progress",
     body: "Flow State helped Dry Electrical automate its specialised job management.",
   },
   {
     href: "/case-studies/leck-electricals/",
-    title: "Using AI every day, most of all for quoting",
+    title: "How Leck Electricals uses AI for quoting",
     body: "Leck Electricals is set up with Flow State's AI foundation.",
   },
 ] as const;
@@ -44,10 +44,10 @@ export default function Page() {
       <main id="main" className="shell py-[clamp(3rem,6vw,5rem)]">
         <article className="max-w-[52rem]">
           <p className="eyebrow mb-5 text-atlantic">Proof</p>
-          <h1 className="h-hero max-w-[16ch] text-ink">Case studies</h1>
+          <h1 className="h-hero max-w-[16ch] text-ink">{title}</h1>
           <PageFreshness path={path} headline={title} description={description} />
           <p className="mt-6 max-w-measure text-[1.0625rem] leading-relaxed text-mute">
-            Hours back, jobs in view, and quoting in daily use. One of them is Jordan Statham&apos;s own business, and the page says so.
+            See how electrical businesses use AI to prepare quotes, track jobs and save time on admin. The first example comes from Jordan Statham&apos;s own business. The other three are client projects.
           </p>
           <ul className="mt-10 grid gap-4">
             {studies.map((s) => (
@@ -59,6 +59,14 @@ export default function Page() {
               </li>
             ))}
           </ul>
+          <h2 className="h-sec mt-12 text-ink">Flow State’s Google reviews</h2>
+          <p className="mt-4 max-w-measure leading-relaxed text-mute">
+            On 22 December 2026, all three reviews on our Google profile gave Flow State five stars.
+            Tezza described how adding AI to Xero and Outlook made daily work easier.
+            Elish Barnett reported faster workflows. Jordan Statham, our partner at Flow State,
+            described the phone and website assistants he uses in his electrical business.
+          </p>
+          <a className="mt-3 inline-flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href="https://maps.google.com/?cid=3743371768875082870">Read the reviews on Google Maps →</a>
           <p className="mt-8">
             <Link className="inline-flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href="/jordan-statham/">About Jordan Statham →</Link>
           </p>

@@ -57,12 +57,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...posts.map((p) => postHref(p)),
   ])];
   return pages.map((path) => {
-    const dates = pageDates[path === "" ? "/" : path];
+    // A post carries its own dates, so it gets a lastmod even when page-dates.ts has no row for it.
+    const post = posts.find((p) => postHref(p) === path);
+    const modified = pageDates[path === "" ? "/" : path]?.modified ?? post?.updated ?? post?.published;
     return {
       url: `${site.url}${path || "/"}`,
       changeFrequency: "monthly" as const,
       priority: path === "" ? 1 : 0.8,
-      ...(dates ? { lastModified: dates.modified } : {}),
+      ...(modified ? { lastModified: modified } : {}),
     };
   });
 }

@@ -63,7 +63,7 @@ const post: Post = {
       q: "How much does ongoing maintenance on an AI automation really cost?",
       a: [
         "Very little, in AI spend. Flow State uses AI to write the code an automation runs on. Then it's tested, and tweaked until it works properly. Once it's set, it runs as ordinary code, not AI, so the ongoing AI cost is minimal.",
-        "The real maintenance cost is people's time. Now and then a piece of software the automation connects to gets an update, or its servers go down, and part of the automation stops working as it should. Someone has to go in and sort it out. That's labour, not AI.",
+        "The real maintenance cost is people's time. Now and then a piece of software the automation connects to gets an update, or its servers go down, and part of [the automation stops working as it should](/blog/when-automations-break-silently/). Someone has to go in and sort it out. That's labour, not AI.",
       ],
     },
     {
@@ -167,6 +167,7 @@ const post: Post = {
   figures: ["NZ$1,430", "NZ$173.91", "NZ$347.83", "NZ$180.96", "NZ$530", "NZ$400", "US$125", "US$100", "US$25", "US$20", "$125", "$100", "$25", "$30", "$200", "$2,000", "$400", "$20", "five times", "2 to 150", "at least 20 seats", "up to 200"],
   claims: [
     "Every line of the post: Jordan's copy, docs/interviews/what-ai-really-costs-a-month-answers-jordan.md (his approved upload file, 2026-12-10), published as written; only formatting changed: the summary (L12) is the /blog/ card; the opening paragraph (L24) is the intro; the direct answer (L26) loses its bold; the bold lead-ins of the three lists (L48 to L53, L87 to L89, L117 to L120) and of five paragraphs (L63, L65, L67, L97, L101) are plain text, since the renderer has no bold; the three ### questions (L109, L113, L126) are H3 subheadings inside their section; the call-to-action line (L176) is the closing line; the schema blocks (L188 to L228) aren't pasted, as the page builds BlogPosting and FAQPage from the same data; no hero photo (L14 says \"to choose\"; none chosen, the SOP allows a post without one)",
+    "Internal links added 2026-12-17 on existing words, for navigation only; the wording is unchanged",
     "Byline, title and author bio: D46 (the bio in the copy, L182, matches it word for word); author photo: the one already on /about/ (Jordan asked for it, L9)",
     "Jordan's own business data, author's own business data under D45, named as his own business, never a client (D42), source his own bank statements in New Zealand dollars up to November 2026, no GST charged (L40), by his ruling of 2026-12-10: Claude Max at NZ$173.91 a month (L32); Claude's top plan, Ultra, at NZ$347.83 a month (L32, L38); a ChatGPT plan at NZ$180.96 (L38); a peak of about NZ$1,430 for the month of September 2026, with a second and third top plan, the API and a ChatGPT plan (L6, L12, L26, L30, L32, L144); about NZ$530 a month now (L6, L12, L26, L30, L38, L144)",
     "Jordan's own figures from his interview, not Flow State prices or results: a project costing $200 in AI against a person taking a week at $2,000 (L132, an illustration); about $400 of video credits spent by the AI on the Google video account (L138, his own business)",

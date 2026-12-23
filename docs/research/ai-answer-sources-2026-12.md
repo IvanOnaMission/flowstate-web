@@ -128,6 +128,7 @@ Ranked by gain per hour. Each item says who decides it under AGENTS.md.
    - The specialty pages show no link to flowstate.net.nz. Add the website link, and make the description name electricians, Fergus and Simpro.
    - Check the Simpro-integration specialty that ChatGPT retrieved and add Flow State to it if it isn't there. Use the profile copy in `docs/content/profile-copy-google-linkedin.md`.
 4. **Make `/ai-receptionist-for-tradies/` and `/ai-automation-auckland/` answer P2 (Johan; claims from recorded answers only).**
+   - **16 Dec: built in PR 268, not merged.**
    - Both pages exist, but no engine used either for "Auckland electrician, answer calls, write quotes, book jobs". P2 is now the weakest question: missing from Gemini, Bing and Claude, and placed after six receptionist products by Google.
    - What won P2 everywhere: one page per trade and city that names the service in its title (ReceptFlow `/ai-receptionist-for-electricians-in-auckland`, Talkify `/electrician/auckland`, AnswR `/locations/auckland`, Postpaid `/nz/auckland`).
    - First step done on this branch: `/ai-automation-auckland/` now links to the answering-service page and to `/ai-for-electricians/` (internal links only, no new claims).
@@ -135,10 +136,12 @@ Ranked by gain per hour. Each item says who decides it under AGENTS.md.
    - Link the two pages to each other, and link to them from `/ai-for-electricians/` with that wording.
    - If the recorded answers don't cover calls and bookings, write a brief for `/seo-interview` instead.
 5. **Bring the Simpro page up to the Fergus page (Johan).**
+   - **16 Dec: built in PR 269, not merged.** Read in Simpro's own docs. Unlike Fergus, Simpro has webhooks, and its API can create invoices and record payments.
    - `/fergus-automation/` already has what the engines looked for: Fergus's API facts from its own docs (tokens, rate limit, what it can and can't write), and Google's AI Overview cited and recommended it for P3. Keep it. Its title was changed on 7 Dec (PR 170) to target the API query, and that decision stands. Bing's "Fergus has no public API" is Bing's error, not a gap on our page.
    - Perplexity wrote: "sources don't say how deep these integrations go… official API or… Zapier". That still applies to `/simpro-automation/`, which has no API facts. Claude's P3 answer said Simpro API access comes through its partner program or API plan, citing tray.ai, not Simpro.
    - Add a Simpro section in the same shape as the Fergus one, sourced from Simpro's own developer docs: how access is granted, what can be read and written, and what stays manual. Needs a read of Simpro's docs first; don't take tray.ai's word.
 6. **Add a key-facts block that matches the comparison-table columns (Ivan signs off the wording).**
+   - **17 Dec: Ivan approved the wording (D83); built on branch `claude/key-facts-block`, to merge after the 21 Dec release.** Wording in `docs/content/key-facts-block-draft.md`. ServiceM8 is left out of the draft, because Flow State hasn't built on it (D59).
    - Put it on the home page and `/about/`, with the same four or five lines each time: based in Auckland, works NZ-wide · trades, starting with electrical · connects Fergus, Simpro, ServiceM8, Xero · how pricing works (D06 wording, no figure) · first step is a free 30-minute call.
    - Engines already pull these facts from different pages. They also contradict each other on who founded Flow State: Perplexity named Ivan, and Gemini said "a former electrical apprentice and an Auckland electrical business owner". One block makes the rows consistent.
 7. **Publish an honest NZ trade-automation comparison as a blog post (Ivan decides; public claims about competitors).**
@@ -150,6 +153,7 @@ Ranked by gain per hour. Each item says who decides it under AGENTS.md.
    - Levy Street (`/compare/ai-automation-agencies-nz/`, `/compare/ai-receptionists-nz/`) and Wisely have no submit route, only a contact form.
    - Odds are low, because both are competitors ranking themselves. Do this after 3 and 4.
 9. **Merge or differentiate the overlapping trades pages (Johan, PR into `staging`).**
+   - **16 Dec: built in PR 270, not merged. No redirect.** The 10 Dec Search Console export lists no queries for any of the three pages. The footer on every page linked "AI for tradies" to the index page while Google shows `/ai-for-electricians/` for "ai for tradies nz"; PR 270 relabels it and gives the index page its own two questions. Expanding `/ai-for-trades-businesses/` still waits on Ivan (`docs/briefs/ai-for-trades-businesses.md`).
    - `/ai-for-tradies-nz/`, `/ai-for-trades-businesses/` and `/ai-consultant-for-trades-nz/` are retrieved together, and one wins.
    - Either give each a distinct question, or redirect two into one. Check Search Console queries per page first.
 10. **Partner marketplaces (already in `partner-directories-2026-12.md`; now higher priority).** Claude named its only two NZ Fergus providers from fergus.com marketplace listings and cited a Simpro marketplace app for P2. ServiceM8's AI page was cited by Gemini P2, and fergus.com `/nz/llm-info/` was retrieved by ChatGPT. A Fergus marketplace listing is the clearest single route into Claude's answers. Claude also cited clutch.co and zipleaf.co.nz profiles, which supports the Clutch and GoodFirms listings already in progress.

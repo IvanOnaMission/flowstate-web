@@ -48,7 +48,7 @@ const groups: { title: string; items: Item[] }[] = [
     items: [
       { q: "Will AI sound robotic to my customers?", a: "Not if it's set up right. Flow State builds a voice profile from your meetings, emails and texts, so it writes the way you talk, with a different tone for a supplier than a new customer. You can tell it which words to use and never use. Everything goes out from your own email or phone, signed by you, and you see the draft first." },
       { q: "What happens if the AI makes a mistake with a customer?", a: "With Flow State, drafts come to you to approve by default. Anything it isn't sure about gets marked CHECK rather than guessed, and every helper is tested on real past jobs before it goes live. If something Flow State built isn't working right, fixes come within the support agreed for your business." },
-      { q: "Will the AI train on my business data?", a: "The business AI plans Flow State sets up don't train on your data by default. Everything runs on your own accounts, in your name, so you own it. Before pasting a customer's details into ChatGPT, read [what the Privacy Act expects](/blog/chatgpt-privacy-act-nz-tradies/)." },
+      { q: "Will the AI train on my business data?", a: "The business AI plans Flow State sets up don't train on your data by default. Everything runs on your own accounts, in your name, so you own it." },
       { q: "Do I need to be good with tech to use this?", a: "No. If you can use a phone and send an email you'll be fine. It runs in the background on the software you already use, and the drafts come to you to approve. Flow State does the setup, and support is agreed for your business." },
     ],
   },
@@ -102,7 +102,7 @@ export default function QuestionsPage() {
         <article className="max-w-[52rem]">
           <h1 className="h-hero max-w-[24ch] text-ink">{title}</h1>
           <p className="mt-6 max-w-measure text-[1.0625rem] font-semibold leading-relaxed text-ink">{site.entity}</p>
-          <p className="mt-4 max-w-measure text-[1.0625rem] leading-relaxed text-mute">Answers from Ivan Barnett, Flow State&apos;s founder, to the questions trade business owners ask most. Each one links to a page with the full answer.</p>
+          <p className="mt-4 max-w-measure text-[1.0625rem] leading-relaxed text-mute">Answers from Ivan Barnett, co-founder of Flow State, to the questions trade business owners ask most. Each one links to a page with the full answer.</p>
           {groups.map((g) => (
             <section key={g.title}>
               <Reveal as="h2" variant="wipe" className="h-sec mt-14 border-t border-hair pt-9 text-ink">{g.title}</Reveal>

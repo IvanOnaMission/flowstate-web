@@ -1,8 +1,8 @@
 ---
 title: Release and index checks, 14 December 2026
-purpose: The 14 Dec Weekly release check, URL Inspection and Request indexing for the two 10 Dec posts, the Bing recheck and the Search Console Pages report
+purpose: The 14 Dec Weekly release check, URL Inspection and Request indexing for the two 10 Dec posts, the Bing recheck, the Search Console Pages report and the 17 Dec index recheck
 read_when: the next release check, the monthly sweep, indexing questions
-updated: 2026-12-14
+updated: 2026-12-17
 audience: [Ivan, Johan, agents]
 status: active
 stability: changing
@@ -85,3 +85,61 @@ Inspect all four, plus the two 10 Dec posts, again from 17 Dec.
 - **Not checked:** `/guides/` and `/services/`.
 
 Re-inspect in Bing from 17 Dec, together with the Google recheck. Bing has crawled only a few of the December pages, which matters for the 21 Dec run because Copilot and ChatGPT search draw on Bing's index. IndexNow was already in place, which this note first missed: `netlify/plugins/indexnow` runs `scripts/submit-indexnow.mjs` after every production deploy and pings the whole sitemap (PR 163, live since 6 Dec). The plugin ran on the 14 Dec 10:50 release, and it fails the build on anything but HTTP 200 or 202. Bing's IndexNow report shows submissions on 25 and 26 Nov and 6, 7 and 10 Dec. At 17:32 the same day the sitemap (56 URLs) was pinged by hand, to api.indexnow.org and to www.bing.com/indexnow; both returned 200 and Bing listed 112 URLs received in the last 4 hours. So Bing has been told about every page; what is left is its crawl lag. Nothing more to build.
+
+## 7. Recheck (17 Dec)
+
+Checked in Johan's Chrome from about 10:45 NZ time, in Google Search Console and Bing Webmaster Tools.
+
+| Engine | Indexed, 14 Dec | Indexed, 17 Dec |
+|---|---|---|
+| Google, the six December pages recorded as not indexed on 14 Dec | 0 of 6 | 6 of 6 |
+| Google, all 24 pages below | not counted | 24 of 24 |
+| Bing, the same 24 pages | 5 of 24 | 5 of 24 |
+| Bing, `/guides/` and `/services/` | not checked | 2 of 2 |
+
+**Google.** Every page shows "URL is on Google" and "Page is indexed". Request indexing was not pressed on any page, because none needed it. Last crawl is the date Search Console shows.
+
+| Page | 14 Dec | 17 Dec | Last crawl |
+|---|---|---|---|
+| `/business-value-calculator/` | unknown to Google | indexed | 15 Dec |
+| `/blog/ai-running-a-trade-business-office/` | discovered, not indexed | indexed | 14 Dec |
+| `/blog/simpro-lightning-built-in-or-connected/` | unknown to Google | indexed | 14 Dec |
+| `/blog/chatgpt-privacy-act-nz-tradies/` | unknown to Google | indexed | 14 Dec |
+| `/blog/learn-ai-with-no-coding-background/` | unknown to Google | indexed | 14 Dec |
+| `/blog/what-ai-really-costs-a-month/` | unknown to Google | indexed | 14 Dec |
+| `/blog/ai-receptionist-when-it-gets-it-wrong/` | not recorded | indexed | 11 Dec |
+| `/ai-receptionist-for-tradies/` | not recorded | indexed | 25 Nov |
+| `/ai-for-a-first-admin-hire/` | not recorded | indexed | 11 Dec |
+| `/ai-for-a-growing-office/` | not recorded | indexed | 11 Dec |
+| `/ai-for-five-plus-admin/` | not recorded | indexed | 11 Dec |
+| `/ai-for-ten-plus-admin/` | not recorded | indexed | 11 Dec |
+| `/ai-for-sole-traders/` | not recorded | indexed | 16 Dec |
+| `/ai-for-tradies-nz/` | not recorded | indexed | 16 Dec |
+| `/ai-for-trades-businesses/` | not recorded | indexed | 10 Nov |
+| `/ai-for-electricians/` | not recorded | indexed | 4 Dec |
+| `/blog/fergus-ai-whats-still-manual/` | not recorded | indexed | 7 Dec |
+| `/blog/simpro-ai-what-to-switch-on/` | not recorded | indexed | 7 Dec |
+| `/blog/servicem8-ai-whats-still-manual/` | not recorded | indexed | 7 Dec |
+| `/blog/tradify-ai-whats-still-manual/` | not recorded | indexed | 7 Dec |
+| `/blog/which-job-software-can-you-automate/` | not recorded | indexed | 2 Dec |
+| `/fergus-automation/` | not recorded | indexed | 28 Nov |
+| `/simpro-automation/` | not recorded | indexed | 3 Dec |
+| `/questions/` | not recorded | indexed | 4 Dec |
+
+**Bing.** None of the 19 URLs submitted on 14 Dec has been indexed yet.
+
+| Pages | 14 Dec | 17 Dec |
+|---|---|---|
+| `/blog/what-ai-really-costs-a-month/`, `/ai-for-electricians/`, `/blog/servicem8-ai-whats-still-manual/`, `/blog/tradify-ai-whats-still-manual/`, `/simpro-automation/` | indexed | indexed |
+| `/guides/`, `/services/` | not checked | indexed |
+| `/business-value-calculator/`, `/blog/ai-running-a-trade-business-office/`, `/blog/simpro-lightning-built-in-or-connected/`, `/blog/chatgpt-privacy-act-nz-tradies/` (discovered 14 Dec) | discovered, not crawled | no change |
+| `/ai-receptionist-for-tradies/` (13 Dec), `/blog/ai-receptionist-when-it-gets-it-wrong/` (11 Dec), `/blog/learn-ai-with-no-coding-background/` (10 Dec) | discovered, not crawled | no change |
+| `/ai-for-a-first-admin-hire/`, `/ai-for-a-growing-office/`, `/ai-for-five-plus-admin/`, `/ai-for-sole-traders/`, `/ai-for-ten-plus-admin/`, `/ai-for-tradies-nz/`, `/blog/fergus-ai-whats-still-manual/`, `/blog/simpro-ai-what-to-switch-on/` (7 Dec) | discovered, not crawled | no change |
+| `/blog/which-job-software-can-you-automate/` (2 Dec), `/fergus-automation/`, `/questions/` (25 Nov) | discovered, not crawled | no change |
+| `/ai-for-trades-businesses/` | stale redirect | stale redirect, last crawl attempt 2 Dec |
+
+- **Resubmitted:** only `/ai-for-trades-businesses/`, at 11:01, because Bing still held the old redirect. The page returns 200, also to a Bingbot user agent. Bing confirmed the submission. The other 18 were not resubmitted in this check. `/ai-for-tradies-nz/` and `/ai-for-sole-traders/` had already gone in again on 16 Dec (see `docs/status.md`).
+- **IndexNow:** Bing lists 876 URLs received in total: 25 Nov (19), 26 Nov (20), 6 Dec (406), 7 Dec (50), 10 Dec (103), 13 Dec (109), 14 Dec (113) and 15 Dec (56, the latest, at 13:35). It is still working.
+- **robots.txt:** allows Bingbot. Bing knows about all these pages, but hasn't crawled them yet.
+
+**For the 21 Dec run:** the Google side is ready. If the 19 pages are still missing from Bing that day, note it next to the results of engines that use Bing's index, since those pages can't be found there. Inspect the 19 again on 21 Dec before the run starts; there is nothing more to submit until then.

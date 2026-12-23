@@ -98,7 +98,7 @@ How the ideas and draft are written:
 Only to whoever hasn't commented on or reposted the post by then:
 
 ```
-Quick nudge: this morning's Flow State post (<post URL>) doesn't have your comment or repost yet. A one-line comment is enough, or the repost draft from this morning. Thanks!
+This morning's Flow State post (<post URL>) doesn't have your comment or repost yet. A one-line comment is enough, or the repost draft from this morning. Thanks!
 
 (Automatic message from Johan's LinkedIn routine.)
 ```

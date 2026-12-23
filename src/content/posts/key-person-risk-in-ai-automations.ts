@@ -53,7 +53,7 @@ const post: Post = {
       q: "If you were away for a month, what would happen to your AI automations?",
       a: [
         "Most of them would keep running. The systems Flow State deploys are tested hard before they go live, and many are set up to heal themselves.",
-        "Here's how that works. When something goes wrong, the system raises the fault straight away and logs a job for itself.",
+        "Here's how that works. When something goes wrong, [the system raises the fault straight away](/blog/when-automations-break-silently/) and logs a job for itself.",
         "An AI agent looks at the fault, works out what happened, and what it takes to put it right.",
         "Then it fixes it and puts it back to work. If it's something bigger, like a login that's stopped working or another service that's down, it contacts you, or Flow State if we look after your system.",
         "A real example: when Microsoft had an outage, a lot of automations couldn't connect to it.",
@@ -102,7 +102,7 @@ const post: Post = {
         "A lot of people are worried about job losses. My honest answer is both yes and no. Low-level data entry and admin work is at risk, because machines can now do it reliably.",
         "Jobs that need experience and judgement will mostly be safe, and they'll just get faster.",
         "What Flow State sees is businesses that don't cut staff. They grow, because each person gets more done, with less stress.",
-        "If you're young and starting out in any industry, put a big part of your time into learning AI.",
+        "If you're young and starting out in any industry, put a big part of your time into [learning AI](/blog/learn-ai-with-no-coding-background/).",
         "Become the competent operator. The value of what you can produce goes up enormously, and so does what you can earn.",
       ],
     },
@@ -236,6 +236,7 @@ const post: Post = {
   image: { src: "/assets/blog/key-person-risk-in-ai-automations/hero.jpg", alt: "Two people at a desk with three monitors, one watching closely as the other works through a system on screen", width: 1600, height: 1066 },
   claims: [
     "Every line of the post: Jordan's copy, docs/interviews/key-person-risk-in-ai-automations-answers-jordan.md (sent 2026-11-30), published as written except the D41 cuts below",
+    "Internal links added 2026-12-17 on existing words, for navigation only; the wording is unchanged",
     "Byline, title and author bio: D46",
     "Flow State claims (offer, positioning, team, how systems are built, client examples): Jordan as co-founder, D48 (settled by Ivan 2026-11-30); checked 2026-11-30 against decisions.md and Ivan's answers batch 1, no contradiction found",
     "Monthly retainer, upkeep and building more over time: D06, answers batch 1 Q1",
