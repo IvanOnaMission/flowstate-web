@@ -2,7 +2,7 @@
 title: Google Business Profile posts, 28 December 2026 to 11 January 2027
 purpose: Six paste-ready Google posts (Jordan's plan item 2.8), gbp-16 to gbp-21, each from one live page not used by an earlier post, with dates, buttons, photos and a source for every sentence
 read_when: posting to the Google profile after 24 December, planning the next fortnight of posts
-updated: 2026-12-18
+updated: 2026-12-23
 status: draft, nothing posted
 owner: Johan
 ---
@@ -28,7 +28,7 @@ Mon/Wed/Fri, skipping Fri 1 Jan (New Year's Day).
 |---|---|---|---|
 | gbp-16 | Mon 28 Dec | `/ai-automation-auckland/` | local |
 | gbp-17 | Wed 30 Dec | `/blog/servicem8-ai-whats-still-manual/` | software |
-| gbp-18 | Mon 4 Jan | `/blog/chatgpt-privacy-act-nz-tradies/` | privacy |
+| gbp-18 | Mon 4 Jan | `/blog/keep-your-data-safe-while-using-ai/` | client data |
 | gbp-19 | Wed 6 Jan | `/blog/tradify-ai-whats-still-manual/` | software |
 | gbp-20 | Fri 8 Jan | `/blog/ai-electrical-certificates-and-trade-paperwork/` | paperwork |
 | gbp-21 | Mon 11 Jan | `/built-in-ai-vs-connected-ai/` | general |
@@ -85,27 +85,35 @@ Sources: last checked 7 December 2026, read of ServiceM8's own help pages, no Se
 
 Check: left out NZ$59 (`figures`, ServiceM8's price, D06), Pro and scheduled tasks, and "trained on a real electrical business that has been automating for five years" (D71, and it runs on Simpro, not ServiceM8).
 
-## gbp-18: ChatGPT and the Privacy Act (Mon 4 Jan)
+## gbp-18: Client data and AI (Mon 4 Jan)
 
-Type: Update. Button: Learn more, `/blog/chatgpt-privacy-act-nz-tradies/`, `utm_content=gbp-18`.
+Type: Update. Button: Learn more, `/blog/keep-your-data-safe-while-using-ai/`, `utm_content=gbp-18`.
 
 ```
-Is it safe to put a customer's details into ChatGPT?
+Worried about client data and AI?
 
-Not by default. Flow State's guide reads the Privacy Commissioner's own page on generative AI. It says not to put personal or confidential information into a generative AI tool unless you have confirmed the provider does not keep it or pass it on.
+If you run a trade business, the fear of being hacked or losing client data is a fair one. It still can't be the reason you stay out of AI.
 
-The Privacy Act still applies, and the responsibility sits with the business, not the tool.
+Flow State's starting list comes from New Zealand government advice:
 
-A general question with no customer in it is the safe end. A customer name, a home address, a phone number and a photo of a home are the kinds of detail the Commissioner's guidance treats as personal information. If you need a draft about a real job, take those out first, and put them back yourself after a person has checked the draft.
+Keep your backups somewhere that isn't your own server, and ideally offline.
 
-Settings differ between free and business plans, so check the one you pay for. The guide is a plain read for trade owners, not legal advice.
+Install software updates as soon as they're available.
+
+Have a person check what the AI is about to do before it acts.
+
+Do a privacy impact assessment before you start. That's a written check of the privacy risks.
+
+A stolen staff login works whether or not AI is involved, so your team's habits count as much as your software.
+
+Jordan Statham covers the rest in his Flow State guide, including running AI on your own hardware if client data is your biggest worry.
 ```
 
-Word count: 158 words. Photo: `public/assets/real/v4-cta_04.jpg` (two of the team talking in the office; not used in any post yet). No customer details are visible in it, which suits a privacy post.
+Word count: 141 words. Photo: `public/assets/real/v4-cta_04.jpg` (two of the team talking in the office; not used in any post yet). No customer details are visible in it, which suits a privacy post.
 
-Sources: "Not by default": post direct answer. Privacy Commissioner's generative AI page, do not input personal or confidential information unless confirmed the provider does not keep or disclose it: post direct answer and section "What does the Privacy Act expect...?" (point 8). Act still applies, responsibility sits with the business, not the tool: same section. General question is the safe end; name, address, phone number, photo of a home as personal information; take out, then put back yourself after a person checks: section "What is fine to paste in, and what is not?" (the post notes "photo of a home" and the OPC list; the page also lists a site access code, left out). Settings differ between free and business plans, check the plan: section "Which account settings actually change what happens to the data?" and "In short". Not legal advice: post intro.
+Sources: wording from Jordan (Slack DM, 2026-12-23). Every line is from his live post `/blog/keep-your-data-safe-while-using-ai/`: the fear of being hacked: intro. Starting list (backups, updates, a person checks, privacy impact assessment): the "starting list" bullets, which link Own Your Online and the Privacy Commissioner. Stolen login and team habits: the NCSC paragraph above the list. Own hardware: direct answer and the local model section.
 
-Check: no Flow State claim is made beyond naming the guide (the "accounts in the owner's name" line from the direct answer is left out, so the post stays a restatement of the page's privacy points). No vendor-specific claims about ChatGPT, Claude or Copilot settings are used, since they change and the page dates them 14 December 2026. The post's wording is "not legal advice" on the page itself.
+Check: changed 2026-12-23. The first version linked `/blog/chatgpt-privacy-act-nz-tradies/`, which Ivan took down (404 on 2026-12-23).
 
 ## gbp-19: Tradify AI (Wed 6 Jan)
 
