@@ -4,9 +4,12 @@ import AnswerPage, { answerMetadata } from "@/components/AnswerPage";
 // Claims: Auckland base and Ivan building the systems (as on /ai-for-electricians/), D13 "10+ clients",
 // D28 whole of NZ, D42 + D12 + D24 + D54(c) Jordan's own Auckland electrical business (never "a client",
 // no "95%"), D54(a) how it works, D54(b) built-in AI, D25(a) drafts first, D39 own accounts, D51 training line.
+// Calls, quotes and bookings section (2026-12-16; heading and first line in Jordan's wording, 2026-12-23): D59(c) electrical businesses so far, D25(k) and (o) calls and bookings,
+// D25(a), (b), (c) quotes, D14 any job software, D25(p) first steps. The upset-caller line is Jordan's advice (D48),
+// from docs/interviews/ai-receptionist-for-tradies-answers-jordan.md. No standalone receptionist offered (D16).
 const page = {
   title: "AI automation for Auckland trade businesses",
-  description: "AI automation for Auckland trade businesses: who builds it, what already runs in one Auckland electrical business, and how to work out where to start.",
+  description: "AI automation for Auckland trade businesses: who can set it up for calls, quotes and bookings, what already runs in one Auckland electrical business, and where to start.",
   published: "2026-12-04",
   path: "/ai-automation-auckland/",
   sections: [
@@ -14,8 +17,18 @@ const page = {
       q: "Who does AI automation for trade businesses in Auckland?",
       a: [
         "Flow State does. It's based in Auckland, builds AI automation for New Zealand trade businesses, and has delivered for more than 10 clients.",
-        "Ivan, the founder, builds the systems himself. He comes from the trades, most recently as an electrical apprentice, so the conversation starts with how your jobs actually run, not with software.",
+        "Ivan Barnett, co-founder of Flow State, builds the systems himself. He comes from the trades, most recently as an electrical apprentice, so the conversation starts with how your jobs actually run, not with software.",
         "Flow State also works with trade businesses anywhere else in New Zealand, not only in Auckland.",
+      ],
+    },
+    {
+      q: "Who can set up AI to answer calls, write quotes and book jobs for an Auckland trade business?",
+      a: [
+        "Flow State is an Auckland company that sets up AI to take the details of missed calls, draft quotes and line up bookings for trade businesses. So far it has built for electrical businesses, and a person stays in charge of all three jobs.",
+        "Calls: when you can't pick up, AI can answer and take the details, then you or the office ring back. It's a backstop for missed calls, not a replacement for a person. If a caller is upset, Jordan's advice is to put them straight through to a person, or tell them a person will ring back. He covers the limits in [an AI answering service for tradies and electricians](/ai-receptionist-for-tradies/).",
+        "Quotes: AI drafts the quote in your job software or Xero, from your price list and job notes. Anything it can't price is marked CHECK instead of guessed. You look it over and approve it before it goes out.",
+        "Bookings: AI captures the job and puts it in front of you. You or the office call back and book it, so you keep control of the diary.",
+        "Flow State can work with any job management software, including [Fergus](/fergus-automation/) and [Simpro](/simpro-automation/). The first step is a free 30-minute call. If it's a fit, the foundation is set up in 2 to 3 days, then helpers are added one at a time, each tested on real past jobs.",
       ],
     },
     {
@@ -52,7 +65,7 @@ const page = {
       q: "How do I get started?",
       a: [
         "Book a free 30-minute call. Bring a recent example of work that came back to you: a quote that took too long, an enquiry that slipped through, a job you had to chase. Ivan uses it to work out where to start.",
-        "If missed calls are the problem, read [an AI answering service for tradies and electricians](/ai-receptionist-for-tradies/) first. More on [AI for NZ electricians](/ai-for-electricians/).",
+        "More on [AI for NZ electricians](/ai-for-electricians/).",
       ],
     },
   ],

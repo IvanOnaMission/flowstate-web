@@ -50,7 +50,7 @@ const post: Post = {
       a: [
         "For me, there was one real hurdle. It was setting up a central \"brain\": one place where all the information in my electrical business lives, connected to every piece of software we use. Once that was in place, Claude and the AI community taught me the rest.",
         "I've also made some huge mistakes along the way, and some were costly. All of these happened in my own electrical business.",
-        "A nightly backup failed silently for 54 days before we noticed. Now every check we run has to shout when it fails, not just when it works.",
+        "A nightly backup [failed silently](/blog/when-automations-break-silently/) for 54 days before we noticed. Now every check we run has to shout when it fails, not just when it works.",
         "One of our content systems was built inside someone else's account. When they cancelled their subscription, it died overnight. Now everything runs on accounts we own and control.",
         "The AI once built an automation for a problem that didn't exist, because my office manager was already handling it in their inbox. Now the first question is always \"how does this work get done today?\"",
         "And the AI's instinct is to write software for everything. A lot of jobs just need an AI to make a sensible judgement call, which is far simpler and breaks less.",
@@ -137,6 +137,7 @@ const post: Post = {
   figures: ["100 hours", "four hours", "122", "54 days", "ten months", "16 hours", "five hours", "a fifth", "3,000", "three messages", "$1,200", "$35", "NZ$1,430", "NZ$530", "$2,000", "$20", "six months", "five staff", "five years", "five times"],
   claims: [
     "Every line of the post: Jordan's copy, docs/interviews/learn-ai-with-no-coding-background-answers-jordan.md (his approved upload file, 2026-12-09), published as written; only formatting changed: the summary (L12) is the /blog/ card; the opening paragraph (L24) is the intro; the direct answer (L26) loses its bold; the call-to-action line (L154) is the closing line; the schema blocks (L166 to L200) aren't pasted, as the page builds BlogPosting and FAQPage from the same data; no hero photo (L14 says \"to choose\"; none chosen, the SOP allows a post without one)",
+    "Internal links added 2026-12-17 on existing words, for navigation only; the wording is unchanged",
     "Intro link to NZBusiness magazine's December 2026/January 2027 issue (https://nzbusiness.co.nz/?r3d=nzbusiness-december-2026-january-2027, L24): chosen by Jordan on 2026-12-09; that his answers were written for a feature in that issue is his own statement",
     "Byline, title and author bio: D46 (the bio in the copy, L160, matches it word for word); author photo: the one already on /about/ (Jordan asked for it, L9)",
     "Flow State claims (helping trade owners past the first hurdle, the two routes, correcting business systems as well as automating, advice on where to start, building AI into tools staff already use, the competent operator, the services link): Jordan as co-founder, D48 (settled by Ivan 2026-11-30); no Flow State price or Flow State result is stated",

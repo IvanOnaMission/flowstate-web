@@ -106,12 +106,12 @@ const sections = [
 
 const faqs = [
   {
-    q: "Where should a NZ tradie start with AI?",
-    a: "Start with the admin that keeps coming back to the owner. The guides and the use-case list on this site are ordered around that. A free call is how Flow State works out whether a build is a fit.",
+    q: "Which page should a NZ tradie read first?",
+    a: "Electricians should read AI for tradies in NZ first. Any other trade should read AI for trades. If you already know which job eats your evenings, go straight to the use-case list, and if you run Fergus or Simpro, go to the page for that software.",
   },
   {
-    q: "Does Flow State replace the job software?",
-    a: "No. Fergus, Simpro and the other job systems keep the job. Flow State connects them to email, files and the way the business runs. The comparison page sets out what each built-in AI can see.",
+    q: "Which page covers who sets the AI up?",
+    a: "An AI consultant for NZ trades. It covers what Flow State sets up, how getting started works and who does the work. The case studies show what is running in electrical businesses so far.",
   },
 ] as const;
 

@@ -411,6 +411,7 @@ export default function Page() {
           <p className="mt-6 flex flex-wrap gap-x-6 gap-y-3">
             <Link className="inline-flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href="/fergus-automation/">Fergus automation →</Link>
             <Link className="inline-flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href="/simpro-automation/">Simpro automation →</Link>
+            <Link className="inline-flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href="/guides/job-software-or-custom-ai/">Job software or custom AI →</Link>
             <Link className="inline-flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href="/services/">How getting started works →</Link>
           </p>
 
