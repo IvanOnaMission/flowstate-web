@@ -1,61 +1,61 @@
 date,question,run,flowstate_named,names_cited,note,sources
 2026-12-23,Q1,1,n,WorkArc; Automate AI; Released; SPB Consulting; Flock Consulting; Flex Consulting; CG TECH; Fergus; Jobber; Xero; Tradify; ServiceM8; simPRO; AroFlo; Hubdoc; Power Automate,,https://automateai.co.nz/industries/construction/; https://workarc.io/technology-partner; https://www.spbconsulting.co.nz/technology-ai-automation.html
-2026-12-21,Q1,2,,,,
-2026-12-21,Q1,3,,,,
+2026-12-23,Q1,2,n,Kiwi Systems; Tuned Automation; SPB Consulting; CG TECH; Fergus; Tradify; simPRO; Xero; MYOB; Make; Zapier; n8n; Power Automate,,https://kiwisystems.net/how-ai-agents-are-transforming-nz-business-operations-in-2026/; https://www.tunedautomation.com/crm-systems; https://cgtech.com.au/locations/new-zealand/; https://www.tradifyhq.com/au/tradify-vs-fergus-alternative; https://fergus.com/au/tradify-vs-fergus/
+2026-12-23,Q1,3,n,Automate AI; AgentWorks.nz; Ez-AI; Kiwi Systems; Fergus; Tradify; ServiceM8; simPRO; Xero; MYOB; QuickBooks; Microsoft 365; Deplexify,,https://kiwisystems.net/how-ai-agents-are-transforming-nz-business-operations-in-2026/; https://automateai.co.nz/industries/construction/; https://agentworks.nz/tradies/; https://www.ez-ai.nz/; https://deplexify.com/nz/blog/nz-tradify-vs-fergus-vs-servicem8-job-costing/; https://fergus.com/compare/
 2026-12-21,Q1,4,,,,
 2026-12-21,Q1,5,,,,
 2026-12-23,Q2,1,n,WorkArc; Nexron Solutions; Automate AI; Buildloop; Elite AI Automations; Fergus; Jobber; Xero; Tradify; simPRO; MYOB,,https://workarc.io/technology-partner; https://nexronsolutions.com/ai-for-tradies; https://automateai.co.nz/industries/construction/
-2026-12-21,Q2,2,,,,
-2026-12-21,Q2,3,,,,
+2026-12-23,Q2,2,n,Automate AI; AgentWorks.nz; Ez-AI; Krush Digital; simPRO; Tradify; Xero; MYOB; Fergus; ServiceM8,,https://agentworks.nz/tradies/; https://automateai.co.nz/industries/construction/
+2026-12-23,Q2,3,n,Sophiie; Automate AI; Nexron Solutions; AI Automation Agency; ServiceM8; Xero; MYOB; Fergus; Tradify,,https://nexronsolutions.com/ai-for-tradies; https://www.sophiie.ai/location/nz
 2026-12-21,Q2,4,,,,
 2026-12-21,Q2,5,,,,
 2026-12-23,Q3,1,n,Growin; LeadAI; Ez-AI; Enterprise DNA; AI Systems ANZ; Xero; MYOB; Zapier; n8n; Make,,https://growin.nz/services/ai-automation; https://www.leadai.com.au/guides/ai-tool-costs-trade-business; https://www.ez-ai.nz/FAQ; https://enterprisedna.co/resources/blog/nz-ai-tools-tradie-business/; https://www.aisystemsanz.com/p/ai-automation
-2026-12-21,Q3,2,,,,
-2026-12-21,Q3,3,,,,
+2026-12-23,Q3,2,n,Nexron Solutions; ServiceM8; ChatGPT; Claude; Xero; Zapier; Make; n8n; Growin; Clevero; Tradify,,https://nexronsolutions.com/ai-automation-cost-nz; https://growin.nz/services/ai-automation; https://automateai.co.nz/industries/construction/; https://clevero.co/blog/servicem8-vs-tradify/
+2026-12-23,Q3,3,n,Growin; Automate AI; Enterprise DNA; Build With Billy; Xero,,https://growin.nz/services/ai-automation; https://automateai.co.nz/pricing/; https://enterprisedna.co/resources/blog/nz-best-ai-tools-small-business-2026/; https://buildwithbilly.ai/blog/ai-consulting-nz-cost
 2026-12-21,Q3,4,,,,
 2026-12-21,Q3,5,,,,
-2026-12-21,Q4,1,,,,
-2026-12-21,Q4,2,,,,
-2026-12-21,Q4,3,,,,
+2026-12-23,Q4,1,n,AIVOLVE; KiwiAgent.ai; 42Voice; Sophiie; Waboom AI; Tradify; ServiceM8; simPRO; AroFlo; Google; Microsoft 365; Outlook; Xero,,https://kiwiagent.ai/industries/electrician; https://www.sophiie.ai/location/nz
+2026-12-23,Q4,2,n,KiwiAgent.ai; AIVOLVE; Talkify; FirstVoice AI; Waboom AI; Sophiie; ServiceM8; Tradify; Fergus; simPRO; AroFlo; Google Calendar; Xero,,https://kiwiagent.ai/industries/electrician; https://www.waboom.ai/ai-voice-agents/electricians; https://talkify.nz/
+2026-12-23,Q4,3,n,Sophiie; KiwiAgent.ai; AIVOLVE; Waboom AI; Johnni.ai; ServiceM8; Tradify; Fergus; simPRO; AroFlo; Google Calendar; Xero,,https://www.sophiie.ai/location/nz; https://kiwiagent.ai/industries/electrician; https://www.waboom.ai/ai-voice-agents/electricians
 2026-12-21,Q4,4,,,,
 2026-12-21,Q4,5,,,,
-2026-12-21,Q5,1,,,,
-2026-12-21,Q5,2,,,,
-2026-12-21,Q5,3,,,,
+2026-12-23,Q5,1,n,Fergus; Autom8 Me; TradiePad; Trade Tech Setup Experts; Xero; QuickBooks; MYOB; Zapier; Tradie Office Pro,,https://fergus.com/fergus-partner/; https://www.autom8me.com.au/fergus; https://tradieofficepro.com.au/integrations/fergus; https://fergus.com/au/supplier-partners/
+2026-12-23,Q5,2,n,Fergus; TradiePad; Reece; Tradelink; Mitre 10; Xero; MYOB; QuickBooks; Zapier; Make,,https://fergus.com/au/; https://www.tradiepad.com.au/what-we-do/apps-for-tradies/fergus/; https://fergus.com/au/features/track-manage-jobs/
+2026-12-23,Q5,3,n,Fergus; Office Shed; Cloud Ease Consulting; Trade Tech Setup Experts; Autom8 Me; Hex Flow; Zapier; Make; Xero; MYOB; QuickBooks; Reece; Tradelink; Mitre 10,,https://fergus.com/fergus-partner/; https://fergus.com/au/; https://fergus.com/au/certified-partner/; https://officeshed.com.au/fergus/; https://cloudease.com.au/fergus/; https://fergus.com/marketplace/trade-tech-setup-experts/; https://www.autom8me.com.au/fergus; https://www.hexflow.com.au/ai-automation-tradies-sydney/
 2026-12-21,Q5,4,,,,
 2026-12-21,Q5,5,,,,
-2026-12-21,Q6,1,,,,
-2026-12-21,Q6,2,,,,
+2026-12-23,Q6,1,y,Ez-AI; e2e Ltd; Softcon; Platinum Consultants; Simpro; Active Electrical; Corys Electrical; IES; Scott Electrical; Telfers; Xero; MYOB,"https://flowstate.net.nz/simpro-automation/ ; listed first: ""Flow State (Auckland): Builds AI and workflow automations on top of Simpro specifically for NZ electrical contractors""",https://www.simprogroup.com/blog/nz-electrical-suppliers-integrate-with-simpro; https://flowstate.net.nz/simpro-automation/; https://www.ez-ai.nz/simpro-automation-nz; https://www.e2e.nz/simpro; https://www.softcon.co.nz/simpro; https://www.platinumconsultants.com.au/
+2026-12-23,Q6,2,n,e2e Ltd; Softcon; Adaptiv; Simpro Partner Directory; Ez-AI; Trade Magnet; Make; n8n; Zapier; Power Automate; Xero; MYOB; Active Electrical; IES; Scott Electrical; Telfers,,https://www.ez-ai.nz/simpro-automation-nz; https://www.e2e.nz/simpro; https://www.softcon.co.nz/simpro; https://partners.simprogroup.com/partners/simpro-integration-environment-analysis; https://partners.simprogroup.com/; https://trademagnet.com.au/simpro; https://www.simprogroup.com/blog/nz-electrical-suppliers-integrate-with-simpro
 2026-12-21,Q6,3,,,,
 2026-12-21,Q6,4,,,,
 2026-12-21,Q6,5,,,,
-2026-12-21,Q7,1,,,,
-2026-12-21,Q7,2,,,,
+2026-12-23,Q7,1,n,Sophiie; AIVOLVE; Automate AI; Talkify; Fergus; 42Voice; Tradify; ServiceM8; simPRO; Google; Microsoft,,https://automateai.co.nz/industries/construction/
+2026-12-23,Q7,2,n,H3llo; Automate AI; AIVOLVE; FirstVoice AI; Traffik; Sophiie; Fergus; Simpro; iTrade; monday.com; ServiceM8; Tradify; Xero; QuickBooks,,https://automateai.co.nz/industries/construction/; https://h3llo.nz/trades; https://traffik.nz/
 2026-12-21,Q7,3,,,,
 2026-12-21,Q7,4,,,,
 2026-12-21,Q7,5,,,,
-2026-12-21,Q8,1,,,,
-2026-12-21,Q8,2,,,,
+2026-12-23,Q8,1,n,AWLabs; LeadAI; Enterprise DNA; Xero; MYOB; QuickBooks Online; ServiceM8; Tradify; Fergus; AroFlo; simPRO,,https://www.awlabs.com.au/solutions/trades-business-software; https://www.leadai.com.au/guides/job-management-apps-tradies-australia; https://enterprisedna.co/resources/blog/au-ai-tools-trades-business/; https://opus.net.au/blog/job-management-software-tradies-australia-price-comparison-2026/
+2026-12-23,Q8,2,n,Enterprise DNA; ServiceM8; Tradify; Fergus; LeadAI; Xero; MYOB; QuickBooks,source URLs not captured (page froze after the answer was read); source chips read Enterprise DNA and LeadAI (+1),
 2026-12-21,Q8,3,,,,
 2026-12-21,Q8,4,,,,
 2026-12-21,Q8,5,,,,
-2026-12-21,Q9,1,,,,
-2026-12-21,Q9,2,,,,
+2026-12-23,Q9,1,n,Levy Street; Neighbourhood; Buildxact; Fergus; Simpro; Procore; Claude; Microsoft 365; SharePoint; Xero,,https://levystreet.com/industries/construction/; https://www.nbh.co/learn/how-to-use-ai-for-construction-quoting-and-estimating/; https://www.buildxact.com/nz/construction-management-software/; https://www.building.govt.nz/projects-and-consents/planning-a-successful-build/scope-and-design/choosing-the-right-people-for-your-type-of-building-work/use-licensed-professionals-for-restricted-building-work/restricted-building-work/carrying-out-restricted-building-work
+2026-12-23,Q9,2,n,Buildxact; Xero; MYOB,,https://www.ez-ai.nz/ai-for-construction-nz; https://levystreet.com/industries/construction/; https://rivergroup.ai/insights/ai-for-nz-construction
 2026-12-21,Q9,3,,,,
 2026-12-21,Q9,4,,,,
 2026-12-21,Q9,5,,,,
-2026-12-21,Q10,1,,,,
-2026-12-21,Q10,2,,,,
+2026-12-23,Q10,1,n,Krush Digital; AI Automation Agency; Tarnz Studio; AI Workflows NZ; BlockNode; Xero; MYOB; HubSpot; Shopify; Tradify; Slack; Zapier; Make; n8n,,https://aiautomationagency.co.nz/; https://krushdigital.co/services/ai-automation
+2026-12-23,Q10,2,n,Krush Digital; AI Automation Agency; AI Workflows NZ; Tarnz Studio; BlockNode; Xero; MYOB; HubSpot; Tradify; Zapier; Make; n8n; Shopify,,https://blocknode.com.au/auckland/; https://www.tarnzstudio.com/services/ai-automation; https://krushdigital.co/services/ai-automation
 2026-12-21,Q10,3,,,,
 2026-12-21,Q10,4,,,,
 2026-12-21,Q10,5,,,,
-2026-12-21,Q11,1,,,,
-2026-12-21,Q11,2,,,,
+2026-12-23,Q11,1,n,JNR8; Sophiie; Automate AI; AI Automation Agency; CG TECH; Fergus; Tradify; ServiceM8; simPRO; Make; n8n; Zapier; GoHighLevel; Xero; MYOB,,https://www.sophiie.ai/location/nz; https://jnr8.co.nz/solutions/tradies; https://aiautomationagency.co.nz/; https://cgtech.com.au/locations/new-zealand/; https://automateai.co.nz/industries/construction/
+2026-12-23,Q11,2,n,Intact Media; Automate AI; Levy Street; Sophiie; ServiceM8; Fergus; Tradify; Simpro; AroFlo; Make; n8n; Zapier; GoHighLevel; HubSpot; Xero; MYOB; Trade Me,,https://automateai.co.nz/industries/construction/; https://levystreet.com/services/ai-voice-agents/; https://www.leadai.com.au/guides/ai-features-in-job-management-apps
 2026-12-21,Q11,3,,,,
 2026-12-21,Q11,4,,,,
 2026-12-21,Q11,5,,,,
-2026-12-21,Q12,1,,,,
-2026-12-21,Q12,2,,,,
+2026-12-23,Q12,1,n,Fergus; Fylo; simPRO; ServiceM8; Xero; Jodie AI,,https://fylo.co.nz/electricians; https://heyjodie.com/en-nz/guides/best-electrician-software/
+2026-12-23,Q12,2,n,Fergus; simPRO; AroFlo; Tradify; ServiceM8; Tradee; Tradmin; Xero; MYOB; QuickBooks; Jodie AI,,https://heyjodie.com/en-nz/guides/best-electrician-software/
 2026-12-21,Q12,3,,,,
 2026-12-21,Q12,4,,,,
 2026-12-21,Q12,5,,,,
