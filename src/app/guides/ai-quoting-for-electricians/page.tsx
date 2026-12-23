@@ -1,6 +1,7 @@
 import StructuredData from "@/components/StructuredData";
 import { LastUpdated, articleFields } from "@/components/PageFreshness";
 import type { Metadata } from "next";
+import Link from "next/link";
 import SiteNav from "@/components/SiteNav";
 import CallButton from "@/components/CallButton";
 
@@ -60,6 +61,8 @@ export default function Page() {
           <p className="mt-5 max-w-measure text-[1.0625rem] leading-relaxed text-mute">{"Flow State isn't quoting a measured customer saving for this workflow. Any saving has to be established in use, business by business."}</p>
           <h2 className="h-sec mb-3 mt-14 max-w-[30ch] border-t border-hair pt-9 text-ink">{"Want to assess where AI could help your quoting?"}</h2>
           <p className="mt-5 max-w-measure text-[1.0625rem] leading-relaxed text-mute">{"Flow State starts with a free 30-minute call. Quoting is one possible area to look at. If it's a fit, you and Flow State agree the scope and rate before any build starts, as part of an ongoing AI partnership covering implementation and support. You keep approval of quotes and pricing."}</p>
+          <p className="mt-6"><Link className="inline-flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href="/ai-quoting-for-electricians/">AI quote preparation for electrical businesses →</Link></p>
+          <p className="mt-6"><Link className="inline-flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href="/guides/best-ai-tools-for-nz-electricians/">Best AI tools for NZ electricians →</Link></p>
           <p className="mt-6"><a className="inline-flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href="/workflow-diagnostic/">{"See how getting started works →"}</a></p>
           <p className="mt-5 max-w-measure text-[1.0625rem] leading-relaxed text-mute">{"Book a free introductory call to work out where the time's going. Flow State assesses software access and constraints before agreeing any implementation."}</p>
           <div className="mt-7"><CallButton tone="atlantic" /></div>
