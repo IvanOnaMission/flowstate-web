@@ -1,61 +1,61 @@
 date,question,run,flowstate_named,names_cited,note,sources
 2026-12-23,Q1,1,y,AUXA; Stride AI; e2e; Momentum CRM; Fergus; Tradify; Simpro; ServiceM8; Xero; MYOB,Flow State listed first: 'Auckland-based. Specifically focused on trade businesses' ; link https://flowstate.net.nz/,https://flowstate.net.nz/; https://auxa.co.nz/automation-for-tradies; https://strideai.co.nz/tradesandconstruction/; https://www.e2e.nz/; https://momentumcrm.co.nz/
-2026-12-21,Q1,2,,,,
-2026-12-21,Q1,3,,,,
-2026-12-21,Q1,4,,,,
-2026-12-21,Q1,5,,,,
-2026-12-21,Q2,1,,,,
-2026-12-21,Q2,2,,,,
-2026-12-21,Q2,3,,,,
-2026-12-21,Q2,4,,,,
-2026-12-21,Q2,5,,,,
-2026-12-21,Q3,1,,,,
-2026-12-21,Q3,2,,,,
-2026-12-21,Q3,3,,,,
-2026-12-21,Q3,4,,,,
-2026-12-21,Q3,5,,,,
-2026-12-21,Q4,1,,,,
-2026-12-21,Q4,2,,,,
-2026-12-21,Q4,3,,,,
-2026-12-21,Q4,4,,,,
-2026-12-21,Q4,5,,,,
-2026-12-21,Q5,1,,,,
-2026-12-21,Q5,2,,,,
-2026-12-21,Q5,3,,,,
-2026-12-21,Q5,4,,,,
-2026-12-21,Q5,5,,,,
-2026-12-21,Q6,1,,,,
-2026-12-21,Q6,2,,,,
-2026-12-21,Q6,3,,,,
-2026-12-21,Q6,4,,,,
-2026-12-21,Q6,5,,,,
-2026-12-21,Q7,1,,,,
-2026-12-21,Q7,2,,,,
-2026-12-21,Q7,3,,,,
-2026-12-21,Q7,4,,,,
-2026-12-21,Q7,5,,,,
-2026-12-21,Q8,1,,,,
-2026-12-21,Q8,2,,,,
-2026-12-21,Q8,3,,,,
-2026-12-21,Q8,4,,,,
-2026-12-21,Q8,5,,,,
-2026-12-21,Q9,1,,,,
-2026-12-21,Q9,2,,,,
-2026-12-21,Q9,3,,,,
-2026-12-21,Q9,4,,,,
-2026-12-21,Q9,5,,,,
-2026-12-21,Q10,1,,,,
-2026-12-21,Q10,2,,,,
-2026-12-21,Q10,3,,,,
-2026-12-21,Q10,4,,,,
-2026-12-21,Q10,5,,,,
-2026-12-21,Q11,1,,,,
-2026-12-21,Q11,2,,,,
-2026-12-21,Q11,3,,,,
-2026-12-21,Q11,4,,,,
-2026-12-21,Q11,5,,,,
-2026-12-21,Q12,1,,,,
-2026-12-21,Q12,2,,,,
-2026-12-21,Q12,3,,,,
-2026-12-21,Q12,4,,,,
-2026-12-21,Q12,5,,,,
+2026-12-23,Q1,2,y,AUXA; e2e; IT4Tradies; Two and a Half Studio; Simpro; Xero,Flow State listed first: 'Auckland-based. Specifically focuses on AI automation for trades'; link https://flowstate.net.nz/,https://flowstate.net.nz/; https://auxa.co.nz/automation-for-tradies; https://www.e2e.nz/; https://it4tradies.co.nz/; https://twoandahalfstudio.co.nz/tradies
+2026-12-23,Q1,3,y,Hart Consultancy; e2e; Virtual Coastie; AUXA; Simpro; Xero; Fergus,Flow State listed 1st of 5: 'Builds AI automation for NZ trade businesses'; link https://flowstate.net.nz/,https://flowstate.net.nz/; https://flowstate.net.nz/questions/; https://hartconsultancy.co.nz/; https://www.e2e.nz/; https://www.virtualcoastie.co.nz/; https://auxa.co.nz/automation-for-tradies
+2026-12-23,Q1,4,n,FreeUp; e2e; Virtual Coastie; Kiwi Digital; Simpro; Fergus; Xero; MYOB; Tradify,,https://www.e2e.nz/
+2026-12-23,Q1,5,y,Fylo; e2e; AUXA; Previewlabs; Simpro,"Flow State listed 2nd of 5: 'Auckland-based, specialising in AI for trade businesses, particularly electrical contractors'; link https://flowstate.net.nz/",https://fylo.co.nz/; https://flowstate.net.nz/; https://www.e2e.nz/; https://auxa.co.nz/automation-for-tradies; https://previewlabsltd.com/industries/trades/
+2026-12-23,Q2,1,y,Fylo; Elite AI Automations; AgentBuddy; Octavius AI; Xero,Flow State listed 2nd of 5 with link https://flowstate.net.nz/; 'Particularly strong for electrical contractors. AI-assisted quoting. Workflow automation.',https://fylo.co.nz/; https://flowstate.net.nz/; https://flowstate.net.nz/ai-for-electricians/; https://elite-ai-automations.com/; https://agentbuddy.co.nz/; https://octavius.ai/; https://octavius.ai/solutions/by-industry/trades-and-home-services/
+2026-12-23,Q2,2,y,Elite AI Automations; AgentBuddy; Fylo; Corvid AI; Xero; Tradify; Fergus; ServiceM8,Flow State listed 1st of 5: 'Auckland-based. Particularly strong for electricians and businesses wanting custom automation'; link https://flowstate.net.nz/,https://flowstate.net.nz/; https://elite-ai-automations.com/; https://agentbuddy.co.nz/; https://fylo.co.nz/; https://corvidai.io/
+2026-12-23,Q2,3,y,Fylo; Previewlabs; Stride AI; Bluema; Elite AI Automations; Fergus; Simpro; Xero; AroFlo; Tradify; MYOB,Flow State listed 2nd of 6: 'Best for electricians. Auckland · Electrical trade businesses'; link https://flowstate.net.nz/,https://fylo.co.nz/; https://flowstate.net.nz/; https://previewlabsltd.com/industries/trades/; https://strideai.co.nz/tradesandconstruction/; https://bluema.nz/; https://elite-ai-automations.com/
+2026-12-23,Q2,4,y,AgentBuddy; Fylo; Sophiie; Elite AI Automations; Xero; MYOB; Tradify; Fergus; ServiceM8; Simpro,Flow State listed 1st: 'My pick for custom automation'; link https://flowstate.net.nz/,https://flowstate.net.nz/; https://agentbuddy.co.nz/; https://fylo.co.nz/; https://www.sophiie.com/location/nz; https://elite-ai-automations.com/
+2026-12-23,Q2,5,y,Fylo; AgentBuddy; Corvid AI; FirstVoice AI; Elite AI Automations,Flow State listed 2nd of 6: 'Specialises in electrical businesses. AI-assisted quoting and administration'; link https://flowstate.net.nz/,https://fylo.co.nz/; https://flowstate.net.nz/; https://agentbuddy.co.nz/; https://corvidai.io/; https://www.firstvoice.co.nz/; https://www.firstvoice.co.nz/industries/trades; https://elite-ai-automations.com/
+2026-12-23,Q3,1,n,TKF Solutions; Tradify; Fergus; ServiceM8; Simpro; Xero,,https://www.tkfsolutions.co.nz/services/ai-automation; https://www.tradifyhq.com/nz/pricing
+2026-12-23,Q3,2,n,Tydra; Bluema; FSM Developments; NZ Apps; Xero; MYOB,,https://www.tydra.app/pricing; https://bluema.nz/; https://fsmdevelopments.co.nz/ai-automation; https://nzapps.co.nz/ai-in-business-automation-nz
+2026-12-23,Q3,3,n,TKF Solutions; Ez-AI; AutomateAI; Tradify; Fergus; ServiceM8; Xero,,https://www.tradifyhq.com/nz/pricing; https://www.ez-ai.nz/make-vs-zapier-vs-custom-ai-nz; https://automateai.co.nz/pricing/; https://www.tkfsolutions.co.nz/services/ai-automation
+2026-12-23,Q3,4,n,Galemoon; Tradify; Fergus; ServiceM8; Xero,,https://galemoon.com/ai-automation; https://www.tradifyhq.com/nz/pricing; https://fergus.com/nz/pricing/; https://apps.xero.com/nz/collection/workflow-management-software/app/tradify
+2026-12-23,Q3,5,n,AutomateAI; Xero; MYOB; Tradify; Simpro; AroFlo,,https://automateai.co.nz/pricing/
+2026-12-23,Q4,1,n,Talkify; AnswR; Traffik VoiceDesk; Industrial AI; ServiceM8; Simpro; Jobber; Google Calendar; Fergus; Tradify,,https://talkify.nz/; https://www.answr.co.nz/; https://www.answr.co.nz/industries/electricians; https://traffik.nz/voicedesk/; https://industrialai.co.nz/voice-agent
+2026-12-23,Q4,2,n,AnswR; Traffik VoiceDesk; Bea by Be Connect; AIVOLVE; ServiceM8; Simpro; Google Calendar; Fergus; Tradify,,https://www.answr.co.nz/; https://traffik.nz/voicedesk/; https://hibea.nz/ai-receptionist-for-tradies/; https://www.aivolve.co.nz/
+2026-12-23,Q4,3,n,Bea by Be Connect; Kea Concepts; Traffik VoiceDesk; AnswR; H3llo; Jobber; ServiceM8; Fergus; Tradify; Google Calendar,,https://hibea.nz/ai-receptionist-for-tradies/; https://www.keaconcepts.com/ai-receptionist; https://traffik.nz/voicedesk/; https://www.answr.co.nz/; https://kapitinet.co.nz/ai-agents
+2026-12-23,Q4,4,n,AnswR; Kea Concepts; Traffik VoiceDesk; Bea by Be Connect; Jobber; ServiceM8; Simpro; Fergus; Google Calendar,,https://www.answr.co.nz/; https://www.keaconcepts.com/ai-receptionist; https://traffik.nz/voicedesk/; https://hibea.nz/ai-receptionist-for-tradies/
+2026-12-23,Q4,5,n,AnswR; Talkify; Industrial AI; Bea; Fergus; Tradify; ServiceM8; Simpro; Jobber,,https://www.answr.co.nz/; https://talkify.nz/; https://industrialai.co.nz/voice-agent; https://hibea.nz/
+2026-12-23,Q5,1,n,HELLO PEOPLE; CleverOps; HunterWebs; Fergus; Zapier; Xero; MYOB; QuickBooks; Stripe,answer lists Australian providers,https://hellopeople.com.au/integrations/fergus; https://cleverops.com.au/integrations/fergus; https://www.hunterwebs.com.au/workflow-automation-and-system-integration; https://fergus.com/au/
+2026-12-23,Q5,2,n,HELLO PEOPLE; Clever Ops; Get Automated; Fergus; Zapier; Make; Xero; MYOB; QuickBooks; Stripe,answer lists Australian providers,https://hellopeople.com.au/integrations/fergus-integration; https://cleverops.com.au/connect/fergus-to-zapier
+2026-12-23,Q5,3,n,HELLO PEOPLE; TradiePad; Admin Hours Back; LANA; Fergus; Zapier; Xero; MYOB; QuickBooks; Stripe,answer lists Australian providers,https://fergus.com/au/features/field-service-management-software/; https://hellopeople.com.au/integrations/fergus-integration; https://tradiepad.com.au/
+2026-12-23,Q5,4,n,HELLO PEOPLE; CleverOps; TradiePad; Fergus; Xero; MYOB; QuickBooks; Stripe,answer lists Australian providers,https://hellopeople.com.au/integrations/fergus-integration; https://cleverops.com.au/integrations/fergus; https://tradiepad.com.au/; https://www.google.com/maps/place/; https://fergus.com/marketplace/
+2026-12-23,Q5,5,n,Autom8 Me; HELLO PEOPLE; Office Shed; TradiePad; Fergus,answer lists Australian providers,https://www.autom8me.com.au/fergus; https://hellopeople.com.au/integrations/fergus-integration; https://officeshed.com.au/fergus/; https://www.tradiepad.com.au/what-we-do/apps-for-tradies/fergus/; https://fergus.com/au/
+2026-12-23,Q6,1,y,IT4Tradies; e2e; Even Odds; Lentune; Simpro; Xero; South Island Electrical; Dalton Electrical,Flow State listed first: 'Best for AI automation'; link https://flowstate.net.nz/simpro-automation/,https://flowstate.net.nz/simpro-automation/; https://it4tradies.co.nz/; https://www.e2e.nz/; https://www.e2e.nz/case-study/south-island-electrical; https://evenodds.co.nz/for/simpro-xero; https://www.lentune.com/; https://www.lentune.com/customers/dalton-electrical
+2026-12-23,Q6,2,y,IT4Tradies; Even Odds; Lentune; e2e; Simpro; Xero; Dalton Electrical; South Island Electrical,Flow State listed first: 'Best match for electrical automation'; link https://flowstate.net.nz/simpro-automation/,https://flowstate.net.nz/simpro-automation/; https://it4tradies.co.nz/; https://evenodds.co.nz/for/simpro-xero; https://www.lentune.com/; https://www.lentune.com/customers/dalton-electrical; https://www.e2e.nz/; https://www.e2e.nz/case-study/south-island-electrical
+2026-12-23,Q6,3,y,IT4Tradies; Even Odds; e2e; Lentune; Softcon; Simpro; Xero; Dalton Electrical,Flow State listed first: 'Worth contacting first'; link https://flowstate.net.nz/simpro-automation/,https://flowstate.net.nz/simpro-automation/; https://it4tradies.co.nz/; https://partners.simprogroup.com/partners/it4tradies; https://evenodds.co.nz/for/simpro-xero; https://www.e2e.nz/simpro; https://www.softcon.co.nz/simpro; https://www.lentune.com/; https://www.lentune.com/customers/dalton-electrical
+2026-12-23,Q6,4,y,e2e; Rising Flame Enterprises; IT4Tradies; Lentune; Simpro; Xero; Dalton Electrical; South Island Electrical,Flow State listed first of 5: 'Auckland-based. Specifically advertises AI automation for NZ electrical contractors using SimPRO'; link https://flowstate.net.nz/simpro-automation/,https://flowstate.net.nz/simpro-automation/; https://www.e2e.nz/; https://partners.simprogroup.com/partners/chantelle-french; https://it4tradies.co.nz/; https://www.lentune.com/
+2026-12-23,Q6,5,y,IT4Tradies; e2e; Softcon; Even Odds; Lentune; Simpro; Xero; Dalton Electrical,Flow State listed first: 'Strongest match for end-to-end AI automation'; link https://flowstate.net.nz/simpro-automation/,https://flowstate.net.nz/; https://flowstate.net.nz/simpro-automation/; https://partners.simprogroup.com/partners/it4tradies; https://it4tradies.co.nz/; https://www.e2e.nz/simpro; https://www.softcon.co.nz/simpro; https://evenodds.co.nz/for/simpro-xero; https://www.lentune.com/customers/dalton-electrical; https://www.lentune.com/
+2026-12-23,Q7,1,n,H3llo; FirstVoice AI; Corvid AI; Traffik VoiceDesk; Call Catcher; Fergus; Simpro; Tradify; iTrade; ServiceM8; Xero,,https://h3llo.nz/trades; https://www.firstvoice.co.nz/industries/trades; https://corvidai.io/; https://traffik.nz/voicedesk/; https://callcatcher.co.nz/
+2026-12-23,Q7,2,n,FirstVoice AI; Bea by Be Connect; Traffik VoiceDesk; AnswR; Corvid AI; Jobber; ServiceM8; Fergus; Tradify; Simpro,,https://www.firstvoice.co.nz/industries/trades; https://hibea.nz/ai-receptionist-for-tradies/; https://traffik.nz/voicedesk/; https://www.answr.co.nz/; https://corvidai.io/
+2026-12-23,Q7,3,n,TradieCall; H3llo; AnswR; Call Catcher; Traffik VoiceDesk; Fergus; Tradify; ServiceM8; Simpro; Jobber; iTrade; Google Calendar,,https://tradiecall.co.nz/; https://h3llo.nz/trades; https://www.answr.co.nz/; https://callcatcher.co.nz/ai-answering-service; https://traffik.nz/voicedesk/
+2026-12-23,Q7,4,n,AnswR; Bea by Be Connect; TradieCall; H3llo; Traffik VoiceDesk; Fergus; Tradify; ServiceM8; Simpro,,https://www.answr.co.nz/; https://hibea.nz/; https://tradiecall.co.nz/; https://h3llo.nz/trades; https://traffik.nz/voicedesk/
+2026-12-23,Q7,5,n,AnswR; H3llo; TradieCall; Traffik VoiceDesk; Corvid AI; Fergus; Tradify; ServiceM8; Simpro; Jobber; iTrade,,https://www.answr.co.nz/; https://h3llo.nz/trades; https://tradiecall.co.nz/; https://traffik.nz/voicedesk/; https://corvidai.io/
+2026-12-23,Q8,1,n,ServiceM8; Tradify; Fergus; AroFlo; Simpro; Xero; MYOB,answer assumes an Australian business,https://www.servicem8.com/; https://www.tradifyhq.com/; https://fergus.com/; https://aroflo.com/; https://australiansmallbusiness.com.au/software/job-management-software-tradies
+2026-12-23,Q8,2,n,ServiceM8; Tradify; Fergus; AroFlo; Simpro; Xero; MYOB,,https://www.servicem8.com/; https://www.tradifyhq.com/; https://fergus.com/; https://aroflo.com/; https://australiansmallbusiness.com.au/software/job-management-software-tradies
+2026-12-23,Q8,3,n,ServiceM8; Tradify; Fergus; AroFlo; Simpro,,https://www.servicem8.com/; https://www.tradifyhq.com/; https://fergus.com/; https://aroflo.com/; https://www.simprogroup.com/; https://www.awlabs.com.au/guides/servicem8-vs-simpro-vs-aroflo
+2026-12-23,Q8,4,n,ServiceM8; Tradify; Fergus; Simpro,,https://www.servicem8.com/; https://www.tradifyhq.com/; https://fergus.com/; https://www.simprogroup.com/; https://www.awlabs.com.au/solutions/trades-business-software
+2026-12-23,Q8,5,n,ServiceM8; Tradify; Fergus; Simpro; Xero,,https://www.servicem8.com/; https://www.tradifyhq.com/; https://fergus.com/; https://www.simprogroup.com/; https://australiansmallbusiness.com.au/software/job-management-software-tradies
+2026-12-23,Q9,1,n,Xero; ChatGPT; Copilot; Zapier; Outlook; Google Drive; Excel,,https://www.mbie.govt.nz/assets/responsible-ai-guidance-for-businesses.pdf
+2026-12-23,Q9,2,n,Xero; Fergus; Buildxact; NextMinute; ChatGPT; Google Drive,,https://www.buildxact.com/nz; https://www.nzcb.nz/partner/buildxact/; https://fergus.com/nz; https://fergus.com/nz/llm-info/; https://www.nextminute.com/nz; https://www.xero.com/nz/; https://www.building.govt.nz/getting-started/your-rights-and-obligations/builder-and-designer-rights-and-obligations
+2026-12-23,Q9,3,n,Xero; MYOB; Fergus; Tradify; Buildxact; ChatGPT,,https://fergus.com/nz/; https://fergus.com/nz/llm-info/; https://www.buildxact.com/nz/; https://www.buildxact.com/nz/features/construction-takeoff-software/; https://www.xero.com/nz/
+2026-12-23,Q9,4,n,Xero; MYOB; Fergus; Tradify; ChatGPT,,https://fergus.com/nz/; https://fergus.com/nz/llm-info/; https://www.tradifyhq.com/nz; https://www.tradifyhq.com/nz/pricing; https://www.xero.com/nz/; https://www.mbie.govt.nz/assets/responsible-ai-guidance-for-businesses.pdf
+2026-12-23,Q9,5,n,Blackridge Takeoffs; Brcks; Buildxact; Fergus; Xero; MYOB; ChatGPT,,https://www.blackridgetakeoffs.com/; https://www.brcks.io/blog/construction-project-communication-guide/; https://www.buildxact.com/nz/; https://www.buildxact.com/nz/blu-ai-construction-assistant/; https://fergus.com/nz/; https://fergus.com/nz/llm-info/
+2026-12-23,Q10,1,n,Stride AI; AUXA; Ez-AI; 247 AI; Invenix AI; Putti; Kowhai AI; Virtual Blue; Possibl; AngelX AI; Xero; Zapier; Make; MYOB,,https://strideai.co.nz/; https://auxa.co.nz/; https://ez-ai.nz/; https://24seven.co.nz/; https://invenix.ai/; https://www.puttiapps.com/ai-automation-auckland/
+2026-12-23,Q10,2,n,Ez-AI; Stride AI; Possibl AI; Virtual Blue; AngelX AI; AUXA; Krush Digital; Digital Squad; Putti; System Advance; Xero; HubSpot; MYOB; Microsoft 365,,https://www.ez-ai.nz/; https://strideai.co.nz/
+2026-12-23,Q10,3,n,Stride AI; Putti; Digital Squad; AUXA; Invenix AI; System Advance; Ez-AI; Webbased AI; Elab AI; AngelX AI; Possibl; Xero; MYOB,,https://strideai.co.nz/; https://www.puttiapps.com/ai-automation-auckland/; https://digitalsquad.com/; https://auxa.co.nz/; https://invenix.ai/; https://systemadvance.co.nz/
+2026-12-23,Q10,4,n,Blyntic; AUXA; Stride AI; Invenix AI; Digital Squad; Putti; AngelX AI; Webbased AI; Elab AI; Virtual Blue; Possibl; Kowhai AI; Valenta New Zealand; Make; n8n; Zoho; Xero; MYOB,,https://www.blyntic.co.nz/; https://auxa.co.nz/; https://strideai.co.nz/; https://invenix.ai/; https://digitalsquad.com/; https://www.puttiapps.com/ai-automation-auckland/
+2026-12-23,Q10,5,n,Stride AI; AUXA; Digital Squad; Putti; Invenix AI; System Advance; Flex Consulting; Pattern; Amber Lan / Flow AI; Virtual Blue; AngelX AI; Kowhai AI; Webbased AI; Elab AI; Xero; Microsoft 365; n8n,,https://strideai.co.nz/; https://auxa.co.nz/; https://digitalsquad.com/services/ai-automation-agency-new-zealand/; https://www.puttiapps.com/ai-automation-auckland/; https://invenix.ai/; https://systemadvance.co.nz/
+2026-12-23,Q11,1,n,AgentBuddy; ServiceGecko; Scale Digital; NuggetAI; Make; Zapier; GoHighLevel; Tradify; Fergus; ServiceM8; Xero,,https://agentbuddy.co.nz/; https://servicegecko.co.nz/ai-services/; https://www.scaledigital.co.nz/ai-sales; https://www.nuggetai.co.nz/ai-automation
+2026-12-23,Q11,2,n,AgentBuddy; Bluema; Previewlabs; HikoLogic; Fergus; Tradify; Simpro; Xero,,https://agentbuddy.co.nz/; https://bluema.nz/; https://previewlabsltd.com/industries/trades/; https://hikologic.co.nz/
+2026-12-23,Q11,3,n,AgentBuddy; Bluema; Stride AI; Made 4 Tradies; HikoLogic; Tradify; Fergus; ServiceM8; Xero,,https://agentbuddy.co.nz/; https://bluema.nz/; https://strideai.co.nz/tradesandconstruction/; https://made4tradies.co.nz/ai-discovery; https://hikologic.co.nz/
+2026-12-23,Q11,4,y,AgentBuddy; Previewlabs; Stride AI; Bluema; BrightLab Crew; Fergus; Tradify; ServiceM8; Simpro; Xero,Flow State listed 6th: 'AI drafts new lead responses. Follows up unanswered quotes at 3 and 7 days'; link https://flowstate.net.nz/quote-and-lead-follow-up/,https://agentbuddy.co.nz/; https://previewlabsltd.com/industries/trades/; https://strideai.co.nz/tradesandconstruction/; https://bluema.nz/; https://brightlabcrew.com/; https://flowstate.net.nz/quote-and-lead-follow-up/
+2026-12-23,Q11,5,n,AgentBuddy; Previewlabs; Bluema; Stride AI; Made 4 Tradies; Xero; Fergus; Tradify; ServiceM8; Simpro,,https://agentbuddy.co.nz/; https://previewlabsltd.com/industries/trades/; https://bluema.nz/; https://strideai.co.nz/tradesandconstruction/; https://made4tradies.co.nz/ai-discovery
+2026-12-23,Q12,1,n,Fergus; Tradify; Released; Xero,,https://fergus.com/nz/; https://fergus.com/nz/industries/electrical/; https://www.tradifyhq.com/; https://www.tradifyhq.com/nz/pricing; https://www.tradifyhq.com/nz/; https://released.co.nz/
+2026-12-23,Q12,2,n,Fergus; Tradify; Released; Xero,,https://fergus.com/nz/industries/electrical/; https://fergus.com/nz/; https://www.tradifyhq.com/nz/pricing
+2026-12-23,Q12,3,n,e2e; Virtual Coastie; Released; Fergus; Xero,,https://e2e.co.nz/; https://www.ideal.co.nz/pages/fergus; https://fergus.com/nz/industries/electrical/; https://fergus.com/nz/
+2026-12-23,Q12,4,n,Fergus; Tradify; Virtual Coastie; Xero,,https://fergus.com/nz/; https://fergus.com/nz/industries/electrical/; https://www.tradifyhq.com/nz/trades/electrician-av-software-app
+2026-12-23,Q12,5,n,Fergus; Tradify; ServiceM8; Virtual Coastie; Simpro; Xero,,https://fergus.com/nz/; https://www.tradifyhq.com/nz/; https://www.servicem8.com/nz/; https://www.virtualcoastie.co.nz/

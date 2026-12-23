@@ -2,7 +2,7 @@
 title: Status
 purpose: Current phase, this week's focus, blockers and recent changes
 read_when: starting a session, planning the week
-updated: 2026-12-17
+updated: 2026-12-23
 audience: [Ivan, Johan, agents]
 status: active
 stability: changing
@@ -74,6 +74,7 @@ Thanks Ivan, all logged.
 3. When you have a minute: a prospect asks "does it only do quoting, or can it help with emails and invoicing too?" What do you tell them? And have we built on ServiceM8 or AroFlo, chased overdue invoices for anyone, and which trades have we built for so far?
 
 ## Changes since last update
+2026-12-23: After run (#189) done on 23 Dec from Australia, not 21 Dec from NZ, on Johan's go. Flow State named in 53 of 360 checks on 5 of 6 engines (pass mark 30 on 3): met on the count, provisional until Johan reviews the hits. Claude's 60 checks and the brand set (D33) not run. Copilot citations still 0; Bing has indexed 9 of the 19 URLs submitted on 14 Dec. Details: `docs/sweeps/2026-12-21-after-run.md`.
 2026-12-19: Pre-run checks while Johan was away; nothing posted, sent or merged. (1) Monday's Weekly release can land mid-run; as of 20 Dec it publishes Jordan's keep-your-data post (PR 289), changes the noindex `/playbook-free/` quiz (PR 290) and adds two internal links to `/ai-automation-auckland/`. The run sheet says to carry on and note the time. (2) Site audit (PR 278's `audit-site.mjs`) on a staging build: 5 problems (three missing sitemap dates, `/privacy/` and `/business-value-calculator/` with no inbound link), all already fixed by held PRs 278 and 279. (3) All eight held PRs (268, 269, 270, 272, 278, 279, 280, 281) merged together on a copy of staging: build passes, audit 0 problems, npm test 176 of 176; the only conflict is `docs/status.md` (keep both lines). Ready for the 28 Dec merge. (4) Run kit checked: 6 sheets of 60 rows, brand set 36 rows, questions read from `docs/baseline/questions.md`, D32 and D33 shown as settled. (5) `docs/sweeps/2026-12-21-after-run.md` added as a fill-in results note with the baseline numbers. Left for Johan: gbp-13 is due Mon 21 Dec; `/ai-makeover/` is indexable but not in the sitemap (kept indexable 10 Dec; whether it joins the sitemap is open).
 2026-12-20: Ivan asked to raise the `/playbook-free/` investment floor to $5,000+ (PR 290, not merged). Question 8 options are now "Not ready to invest $5,000+ right now", "$5,000 - $10,000", "$10,000 - $20,000" and "$20,000+", with plain hyphens (D34). Under $5,000 is playbook-only: no VSL and no discovery-call button. $5,000+ still needs the other rules ($1M+ turnover, owner/director or business partner, and not both "just looking" and "happy where I am") to see the VSL and booking button. The $2,000 – $5,000 bracket and the price-expectations flag are gone. Other nurture answers still see the playbook and the VSL, without the booking button. Legacy Yes / Depends / No answers keep the previous booking rule.
 2026-12-19: `/playbook-free/` question 8 now asks for an NZD investment range instead of Yes / Depends on the cost / No. "Less than $2,000" is playbook-only (no discovery-call button). "$2,000 – $5,000" through "$20,000+" still qualify; the $2,000 – $5,000 bracket is flagged in the CRM note, Netlify answers and held alert so Ivan can set price expectations on the call. Other qualification rules are unchanged. In a PR into staging, not merged.
