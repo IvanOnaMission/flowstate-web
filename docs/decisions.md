@@ -98,3 +98,9 @@ Ivan answered ten setup questions (D01-D09). On 2026-11-23 Johan settled the doc
 | D03 | 2026-11-23 | Johan publishes without Ivan's pre-approval | Speed | Ivan | settled | Ivan's reply, Q3 | none |
 | D02 | 2026-11-23 | Johan opens and merges his own PRs on flowstate-web; Netlify preview per PR | Speed | Ivan | settled | Ivan's reply, Q2 | none |
 | D01 | 2026-11-23 | Search Console: Johan has Full access (johandegel@gmail.com); sitemap submitted; robots.txt allows AI crawlers | Already set up | Ivan | settled | Ivan's reply, Q1 | none |
+
+## Case study sources · 22 December 2026
+
+The [Flow State Google profile](https://maps.google.com/?cid=3743371768875082870) showed three five-star reviews on 22 December. The case study index summarises the reviews by Tezza, Elish Barnett and Jordan Statham. Jordan's review describes the voice assistant, web enquiries and job footage. He is a Flow State partner.
+
+Jordan's 20 September interview (IMG_3226, 02:03–02:32 and 04:13–04:52) describes asking past customers for feedback and preparing a draft from a site recording. D42 and D54 cover his company's review count and admin time. The 150 additional reviews belong to The Conduction Company. The time figure covers the business as a whole.

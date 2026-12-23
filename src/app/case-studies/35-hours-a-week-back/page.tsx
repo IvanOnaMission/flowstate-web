@@ -1,7 +1,7 @@
 import CaseStudy, { caseMetadata } from "@/components/CaseStudy";
 
-const title = "Over 35 hours a week of admin automated";
-const description = "Over 35 hours a week of admin back in a real NZ electrical business. Quotes come back almost fully built, with an AI assistant and 150 reviews in three months.";
+const title = "How Jordan Statham saved over 35 hours a week on admin";
+const description = "Jordan Statham explains how his Auckland electrical business prepares quotes after site visits, answers calls and asks customers for Google reviews.";
 const path = "/case-studies/35-hours-a-week-back/";
 
 export const metadata = caseMetadata(title, description, path);
@@ -13,6 +13,7 @@ export default function Page() {
       title={title}
       path={path}
       author="jordan"
+      lede="Jordan Statham runs The Conduction Company in Auckland and is a partner at Flow State. He uses Simpro in his own business, where he tests ideas before they go into client projects. The hours he reports cover admin across the company."
       outcomes={[
         "Over 35 hours a week of manual admin back",
         "Quotes come back almost fully built",
@@ -20,10 +21,14 @@ export default function Page() {
         "150 reviews added in three months",
       ]}
       after={[
-        "This is Conduction Company, Jordan Statham's own electrical business in Auckland. It is the proving ground, not a paying client. He has been automating it for about 5 years, and it runs on Simpro.",
-        "The AI pulls supplier pricing into his catalogue and builds pre-builds. New tools are tried here before they go into a client's business.",
+        "After a site visit, Jordan sends through a recording of the job details. The system transcribes it and starts preparing the quote while he travels back to the office. He checks the draft, makes changes and sends it to the customer.",
+        "Ivan also set up a voice assistant for busy periods and after-hours calls, a website assistant to take enquiries and a tool that turns job footage into social posts.",
       ]}
       how={[
+        {
+          title: "Ask previous customers for feedback",
+          body: "The team used to call customers after a job. Jordan says an email campaign asking past customers for feedback brought in 150 additional Google reviews for The Conduction Company in about three months.",
+        },
         {
           title: "Connect through Simpro",
           body: "The business already runs on Simpro. Through Simpro's API, quotes, invoices, payments, suppliers, purchase orders and stock can be automated, on Simpro's Premium plan and with Simpro's approval. That kind of build is already running in this business.",
