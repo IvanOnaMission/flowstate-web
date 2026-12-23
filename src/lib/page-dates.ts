@@ -14,6 +14,7 @@ export const pageDates: Record<string, PageDate> = {
   "/ai-quoting-for-electricians/": { published: "2026-09-07", modified: "2026-12-03" },
   "/built-in-ai-vs-connected-ai/": { published: "2026-12-06", modified: "2026-12-06" },
   "/ai-use-cases-for-trades/": { published: "2026-12-06", modified: "2026-12-06" },
+  "/ai-makeover/": { published: "2026-09-15", modified: "2026-12-10" },
   "/workflow-diagnostic/": { published: "2026-09-15", modified: "2026-12-06" },
   "/guides/": { published: "2026-09-07", modified: "2026-12-07" },
   "/guides/best-ai-tools-for-nz-electricians/": { published: "2026-12-06", modified: "2026-12-06" },
