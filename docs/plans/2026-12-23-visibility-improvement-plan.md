@@ -3,7 +3,7 @@ title: Visibility improvement plan, after the 23 December run
 purpose: What to do next so more engines name Flow State on more questions, and how to do the rerun from Auckland
 read_when: choosing January's visibility work, merging the held PRs, preparing the Auckland rerun
 updated: 2026-12-23
-status: proposed, waits for Johan
+status: step 1 merged into staging 23 Dec, live with the 28 Dec release; steps 2 to 5 proposed
 stability: changing
 owner: Johan
 ---
@@ -30,11 +30,11 @@ Flow State is named in 53 of 360 checks. Raw hits hide repeats, so this plan als
 | Q8 job software or custom AI | none | guide is short (about 430 words) and never asks the question in its title |
 | Q3 cost | none | the cited pages give figures, which D06 doesn't allow us |
 
-**Main finding:** most of the fixes are already built. Eight PRs into `staging` are open, and seven of them were held for this run.
+**Main finding:** most of the fixes were already built, in eight open PRs. Seven of them were held for this run.
 
-## Step 1. Ship what is built (Mon 28 Dec release)
+## Step 1. Ship what is built (done 23 Dec, live Mon 28 Dec)
 
-Merge into `staging`, one at a time, checking each preview. All eight showed as mergeable on 23 Dec, but some may conflict once others are in.
+All eight PRs were merged into `staging` on 23 Dec on Johan's go, and go live with the 28 Dec Weekly release. PR 268 went in with three wording changes from Jordan.
 
 | order | PR | helps |
 |---|---|---|
@@ -46,14 +46,12 @@ Merge into `staging`, one at a time, checking each preview. All eight showed as 
 | 6 | 269 Simpro API facts | Q6 |
 | 7 | 280 smaller photos, 278 site audit command | site health |
 
-Protect Q6: PR 269 may add to `/simpro-automation/`, but its title, main heading and opening line stay as they are.
-
-If 28 Dec is too soon over the holidays, use the 4 Jan release. Owner: Johan.
+Protect Q6: later edits to `/simpro-automation/` leave its title, main heading and opening line as they are.
 
 ## Step 2. Get the missing pages crawled (same day as the release)
 
 - **Bing:** resubmit the 9 pages it has "discovered but not crawled", `/ai-receptionist-for-tradies/` first, then `/questions/`. Resubmit `/ai-for-trades-businesses/`, which Bing wrongly holds as a redirect.
-- **Brave:** check `site:flowstate.net.nz`, and submit the main pages if they are still missing (15 Dec study, action 2).
+- **Brave:** resend the pages the release changed (blog SOP, step 7). Jordan sent all 58 pages on 23 Dec, before the release, so Brave has the older versions.
 - **Recheck** Bing after two weeks. Target: 20 of the 24 tracked pages (14 now).
 
 Owner: Johan, or Claude in Johan's Chrome on his go.
@@ -91,7 +89,7 @@ Johan creates accounts and approves every submission.
 
 ## The Auckland rerun
 
-**When.** Best before the held PRs reach production: it then tests the same site as the 23 Dec run, and the difference is mostly place. If that would delay the release, don't wait. Ship, note the release commit, and treat the rerun as the first reading of the improved site. A second run in late February shows whether the January work landed.
+**When.** Date not set. After 28 Dec it tests the improved site, so read it as the first result for that version and note the release commit. Only a run from NZ before the release would test the same site as the 23 Dec run. A second run in late February shows whether the January work landed.
 
 **Before starting**
 - Confirm the connection is in NZ. No VPN.
