@@ -1,4 +1,5 @@
 import SoftwareExplanation from "@/components/SoftwareExplanation";
+import imageLoader, { srcSet } from "@/lib/image-loader";
 import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
@@ -39,11 +40,17 @@ export default function Home() {
           Full bleed, full viewport height. Desktop keeps the existing
           left-to-right scrim. Below 768px the portrait crop sits in a
           faded band under the type. */}
+      <main>
       <section className="home-hero relative isolate bg-night on-dark">
         <picture>
           <source
             media="(max-width: 767px)"
-            srcSet="/assets/real/hero-mobile_01_portrait.jpg"
+            srcSet={srcSet("/assets/real/hero-mobile_01_portrait.jpg")}
+            sizes="100vw"
+          />
+          <source
+            type="image/webp"
+            srcSet={imageLoader({ src: "/assets/real/hero-home_01_16x10.jpg", width: 1600 })}
           />
           <img
             src="/assets/real/hero-home_01_16x10.jpg"
@@ -218,6 +225,8 @@ export default function Home() {
         <figure className="v4-split__media">
           <img
             src="/assets/real/v4-context_ai-brain.jpg"
+            srcSet={srcSet("/assets/real/v4-context_ai-brain.jpg")}
+            sizes="(max-width: 767px) 100vw, 50vw"
             alt="Ivan mapping out how a business runs on a whiteboard"
             loading="lazy"
             decoding="async"
@@ -339,6 +348,8 @@ export default function Home() {
           <figure className="v4-gold__card">
             <img
               src="/assets/real/v4-cta_04.jpg"
+              srcSet={srcSet("/assets/real/v4-cta_04.jpg")}
+              sizes="(max-width: 767px) 18rem, 24rem"
               alt="Ivan talking through a business with its owner"
               loading="lazy"
               decoding="async"
@@ -346,6 +357,7 @@ export default function Home() {
           </figure>
         </div>
       </section>
+      </main>
     </>
   );
 }
