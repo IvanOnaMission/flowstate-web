@@ -7,8 +7,9 @@
 //
 // Kit: these signups are tagged with KIT_TAG_WORKBOOK_LEAD only. That tag starts the
 // workbook email in Kit. They are not given the shared makeover lead tag.
-// Role and trade strings match src/app/playbook-free/questions.ts.
 import {clean} from './messages.mjs';
+
+// Role, trade and investment strings match src/app/playbook-free/questions.ts.
 
 export const OFFER = 'Best Employee Playbook';
 export const FORM = 'playbook-free';
@@ -34,7 +35,7 @@ export const QUIZ_FIELDS = [
   ['time_sink', 'Biggest admin time'],
   ['growth', 'Where they are at'],
   ['priority', 'Admin priority'],
-  ['invest', 'Ready to invest'],
+  ['invest', 'Investment'],
   ['fit', 'Fit'],
 ];
 

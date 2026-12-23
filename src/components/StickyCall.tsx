@@ -105,6 +105,8 @@ export default function StickyCall() {
   return (
     <div
       data-sticky-call=""
+      role="region"
+      aria-label="Book a call"
       aria-hidden={!show}
       inert={!show}
       className="fixed inset-x-0 bottom-0 z-40 border-t border-hair bg-white/95 px-4 pt-2 pb-[max(0.5rem,env(safe-area-inset-bottom))] backdrop-blur-[10px] md:hidden"

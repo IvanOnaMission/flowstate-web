@@ -2,7 +2,7 @@
 title: SOP, blog posts from Jordan's answers
 purpose: The repeatable path from a searched question to a live, indexed guide post, with who does what and the gates in between
 read_when: Jordan sends answers or copy, drafting or publishing a post, planning the publishing week
-updated: 2026-12-14
+updated: 2026-12-17
 audience: [Johan, Jordan, agents]
 status: active
 stability: changing
@@ -116,8 +116,8 @@ To add a photo, put it in `public/assets/blog/<slug>/`, at least 1200 pixels wid
 
 The byline is the real person whose answers the post is built from (playbook 5.4: no invented author or persona byline). Authors are listed in `src/lib/post-rules.ts`:
 
-- Ivan Barnett, Founder;
-- Jordan Statham, Partner, Business Strategy: the title and bio he wrote in his first post, approved by Ivan on 2026-11-27 (D46). `/about/` shows the same title.
+- Ivan Barnett, Co-founder (D84);
+- Jordan Statham, Co-founder (Ivan, 2026-12-17, D84; it replaces the "Partner, Business Strategy" title in D46), with the bio from his first post (D46). `/about/` shows the same title.
 
 A new author is added only with that person's yes.
 

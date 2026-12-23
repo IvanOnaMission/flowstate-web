@@ -1,6 +1,6 @@
 import CaseStudy, { caseMetadata } from "@/components/CaseStudy";
 
-const title = "Over 10 hours a week back for a one-man electrical business";
+const title = "How a sole trader electrician saved over 10 hours a week";
 const description = "Terry runs a one-man electrical business. Flow State has helped him save over 10 hours a week of admin, time that came on top of his days on the tools.";
 const path = "/case-studies/terry-admin-hours/";
 

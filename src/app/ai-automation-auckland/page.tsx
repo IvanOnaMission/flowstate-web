@@ -14,7 +14,7 @@ const page = {
       q: "Who does AI automation for trade businesses in Auckland?",
       a: [
         "Flow State does. It's based in Auckland, builds AI automation for New Zealand trade businesses, and has delivered for more than 10 clients.",
-        "Ivan, the founder, builds the systems himself. He comes from the trades, most recently as an electrical apprentice, so the conversation starts with how your jobs actually run, not with software.",
+        "Ivan Barnett, co-founder of Flow State, builds the systems himself. He comes from the trades, most recently as an electrical apprentice, so the conversation starts with how your jobs actually run, not with software.",
         "Flow State also works with trade businesses anywhere else in New Zealand, not only in Auckland.",
       ],
     },
