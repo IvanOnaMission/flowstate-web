@@ -28,6 +28,7 @@ export default function Page() {
           <h2 className="h-sec mb-3 mt-14 max-w-[30ch] border-t border-hair pt-9 text-ink">{"1. Book a call"}</h2>
           <p className="mt-5 max-w-measure text-[1.0625rem] leading-relaxed text-mute">{"Fill in a short form and pick a time for a call with Flow State."}</p>
           <div className="mt-7"><CallButton tone="atlantic" /></div>
+          <p className="mt-2"><Link className="inline-flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href="/contact/">Rather not book a time? Leave your details{"\u00a0"}→</Link></p>
           <h2 className="h-sec mb-3 mt-14 max-w-[30ch] border-t border-hair pt-9 text-ink">{"2. A 30-minute discovery call"}</h2>
           <p className="mt-5 max-w-measure text-[1.0625rem] leading-relaxed text-mute">{"You and Ivan from Flow State talk about your business, how you quote and the software you use, and work out where the time's going and whether it's a fit."}</p>
           <h2 className="h-sec mb-3 mt-14 max-w-[30ch] border-t border-hair pt-9 text-ink">{"3. Your implementation plan"}</h2>
@@ -38,6 +39,7 @@ export default function Page() {
           <p className="mt-5 max-w-measure text-[1.0625rem] leading-relaxed text-mute">{"For a quoting workflow, AI helps prepare the drafts. You check the scope, quantities and prices, and approve the final quote before it is sent."}</p>
           <p className="mt-6"><a className="inline-flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href="/workflow-diagnostic/">{"See how getting started works →"}</a></p>
           <p className="mt-8 flex flex-wrap gap-x-6 gap-y-3">
+            <a className="inline-flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href="/ai-makeover/">The 2-Day AI Makeover →</a>
             <Link className="inline-flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href="/ai-automation-cost/">AI automation cost →</Link>
             <Link className="inline-flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href="/ai-for-trades-businesses/">AI for trades →</Link>
             <Link className="inline-flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href="/ai-by-business-size/">AI by business size →</Link>
@@ -55,6 +57,7 @@ export default function Page() {
           <p className="mt-5 max-w-measure text-[1.0625rem] leading-relaxed text-mute">{"You and Flow State agree what support is included in the AI partnership, review how the work is going and decide together what to tackle next from your plan."}</p>
           <h2 className="h-sec mb-3 mt-14 max-w-[30ch] border-t border-hair pt-9 text-ink">{"What you'll need to bring"}</h2>
           <p className="mt-5 max-w-measure text-[1.0625rem] leading-relaxed text-mute">{"Have a few recent examples ready. Once the build starts, Flow State needs things like your price list, some past quotes and invoices, and access to your job software and Xero, which you log into yourself. You don't need to be technical. If you can send a text, you can use it."}</p>
+          <p className="mt-2"><Link className="inline-flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href="/privacy/">How Flow State handles your data →</Link></p>
           <h2 className="h-sec mb-3 mt-14 max-w-[30ch] border-t border-hair pt-9 text-ink">{"Not ready for a call? Join the free live session"}</h2>
           <p className="mt-5 max-w-measure text-[1.0625rem] leading-relaxed text-mute">{"Flow State runs a free live session every week. It's one hour going through use cases, demos and how to get started, with Q&A at the end."}</p>
           <p className="mt-6"><Link className="inline-flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href="/live/">{"Save your spot in the live session →"}</Link></p>

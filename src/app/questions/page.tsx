@@ -48,7 +48,7 @@ const groups: { title: string; items: Item[] }[] = [
     items: [
       { q: "Will AI sound robotic to my customers?", a: "Not if it's set up right. Flow State builds a voice profile from your meetings, emails and texts, so it writes the way you talk, with a different tone for a supplier than a new customer. You can tell it which words to use and never use. Everything goes out from your own email or phone, signed by you, and you see the draft first." },
       { q: "What happens if the AI makes a mistake with a customer?", a: "With Flow State, drafts come to you to approve by default. Anything it isn't sure about gets marked CHECK rather than guessed, and every helper is tested on real past jobs before it goes live. If something Flow State built isn't working right, fixes come within the support agreed for your business." },
-      { q: "Will the AI train on my business data?", a: "The business AI plans Flow State sets up don't train on your data by default. Everything runs on your own accounts, in your name, so you own it." },
+      { q: "Will the AI train on my business data?", a: "The business AI plans Flow State sets up don't train on your data by default. Everything runs on your own accounts, in your name, so you own it.", more: { href: "/privacy/", label: "How Flow State handles your data" } },
       { q: "Do I need to be good with tech to use this?", a: "No. If you can use a phone and send an email you'll be fine. It runs in the background on the software you already use, and the drafts come to you to approve. Flow State does the setup, and support is agreed for your business." },
     ],
   },
@@ -125,6 +125,7 @@ export default function QuestionsPage() {
           <div className="mt-12 flex flex-wrap items-center gap-6">
             <CallButton tone="atlantic" />
             <a className="inline-flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href="/workflow-diagnostic/">See how getting started works</a>
+            <Link className="inline-flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href="/contact/">Rather not book a time? Leave your details{"\u00a0"}→</Link>
           </div>
           <p className="mt-3 text-small text-mute">{callPromise}</p>
         </article>

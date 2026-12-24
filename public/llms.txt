@@ -54,6 +54,7 @@ Last updated: 2026-12-20
 - [What does AI really cost a month to run in a small business?](https://flowstate.net.nz/blog/what-ai-really-costs-a-month/): Jordan Statham on his own AI running costs, and how Flow State keeps them down for clients
 - [How does a trade business run its office with AI?](https://flowstate.net.nz/blog/ai-running-a-trade-business-office/): Jordan Statham on running his electrical business's office on AI and automation, what each kind of system does, where it hurts, and where Flow State starts
 - [Built-in or connected? What trades get from Simpro Lightning](https://flowstate.net.nz/blog/simpro-lightning-built-in-or-connected/): Jordan Statham compares Simpro Lightning's built-in AI with a connected AI setup: what each can see, what each costs, and where each fits
+- [How do I keep my data and my company safe while using AI?](https://flowstate.net.nz/blog/keep-your-data-safe-while-using-ai/): Jordan Statham on what to do about hacking and data loss, and when a local setup from Flow State fits
 
 ## Guides
 
@@ -75,4 +76,5 @@ Last updated: 2026-12-20
 - [Case studies](https://flowstate.net.nz/case-studies/)
 - [How it works](https://flowstate.net.nz/services/)
 - [How getting started works](https://flowstate.net.nz/workflow-diagnostic/)
+- [The 2-Day AI Makeover for NZ electrical businesses](https://flowstate.net.nz/ai-makeover/)
 - [Contact](https://flowstate.net.nz/contact/)

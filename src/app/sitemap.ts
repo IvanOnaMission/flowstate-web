@@ -8,7 +8,8 @@ import { pageDates } from "@/lib/page-dates";
  * Public pages, guides and blog posts.
  *
  * /workflow-diagnostic/ is a hand-written page under public/ but it explains the current offer, so
- * it is listed. The other parked pages under public/ are deliberately absent: /private/p/* are
+ * it is listed. /ai-makeover/ (public/ai-makeover/) is the Meta ad's landing page and stays indexable
+ * (Johan, 10 Dec), so it is listed too. The other parked pages under public/ are deliberately absent: /private/p/* are
  * unlisted offer links that exist to be emailed, and /audit* is parked
  * pending a rewrite. /playbook/ is the workbook player (noindex, for readers of the workbook).
  * /playbook/cybersecurity/ is the checklist (noindex). Do not add either.
@@ -38,6 +39,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/ai-receptionist-for-tradies/",
     "/ai-consultant-for-trades-nz/",
     "/workflow-diagnostic/",
+    "/ai-makeover/",
     "/guides/",
     "/guides/best-ai-tools-for-nz-electricians/",
     "/guides/ai-quoting-for-electricians/",
