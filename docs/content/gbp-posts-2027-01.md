@@ -39,6 +39,8 @@ Mon/Wed/Fri, skipping Fri 1 Jan (New Year's Day).
 
 ---
 
+**Posting log.** gbp-16 to gbp-20 were scheduled on the Google profile on 2026-12-24 for the dates above, at 10:00 am (gbp-16 at 3:00 pm, after the release). gbp-21 is not scheduled; it goes in batch 2.
+
 ## gbp-16: Auckland (Mon 28 Dec)
 
 Type: Update. Button: Learn more, `/ai-automation-auckland/`, `utm_content=gbp-16`.
