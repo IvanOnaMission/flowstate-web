@@ -10,7 +10,12 @@
     "deploy": "bash scripts/deploy.sh",
     "test": "node --test --experimental-strip-types netlify/lib/*.test.mjs src/app/playbook-free/qualify.test.ts src/app/business-value-calculator/calc.test.ts scripts/*.test.mjs",
     "check:posts": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/check-posts.mts",
-    "audit:site": "node scripts/audit-site.mjs"
+    "audit:site": "node scripts/audit-site.mjs",
+    "check:urls": "node scripts/check-removed-urls.mjs",
+    "check:links": "node --max-http-header-size=65536 scripts/check-links.mjs",
+    "speed": "node scripts/speed-budget.mjs https://flowstate.net.nz",
+    "report:gsc": "node scripts/gsc-report.mjs",
+    "report:crawlers": "node scripts/crawler-report.mjs"
   },
   "dependencies": {
     "@netlify/blobs": "^11.1.0",
