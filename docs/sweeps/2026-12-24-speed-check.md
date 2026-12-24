@@ -2,7 +2,7 @@
 title: Mobile speed check and home page blocking time, 24 December 2026
 purpose: A repeatable mobile speed check with a budget, and what causes the home page's blocking time
 read_when: the monthly sweep, a change that adds scripts, fonts or images, changing the analytics tag, a speed complaint
-updated: 2026-12-24
+updated: 2026-12-25
 audience: [Ivan, Johan, agents]
 status: active
 stability: changing
@@ -10,7 +10,16 @@ owner: Johan
 supersedes: none
 ---
 
-All timings here are Lighthouse 12 simulated mobile, measured on 24 December against the live site from a busy laptop (about 500 MB of 7.8 GB free, CPU 78 to 100%, other builds and browsers running). **Treat every timing as provisional.** Sizes and CLS were stable.
+> **Correction, 25 December: the home page is fast, and the Google tag stays as it is.** Two mobile runs on Google's own servers (pagespeed.web.dev, Lighthouse 13.9, live site):
+>
+> | run | LCP | TBT | CLS | speed index |
+> |---|---|---|---|---|
+> | 1 (score 100) | 1.6 s | 20 ms | 0 | 2.0 s |
+> | 2 (Google tag seen in the report) | 2.9 s | 0 ms | 0 | 1.8 s |
+>
+> The seconds of blocking time below came from an overloaded laptop. The suggested tag delay was built and dropped (PR 312, closed): it would lose visits from Analytics for no measured gain. For a timing you can trust, use pagespeed.web.dev; use `npm run speed` for page weight and layout shift.
+
+All local timings below are Lighthouse 12 simulated mobile, measured on 24 December against the live site from a busy laptop (about 500 MB of 7.8 GB free, CPU 78 to 100%, other builds and browsers running). **Treat every timing as provisional.** Sizes and CLS were stable.
 
 ## The check
 

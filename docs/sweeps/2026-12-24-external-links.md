@@ -2,7 +2,7 @@
 title: External link check, 24 December 2026
 purpose: First monthly check of the site's external source links (scripts/check-links.mjs): what is dead, moved or needs a person's browser
 read_when: the next monthly link check, editing the sources of a page listed here
-updated: 2026-12-24
+updated: 2026-12-25
 audience: [Ivan, Johan, agents]
 status: active
 stability: changing
@@ -10,7 +10,7 @@ owner: Johan
 supersedes: none
 ---
 
-Run on the live site with `node --max-http-header-size=65536 scripts/check-links.mjs`: 90 external links on 58 pages, under 20 seconds. 67 ok, 1 dead, 1 moved, 21 blocked. No page text or link was changed.
+Run on the live site with `node --max-http-header-size=65536 scripts/check-links.mjs`: 90 external links on 58 pages, under 20 seconds. 67 ok, 1 dead, 1 moved, 21 blocked. No page text or link was changed. On 25 December the unclear links were opened in a real browser: 9 more load, and 3 still need a person (two G2 pages refuse automated browsers, LinkedIn needs a login).
 
 ## Dead (1)
 
@@ -65,17 +65,17 @@ All refused the script (403, or 999 from LinkedIn). None is known to be dead. No
 | https://www.simprogroup.com/blog/manual-data-entry-rekeying-jobs-field-service | seen (search) | `/built-in-ai-vs-connected-ai/`, `/simpro-automation/` |
 | https://www.simprogroup.com/company/press/simpro-group-unveils-lightning | seen (search) | `/blog/simpro-lightning-built-in-or-connected/`, `/blog/which-job-software-can-you-automate/` |
 | https://www.techrepublic.com/article/news-apple-mac-studio-512gb-ram-price-specs/ | seen (search) | `/blog/keep-your-data-safe-while-using-ai/` |
-| https://www.techspot.com/news/109248-taco-bell-slows-down-ai-drive-thru-push.html | **needs a person** (search shows the headline in an archive list only) | `/ai-receptionist-for-tradies/`, `/blog/ai-receptionist-when-it-gets-it-wrong/` |
-| https://capterra.com.au/reviews/10529/simpro-enterprise | **needs a person** (search lists `capterra.com.au/software/10529/simpro-enterprise`, so it may have moved) | `/blog/simpro-lightning-built-in-or-connected/` |
+| https://www.techspot.com/news/109248-taco-bell-slows-down-ai-drive-thru-push.html | opens (browser, 25 Dec) | `/ai-receptionist-for-tradies/`, `/blog/ai-receptionist-when-it-gets-it-wrong/` |
+| https://capterra.com.au/reviews/10529/simpro-enterprise | opens, now at https://www.capterra.com.au/software/10529/simpro-enterprise (browser, 25 Dec) | `/blog/simpro-lightning-built-in-or-connected/` |
 | https://www.g2.com/products/servicem8/reviews | **needs a person** | `/built-in-ai-vs-connected-ai/` |
 | https://www.g2.com/products/simpro/reviews | **needs a person** | `/built-in-ai-vs-connected-ai/` |
-| https://www.softwareadvice.com/cafm/simpro-enterprise-profile/reviews/ | **needs a person** | `/blog/simpro-lightning-built-in-or-connected/` |
-| https://developer.simprogroup.com/apidoc/?page=5b265889ce433f9710dcef721505c158 | **needs a person** | `/simpro-automation/` |
-| https://www.simprogroup.com/features/justdo-ai-office-assistant-field-service | **needs a person** | `/blog/simpro-ai-what-to-switch-on/`, `/built-in-ai-vs-connected-ai/`, `/simpro-automation/` |
-| https://www.simprogroup.com/industries/electrical-software | **needs a person** | `/guides/best-ai-tools-for-nz-electricians/` |
-| https://www.simprogroup.com/lightning | **needs a person** | `/blog/simpro-ai-what-to-switch-on/`, `/blog/simpro-lightning-built-in-or-connected/` |
-| https://www.simprogroup.com/nz/pricing | **needs a person** | `/blog/which-job-software-can-you-automate/` |
-| https://www.simprogroup.com/pricing | **needs a person** | `/simpro-automation/` |
+| https://www.softwareadvice.com/cafm/simpro-enterprise-profile/reviews/ | opens (browser, 25 Dec) | `/blog/simpro-lightning-built-in-or-connected/` |
+| https://developer.simprogroup.com/apidoc/?page=5b265889ce433f9710dcef721505c158 | opens (browser, 25 Dec) | `/simpro-automation/` |
+| https://www.simprogroup.com/features/justdo-ai-office-assistant-field-service | opens (browser, 25 Dec) | `/blog/simpro-ai-what-to-switch-on/`, `/built-in-ai-vs-connected-ai/`, `/simpro-automation/` |
+| https://www.simprogroup.com/industries/electrical-software | opens (browser, 25 Dec) | `/guides/best-ai-tools-for-nz-electricians/` |
+| https://www.simprogroup.com/lightning | opens (browser, 25 Dec) | `/blog/simpro-ai-what-to-switch-on/`, `/blog/simpro-lightning-built-in-or-connected/` |
+| https://www.simprogroup.com/nz/pricing | opens, redirects to https://www.simprogroup.com/pricing (browser, 25 Dec) | `/blog/which-job-software-can-you-automate/` |
+| https://www.simprogroup.com/pricing | opens (browser, 25 Dec) | `/simpro-automation/` |
 | https://www.linkedin.com/in/ivan-barnett-8754433b6/ | **needs a person** | `/about/` |
 
 The worksafe.govt.nz page on `/blog/ai-electrical-certificates-and-trade-paperwork/` is fine: its response headers are too large for Node's default limit, which the flag above raises.
