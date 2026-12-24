@@ -39,6 +39,8 @@ Mon/Wed/Fri, skipping Fri 1 Jan (New Year's Day).
 
 ---
 
+**Posting log.** gbp-16 to gbp-20 were scheduled on the Google profile on 2026-12-24 for the dates above, at 10:00 am (gbp-16 at 3:00 pm, after the release). gbp-21 is not scheduled; it goes in batch 2.
+
 ## gbp-16: Auckland (Mon 28 Dec)
 
 Type: Update. Button: Learn more, `/ai-automation-auckland/`, `utm_content=gbp-16`.
@@ -48,7 +50,7 @@ Who does AI automation for trade businesses in Auckland?
 
 Flow State does. It's based in Auckland and builds AI automation for New Zealand trade businesses.
 
-Ivan, the founder, builds the systems himself. He comes from the trades, most recently as an electrical apprentice, so the conversation starts with how your jobs actually run, not with software.
+Ivan, co-founder, builds the systems himself. He comes from the trades, most recently as an electrical apprentice, so the conversation starts with how your jobs actually run, not with software.
 
 Flow State starts with your business, not a tool. It looks at where the owner's time goes: quotes that sit for days, enquiries that wait for a reply, follow-ups nobody gets to. The first helper goes where it saves the most of that time.
 
@@ -57,7 +59,7 @@ Anything Flow State writes for a customer is a draft you approve by default. Eve
 Book a free 30-minute call, and bring a recent example of work that came back to you.
 ```
 
-Word count: 144 words. Photo: `public/assets/hero/workshop-hook.jpg` (the page's social image; gbp-15 used the same file, so swap it if you'd rather not repeat).
+Word count: 144 words. Photo: `public/assets/team/together.jpg` (Ivan and Jordan; changed 2026-12-24, because gbp-15 uses the workshop photo). "The founder" became "co-founder" the same day (D84).
 
 Sources: all from `/ai-automation-auckland/`. Based in Auckland, builds for NZ trade businesses: section "Who does AI automation for trade businesses in Auckland?", D13 and the page header comment. Ivan builds the systems himself, comes from the trades, most recently an electrical apprentice, conversation starts with how jobs run: same section. Starts with your business, where the owner's time goes, quotes that sit for days, first helper where it saves the most: section "How does Flow State decide what to automate first?". Draft you approve by default: same section, D25(a). Your own accounts, in your name, you own it: section "Who owns the system...", D39. Free 30-minute call, bring a recent example: section "How do I get started?".
 
@@ -131,7 +133,7 @@ The pages checked don't describe either tool reading a live inbox, a shared driv
 The full read is on our site.
 ```
 
-Word count: 142 words. Photo: `public/assets/real/bg-cta_04.jpg` (the office, same room as gbp-18's photo from a different angle; swap for `bg-context_05.jpg` if you'd rather not repeat the room that week).
+Word count: 142 words. Photo: `public/assets/real/hero-home_01_16x10.jpg` (two of the team checking a screen; changed 2026-12-24, because `bg-cta_04.jpg` is the same scene as gbp-18's photo).
 
 Sources: last checked 7 December 2026, Tradify's own help pages, no Tradify client result: post intro. SmartRead and SmartWrite, Plus plan only, SmartRead draft bill from supplier invoice (PDF or photo), SmartWrite drafts and tidies: post direct answer and section "What does Tradify AI actually do?" (SmartTools page and help guides). Captured bill can disagree with original, compare every line before approving: section "What does a Tradify office still do by hand?" (Tradify's own disclaimer). Miscellaneous items even when a price-list item exists, always creates a new bill: same section and FAQ. Doesn't describe a live inbox, shared drive or Xero: same section. "Flow State is for the admin outside that screen": post direct answer and "In short".
 
