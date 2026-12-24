@@ -15,6 +15,12 @@ export const metadata: Metadata = {
   description: "AI for tradies in NZ who run electrical businesses. Flow State automates the admin around the tools you already use, and you still check what a customer sees.",
 };
 
+// The baseline question Q12, answered near the top (visibility plan step 3). Sources: D83, D25, D59.
+const lead = {
+  q: "Which company can automate admin for an electrician in NZ?",
+  a: "Flow State, an Auckland company, automates admin around an electrician's job software, quoting and certificates. The owner still checks the quote and the customer message.",
+} as const;
+
 const faqs = [
   {
     q: "What does AI for tradies in NZ mean here?",
@@ -38,7 +44,7 @@ export default function Page() {
         "@context": "https://schema.org",
         "@type": "FAQPage",
         "@id": `${site.url}/ai-for-electricians/#faq`,
-        mainEntity: faqs.map((f) => ({
+        mainEntity: [lead, ...faqs].map((f) => ({
           "@type": "Question",
           name: f.q,
           acceptedAnswer: { "@type": "Answer", text: f.a },
@@ -49,6 +55,9 @@ export default function Page() {
           <p className="eyebrow mb-5 text-atlantic">{"AI for electrical businesses"}</p>
           <h1 className="h-hero max-w-[22ch] text-ink">{"AI for tradies in NZ starts with electricians."}</h1>
           <p className="mt-5 max-w-measure text-[1.0625rem] font-semibold leading-relaxed text-ink">{"AI for tradies in NZ, on this page, means electrical businesses. Flow State automates the admin around the tools an electrician already uses, and the owner still checks the quote and the customer message. Other trades start on "}<Link className="text-atlantic underline underline-offset-4" href="/ai-for-trades-businesses/">{"AI for trades"}</Link>{". Ivan builds the systems after working as an electrical apprentice, and Jordan Statham uses Simpro day to day in his own electrical business."}</p>
+          <h2 className="h-sec mb-3 mt-14 max-w-[30ch] border-t border-hair pt-9 text-ink">{lead.q}</h2>
+          <p className="mt-5 max-w-measure text-[1.0625rem] leading-relaxed text-mute">{lead.a}</p>
+          <p className="mt-5 max-w-measure text-[1.0625rem] leading-relaxed text-mute">{"For electricians, Flow State can draft quotes, invoices, quote follow-ups and review requests. Flow State works with any job management software, most often Fergus and Simpro. Flow State has helped a one-man electrical business "}<Link className="font-semibold text-atlantic underline underline-offset-4" href="/case-studies/terry-admin-hours/">{"save over 10 hours a week of admin"}</Link>{"."}</p>
           <p className="mt-5 max-w-measure text-[1.0625rem] leading-relaxed text-mute">{"Flow State builds and configures AI around your team’s processes, business knowledge and existing tools. That helps reduce repetitive work, bring information together and keep work moving between people and systems."}</p>
           <p className="mt-5 max-w-measure text-[1.0625rem] leading-relaxed text-mute">{"Flow State starts by finding where AI could make the biggest difference, whether you work in industrial, commercial or residential electrical."}</p>
           <JordanDifferentiator embedded />

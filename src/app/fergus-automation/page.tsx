@@ -7,17 +7,17 @@ const page = {
   path: "/fergus-automation/",
   sections: [
     {
+      q: "Who can automate Fergus for a NZ trade business?",
+      a: [
+        "Flow State, an Auckland company, builds automation on Fergus for New Zealand trade businesses. It connects Fergus to the rest of your software: Xero, your calendar, your email and your AI.",
+      ],
+    },
+    {
       q: "What is Fergus AI, and do I still need Flow State?",
       a: [
         "Last checked: 21 December 2026. Fergus announced its own AI on 13 September 2026. [Fergus Assistant](https://help.fergus.com/en/articles/16935791-what-is-ai-at-fergus) is built into Fergus on the web and in Fergus Go. You ask in plain language, Fergus prepares admin such as quotes and invoices, and you check it before it is sent. [Fergus AI](https://fergus.com/fergus-ai/) is Fergus's newer way to take on admin from the enquiry through to the invoice, still inside Fergus. The help article from 13 September 2026 still calls Fergus AI a beta that is coming soon. The product page describes it as a live way to run the business. Open both if you are deciding this week.",
         "That AI works inside Fergus. Flow State connects across email, the phone, quoting and the other tools a business uses. Flow State works with any job management software. Fergus and Simpro are the ones it sees most often. Many businesses keep Fergus and add Flow State around it. See [built-in AI vs connected external AI](/built-in-ai-vs-connected-ai/).",
         "What Fergus's own pages say that AI does, and what a trades office still does by hand, is in [Fergus AI: what it does and what a trades office still does](/blog/fergus-ai-whats-still-manual/).",
-      ],
-    },
-    {
-      q: "Who can automate Fergus for my trade business?",
-      a: [
-        "Flow State builds automation on Fergus for New Zealand trade businesses. It connects Fergus to the rest of your software: Xero, your calendar, your email and your AI.",
       ],
     },
     {
@@ -57,5 +57,5 @@ const page = {
 export const metadata = answerMetadata(page);
 
 export default function Page() {
-  return <AnswerPage {...page} modified="2026-12-21" />;
+  return <AnswerPage {...page} modified="2026-12-24" />;
 }
