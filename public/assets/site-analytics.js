@@ -45,8 +45,21 @@
   };
   window.gtag('js', new Date());
 
-  const script = document.createElement('script');
-  script.async = true;
-  script.src = 'https://www.googletagmanager.com/gtm.js?id=' + TAG_ID;
-  document.head.appendChild(script);
+  // The tag is heavy (about 180 KB), so it waits for the visitor's first action, or 5 seconds
+  // after the page has loaded, whichever comes first. A visit that ends before either isn't counted.
+  const ACTIONS = ['pointerdown', 'keydown', 'scroll', 'touchstart'];
+  let started = false;
+  const start = () => {
+    if (started) return;
+    started = true;
+    ACTIONS.forEach((name) => removeEventListener(name, start));
+    const script = document.createElement('script');
+    script.async = true;
+    script.src = 'https://www.googletagmanager.com/gtm.js?id=' + TAG_ID;
+    document.head.appendChild(script);
+  };
+  ACTIONS.forEach((name) => addEventListener(name, start, { passive: true }));
+  const wait = () => setTimeout(start, 5000);
+  if (document.readyState === 'complete') wait();
+  else addEventListener('load', wait);
 })();
