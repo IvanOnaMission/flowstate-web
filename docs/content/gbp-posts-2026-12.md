@@ -27,8 +27,8 @@ Posting stopped after gbp-02 (about 8 Dec); gbp-03 to gbp-10 never went up, and 
 | gbp-11 (Fergus API) | Wed 16 Dec: posted late, 2026-12-18 by Claude in Chrome on Johan's go, with its photo and Learn more link; published at once | this file |
 | gbp-12 (job software) | Fri 18 Dec: posted 2026-12-18 by Claude in Chrome on Johan's go, with its photo and Learn more link; Google published it the same day (checked 18 Dec) | this file |
 | gbp-13 (Simpro AI) | Mon 21 Dec: posted 2026-12-21 by Claude in Chrome on Johan's go, with its photo and Learn more link; pending Google review at posting | this file |
-| gbp-14 (learn AI, no coding) | Wed 23 Dec | this file |
-| gbp-15 (AI costs a month) | Thu 24 Dec | this file |
+| gbp-14 (learn AI, no coding) | Wed 23 Dec, moved to 24 Dec (batch 1; not yet confirmed on the profile) | this file |
+| gbp-15 (AI costs a month) | Thu 24 Dec, moved to Sun 27 Dec (batch 1; not yet confirmed on the profile) | this file |
 
 Held: gbp-10 (AI receptionist). The profile copy rules say never the AI receptionist (D16); the post's take is honest, but a Google post reads as an offer. Post it only if Johan decides that rule covers the services list, not posts. Skipped as overlapping: gbp-05 (gbp-11 covers Fergus), gbp-06 (gbp-13 covers Simpro), gbp-09 (gbp-12 covers job software). Next after 24 Dec, from the profile copy file: gbp-04, gbp-07, gbp-08.
 

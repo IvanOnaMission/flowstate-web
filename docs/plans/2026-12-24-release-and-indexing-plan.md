@@ -81,19 +81,21 @@ The comparison on 24 Dec shows 47 of 59 pages changing. Many change only in a by
 
 - [ ] Record each page and result in `docs/sweeps/2026-12-28-release-and-index-checks.md`, plus one line in `docs/status.md`.
 
-## Task 4. Google profile posts
+## Task 4. Google profile posts, scheduled in two-week batches
 
-Owner: Claude in Johan's Chrome, with Johan's go for each post. Copy, photo and link are ready in `docs/content/gbp-posts-2026-12.md` and, on `staging`, `docs/content/gbp-posts-2027-01.md`.
+From 24 Dec (Johan), posts are scheduled two weeks at a time with the "Schedule this post" switch in Google's post form, not posted one by one on the day. Johan gives one go per batch, after seeing every text, date, photo and link together. Copy is in `docs/content/gbp-posts-2026-12.md` and `docs/content/gbp-posts-2027-01.md`.
 
-| post | due | note |
+| batch | set up by | posts and dates |
 |---|---|---|
-| gbp-14, gbp-15 | 23 and 24 Dec | Check the profile first. If either is missing, post gbp-14 today and gbp-15 on 26 or 27 Dec |
-| gbp-16 | Mon 28 Dec | Only after Task 2 passes: it links to the changed Auckland page. Use a different photo from gbp-15 |
-| gbp-17 | Wed 30 Dec | |
-| gbp-18 | Mon 4 Jan | Data safety. Use the `staging` version with Jordan's text, linking to `/blog/keep-your-data-safe-while-using-ai/` |
-| gbp-19, 20, 21 | 6, 8, 11 Jan | gbp-22 onwards isn't written yet; draft by 11 Jan |
+| 1 | Sun 27 Dec | gbp-14 (post at once), gbp-15 (27 Dec), gbp-16 (28 Dec, after 13:00 so the release is out), gbp-17 (30 Dec), gbp-18 (4 Jan, Jordan's text), gbp-19 (6 Jan), gbp-20 (8 Jan) |
+| 2 | Sun 10 Jan | gbp-21 (11 Jan) and gbp-22 to gbp-26 (13 to 22 Jan, Mon/Wed/Fri). These five aren't written yet; draft by 8 Jan |
 
-- [ ] For each post: check the linked page returns 200, post it, then log it in `docs/status.md`.
+Then every two weeks, on the Sunday before the next batch starts.
+
+- [ ] Before each batch: every linked page returns 200, and the profile's post list shows none of the posts already up. Use a different photo for gbp-16 than for gbp-15.
+- [ ] Schedule the batch. On 24 Dec the form froze repeatedly under Claude in Chrome; if it does so again, Claude prepares one paste sheet and Johan schedules by hand.
+- [ ] Check the list shows each post with its date, then log the batch in `docs/status.md`.
+- [ ] If the 28 Dec release is late, move gbp-16 until the new Auckland page is live.
 
 ## Task 5. Messages
 
@@ -120,6 +122,6 @@ Owner: Claude. The monthly sweep on 5 Jan gives an early reading.
 ## Done when
 
 - The 28 Dec release is live, and its changed pages have been sent to Google, Bing and Brave with results logged.
-- gbp-14 to gbp-21 are posted.
+- Batches 1 and 2 of the Google posts are scheduled.
 - Ivan has answered about reviews, and the client link request has gone out or has a date.
 - The 11 Jan Bing reading is logged.
