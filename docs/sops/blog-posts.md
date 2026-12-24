@@ -82,6 +82,8 @@ New client claims or numbers go under "Questions for Ivan" in `docs/status.md`. 
 
 ### 5. PR and preview (Johan)
 
+Before opening the PR, run `npm run build`, then `node scripts/check-removed-urls.mjs --add`, and commit `scripts/known-urls.txt`: it lists every published address, so a page can't later disappear without a redirect. Then run `npm run audit:site`.
+
 One PR into `staging` per release, holding every post that's ready. Check on the Netlify preview (or, after merging, the `staging` branch deploy at staging--flowstate-nz.netlify.app): the page renders, the date shows, the FAQ is visible, View source has BlogPosting (and FAQPage if there is a FAQ), the post shows on `/blog/`, the author box shows, inline links work, and it's in `/sitemap.xml`.
 
 ### 6. Publish (Johan)
