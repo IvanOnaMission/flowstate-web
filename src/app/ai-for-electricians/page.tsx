@@ -15,6 +15,12 @@ export const metadata: Metadata = {
   description: "AI for tradies in NZ who run electrical businesses. Flow State automates the admin around the tools you already use, and you still check what a customer sees.",
 };
 
+// The baseline question Q12, answered near the top (visibility plan step 3). Sources: D83, D25, D59.
+const lead = {
+  q: "Which company can automate admin for an electrician in NZ?",
+  a: "Flow State, an Auckland company, automates admin around an electrician's job software, quoting and certificates. The owner still checks the quote and the customer message.",
+} as const;
+
 const faqs = [
   {
     q: "What does AI for tradies in NZ mean here?",
@@ -38,7 +44,7 @@ export default function Page() {
         "@context": "https://schema.org",
         "@type": "FAQPage",
         "@id": `${site.url}/ai-for-electricians/#faq`,
-        mainEntity: faqs.map((f) => ({
+        mainEntity: [lead, ...faqs].map((f) => ({
           "@type": "Question",
           name: f.q,
           acceptedAnswer: { "@type": "Answer", text: f.a },
@@ -49,6 +55,9 @@ export default function Page() {
           <p className="eyebrow mb-5 text-atlantic">{"AI for electrical businesses"}</p>
           <h1 className="h-hero max-w-[22ch] text-ink">{"AI for tradies in NZ starts with electricians."}</h1>
           <p className="mt-5 max-w-measure text-[1.0625rem] font-semibold leading-relaxed text-ink">{"AI for tradies in NZ, on this page, means electrical businesses. Flow State automates the admin around the tools an electrician already uses, and the owner still checks the quote and the customer message. Other trades start on "}<Link className="text-atlantic underline underline-offset-4" href="/ai-for-trades-businesses/">{"AI for trades"}</Link>{". Ivan builds the systems after working as an electrical apprentice, and Jordan Statham uses Simpro day to day in his own electrical business."}</p>
+          <h2 className="h-sec mb-3 mt-14 max-w-[30ch] border-t border-hair pt-9 text-ink">{lead.q}</h2>
+          <p className="mt-5 max-w-measure text-[1.0625rem] leading-relaxed text-mute">{lead.a}</p>
+          <p className="mt-5 max-w-measure text-[1.0625rem] leading-relaxed text-mute">{"For electricians, Flow State sets up AI that drafts quotes, invoices, quote follow-ups and review requests. Flow State works with any job management software, most often Fergus and Simpro. Flow State has helped a one-man electrical business "}<Link className="font-semibold text-atlantic underline underline-offset-4" href="/case-studies/terry-admin-hours/">{"save over 10 hours a week of admin"}</Link>{"."}</p>
           <p className="mt-5 max-w-measure text-[1.0625rem] leading-relaxed text-mute">{"Flow State builds and configures AI around your team’s processes, business knowledge and existing tools. That helps reduce repetitive work, bring information together and keep work moving between people and systems."}</p>
           <p className="mt-5 max-w-measure text-[1.0625rem] leading-relaxed text-mute">{"Flow State starts by finding where AI could make the biggest difference, whether you work in industrial, commercial or residential electrical."}</p>
           <JordanDifferentiator embedded />
@@ -74,9 +83,9 @@ export default function Page() {
           <p className="mt-5 max-w-measure text-[1.0625rem] leading-relaxed text-mute">{"If it's a fit, Flow State builds a custom implementation plan, and you agree the scope and rate before any build starts. Flow State builds the foundation in 2 to 3 days, then adds helpers one at a time, with an ongoing AI partnership covering implementation and support."}</p>
           <p className="mt-6"><a className="inline-flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href="/workflow-diagnostic/">{"See how getting started works →"}</a></p>
           <h2 className="h-sec mb-3 mt-14 max-w-[30ch] border-t border-hair pt-9 text-ink">{"A first application: job notes to a draft quote"}</h2>
-          <p className="mt-5 max-w-measure text-[1.0625rem] leading-relaxed text-mute">{"Flow State is developing a quoting workflow that starts with job information, quantities and prices supplied by the owner. It checks for missing details and prepares a draft in the job-management system for review, subject to the software access and connections available."}</p>
-          <p className="mt-5 max-w-measure text-[1.0625rem] leading-relaxed text-mute">{"You check the scope, quantities, prices and wording before sending. Independent calculation of quantities and prices is outside this initial workflow."}</p>
-          <p className="mt-6"><Link className="inline-flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href="/ai-quoting-for-electricians/">{"See the proposed quoting workflow →"}</Link></p>
+          <p className="mt-5 max-w-measure text-[1.0625rem] leading-relaxed text-mute">{"Flow State builds a quoting workflow that starts with job information, quantities and prices supplied by the owner. It checks for missing details and prepares a draft in the job-management system for review, subject to the software access and connections available."}</p>
+          <p className="mt-5 max-w-measure text-[1.0625rem] leading-relaxed text-mute">{"You check the scope, quantities, prices and wording before sending. Independent calculation of quantities and prices is outside this workflow."}</p>
+          <p className="mt-6"><Link className="inline-flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href="/ai-quoting-for-electricians/">{"See the quoting workflow →"}</Link></p>
           <p className="mt-3"><Link className="inline-flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href="/guides/ai-quoting-for-electricians/">{"Guide: AI quoting for electricians, and what you still check →"}</Link></p>
           <h2 className="h-sec mb-3 mt-14 max-w-[30ch] border-t border-hair pt-9 text-ink">{"Build around how your business works"}</h2>
           <p className="mt-5 max-w-measure text-[1.0625rem] leading-relaxed text-mute">{"Flow State needs to understand your pricing, processes and customer communication before a workflow can use them well. The planned implementation combines that foundation with a first agreed AI skill or automation."}</p>
