@@ -13,7 +13,7 @@ const page = {
     {
       q: "How can a NZ builder use AI to cut admin?",
       a: [
-        "For a builder, Flow State sets up AI that drafts quotes, invoices and follow-ups from your information. You approve each draft, and Flow State starts with the admin that slows your growth most.",
+        "For a builder, Flow State sets up AI that drafts quotes, invoices and follow-ups from your information. You approve each draft unless you switch a follow-up on to send by itself. Flow State starts with the admin that slows your growth most.",
         "Flow State's advice: start with whatever is slowing your growth down the most. For most trade businesses it's one of these: getting new leads; pricing quotes faster; landing more jobs; speeding up admin; answering emails; bringing everything together so it's all on one screen. Whatever's costing you the most is the first thing Flow State looks at.",
         "All of these can be handed to AI today, as long as it drafts and you approve. What it can't do is price jobs on its own or [sign off compliance paperwork](/blog/ai-electrical-certificates-and-trade-paperwork/), that stays with you.",
       ],

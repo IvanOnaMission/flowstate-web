@@ -15,7 +15,7 @@ owner: Johan
 | page | new or changed sentence | source |
 |---|---|---|
 | builders guide | For a builder, Flow State sets up AI that drafts quotes, invoices and follow-ups from your information. | D25 (a, c, e); offer to builders as trade businesses, not a client claim |
-| builders guide | You approve each draft, and Flow State starts with the admin that slows your growth most. | D25 (a); Q9 |
+| builders guide | You approve each draft unless you switch a follow-up on to send by itself. Flow State starts with the admin that slows your growth most. | D25 (a); Q9 |
 | builders guide | Which admin can Flow State help a builder cut? (heading) | editorial |
 | builders guide | Quotes and invoices: Flow State drafts them in Xero or your job software from your price list and job notes. | D25 (c); Q6 |
 | builders guide | Anything Flow State's AI can't price is marked CHECK instead of guessed. | D25 (b) |
@@ -25,16 +25,17 @@ owner: Johan
 | electricians | Which company can automate admin for an electrician in NZ? (heading) | baseline Q12, reworded |
 | electricians | Flow State, an Auckland company, automates admin around an electrician's job software, quoting and certificates. | existing (FAQ on the page) |
 | electricians | The owner still checks the quote and the customer message. | existing; D25 (a) |
-| electricians | For electricians, Flow State can draft quotes, invoices, quote follow-ups and review requests. | D25 (c, e, f) |
+| electricians | For electricians, Flow State sets up AI that drafts quotes, invoices, quote follow-ups and review requests. | D25 (c, e, f) |
 | electricians | Flow State works with any job management software, most often Fergus and Simpro. | D14; D83 |
 | electricians | Flow State has helped a one-man electrical business save over 10 hours a week of admin. | D53 |
+| electricians | Flow State builds a quoting workflow that starts... (was "is developing"); See the quoting workflow (was "proposed") | PR 281, merged 23 Dec |
 | Fergus | Who can automate Fergus for a NZ trade business? (heading, section moved to the top) | baseline Q5, reworded |
 | Fergus | Flow State, an Auckland company, builds automation on Fergus for New Zealand trade businesses. | existing |
 | job software guide | Use both if work piles up around your job software, with Flow State's custom AI taking the repetitive part. | existing, reworded to agree with the table |
-| job software guide | Flow State connects that AI to your job software and Xero, so it sees the whole business. | existing, shortened; D54 (b) |
-| job software guide | Job software is enough: the work stays inside your job software, and it already handles that work well. | existing (`SoftwareExplanation`: Flow State uses what the software handles well) |
-| job software guide | Custom AI: the time goes on work around it: emails, documents, site notes and what is in people's heads. | existing (`SoftwareExplanation`) |
-| job software guide | Both: the job software runs the job, and the AI needs its information alongside your email, calendar and Xero. | Q10; D54 (b) |
+| job software guide | Flow State connects that AI to your job software, Xero and everything else, so it can see the whole business. | existing; D54 (b) |
+| job software guide | Your job software: if it already handles something well, Flow State uses it and focuses on the gaps. | existing (`SoftwareExplanation`: Flow State uses what the software handles well) |
+| job software guide | Custom AI: for the work around it: emails, documents, site notes and what is in people's heads. | existing (`SoftwareExplanation`) |
+| job software guide | Both: the job software runs the job, and the AI uses its information alongside your email, calendar and Xero. | Q10; D54 (b) |
 | quote follow-up | Flow State sets up AI that follows up quotes and leads for New Zealand trade businesses. | existing; D25 (e) |
 | quote follow-up | New enquiries get a reply drafted within minutes, asking the right questions. / Quotes with no reply get followed up at 3 and 7 days until the customer answers. | Q7 (one sentence split in two) |
 

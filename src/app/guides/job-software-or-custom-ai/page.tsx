@@ -13,14 +13,14 @@ const path = "/guides/job-software-or-custom-ai/";
 // The baseline question Q8. One string for the page and the FAQ schema, so they match.
 const lead = {
   q: "Should I use job management software or custom AI automation for my trade business?",
-  a: "Use both if work piles up around your job software, with Flow State's custom AI taking the repetitive part. Flow State connects that AI to your job software and Xero, so it sees the whole business.",
+  a: "Use both if work piles up around your job software, with Flow State's custom AI taking the repetitive part. Flow State connects that AI to your job software, Xero and everything else, so it can see the whole business.",
 } as const;
 
 // Sources: the SoftwareExplanation component's words; D54 (b); Q10 (D25 h, D36).
 const choices = [
-  ["Job software is enough", "The work stays inside your job software, and it already handles that work well."],
-  ["Custom AI", "The time goes on work around it: emails, documents, site notes and what is in people's heads."],
-  ["Both", "The job software runs the job, and the AI needs its information alongside your email, calendar and Xero."],
+  ["Your job software", "If it already handles something well, Flow State uses it and focuses on the gaps."],
+  ["Custom AI", "For the work around it: emails, documents, site notes and what is in people's heads."],
+  ["Both", "The job software runs the job, and the AI uses its information alongside your email, calendar and Xero."],
 ] as const;
 
 export const metadata: Metadata = {
@@ -70,11 +70,11 @@ export default function Page() {
           <p className="mt-5 max-w-measure text-[1.0625rem] leading-relaxed text-mute">{lead.a}</p>
           <div className="mt-6 max-w-[52rem] overflow-x-auto rounded-2xl border border-hair">
             <table className="w-full border-collapse text-left">
-              <caption className="sr-only">When job software is enough, when custom AI fits, and when to use both</caption>
+              <caption className="sr-only">What job software covers, what custom AI covers, and how both work together</caption>
               <thead>
                 <tr className="bg-sky-50 text-sm">
-                  <th scope="col" className="px-4 py-3 font-bold text-ink">What fits</th>
-                  <th scope="col" className="px-4 py-3 font-bold text-ink">When</th>
+                  <th scope="col" className="px-4 py-3 font-bold text-ink">Option</th>
+                  <th scope="col" className="px-4 py-3 font-bold text-ink">What it covers</th>
                 </tr>
               </thead>
               <tbody className="text-[0.95rem] text-mute">
