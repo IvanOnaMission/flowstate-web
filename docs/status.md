@@ -2,7 +2,7 @@
 title: Status
 purpose: Current phase, this week's focus, blockers and recent changes
 read_when: starting a session, planning the week
-updated: 2026-12-23
+updated: 2026-12-24
 audience: [Ivan, Johan, agents]
 status: active
 stability: changing
@@ -74,6 +74,7 @@ Thanks Ivan, all logged.
 3. When you have a minute: a prospect asks "does it only do quoting, or can it help with emails and invoicing too?" What do you tell them? And have we built on ServiceM8 or AroFlo, chased overdue invoices for anyone, and which trades have we built for so far?
 
 ## Changes since last update
+2026-12-24: Jordan's link is live (his Slack DM, 23 Dec 18:45, answering the 17 Dec request). The "Flow State" author link on https://tcco.co.nz/about/jordan-statham goes to https://flowstate.net.nz (checked 24 Dec: page returns 200, link present). The same message's three requests were already done on 23 Dec: his Auckland and receptionist-post wording is in PR 268 (on `staging`, live on 28 Dec), the Brave step is item 4 of step 7 in `docs/sops/blog-posts.md`, and gbp-18 points at `/blog/keep-your-data-safe-while-using-ai/` with his new text from the thread, word for word.
 2026-12-23: After run (#189) done on 23 Dec from Australia, not 21 Dec from NZ, on Johan's go. Flow State named in 53 of 360 checks on 5 of 6 engines (pass mark 30 on 3): met on the count, provisional until Johan reviews the hits. Claude's 60 checks and the brand set (D33) not run. Copilot citations still 0; Bing has indexed 9 of the 19 URLs submitted on 14 Dec. Details: `docs/sweeps/2026-12-21-after-run.md`.
 2026-12-21: gbp-13 (Simpro AI) posted to the Google profile on Johan's go, with its photo and Learn more link (`utm_content=gbp-13`); Google showed it as pending review. Next post due: gbp-14 on Wed 23 Dec, per `docs/content/gbp-posts-2026-12.md`.
 2026-12-19: Pre-run checks while Johan was away; nothing posted, sent or merged. (1) Monday's Weekly release can land mid-run; as of 20 Dec it publishes Jordan's keep-your-data post (PR 289), changes the noindex `/playbook-free/` quiz (PR 290) and adds two internal links to `/ai-automation-auckland/`. The run sheet says to carry on and note the time. (2) Site audit (PR 278's `audit-site.mjs`) on a staging build: 5 problems (three missing sitemap dates, `/privacy/` and `/business-value-calculator/` with no inbound link), all already fixed by held PRs 278 and 279. (3) All eight held PRs (268, 269, 270, 272, 278, 279, 280, 281) merged together on a copy of staging: build passes, audit 0 problems, npm test 176 of 176; the only conflict is `docs/status.md` (keep both lines). Ready for the 28 Dec merge. (4) Run kit checked: 6 sheets of 60 rows, brand set 36 rows, questions read from `docs/baseline/questions.md`, D32 and D33 shown as settled. (5) `docs/sweeps/2026-12-21-after-run.md` added as a fill-in results note with the baseline numbers. Left for Johan: gbp-13 is due Mon 21 Dec; `/ai-makeover/` is indexable but not in the sitemap (kept indexable 10 Dec; whether it joins the sitemap is open).
