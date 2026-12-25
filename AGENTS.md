@@ -28,6 +28,7 @@ Flow State (flowstate.net.nz) builds AI automation for NZ trade businesses. Joha
 | `docs/research/` | Dated research, such as the third-party source map; a study's own raw data sits in `docs/research/data/` | outreach, listings, planning pages | changing | direct |
 | `docs/sweeps/` | Dated monthly checks (index check, visibility sweep) | the monthly sweep, indexing questions | changing | direct |
 | `docs/data/` | Raw exports by month (Search Console, Bing, autocomplete) | scoring the backlog, checking an evidence line | stable | propose (new months are added directly) |
+| `docs/archive/` | Older status changes and archived decision rows moved out to keep live docs under 50 KB | checking an old change or decision id | stable | propose |
 | `.claude/agents/flowstate-seo.md`, `.claude/commands/seo-interview.md`, `.claude/commands/seo-draft.md` | SEO agent rules, the interview command and the post formatter | research or drafting sessions, running an interview, formatting a post | stable | propose |
 | Jordan's SEO plan: his SEO report in Slack #mktg-seo, 2026-11-10 ([message](https://flowstatelab.slack.com/archives/C0CEPPXUK8U/p1794258788673839), linked, never copied here, D29), the source of the plan's scope; the task ids (T1...) are in the Claude Team Project version | Original scope; task ids | checking task ids or original scope | stable | propose (owned by Jordan, not edited here) |
 | Jordan's playbook: `marketing/seo/claude-seo-aio-playbook.md` in the private repo `IvanOnaMission/flowstate-business` (linked, never copied here: this repo is public, D29) | Full method for SEO and AI-answer work: agent setup, question data, interview, page rules, Google profile, measurement, mistakes log. Where it differs from our decisions, see D29 to D35 | planning pages, the Google profile, measurement or the monthly sweep | stable | propose (owned by Jordan, not edited here) |
@@ -42,6 +43,8 @@ Flow State (flowstate.net.nz) builds AI automation for NZ trade businesses. Joha
 - Tasks are GitHub Issues on `flowstate-web`, one per deliverable, each with an owner and a `Context:` line listing 1 to 3 docs.
 - Website changes go through PRs on `flowstate-web` into `staging`; check the Netlify preview or the `staging` branch deploy (staging--flowstate-nz.netlify.app) before merging. The Weekly release workflow merges `staging` into `main` (production) every Monday morning NZ time; an urgent fix can be released early by running it by hand. Changes under `.github/workflows/` go straight to `main` in a PR with "[skip netlify]" in the squash title (D47).
 - The "after" visibility run must repeat `docs/baseline/protocol.md` exactly (same questions, engines, modes, run count).
+- One deliverable per session (a page, a fix, a sweep, a listing). When it is done: commit, update `docs/status.md`, then stop and tell Johan to `/clear`. Never roll on into the next deliverable in the same session; plans and SOPs say "stop and hand off", never "continue to the next" (D83).
+- Subagents always get an explicit `model`: `sonnet` for implementing, drafting and reviewing, `haiku` for lookups and small transformations, `opus` only for final review, architecture and hard debugging (D83).
 
 ## Context rules
 
