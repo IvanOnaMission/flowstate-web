@@ -1,3 +1,4 @@
+import FlowFramework from "@/components/FlowFramework";
 import SoftwareExplanation from "@/components/SoftwareExplanation";
 import type { Metadata } from "next";
 import Link from "next/link";
@@ -20,26 +21,14 @@ export default function Page() {
         <article className="max-w-[52rem]">
           <p className="eyebrow mb-5 text-atlantic">{"How it works"}</p>
           <h1 className="h-hero max-w-[18ch] text-ink">{"Flow State services"}</h1>
-          <p id="business-essentials" className="mt-5 max-w-measure text-[1.0625rem] font-semibold leading-relaxed text-ink">{"Business Essentials, the starting build, is priced by the size of the business and the scope, from what the problem is costing you. A retainer after that is optional. One-off automations are available, with the scope and rate agreed before that work starts."}</p>
-          <JordanDifferentiator embedded />
-          <p className="mt-5 max-w-measure text-[1.0625rem] leading-relaxed text-mute">{"Flow State builds and configures AI around your team’s processes, business knowledge and existing tools. That helps reduce repetitive work, bring information together and keep work moving between people and systems."}</p>
-          <p className="mt-5 max-w-measure text-[1.0625rem] leading-relaxed text-mute">{"Flow State starts by finding where AI could make the biggest difference, whether you work in industrial, commercial or residential electrical. It works out what your business needs most and what comes first, then picks the AI that suits it."}</p>
+          <div className="mt-10"><FlowFramework detailed /></div>
+          <p className="mt-2"><Link className="inline-flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href="/contact/">Leave your details instead →</Link></p>
+          <h2 id="business-essentials" className="h-sec mt-12 text-ink">Where Business Essentials fits</h2>
+          <p className="mt-5 max-w-measure text-[1.0625rem] leading-relaxed text-mute">Business Essentials is the foundation. The initial setup takes 2 to 3 days and uses accounts in your name. Together we check which tools can connect, agree access and organise your business rules. The price depends on business size and scope. Each custom workflow has its own timeline.</p>
+          <p className="mt-5 max-w-measure text-[1.0625rem] leading-relaxed text-mute">For a quote, your estimator checks the draft against your price list. Missing information goes back to a person. Agree on a way to pause the workflow and use your usual process if something goes wrong.</p>
           <SoftwareExplanation />
-          <h2 className="h-sec mb-3 mt-14 max-w-[30ch] border-t border-hair pt-9 text-ink">{"1. Book a call"}</h2>
-          <p className="mt-5 max-w-measure text-[1.0625rem] leading-relaxed text-mute">{"Fill in a short form and pick a time for a call with Flow State."}</p>
-          <div className="mt-7"><CallButton tone="atlantic" /></div>
-          <p className="mt-2"><Link className="inline-flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href="/contact/">Rather not book a time? Leave your details{"\u00a0"}→</Link></p>
-          <h2 className="h-sec mb-3 mt-14 max-w-[30ch] border-t border-hair pt-9 text-ink">{"2. A 30-minute discovery call"}</h2>
-          <p className="mt-5 max-w-measure text-[1.0625rem] leading-relaxed text-mute">{"You and Ivan from Flow State talk about your business, how you quote and the software you use, and work out where the time's going and whether it's a fit."}</p>
-          <h2 className="h-sec mb-3 mt-14 max-w-[30ch] border-t border-hair pt-9 text-ink">{"3. Your implementation plan"}</h2>
-          <p className="mt-5 max-w-measure text-[1.0625rem] leading-relaxed text-mute">{"If it's a fit, Flow State builds a custom implementation plan from there, and you agree the scope and rate before any build starts. Stage one is the foundation, which takes 2 to 3 days: Flow State sets up the accounts in your name, connects your job software and Xero, and builds the AI brain of your prices, rules and processes. Then Flow State builds helpers on top one at a time, each tested on real past jobs before it goes live."}</p>
-          <h2 className="h-sec mb-3 mt-14 max-w-[30ch] border-t border-hair pt-9 text-ink">{"4. Your ongoing AI partner"}</h2>
-          <p className="mt-5 max-w-measure text-[1.0625rem] leading-relaxed text-mute">{"The ongoing AI partnership has its scope and rate agreed before any build starts. I work with you on the priorities in your plan, with implementation and support agreed for your business."}</p>
-          <p className="mt-5 max-w-measure text-[1.0625rem] leading-relaxed text-mute">{"Implementation can include building and testing workflows around your existing tools, making sure you understand how it all fits together, and improving them within the agreed scope."}</p>
-          <p className="mt-5 max-w-measure text-[1.0625rem] leading-relaxed text-mute">{"For a quoting workflow, AI helps prepare the drafts. You check the scope, quantities and prices, and approve the final quote before it is sent."}</p>
-          <p className="mt-6"><a className="inline-flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href="/workflow-diagnostic/">{"See how getting started works →"}</a></p>
+          <JordanDifferentiator embedded />
           <p className="mt-8 flex flex-wrap gap-x-6 gap-y-3">
-            <a className="inline-flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href="/ai-makeover/">The 2-Day AI Makeover →</a>
             <Link className="inline-flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href="/ai-automation-cost/">AI automation cost →</Link>
             <Link className="inline-flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href="/ai-for-trades-businesses/">AI for trades →</Link>
             <Link className="inline-flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href="/ai-by-business-size/">AI by business size →</Link>
@@ -53,8 +42,8 @@ export default function Page() {
             <Link className="inline-flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href="/guides/ai-industrial-electrical-business/">AI for industrial electrical →</Link>
             <Link className="inline-flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href="/business-value-calculator/">What is your business worth without you? →</Link>
           </p>
-          <h2 className="h-sec mb-3 mt-14 max-w-[30ch] border-t border-hair pt-9 text-ink">{"5. Ongoing support"}</h2>
-          <p className="mt-5 max-w-measure text-[1.0625rem] leading-relaxed text-mute">{"You and Flow State agree what support is included in the AI partnership, review how the work is going and decide together what to tackle next from your plan."}</p>
+          <h2 className="h-sec mb-3 mt-14 max-w-[30ch] border-t border-hair pt-9 text-ink">{"Handover or ongoing support"}</h2>
+          <p className="mt-5 max-w-measure text-[1.0625rem] leading-relaxed text-mute">{"Choose a one-off build and handover or agree on ongoing support. At review, compare time spent, corrections and team use. Decide what to keep, change or stop. A retainer is optional."}</p>
           <h2 className="h-sec mb-3 mt-14 max-w-[30ch] border-t border-hair pt-9 text-ink">{"What you'll need to bring"}</h2>
           <p className="mt-5 max-w-measure text-[1.0625rem] leading-relaxed text-mute">{"Have a few recent examples ready. Once the build starts, Flow State needs things like your price list, some past quotes and invoices, and access to your job software and Xero, which you log into yourself. You don't need to be technical. If you can send a text, you can use it."}</p>
           <p className="mt-2"><Link className="inline-flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href="/privacy/">How Flow State handles your data →</Link></p>

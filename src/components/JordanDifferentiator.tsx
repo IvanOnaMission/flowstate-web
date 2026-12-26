@@ -1,6 +1,6 @@
 import Link from "next/link";
 
-/** Quiz URL for the free workbook and automations PDF. Change this in one place. */
+/** Quiz URL for the free workbook and automation ideas. Change this in one place. */
 export const freeQuizHref = "/essentials/";
 
 const card =
@@ -18,9 +18,9 @@ export function FreeAssetCards() {
       </article>
       <article className={card}>
         <p className="eyebrow text-atlantic">Free</p>
-        <h3 className="mt-3 text-xl font-bold text-ink">Over 100 automations</h3>
+        <h3 className="mt-3 text-xl font-bold text-ink">Over 100 automation ideas</h3>
         <p className="mt-3 text-[1.0625rem] leading-relaxed text-mute">
-          A PDF of over 100 automations Flow State has been putting into real businesses. Each one has been verified and tested.
+          Browse examples online by task. Start with a job where your team keeps chasing the same details.
         </p>
       </article>
     </div>
