@@ -26,8 +26,8 @@ const faqs = [
     a: "With Flow State, his business runs fully automated through Simpro. He saves over 35 hours a week of manual admin. Quotes come back almost fully built, an AI assistant has its own email and phone line, and a review system added 150 reviews in three months.",
   },
   {
-    q: "How do I get the workbook and the automations PDF?",
-    a: "They are free from Flow State, after a short quiz. The workbook takes a trade business from zero AI experience all the way to having it fully adopted, with videos and prompts for each stage. The PDF lists over 100 automations that have been put into real businesses, verified and tested.",
+    q: "How do I get the workbook and automation ideas?",
+    a: "Take the short quiz for the free workbook and a link to our online library of automation ideas. You can open both without booking a call.",
   },
 ] as const;
 
