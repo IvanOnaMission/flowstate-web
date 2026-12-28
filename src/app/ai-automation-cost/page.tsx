@@ -50,7 +50,7 @@ const page = {
       a: [
         "Yes. AI is worth it for any size of business, from one person up to a big company. What it does is take the repetitive parts of someone's job off them, the stuff they don't need to be doing anymore, so they can spend that time on the higher-priority work that grows the business.",
         "In a 1 to 5 person business that's usually the owner doing the quoting, invoicing and chasing on top of the actual work, so that's where it helps the most. For a small team Flow State would start with the one or two jobs that eat the most time rather than building everything at once.",
-        "Jordan Statham, a Partner at Flow State, sets out [how to work out whether AI is worth it](/blog/is-ai-worth-it-for-trades/) on your own numbers.",
+        "Jordan Statham, co-founder of Flow State, sets out [how to work out whether AI is worth it](/blog/is-ai-worth-it-for-trades/) on your own numbers.",
       ],
     },
   ],

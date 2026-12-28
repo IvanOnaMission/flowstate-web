@@ -85,6 +85,7 @@ export default function CaseStudy({
           </p>
           <div className="mt-7"><CallButton tone="atlantic" /></div>
           <p className="mt-3 text-small text-mute">{callPromise}</p>
+          <p className="mt-2"><Link className="inline-flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href="/contact/">Rather not book a time? Leave your details{"\u00a0"}→</Link></p>
         </article>
       </main>
     </>

@@ -35,3 +35,6 @@
 /playbook/stage-5-walkthrough  /playbook/stage-5/  301
 /playbook/stage-6-walkthrough/ /playbook/stage-6/  301
 /playbook/stage-6-walkthrough  /playbook/stage-6/  301
+# Removed 21 Dec 2026 (#294). The data safety post covers customer details in AI tools.
+/blog/chatgpt-privacy-act-nz-tradies/  /blog/keep-your-data-safe-while-using-ai/  301
+/blog/chatgpt-privacy-act-nz-tradies   /blog/keep-your-data-safe-while-using-ai/  301

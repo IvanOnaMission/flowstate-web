@@ -52,6 +52,7 @@ export default function Page() {
             <Link className="inline-flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href="/ai-for-tradies-nz/">All tradie pages →</Link>
             <Link className="inline-flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href="/ai-use-cases-for-trades/">Use cases →</Link>
             <Link className="inline-flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href="/ai-consultant-for-trades-nz/">AI consultant →</Link>
+            <Link className="inline-flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href="/business-value-calculator/">What is your business worth without you? →</Link>
           </p>
           <p className="mt-5 max-w-measure text-[1.0625rem] leading-relaxed text-mute">{"Want to look at your own quoting process?"}</p>
           <div className="mt-7"><CallButton tone="atlantic" /></div>

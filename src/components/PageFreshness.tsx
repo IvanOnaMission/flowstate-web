@@ -21,7 +21,7 @@ export function articleFields(path: string, who: PageAuthor = "ivan") {
         "@type": "Person",
         "@id": `${site.url}/jordan-statham/#person`,
         name: "Jordan Statham",
-        jobTitle: "Partner, Business Strategy",
+        jobTitle: "Co-founder of Flow State",
         url: `${site.url}/jordan-statham/`,
         worksFor: conductionCompany,
       }
@@ -29,7 +29,7 @@ export function articleFields(path: string, who: PageAuthor = "ivan") {
         "@type": "Person",
         "@id": `${site.url}/about/#ivan`,
         name: "Ivan Barnett",
-        jobTitle: "Founder of Flow State",
+        jobTitle: "Co-founder of Flow State",
         url: `${site.url}/about/`,
       };
   return {
