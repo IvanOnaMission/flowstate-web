@@ -219,7 +219,7 @@ Type: Update. Button: Learn more, `/blog/fergus-ai-whats-still-manual/`, `utm_co
 ```
 What does Fergus AI do, and what does your office still do?
 
-Flow State read Fergus's own pages, last checked 7 December 2026. Fergus Assistant is the AI built into Fergus, on the web and in the Fergus Go app. It prepares quotes, invoices and schedule changes from records already in your account, and asks you to confirm before it creates, changes or sends anything.
+Flow State read Fergus's own pages, last checked 30 December 2026. Fergus Assistant is the AI built into Fergus, on the web and in the Fergus Go app. It prepares quotes, invoices and schedule changes from records already in your account. For a one-off request, it asks you to confirm before anything is created, changed or sent. A scheduled automation is approved once, then runs without asking each time.
 
 Someone still checks the customer, the site, the dates, the lines and the totals.
 
@@ -232,7 +232,7 @@ The full read is on our site.
 
 Photo: none.
 
-Sources: all from the post. Last checked, own pages: intro. Fergus Assistant, web and Fergus Go, prepares quotes, invoices and schedule changes: direct answer and first section. Confirms before it creates, changes or sends: FAQ "Will Fergus AI send a quote or an invoice by itself?". What a person checks, no separate inbox, shared drive or Xero, the email and the supplier price: section "What does a Fergus office still do by hand?". Keep Fergus as the job record, the layer around it: section "Where does a Flow State setup fit around Fergus?".
+Sources: the post as corrected in the PR that adds Fergus's automations guide; don't post this one before that PR is live. Last checked: five of the pages the post cites and the automations guide were reread on 30 December and still match. Own pages: intro. Fergus Assistant, web and Fergus Go, prepares quotes, invoices and schedule changes: direct answer and first section. Confirms before it creates, changes or sends: FAQ "Will Fergus AI send a quote or an invoice by itself?". What a person checks, no separate inbox, shared drive or Xero, the email and the supplier price: section "What does a Fergus office still do by hand?". Keep Fergus as the job record, the layer around it: section "Where does a Flow State setup fit around Fergus?".
 
 Check: left out the 14 day trial and the "no extra cost" line (D06), "trains the team" (D41), "five years" (D71) and Fergus's two conflicting pages on whether Fergus AI is live. Not a claim to be a Fergus partner (D63). Fergus's pages may have changed: recheck them before posting.
 
