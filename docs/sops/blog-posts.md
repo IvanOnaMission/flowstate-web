@@ -97,7 +97,7 @@ The yes names the posts: "Publish now: <slug>, <slug>". Johan says it in the ses
 1. Fetch each live post twice, plain and with `?v=<time>`, and check the content, the schema and the sitemap entry.
 2. Resubmit the sitemap in Google Search Console and Bing Webmaster Tools.
 3. Press Request indexing in Google for each new post. A human does this; it isn't automated.
-4. Send each new or changed page to Brave at search.brave.com/submit-url, one address at a time, and wait for Success. Send it again whenever the page changes. (Jordan, 2026-12-23; playbook section 8.6.)
+4. Send each new or changed page to Brave at search.brave.com/submit-url, one address at a time, and wait for Success. Send it again whenever the page changes. For the list, run `npm run changed:pages` before the release: it compares production with `staging`. (Jordan, 2026-12-23; playbook section 8.6.)
 5. 3 to 7 days later, run URL Inspection on each post, one at a time, and record the result in `docs/sweeps/`.
 6. Don't read AI-answer probes for a post until it's indexed.
 
