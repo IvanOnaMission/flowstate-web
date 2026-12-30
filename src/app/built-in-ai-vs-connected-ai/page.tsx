@@ -27,12 +27,12 @@ const products: {
     source: "Fergus NZ Assistant page, help centre, and the 13 September 2026 announcement",
     facts: [
       { label: "What it can see", text: "Jobs, customers, sites, schedules, quotes, costs and invoices already in that person's Fergus account. It follows their Fergus permissions." },
-      { label: "What it can do", text: "Find information, set up jobs, prepare quotes and invoices, adjust the schedule, draft customer messages and build reports. It shows the work before it creates, changes or sends anything." },
-      { label: "Email, files, accounting, prices, calendar", text: "It works inside Fergus. Voice-to-text is on the web. A fuller voice conversation is on Fergus Go. A live link to Gmail, Drive, a supplier price list kept elsewhere, or Xero is not described." },
+      { label: "What it can do", text: "Find information, set up jobs, prepare quotes and invoices, adjust the schedule, draft customer messages and build reports. For a one-off request, it shows the work before it creates, changes or sends anything. A scheduled automation is approved once, then runs without asking each time." },
+      { label: "Email, files, accounting, prices, calendar", text: "It works inside Fergus. Voice-to-text is on the web. A fuller voice conversation is on Fergus Go. A live link to Gmail, Drive, a supplier price list kept elsewhere, or Xero is not described. Separately, Fergus has a connector that lets Claude or ChatGPT work with Fergus records." },
       { label: "Price and NZ", text: "Presented as part of Fergus, which is sold in New Zealand. A separate AI price was not on the pages checked. The AI terms say Fergus will tell you before charging a separate fee, and that pricing can change." },
       { label: "Training", text: "The customer owns their materials. Fergus's AI terms say raw, identifiable conversations and materials are not used to train a model shared across customers unless the customer opts in. Anonymised, aggregated data may be used to train Fergus systems, including trade-specific models. Third-party providers are told not to train their general models on customer materials where that option exists." },
       { label: "Hosting", text: "Where the models are hosted was not stated in the AI terms or on the Assistant pages.", unverified: true },
-      { label: "Limits", text: "It only knows the Fergus record. The product page says you confirm before it creates, changes or sends. The AI terms also say some actions may run without a separate final approval, and that outputs can be wrong. A public complaint roundup was not verified.", unverified: true },
+      { label: "Limits", text: "It only knows the Fergus record. The product page says you confirm before it creates, changes or sends. Fergus's automations guide says a scheduled automation won't ask each time it runs. The AI terms also say some actions may run without a separate final approval, and that outputs can be wrong. A public complaint roundup was not verified.", unverified: true },
     ],
   },
   {
@@ -433,6 +433,8 @@ export default function Page() {
           <ul className="mt-4 grid max-w-[75ch] gap-2 text-[1rem] leading-relaxed text-mute">
             <li><a className="text-atlantic underline underline-offset-4" href="https://www.globenewswire.com/news-release/2026/09/13/3360663/0/en/fergus-launches-ai-first-job-management-for-tradespeople.html">Fergus announcement, 13 September 2026</a></li>
             <li><a className="text-atlantic underline underline-offset-4" href="https://fergus.com/nz/assistant/">Fergus Assistant, New Zealand site</a></li>
+            <li><a className="text-atlantic underline underline-offset-4" href="https://help.fergus.com/en/articles/18484955-automations-in-fergus-assistant">Automations in Fergus Assistant, read 30 December 2026</a></li>
+            <li><a className="text-atlantic underline underline-offset-4" href="https://help.fergus.com/en/articles/15439294-what-is-the-fergus-mcp-server">Fergus MCP Server, read 30 December 2026</a></li>
             <li><a className="text-atlantic underline underline-offset-4" href="https://help.fergus.com/en/articles/16935791-what-is-ai-at-fergus">What is AI at Fergus, help centre, 13 September 2026</a></li>
             <li><a className="text-atlantic underline underline-offset-4" href="https://22232950.fs1.hubspotusercontent-na1.net/hubfs/22232950/Fergus%20AI%20Terms%20of%20Service.pdf">Fergus AI terms (PDF)</a></li>
             <li><a className="text-atlantic underline underline-offset-4" href="https://www.simprogroup.com/blog/manual-data-entry-rekeying-jobs-field-service">Simpro, Introducing JustDo, 17 November 2026</a></li>
