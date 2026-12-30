@@ -3,7 +3,7 @@ import { mkdtempSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import test from "node:test";
-import { compare, score } from "./score-after-run.mjs";
+import { compare, score, winTable } from "./score-after-run.mjs";
 
 const ENGINES = ["chatgpt", "gemini", "google-ai-overviews", "perplexity", "claude", "bing-ai-answer"];
 
@@ -59,4 +59,12 @@ test("before and after: baseline per engine, and competitors kept, gone and new"
   assert.ok(c.kept.includes("Ez-AI (360)"));
   assert.ok(c.gone.includes("Sophiie"));
   assert.deepEqual(c.fresh, ["NewCo (1)"]);
+});
+
+test("wins: 3 of 5 runs is a win, 2 is not, and an engine that was not run is left out", (t) => {
+  const r = run(t, [8, 7], onClaude((rows) => rows.map((x, i) => (i ? x.replace(",n,", ",,") : x))));
+  const w = winTable(r);
+  assert.deepEqual(w.questions[0], { q: "Q1", engines: ["chatgpt", "gemini"] });
+  assert.deepEqual(w.questions[1], { q: "Q2", engines: ["chatgpt"] });
+  assert.deepEqual([w.total, w.of, w.withWin], [3, 60, 2]);
 });
