@@ -62,5 +62,5 @@ At search.brave.com/submit-url, one address at a time: the day 1 list, then day 
 ## 6. Directories, read 30 Dec
 
 - **GoodFirms:** the profile is live at https://www.goodfirms.co/company/flow-state.
-- **agencies.nz:** the profile already links the site and lists Fergus and Simpro. Its description says Jordan's company has been automating "for six years"; D71 says five. It says "electrical businesses" but not "electricians". Edit not made.
+- **agencies.nz:** the profile already links the site and lists Fergus and Simpro. Its description says Jordan's company has been automating "for six years"; D71 says five. It says "electrical businesses" but not "electricians". Correction to "five years" sent for review on 30 Dec (Johan's go); the public page still showed "six years" when it was sent. Check it in the January sweep.
 - **Bing Places:** the listing exists, imported from the Google profile and verified. Bing shows it as waiting for publication, 7 to 12 days. Name, phone, hours and description match Google and the address is blank. The website has no Bing UTM tag; it was left as it is, because the listing syncs from Google.
