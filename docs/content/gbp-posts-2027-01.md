@@ -1,9 +1,9 @@
 ---
-title: Google Business Profile posts, 28 December 2026 to 11 January 2027
-purpose: Six paste-ready Google posts (Jordan's plan item 2.8), gbp-16 to gbp-21, each from one live page not used by an earlier post, with dates, buttons, photos and a source for every sentence
+title: Google Business Profile posts, 28 December 2026 to 22 January 2027
+purpose: Eleven paste-ready Google posts (Jordan's plan item 2.8), gbp-16 to gbp-26, each from one live page not used by an earlier post, with dates, buttons, photos and a source for every sentence
 read_when: posting to the Google profile after 24 December, planning the next fortnight of posts
-updated: 2026-12-23
-status: draft, nothing posted
+updated: 2026-12-30
+status: gbp-16 to gbp-20 scheduled 24 Dec; gbp-21 to gbp-26 are drafts for batch 2, waiting for Johan's go
 owner: Johan
 ---
 
@@ -32,6 +32,11 @@ Mon/Wed/Fri, skipping Fri 1 Jan (New Year's Day).
 | gbp-19 | Wed 6 Jan | `/blog/tradify-ai-whats-still-manual/` | software |
 | gbp-20 | Fri 8 Jan | `/blog/ai-electrical-certificates-and-trade-paperwork/` | paperwork |
 | gbp-21 | Mon 11 Jan | `/built-in-ai-vs-connected-ai/` | general |
+| gbp-22 | Wed 13 Jan | `/blog/ai-receptionist-when-it-gets-it-wrong/` | phone |
+| gbp-23 | Fri 15 Jan | `/blog/fergus-ai-whats-still-manual/` | software |
+| gbp-24 | Mon 18 Jan | `/blog/when-automations-break-silently/` | reliability |
+| gbp-25 | Wed 20 Jan | `/blog/safety-records-database-your-team-can-search/` | paperwork |
+| gbp-26 | Fri 22 Jan | `/blog/is-ai-worth-it-for-trades/` | general |
 
 **Photos.** Google needs 250 x 250 px minimum; 1200 x 900 (4:3) works well. No SVGs. I haven't opened the images to check the crop, so look at each before you upload. Only two of the six pages have an image file of their own, so four posts say "no photo", as gbp-03 did (a post without a photo is allowed). If you want a photo anyway, pick a real one from `public/assets/real/` yourself; none is assigned here.
 
@@ -177,17 +182,145 @@ Connected external AI is a general AI, like Claude or ChatGPT, that Flow State c
 Built-in AI is a good fit when the job, the price and the message already live in that one app. Flow State's comparison uses each vendor's own pages and says where a page didn't say.
 ```
 
-Word count: 153 words. Photo: `public/assets/real/bg-context_05.jpg` (two of the team at a meeting table; not used in any post yet), instead of repeating `workshop-hook.jpg` from gbp-15 and gbp-16.
+Word count: 153 words. Photo: none (changed 2026-12-30). `bg-context_05.jpg` was picked before, but the file is blurred on purpose as a page background and looks out of focus on its own. Use a new real photo if there is one.
 
 Sources: built-in AI definition, only sees that app's data, quote uses the job already on the card, can't see the supplier price list in another folder or the customer's email: page, "What is built-in AI?". Connected external AI definition, general AI like Claude or ChatGPT, connected to all your software, email, files and know-how, full context of a job, same quote uses supplier prices, a similar job from last year and that email, leaves a draft for you to check: page, "What is connected external AI?". Good fit when the job, price and message live in one app: FAQ "Does built-in AI replace Flow State?". Vendor's own pages, says where a page didn't say: page intro. D54(b) for the built-in vs connected line.
 
 Check: left out the page's per-vendor findings, the Setup, Cost, Maintenance and Security grid (cost and setup-time wording, "2 to 3 days", Business Essentials), the 30-minute call, "nothing here is a client result" (kept implicit), and the "five years" line (D71). The phrase "like an employee" (page, "What is connected external AI?") isn't used.
 
+## gbp-22: When an AI receptionist gets a call wrong (Wed 13 Jan)
+
+Type: Update. Button: Learn more, `/blog/ai-receptionist-when-it-gets-it-wrong/`, `utm_content=gbp-22`.
+
+```
+What happens when an AI receptionist gets a call wrong?
+
+Your business wears it. So how much it costs you depends on how much you let the AI do.
+
+Jordan Statham, who co-founded Flow State, runs one in his own electrical business. His advice is to use it as a smart voicemail. It takes the caller's details and what the job is about, and a person calls back.
+
+When it books jobs or gives advice, a mistake can cost you a job or a client. On a crackly line it can also mishear people. One caller said his name was Paul, and the AI asked, "Was that Bacon?"
+
+Flow State doesn't build a fully automatic process for quotes or bookings that go to a client. A person checks them first.
+
+Jordan's full answers are on our site.
+```
+
+Photo: none.
+
+Sources: all from the post. Your business wears it: first section. Depends on how much you let it do, smart voicemail, a person calls back, can cost a job or a client: direct answer and first section. Own electrical business: intro (D42). Paul and Bacon: section "What happens when it does not understand someone?". No fully automatic quotes or bookings, a person checks first: section "Will it turn down work I am not licensed for?" (D48).
+
+Check: left out the two calls about a possible electric shock, the overseas company examples and their figures, and the Commerce Commission quote.
+
+## gbp-23: Fergus AI (Fri 15 Jan)
+
+Type: Update. Button: Learn more, `/blog/fergus-ai-whats-still-manual/`, `utm_content=gbp-23`.
+
+```
+What does Fergus AI do, and what does your office still do?
+
+Flow State read Fergus's own pages, last checked 7 December 2026. Fergus Assistant is the AI built into Fergus, on the web and in the Fergus Go app. It prepares quotes, invoices and schedule changes from records already in your account, and asks you to confirm before it creates, changes or sends anything.
+
+Someone still checks the customer, the site, the dates, the lines and the totals.
+
+The pages checked don't describe it reading a separate inbox, a shared drive or Xero on its own. So the email that never became a Fergus record is still an office job, and so is the supplier price in another folder, until someone attaches it.
+
+Flow State's view: keep Fergus as the job record. Flow State works on the email and admin around it.
+
+The full read is on our site.
+```
+
+Photo: none.
+
+Sources: all from the post. Last checked, own pages: intro. Fergus Assistant, web and Fergus Go, prepares quotes, invoices and schedule changes: direct answer and first section. Confirms before it creates, changes or sends: FAQ "Will Fergus AI send a quote or an invoice by itself?". What a person checks, no separate inbox, shared drive or Xero, the email and the supplier price: section "What does a Fergus office still do by hand?". Keep Fergus as the job record, the layer around it: section "Where does a Flow State setup fit around Fergus?".
+
+Check: left out the 14 day trial and the "no extra cost" line (D06), "trains the team" (D41), "five years" (D71) and Fergus's two conflicting pages on whether Fergus AI is live. Not a claim to be a Fergus partner (D63). Fergus's pages may have changed: recheck them before posting.
+
+## gbp-24: Automations that stop quietly (Mon 18 Jan)
+
+Type: Update. Button: Learn more, `/blog/when-automations-break-silently/`, `utm_content=gbp-24`.
+
+```
+How do you know an automation has quietly stopped working?
+
+Everything breaks now and then. The risk is that it breaks quietly, and everyone carries on thinking the work is being done.
+
+So Flow State builds every automation to fail loudly. If a step doesn't go to plan, it sends an alert. Work waits in a queue while the problem clears, instead of being lost.
+
+In co-founder Jordan Statham's own electrical business, an email lands every morning, like a traffic light. Green means everything's okay. Orange means there were errors and the system fixed them. Red means something important is down and needs a person.
+
+There's a check at both ends too. If an enquiry comes in and nothing happens at the other end, that counts as a failure.
+
+Jordan explains the whole setup on our site.
+```
+
+Photo: none (the post's own photo is the same blurred background as `bg-context_05.jpg`).
+
+Sources: all from the post. Breaks quietly: intro. Fails loudly, alert, queues: direct answer and first section. Daily email, three colours: section "How do you tell 'nothing happened today'...". Check both ends: section "How do you catch an automation that runs fine but does nothing?"; "an enquiry comes in" is our example of the post's "trigger". Own electrical business: D42.
+
+Check: left out the count of about 50 automations, the software names, and who handles the alerts (support terms, D50).
+
+## gbp-25: Safety records your team can search (Wed 20 Jan)
+
+Type: Update. Button: Learn more, `/blog/safety-records-database-your-team-can-search/`, `utm_content=gbp-25`.
+
+```
+Could you find last winter's toolbox talk if you had to?
+
+Most trade businesses do the talks and safety briefings, then lose the proof. Sheets sit in a ute glovebox or get buried in emails.
+
+Flow State's advice is a shared team AI workspace with four simple folders:
+
+Safety and toolbox talks.
+
+Client jobs and quotes.
+
+Call transcripts and site notes.
+
+Company procedures.
+
+Use the team version, not personal free accounts, so nobody walks out the door with your records. Once it's all in one place, your shared AI can search it.
+
+The habit that matters is putting toolbox minutes, quotes and site transcripts in the shared folders at the end of the day, not in personal texts.
+
+Ivan's full guide is on our site.
+```
+
+Photo: `public/assets/team/ivan.jpg` (portrait, 900 x 1200; not used in any post yet).
+
+Sources: all from the post: intro, "How do you keep safety records in one place the team can search?", "What can a shared AI find once the records are in one place?" and "What habit keeps the safety records database useful?". The opening question is editorial.
+
+Check: left out the injury example and its legal outcome, so the post doesn't read as legal advice.
+
+## gbp-26: Is AI worth it? (Fri 22 Jan)
+
+Type: Update. Button: Learn more, `/blog/is-ai-worth-it-for-trades/`, `utm_content=gbp-26`.
+
+```
+Is AI worth it for a small trade business?
+
+Flow State's view is yes, for a trade business of any size. But the payoff depends on how much of your work happens at a screen.
+
+If you're a one-person business on the tools all day, doing invoices at night, you'll save some time, but not a dramatic amount. Once there are office staff, an estimator or a service manager at computers, the saving gets big.
+
+To check it on your own numbers, time a task you do at the computer today. Then work out how long it takes with AI helping, and count the time you spend checking its work. Multiply the difference over a week, then a month.
+
+Start where the owner's time goes.
+
+Jordan Statham, co-founder and registered electrician, works through it on our site.
+```
+
+Photo: none (the post's own photo is a blurred background).
+
+Sources: all from the post. Any size, depends on screen work, start where the owner's time goes: direct answer and section "Is AI worth it for a small trades business with only a few staff?". How to work it out: section "How does a tradie work out what AI would save them?". Registered electrician: D46.
+
+Check: left out all of Jordan's figures (hours, overheads, "five times faster") and the "might cost you your business" section.
+
 ---
 
 ## UNSOURCED, dropped and held
 
-No sentence in the six posts is without a source. Claims considered and left out:
+No sentence in gbp-16 to gbp-21 is without a source; gbp-22 to gbp-26 list theirs, and what was left out, under each post. Claims considered and left out:
 
 - Prices and figures: NZ$59 (ServiceM8 post `figures`), $61 USD and the 14 day trial (Tradify post `figures`), the Auckland electrical business's 35 hours a week and 150 reviews in three months, the Business Essentials and Setup lines on the built-in AI page. D06 and D70: no figures on a Google post.
 - "More than 10 clients" (Auckland page, D13) and "five years" (Auckland, ServiceM8, Tradify and built-in AI pages): held; D13 allows the first, but it isn't needed, and the five-years line would need its own D71 wording check.
