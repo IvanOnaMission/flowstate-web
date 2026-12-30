@@ -2,7 +2,7 @@
 title: Status
 purpose: Current phase, this week's focus, blockers and recent changes
 read_when: starting a session, planning the week
-updated: 2026-12-25
+updated: 2026-12-30
 audience: [Ivan, Johan, agents]
 status: active
 stability: changing
@@ -74,6 +74,7 @@ Thanks Ivan, all logged.
 3. When you have a minute: a prospect asks "does it only do quoting, or can it help with emails and invoicing too?" What do you tell them? And have we built on ServiceM8 or AroFlo, chased overdue invoices for anyone, and which trades have we built for so far?
 
 ## Changes since last update
+2026-12-30: 28 Dec release checked: all 59 sitemap pages return 200, 47 changed. IndexNow sent for all 59 (HTTP 200). Still open: Google sitemap and Request indexing, Bing Webmaster Tools (signed out) and Brave. GoodFirms profile is live; the agencies.nz profile still says "six years" (D71 says five). PRs 318 and 296 (LinkedIn numbers) merged, 291 closed as empty. Page lists: `docs/sweeps/2026-12-28-release-and-index-checks.md`.
 2026-12-30: LinkedIn Monday metrics (28 Dec run, two days late): 28 followers (3 new in 28 Nov to 27 Dec, 20 in NZ); last 7 days (21 to 27 Dec, the latest LinkedIn offers) 61 impressions, 0 reactions, 1 comment, 0 reposts; per post: none posted in the last 7 days. Earlier posts, totals to date (impr/clicks/reactions/comments, LinkedIn dates 15 to 20 Dec): li-08 41/0/0/2, li-07 50/3/2/1, li-13 25/0/0/1, li-06 34/0/0/2. Raw numbers in `docs/data/2026-12/linkedin-2026-12-30.md`.
 2026-12-25: Work while Johan was away; nothing merged, posted or sent. (1) PR 313 (into `staging`): step 3 of the visibility plan, five cited pages answer the baseline questions directly and name Flow State; claims checked by a second reviewer, sources and three questions for Ivan in `docs/plans/2026-12-24-cited-pages-claims.md` on that branch. (2) Home page speed is fine: 0 and 20 ms of blocking time on Google's servers, so the Google tag delay was dropped (PR 312, closed). (3) Of the 12 unclear source links, 9 open in a browser; two G2 pages and Ivan's LinkedIn still need a person.
 2026-12-24: Six SEO development checks built on Johan's go (PR 310, merged into `staging`). New commands: `check:urls` (a published page can't disappear without a redirect), `check:links` (monthly external links), `speed` (mobile speed budget), `report:gsc` (Search Console exports, API optional and not set up) and `report:crawlers`. `/blog/chatgpt-privacy-act-nz-tradies/` now redirects to the data safety post. The workflow that runs the post checks, build, site audit and URL check on every PR is on `claude/seo-checks-ci`, for `main` after the 28 Dec release. Open: Jordan's DeepSeek figure and its dead source link (`docs/sweeps/2026-12-24-external-links.md`), and the Netlify plan (`docs/research/ai-crawler-tracking-2026-12.md`).
