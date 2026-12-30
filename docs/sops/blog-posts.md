@@ -127,5 +127,6 @@ A new author is added only with that person's yes.
 ## Measuring
 
 - The monthly sweep: Search Console impressions and clicks for each post's main question, Bing, and index status.
+- Also monthly: run `npm run report:facts`. It lists the pages that quote other companies' facts, oldest check first. Reread the sources of every page marked CHECK, fix what changed, then move the date. Look for new help articles too: on 30 December the Fergus pages we cited still matched, but a newer one had made our post wrong.
 - The quarterly AI-visibility run (`docs/baseline/protocol.md`), which repeats the same questions every time.
 - Report "indexed" only from URL Inspection, never from the sitemap count (playbook 8.6).
