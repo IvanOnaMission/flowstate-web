@@ -4,7 +4,7 @@ purpose: Live check of the 28 Dec Weekly release, the list of changed pages, and
 read_when: submitting the changed pages, the January sweep, indexing questions
 updated: 2026-12-30
 audience: [Ivan, Johan, agents]
-status: release checked; IndexNow sent; Google, Bing Webmaster Tools and Brave steps open
+status: release checked; IndexNow sent; Bing rechecked; Google and Brave steps open
 stability: changing
 owner: Johan
 supersedes: none
@@ -41,7 +41,19 @@ This differs from the plan's list: the five pages from PR 313 moved to day 1, an
 ## 4. Bing
 
 - **IndexNow, 30 Dec:** all 59 sitemap URLs submitted, HTTP 200. That confirms receipt, not indexing.
-- **Webmaster Tools: not done.** It was signed out. After Johan signs in, inspect these nine again and resubmit those still missing: `/ai-receptionist-for-tradies/`, `/questions/`, `/ai-for-trades-businesses/`, `/blog/ai-receptionist-when-it-gets-it-wrong/`, `/blog/ai-running-a-trade-business-office/`, `/blog/simpro-lightning-built-in-or-connected/`, `/ai-for-a-first-admin-hire/`, `/ai-for-a-growing-office/`, `/ai-for-five-plus-admin/`.
+- **Webmaster Tools, URL Inspection, 30 Dec:** of the nine pages missing before, four are now indexed and five aren't. Not resubmitted by hand yet.
+
+| page | Bing says |
+|---|---|
+| `/questions/` | indexed |
+| `/ai-for-trades-businesses/` | indexed |
+| `/blog/ai-running-a-trade-business-office/` | indexed |
+| `/ai-for-a-first-admin-hire/` | indexed |
+| `/blog/ai-receptionist-when-it-gets-it-wrong/` | discovered, not crawled yet |
+| `/ai-for-a-growing-office/` | discovered, not crawled yet |
+| `/ai-for-five-plus-admin/` | discovered, not crawled yet |
+| `/ai-receptionist-for-tradies/` | discovered 13 Dec, not crawled, "has some issues which are preventing indexation" (no reason given) |
+| `/blog/simpro-lightning-built-in-or-connected/` | discovered 14 Dec, not crawled, same "issues" message |
 
 ## 5. Brave (Johan)
 
@@ -51,3 +63,4 @@ At search.brave.com/submit-url, one address at a time: the day 1 list, then day 
 
 - **GoodFirms:** the profile is live at https://www.goodfirms.co/company/flow-state.
 - **agencies.nz:** the profile already links the site and lists Fergus and Simpro. Its description says Jordan's company has been automating "for six years"; D71 says five. It says "electrical businesses" but not "electricians". Edit not made.
+- **Bing Places:** the listing exists, imported from the Google profile and verified. Bing shows it as waiting for publication, 7 to 12 days. Name, phone, hours and description match Google and the address is blank. The website has no Bing UTM tag; it was left as it is, because the listing syncs from Google.
