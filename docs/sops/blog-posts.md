@@ -128,5 +128,6 @@ A new author is added only with that person's yes.
 
 - The monthly sweep: Search Console impressions and clicks for each post's main question, Bing, and index status.
 - Also monthly: run `npm run report:facts`. It lists the pages that quote other companies' facts, oldest check first. Reread the sources of every page marked CHECK, fix what changed, then move the date. Look for new help articles too: on 30 December the Fergus pages we cited still matched, but a newer one had made our post wrong.
+- Also monthly: run `npm run build`, then `npm run check:a11y`. It tests every sitemap page at phone and desktop width against the WCAG 2.2 A and AA rules a machine can check, in about half a minute, and needs Chrome installed. Hand-written pages such as `/audit/` are not in the sitemap, so name them: `npm run check:a11y -- /audit/ /audit-full/ /audit-enquiry/`. In Git Bash, put `MSYS_NO_PATHCONV=1` in front.
 - The quarterly AI-visibility run (`docs/baseline/protocol.md`), which repeats the same questions every time.
 - Report "indexed" only from URL Inspection, never from the sitemap count (playbook 8.6).

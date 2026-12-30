@@ -9,7 +9,7 @@
   <style>
     :root {
       --bd-bg: #0B0E14; --bd-bg-elev: #131418; --bd-bg-card: #15171D;
-      --bd-fg: #F4F4F2; --bd-fg-mute: #A1A2A8; --bd-fg-dim: #6E6F77;
+      --bd-fg: #F4F4F2; --bd-fg-mute: #A1A2A8; --bd-fg-dim: #8f909a;
       --bd-accent: #0096FF; --bd-line: #1F2026; --bd-line-strong: #2A2C34;
       --bd-font-body: "Geist","Helvetica Neue",system-ui,sans-serif;
       --bd-font-editorial: "Instrument Serif","Times New Roman",serif;
@@ -91,7 +91,7 @@
 <body>
   <div class="wrap">
     <header class="head">
-      <a href="https://flowstate.net.nz">Flow State</a>
+      <a href="https://flowstate.net.nz" style="color:inherit;text-decoration:none">Flow State</a>
       <a class="home-link" href="https://flowstate.net.nz">flowstate.net.nz</a>
     </header>
 
@@ -100,10 +100,10 @@
     <p class="lede">Tick the jobs you (or your team) still do by hand. We'll show you what AI could take off your plate — in hours and dollars — and exactly what we'd automate first.</p>
 
     <div class="inputs">
-      <div class="input-card"><label>An hour of your time is worth</label><div class="row"><span class="prefix">$</span><input type="number" id="rate" value="50" min="0" step="5" /><span class="prefix">/hr</span></div></div>
-      <div class="input-card"><label>People on your team</label><div class="row"><span class="prefix">#</span><input type="number" id="employees" value="5" min="1" step="1" /></div></div>
-      <div class="input-card"><label>Customers in your job system</label><div class="row"><span class="prefix">#</span><input type="number" id="dbSize" value="1000" min="0" step="50" /></div></div>
-      <div class="input-card"><label>Average job value</label><div class="row"><span class="prefix">$</span><input type="number" id="avgJob" value="700" min="0" step="50" /></div></div>
+      <div class="input-card"><label for="rate">An hour of your time is worth</label><div class="row"><span class="prefix">$</span><input type="number" id="rate" value="50" min="0" step="5" /><span class="prefix">/hr</span></div></div>
+      <div class="input-card"><label for="employees">People on your team</label><div class="row"><span class="prefix">#</span><input type="number" id="employees" value="5" min="1" step="1" /></div></div>
+      <div class="input-card"><label for="dbSize">Customers in your job system</label><div class="row"><span class="prefix">#</span><input type="number" id="dbSize" value="1000" min="0" step="50" /></div></div>
+      <div class="input-card"><label for="avgJob">Average job value</label><div class="row"><span class="prefix">$</span><input type="number" id="avgJob" value="700" min="0" step="50" /></div></div>
     </div>
 
     <div class="prompt">Tick what still eats your time →</div>
