@@ -59,7 +59,7 @@ export default function Page() {
           <p className="mt-5 max-w-measure text-[1.0625rem] leading-relaxed text-mute">{lead.a}</p>
           <p className="mt-5 max-w-measure text-[1.0625rem] leading-relaxed text-mute">{"For electricians, Flow State sets up AI that drafts quotes, invoices, quote follow-ups and review requests. Flow State works with any job management software, most often Fergus and Simpro. Flow State has helped a one-man electrical business "}<Link className="font-semibold text-atlantic underline underline-offset-4" href="/case-studies/terry-admin-hours/">{"save over 10 hours a week of admin"}</Link>{"."}</p>
           <p className="mt-5 max-w-measure text-[1.0625rem] leading-relaxed text-mute">{"Flow State builds and configures AI around your team’s processes, business knowledge and existing tools. That helps reduce repetitive work, bring information together and keep work moving between people and systems."}</p>
-          <p className="mt-5 max-w-measure text-[1.0625rem] leading-relaxed text-mute">{"Flow State starts by finding where AI could make the biggest difference, whether you work in industrial, commercial or residential electrical."}</p>
+          <p className="mt-5 max-w-measure text-[1.0625rem] leading-relaxed text-mute">{"Flow State starts by finding where AI could make the biggest difference, whether you work in "}<Link className="font-semibold text-atlantic underline underline-offset-4" href="/guides/ai-industrial-electrical-business/">industrial</Link>{", commercial or residential electrical."}</p>
           <JordanDifferentiator embedded />
           <SoftwareExplanation />
           <div className="mt-7"><CallButton tone="atlantic" /></div>
