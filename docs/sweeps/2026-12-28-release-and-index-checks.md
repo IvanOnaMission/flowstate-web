@@ -41,7 +41,7 @@ This differs from the plan's list: the five pages from PR 313 moved to day 1, an
 ## 4. Bing
 
 - **IndexNow, 30 Dec:** all 59 sitemap URLs submitted, HTTP 200. That confirms receipt, not indexing.
-- **Webmaster Tools, URL Inspection, 30 Dec:** of the nine pages missing before, four are now indexed and five aren't. Not resubmitted by hand yet.
+- **Webmaster Tools, URL Inspection, 30 Dec:** of the nine pages missing before, four are now indexed and five aren't. Johan's go: Request indexing pressed for those five on 30 Dec, and Bing accepted each one ("URL submitted successfully. We will review the URL for indexation"). Check them again in the January sweep.
 
 | page | Bing says |
 |---|---|
