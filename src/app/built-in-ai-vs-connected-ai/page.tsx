@@ -56,11 +56,11 @@ const products: {
     source: "AroFlo help: JustDo, JustAsk, JobScribe, and AI privacy preferences",
     facts: [
       { label: "What it can see", text: "JustDo works with the AroFlo records that user is allowed to change. JustAsk answers questions across AroFlo business data. JobScribe reads a voice note, a file or a photo into the task." },
-      { label: "What it can do", text: "JustDo can create jobs from an email, schedule, adjust quotes, log parts and raise purchase orders, if that user already has permission. Nothing is saved until the user says yes. JustAsk builds reports. AroFlo's help says a maximum of three users can have JustAsk, and natural-language questions use credits." },
+      { label: "What it can do", text: "JustDo can create jobs from an email, schedule, adjust quotes, log parts and raise purchase orders, if that user already has permission. Nothing is saved until the user says yes. JustAsk builds reports. AroFlo's help says a site comes with three JustAsk seats and can ask for up to five, though another line on the same page still says three is the most. Its natural-language questions use credits." },
       { label: "Email, files, accounting, prices, calendar", text: "You can attach an email, image or document for JustDo or JobScribe to read. A live connection to Gmail, Drive, Xero or an outside supplier list is not described." },
       { label: "Price and NZ", text: "JustDo and JustAsk are Lightning features. AroFlo's site says it is built for Australian and New Zealand businesses, and that AroFlo is part of Simpro Group. Field staff must opt in. A dollar price for the AI was not on the help pages. JustAsk credits can be bought. A webinar page says the subscription price does not change for Lightning. That price-lock line was not repeated on the JustDo help page.", unverified: true },
       { label: "Training and hosting", text: "AroFlo says field AI uses third-party providers, and the user must allow that first. It also says JustDo is trained on field-service workflows, APIs and historical operational data. Whether a customer's live data trains a model shared with other customers, and where it is hosted, was not stated.", unverified: true },
-      { label: "Limits", text: "It follows that user's permission group and works one record at a time. The public site also names FieldReady, JobReady, JobScribe and JobBrief. Those pages make time and money claims that were not checked against a help article, so they are not repeated here. A public complaint roundup was not verified.", unverified: true },
+      { label: "Limits", text: "It follows that user's permission group. In the field app it saves one action at a time, and nothing is saved in bulk. The same help page also lists bulk rescheduling as a benefit, so ask AroFlo which applies in the office. The public site also names FieldReady, JobReady, JobScribe and JobBrief. Those pages make time and money claims that were not checked against a help article, so they are not repeated here. A public complaint roundup was not verified.", unverified: true },
     ],
   },
   {
@@ -125,7 +125,7 @@ const notes: Record<string, { suggest: string; voices: Voice[]; empty?: string; 
     ],
   },
   "AroFlo JustDo, JustAsk and JobScribe": {
-    suggest: "Use JustDo for the job in front of you: a work order, the parts, or a purchase order, and tap yes before it saves. Public comments like the bill scanner. It still works one AroFlo record at a time, and JustAsk is limited to three users. When the office also needs the inbox, the files and the books in one go, Flow State connects those around AroFlo.",
+    suggest: "Use JustDo for the job in front of you: a work order, the parts, or a purchase order, and tap yes before it saves. Public comments like the bill scanner. In the field app it still saves one action at a time, and JustAsk comes with three seats. When the office also needs the inbox, the files and the books in one go, Flow State connects those around AroFlo.",
     voices: [
       { text: "\"AI bill scanner is my new favourite toy, saves me so much time, better than email to import function by far.\"", meta: "Ausure A, bookkeeper, Capterra, 16 November 2026", href: "https://www.capterra.com/p/166811/AroFlo/reviews/" },
       { text: "\"Very simple to use, reliable & like the direction aroflo is heading with AI.\"", meta: "Jordan C, maintenance manager, Capterra, 12 November 2026", href: "https://www.capterra.com/p/166811/AroFlo/reviews/" },
@@ -440,7 +440,7 @@ export default function Page() {
             <li><a className="text-atlantic underline underline-offset-4" href="https://www.simprogroup.com/blog/manual-data-entry-rekeying-jobs-field-service">Simpro, Introducing JustDo, 17 November 2026</a></li>
             <li><a className="text-atlantic underline underline-offset-4" href="https://www.simprogroup.com/features/justdo-ai-office-assistant-field-service">Simpro JustDo product page</a></li>
             <li><a className="text-atlantic underline underline-offset-4" href="https://help.aroflo.com/articles/hg/justdo">AroFlo help, JustDo, updated 26 November 2026</a></li>
-            <li><a className="text-atlantic underline underline-offset-4" href="https://help.aroflo.com/articles/hg/justask-quick-start">AroFlo help, JustAsk quick start, including the three-user cap</a></li>
+            <li><a className="text-atlantic underline underline-offset-4" href="https://help.aroflo.com/articles/hg/justask-quick-start">AroFlo help, JustAsk quick start, including the seat limit, updated 9 December 2026</a></li>
             <li><a className="text-atlantic underline underline-offset-4" href="https://aroflo.com/about-aroflo">AroFlo, about the company, Australia and New Zealand</a></li>
             <li><a className="text-atlantic underline underline-offset-4" href="https://www.servicem8.com/september-2026-update">ServiceM8, September 2026 update</a></li>
             <li><a className="text-atlantic underline underline-offset-4" href="https://www.servicem8.com/nz/ai-job-management-software-for-trade-contractors">ServiceM8 New Zealand AI page</a></li>
