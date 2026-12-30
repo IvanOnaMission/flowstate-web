@@ -246,3 +246,4 @@ Sources: Auckland (Google profile copy); starting with electrical businesses (D5
 | 2026-12-10 | agencies.nz | listing live at https://agencies.nz/agencies/flow-state (title "Flow State, Auckland AI Agency", links flowstate.net.nz); checked with a page fetch | Claude |
 | 2026-12-18 | Wisely | roundup email drafted (section 6), nothing sent; Johan's Gmail checked since 14 Dec: no reply from Levy Street, TradeFlow, Fergus or Simpro, only GoodFirms marketing mail | Claude |
 | 2026-12-18 | Wisely | emailed team@wiselyglobal.tech as drafted (section 6), from Johan's Gmail; sent before agencies.nz action 3 and PR 268, on Johan's direct go ("send the Wisely email") | Claude, Johan's go |
+| 2026-12-30 | Bing Places | listing found imported from Google and verified, waiting for publication (Bing says 7 to 12 days); nothing edited | Claude, read only |
