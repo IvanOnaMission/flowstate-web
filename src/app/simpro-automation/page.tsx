@@ -14,7 +14,7 @@ const page = {
       q: "What is Simpro JustDo?",
       a: [
         "Last checked: 14 December 2026. JustDo is Simpro's AI office assistant inside Simpro Lightning. You tell it what to do in plain language, or hand it an email, a photo, a PDF or a spreadsheet, and it drafts the job, the customer or the quote. The team checks that draft and approves it before anything sensitive is saved. That is Simpro's own [JustDo page](https://www.simprogroup.com/features/justdo-ai-office-assistant-field-service).",
-        "The same page says JustDo comes with Simpro Lightning, looks for an existing customer first, and can use Gmail or Google Drive as a source. It does not say JustDo is still in early access. It does say JustDo will not cover every case yet, and that it uses the same credits as other Lightning features.",
+        "The same page says JustDo comes with [Simpro Lightning](/blog/simpro-lightning-built-in-or-connected/), looks for an existing customer first, and can use Gmail or Google Drive as a source. It does not say JustDo is still in early access. It does say JustDo will not cover every case yet, and that it uses the same credits as other Lightning features.",
       ],
     },
     {
