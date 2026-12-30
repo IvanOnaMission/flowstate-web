@@ -22,6 +22,10 @@ test('playbook answers keep the question order and skip blanks', () => {
 });
 
 test('investment ranges flow through without a price-expectations flag', () => {
+  assert.deepEqual(playbookAnswers({invest: 'Not ready to invest', fit: 'Playbook only'}), [
+    {question: 'Investment', answer: 'Not ready to invest'},
+    {question: 'Fit', answer: 'Playbook only'},
+  ]);
   assert.deepEqual(playbookAnswers({invest: 'Not ready to invest $5,000+ right now', fit: 'Playbook only'}), [
     {question: 'Investment', answer: 'Not ready to invest $5,000+ right now'},
     {question: 'Fit', answer: 'Playbook only'},

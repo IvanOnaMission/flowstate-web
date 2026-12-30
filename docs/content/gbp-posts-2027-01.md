@@ -2,7 +2,7 @@
 title: Google Business Profile posts, 28 December 2026 to 11 January 2027
 purpose: Six paste-ready Google posts (Jordan's plan item 2.8), gbp-16 to gbp-21, each from one live page not used by an earlier post, with dates, buttons, photos and a source for every sentence
 read_when: posting to the Google profile after 24 December, planning the next fortnight of posts
-updated: 2026-12-18
+updated: 2026-12-23
 status: draft, nothing posted
 owner: Johan
 ---
@@ -28,7 +28,7 @@ Mon/Wed/Fri, skipping Fri 1 Jan (New Year's Day).
 |---|---|---|---|
 | gbp-16 | Mon 28 Dec | `/ai-automation-auckland/` | local |
 | gbp-17 | Wed 30 Dec | `/blog/servicem8-ai-whats-still-manual/` | software |
-| gbp-18 | Mon 4 Jan | `/blog/chatgpt-privacy-act-nz-tradies/` | privacy |
+| gbp-18 | Mon 4 Jan | `/blog/keep-your-data-safe-while-using-ai/` | client data |
 | gbp-19 | Wed 6 Jan | `/blog/tradify-ai-whats-still-manual/` | software |
 | gbp-20 | Fri 8 Jan | `/blog/ai-electrical-certificates-and-trade-paperwork/` | paperwork |
 | gbp-21 | Mon 11 Jan | `/built-in-ai-vs-connected-ai/` | general |
@@ -39,6 +39,8 @@ Mon/Wed/Fri, skipping Fri 1 Jan (New Year's Day).
 
 ---
 
+**Posting log.** gbp-16 to gbp-20 were scheduled on the Google profile on 2026-12-24 for the dates above, at 10:00 am (gbp-16 at 3:00 pm, after the release). gbp-21 is not scheduled; it goes in batch 2.
+
 ## gbp-16: Auckland (Mon 28 Dec)
 
 Type: Update. Button: Learn more, `/ai-automation-auckland/`, `utm_content=gbp-16`.
@@ -48,7 +50,7 @@ Who does AI automation for trade businesses in Auckland?
 
 Flow State does. It's based in Auckland and builds AI automation for New Zealand trade businesses.
 
-Ivan, the founder, builds the systems himself. He comes from the trades, most recently as an electrical apprentice, so the conversation starts with how your jobs actually run, not with software.
+Ivan, co-founder, builds the systems himself. He comes from the trades, most recently as an electrical apprentice, so the conversation starts with how your jobs actually run, not with software.
 
 Flow State starts with your business, not a tool. It looks at where the owner's time goes: quotes that sit for days, enquiries that wait for a reply, follow-ups nobody gets to. The first helper goes where it saves the most of that time.
 
@@ -57,7 +59,7 @@ Anything Flow State writes for a customer is a draft you approve by default. Eve
 Book a free 30-minute call, and bring a recent example of work that came back to you.
 ```
 
-Word count: 144 words. Photo: `public/assets/hero/workshop-hook.jpg` (the page's social image; gbp-15 used the same file, so swap it if you'd rather not repeat).
+Word count: 144 words. Photo: `public/assets/team/together.jpg` (Ivan and Jordan; changed 2026-12-24, because gbp-15 uses the workshop photo). "The founder" became "co-founder" the same day (D84).
 
 Sources: all from `/ai-automation-auckland/`. Based in Auckland, builds for NZ trade businesses: section "Who does AI automation for trade businesses in Auckland?", D13 and the page header comment. Ivan builds the systems himself, comes from the trades, most recently an electrical apprentice, conversation starts with how jobs run: same section. Starts with your business, where the owner's time goes, quotes that sit for days, first helper where it saves the most: section "How does Flow State decide what to automate first?". Draft you approve by default: same section, D25(a). Your own accounts, in your name, you own it: section "Who owns the system...", D39. Free 30-minute call, bring a recent example: section "How do I get started?".
 
@@ -85,27 +87,35 @@ Sources: last checked 7 December 2026, read of ServiceM8's own help pages, no Se
 
 Check: left out NZ$59 (`figures`, ServiceM8's price, D06), Pro and scheduled tasks, and "trained on a real electrical business that has been automating for five years" (D71, and it runs on Simpro, not ServiceM8).
 
-## gbp-18: ChatGPT and the Privacy Act (Mon 4 Jan)
+## gbp-18: Client data and AI (Mon 4 Jan)
 
-Type: Update. Button: Learn more, `/blog/chatgpt-privacy-act-nz-tradies/`, `utm_content=gbp-18`.
+Type: Update. Button: Learn more, `/blog/keep-your-data-safe-while-using-ai/`, `utm_content=gbp-18`.
 
 ```
-Is it safe to put a customer's details into ChatGPT?
+Worried about client data and AI?
 
-Not by default. Flow State's guide reads the Privacy Commissioner's own page on generative AI. It says not to put personal or confidential information into a generative AI tool unless you have confirmed the provider does not keep it or pass it on.
+If you run a trade business, the fear of being hacked or losing client data is a fair one. It still can't be the reason you stay out of AI.
 
-The Privacy Act still applies, and the responsibility sits with the business, not the tool.
+Flow State's starting list comes from New Zealand government advice:
 
-A general question with no customer in it is the safe end. A customer name, a home address, a phone number and a photo of a home are the kinds of detail the Commissioner's guidance treats as personal information. If you need a draft about a real job, take those out first, and put them back yourself after a person has checked the draft.
+Keep your backups somewhere that isn't your own server, and ideally offline.
 
-Settings differ between free and business plans, so check the one you pay for. The guide is a plain read for trade owners, not legal advice.
+Install software updates as soon as they're available.
+
+Have a person check what the AI is about to do before it acts.
+
+Do a privacy impact assessment before you start. That's a written check of the privacy risks.
+
+A stolen staff login works whether or not AI is involved, so your team's habits count as much as your software.
+
+Jordan Statham covers the rest in his Flow State guide, including running AI on your own hardware if client data is your biggest worry.
 ```
 
-Word count: 158 words. Photo: `public/assets/real/v4-cta_04.jpg` (two of the team talking in the office; not used in any post yet). No customer details are visible in it, which suits a privacy post.
+Word count: 141 words. Photo: `public/assets/real/v4-cta_04.jpg` (two of the team talking in the office; not used in any post yet). No customer details are visible in it, which suits a privacy post.
 
-Sources: "Not by default": post direct answer. Privacy Commissioner's generative AI page, do not input personal or confidential information unless confirmed the provider does not keep or disclose it: post direct answer and section "What does the Privacy Act expect...?" (point 8). Act still applies, responsibility sits with the business, not the tool: same section. General question is the safe end; name, address, phone number, photo of a home as personal information; take out, then put back yourself after a person checks: section "What is fine to paste in, and what is not?" (the post notes "photo of a home" and the OPC list; the page also lists a site access code, left out). Settings differ between free and business plans, check the plan: section "Which account settings actually change what happens to the data?" and "In short". Not legal advice: post intro.
+Sources: wording from Jordan (Slack DM, 2026-12-23). Every line is from his live post `/blog/keep-your-data-safe-while-using-ai/`: the fear of being hacked: intro. Starting list (backups, updates, a person checks, privacy impact assessment): the "starting list" bullets, which link Own Your Online and the Privacy Commissioner. Stolen login and team habits: the NCSC paragraph above the list. Own hardware: direct answer and the local model section.
 
-Check: no Flow State claim is made beyond naming the guide (the "accounts in the owner's name" line from the direct answer is left out, so the post stays a restatement of the page's privacy points). No vendor-specific claims about ChatGPT, Claude or Copilot settings are used, since they change and the page dates them 14 December 2026. The post's wording is "not legal advice" on the page itself.
+Check: changed 2026-12-23. The first version linked `/blog/chatgpt-privacy-act-nz-tradies/`, which Ivan took down (404 on 2026-12-23).
 
 ## gbp-19: Tradify AI (Wed 6 Jan)
 
@@ -123,7 +133,7 @@ The pages checked don't describe either tool reading a live inbox, a shared driv
 The full read is on our site.
 ```
 
-Word count: 142 words. Photo: `public/assets/real/bg-cta_04.jpg` (the office, same room as gbp-18's photo from a different angle; swap for `bg-context_05.jpg` if you'd rather not repeat the room that week).
+Word count: 142 words. Photo: `public/assets/real/hero-home_01_16x10.jpg` (two of the team checking a screen; changed 2026-12-24, because `bg-cta_04.jpg` is the same scene as gbp-18's photo).
 
 Sources: last checked 7 December 2026, Tradify's own help pages, no Tradify client result: post intro. SmartRead and SmartWrite, Plus plan only, SmartRead draft bill from supplier invoice (PDF or photo), SmartWrite drafts and tidies: post direct answer and section "What does Tradify AI actually do?" (SmartTools page and help guides). Captured bill can disagree with original, compare every line before approving: section "What does a Tradify office still do by hand?" (Tradify's own disclaimer). Miscellaneous items even when a price-list item exists, always creates a new bill: same section and FAQ. Doesn't describe a live inbox, shared drive or Xero: same section. "Flow State is for the admin outside that screen": post direct answer and "In short".
 

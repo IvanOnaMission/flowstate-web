@@ -1,6 +1,6 @@
 import CaseStudy, { caseMetadata } from "@/components/CaseStudy";
 
-const title = "A full overview of jobs in progress";
+const title = "How Dry Electrical tracks jobs in progress";
 const description = "Flow State helped Dry Electrical automate its specialised job management, with a full overview of jobs in progress and their next stages.";
 const path = "/case-studies/dry-electrical/";
 

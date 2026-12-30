@@ -3,7 +3,7 @@
  * Change this file to change the rules. The page reads it and nothing else does.
  *
  * Nurture (no booking button) when ANY rule matches.
- * "Not ready to invest $5,000+ right now" also hides the VSL.
+ * "Not ready to invest" also hides the VSL.
  * Other nurture answers still see the playbook and the video.
  * "I'm too stressed to think about growing" is a good lead: it is not listed.
  */
@@ -12,6 +12,7 @@ import {
   INVEST_2K_5K,
   INVEST_NO,
   INVEST_NOT_READY,
+  INVEST_NOT_READY_5K,
   INVEST_UNDER_2K,
   PRIORITY_LOOKING,
   ROLE_MANAGER,
@@ -23,8 +24,8 @@ import {
 export const NURTURE = {
   roles: [ROLE_MANAGER, ROLE_OTHER],
   turnover: [TURNOVER_UNDER],
-  /** "No" and the earlier under-$5,000 labels are kept for in-flight quizzes. */
-  invest: [INVEST_NOT_READY, INVEST_NO, INVEST_UNDER_2K, INVEST_2K_5K],
+  /** "No", the previous first option, and the earlier under-$5,000 labels are kept for in-flight quizzes. */
+  invest: [INVEST_NOT_READY, INVEST_NOT_READY_5K, INVEST_NO, INVEST_UNDER_2K, INVEST_2K_5K],
   /** Both have to be true. Either one on its own still qualifies. */
   lookingAndSettled: {
     priority: PRIORITY_LOOKING,
@@ -49,9 +50,9 @@ export function isQualified(answers: Answers) {
   return !isNurture(answers);
 }
 
-/** Under $5,000 gets the playbook confirmation only: no VSL and no booking button. */
+/** Not ready to invest gets the playbook confirmation only: no VSL and no booking button. */
 export function hidesVsl(invest: string | undefined) {
-  return invest === INVEST_NOT_READY || invest === INVEST_UNDER_2K || invest === INVEST_2K_5K;
+  return invest === INVEST_NOT_READY || invest === INVEST_NOT_READY_5K || invest === INVEST_UNDER_2K || invest === INVEST_2K_5K;
 }
 
 /** What Ivan sees on the lead, next to the raw answers. */

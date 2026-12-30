@@ -1,4 +1,5 @@
 import SoftwareExplanation from "@/components/SoftwareExplanation";
+import imageLoader, { srcSet } from "@/lib/image-loader";
 import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
@@ -8,7 +9,7 @@ import Reveal from "@/components/Reveal";
 import Rail from "@/components/Rail";
 import JordanDifferentiator from "@/components/JordanDifferentiator";
 import StructuredData from "@/components/StructuredData";
-import { callPromise, rungs, site } from "@/lib/site";
+import { callPromise, keyFacts, rungs, site } from "@/lib/site";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/" },
@@ -39,11 +40,17 @@ export default function Home() {
           Full bleed, full viewport height. Desktop keeps the existing
           left-to-right scrim. Below 768px the portrait crop sits in a
           faded band under the type. */}
+      <main>
       <section className="home-hero relative isolate bg-night on-dark">
         <picture>
           <source
             media="(max-width: 767px)"
-            srcSet="/assets/real/hero-mobile_01_portrait.jpg"
+            srcSet={srcSet("/assets/real/hero-mobile_01_portrait.jpg")}
+            sizes="100vw"
+          />
+          <source
+            type="image/webp"
+            srcSet={imageLoader({ src: "/assets/real/hero-home_01_16x10.jpg", width: 1600 })}
           />
           <img
             src="/assets/real/hero-home_01_16x10.jpg"
@@ -218,6 +225,8 @@ export default function Home() {
         <figure className="v4-split__media">
           <img
             src="/assets/real/v4-context_ai-brain.jpg"
+            srcSet={srcSet("/assets/real/v4-context_ai-brain.jpg")}
+            sizes="(max-width: 767px) 100vw, 50vw"
             alt="Ivan mapping out how a business runs on a whiteboard"
             loading="lazy"
             decoding="async"
@@ -260,7 +269,7 @@ export default function Home() {
             <div className="relative aspect-4/5 overflow-hidden bg-atlantic">
               <Image
                 src="/assets/team/ivan.jpg"
-                alt="Ivan Barnett, founder of Flow State"
+                alt="Ivan Barnett, co-founder of Flow State"
                 fill
                 sizes="(max-width: 768px) 100vw, 16rem"
                 className="object-cover"
@@ -270,7 +279,7 @@ export default function Home() {
           <Reveal delay={90}>
             <div className="max-w-[54ch] space-y-4 text-[1.0625rem] leading-relaxed text-mute">
               <p className="text-ink">
-                I&apos;m Ivan, Flow State&apos;s founder. I build the systems myself.
+                I&apos;m Ivan, co-founder of Flow State. I build the systems myself.
               </p>
               <p>
                 I grew up around technology and computers, so this stuff is
@@ -300,6 +309,22 @@ export default function Home() {
               </p>
             </div>
           </Reveal>
+        </div>
+      </section>
+
+      {/* ── Key facts ────────────────────────────────────────────
+          Same lines as /about/, from one constant (D83). */}
+      <section className="shell pb-[clamp(3.25rem,7vw,5.75rem)]" aria-labelledby="facts-heading">
+        <div className="border-t border-hair pt-[clamp(1.75rem,3vw,2.5rem)]">
+          <h2 id="facts-heading" className="h-sec text-ink">Flow State at a glance</h2>
+          <dl className="mt-6 grid gap-x-10 gap-y-5 sm:grid-cols-2 lg:grid-cols-3">
+            {keyFacts.map(([label, value]) => (
+              <div key={label}>
+                <dt className="text-sm font-bold text-ink">{label}</dt>
+                <dd className="mt-1 text-[1.0625rem] leading-relaxed text-mute">{value}</dd>
+              </div>
+            ))}
+          </dl>
         </div>
       </section>
 
@@ -339,6 +364,8 @@ export default function Home() {
           <figure className="v4-gold__card">
             <img
               src="/assets/real/v4-cta_04.jpg"
+              srcSet={srcSet("/assets/real/v4-cta_04.jpg")}
+              sizes="(max-width: 767px) 18rem, 24rem"
               alt="Ivan talking through a business with its owner"
               loading="lazy"
               decoding="async"
@@ -346,6 +373,7 @@ export default function Home() {
           </figure>
         </div>
       </section>
+      </main>
     </>
   );
 }

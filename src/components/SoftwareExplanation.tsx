@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { srcSet } from "@/lib/image-loader";
 
 export default function SoftwareExplanation({ layout = "diagram" }: { layout?: "diagram" | "photo" }) {
   const copy = (
@@ -16,6 +17,8 @@ export default function SoftwareExplanation({ layout = "diagram" }: { layout?: "
         <div className="v4-software mt-7 grid items-center">
           <img
             src="/assets/real/v4-software_ivan-desk.jpg"
+            srcSet={srcSet("/assets/real/v4-software_ivan-desk.jpg")}
+            sizes="(max-width: 767px) 100vw, 36rem"
             alt="Ivan at his desk reviewing work on screen"
             loading="lazy"
             decoding="async"

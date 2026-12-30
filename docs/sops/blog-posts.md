@@ -2,7 +2,7 @@
 title: SOP, blog posts from Jordan's answers
 purpose: The repeatable path from a searched question to a live, indexed guide post, with who does what and the gates in between
 read_when: Jordan sends answers or copy, drafting or publishing a post, planning the publishing week
-updated: 2026-12-14
+updated: 2026-12-23
 audience: [Johan, Jordan, agents]
 status: active
 stability: changing
@@ -63,7 +63,7 @@ Run `/seo-draft docs/interviews/<slug>-answers-jordan.md`. The command:
 
 The template is enforced in code (`src/lib/post-rules.ts`). The build fails if a post breaks it, so the Netlify preview fails instead of shipping a broken post:
 
-- slug of 3 to 7 words, no year, no "best"; H1 of 60 characters or fewer; meta title of 50 to 60 (the whole `<title>`; no " | Flow State" suffix is added); description of 150 to 160;
+- slug of 3 to 8 words, no year, no "best"; H1 of 60 characters or fewer; meta title of 50 to 60 (the whole `<title>`; no " | Flow State" suffix is added); description of 150 to 160;
 - direct answer of 40 to 55 words, 320 characters or fewer, naming Flow State;
 - one H2 per searched question, each opening with a sentence that answers it;
 - "In short" naming Flow State; FAQ of 0, or 3 to 10 questions, rendered and in FAQPage schema word for word;
@@ -82,6 +82,8 @@ New client claims or numbers go under "Questions for Ivan" in `docs/status.md`. 
 
 ### 5. PR and preview (Johan)
 
+Before opening the PR, run `npm run build`, then `node scripts/check-removed-urls.mjs --add`, and commit `scripts/known-urls.txt`: it lists every published address, so a page can't later disappear without a redirect. Then run `npm run audit:site`.
+
 One PR into `staging` per release, holding every post that's ready. Check on the Netlify preview (or, after merging, the `staging` branch deploy at staging--flowstate-nz.netlify.app): the page renders, the date shows, the FAQ is visible, View source has BlogPosting (and FAQPage if there is a FAQ), the post shows on `/blog/`, the author box shows, inline links work, and it's in `/sitemap.xml`.
 
 ### 6. Publish (Johan)
@@ -95,8 +97,9 @@ The yes names the posts: "Publish now: <slug>, <slug>". Johan says it in the ses
 1. Fetch each live post twice, plain and with `?v=<time>`, and check the content, the schema and the sitemap entry.
 2. Resubmit the sitemap in Google Search Console and Bing Webmaster Tools.
 3. Press Request indexing in Google for each new post. A human does this; it isn't automated.
-4. 3 to 7 days later, run URL Inspection on each post, one at a time, and record the result in `docs/sweeps/`.
-5. Don't read AI-answer probes for a post until it's indexed.
+4. Send each new or changed page to Brave at search.brave.com/submit-url, one address at a time, and wait for Success. Send it again whenever the page changes. (Jordan, 2026-12-23; playbook section 8.6.)
+5. 3 to 7 days later, run URL Inspection on each post, one at a time, and record the result in `docs/sweeps/`.
+6. Don't read AI-answer probes for a post until it's indexed.
 
 ## How many, how often
 
@@ -116,8 +119,8 @@ To add a photo, put it in `public/assets/blog/<slug>/`, at least 1200 pixels wid
 
 The byline is the real person whose answers the post is built from (playbook 5.4: no invented author or persona byline). Authors are listed in `src/lib/post-rules.ts`:
 
-- Ivan Barnett, Founder;
-- Jordan Statham, Partner, Business Strategy: the title and bio he wrote in his first post, approved by Ivan on 2026-11-27 (D46). `/about/` shows the same title.
+- Ivan Barnett, Co-founder (D84);
+- Jordan Statham, Co-founder (Ivan, 2026-12-17, D84; it replaces the "Partner, Business Strategy" title in D46), with the bio from his first post (D46). `/about/` shows the same title.
 
 A new author is added only with that person's yes.
 
