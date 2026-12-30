@@ -28,3 +28,23 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm test
+
+  seo:
+    name: SEO checks
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22 # same as NODE_VERSION in netlify.toml
+          cache: npm
+      - run: npm ci
+      - run: npm run check:posts
+      - run: npm run build
+      # Run both even if the first fails, so one run shows every problem.
+      - run: npm run audit:site
+      - run: npm run check:urls
+        if: ${{ !cancelled() }}
