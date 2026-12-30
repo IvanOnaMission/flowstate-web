@@ -9,6 +9,6 @@ Deno.serve(async(req:Request)=>{
     const config=await db.request('rpc/mkt_config','POST',{});
     const body=await req.json().catch(()=>({}));
     const result=await syncTracking(db,config,{sources:body.sources,backfill:body.backfill===true});
-    return Response.json(result,{status:Object.values(result).some((r:any)=>r.status==='failed')?207:200});
+    return Response.json(result,{status:Object.values(result).some(r=>(r as {status:string}).status==='failed')?207:200});
   }catch(e){console.error('Tracking sync failed:',e.message);return Response.json({error:'Tracking sync failed'},{status:500});}
 });

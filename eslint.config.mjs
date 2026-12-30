@@ -12,7 +12,14 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Third-party skill scripts, not part of the site.
+    ".claude/skills/**",
   ]),
+  // CommonJS files that Node loads directly.
+  {
+    files: ["audit-backend/**/*.js", "netlify/plugins/**/*.js"],
+    rules: { "@typescript-eslint/no-require-imports": "off" },
+  },
 ]);
 
 export default eslintConfig;
