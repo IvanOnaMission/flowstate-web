@@ -21,6 +21,7 @@ export default function Page() {
         <article className="max-w-[52rem]">
           <p className="eyebrow mb-5 text-atlantic">{"How it works"}</p>
           <h1 className="h-hero max-w-[18ch] text-ink">{"Flow State services"}</h1>
+          <p className="mt-5 max-w-measure text-[1.0625rem] leading-relaxed text-mute">{"Flow State builds and configures AI around your team’s processes, business knowledge and existing tools. That helps reduce repetitive work, bring information together and keep work moving between people and systems."}</p>
           <div className="mt-10"><FlowFramework detailed /></div>
           <p className="mt-2"><Link className="inline-flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href="/contact/">Leave your details instead →</Link></p>
           <h2 id="business-essentials" className="h-sec mt-12 text-ink">Where Business Essentials fits</h2>
@@ -29,6 +30,7 @@ export default function Page() {
           <SoftwareExplanation />
           <JordanDifferentiator embedded />
           <p className="mt-8 flex flex-wrap gap-x-6 gap-y-3">
+            <a className="inline-flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href="/ai-makeover/">The 2-Day AI Makeover →</a>
             <Link className="inline-flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href="/ai-automation-cost/">AI automation cost →</Link>
             <Link className="inline-flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href="/ai-for-trades-businesses/">AI for trades →</Link>
             <Link className="inline-flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href="/ai-by-business-size/">AI by business size →</Link>

@@ -385,8 +385,8 @@ export default function EssentialsQuiz() {
             // Keeps question 1 lined up with the rest, which all have a Back button.
             <span className={`${styles.back} ${styles.spacer}`} aria-hidden="true">←</span>
           )}
-          {screen === "q0" && <p className={styles.lede}>Get the workbook and explore automation ideas. You can choose whether to book a call.</p>}
           <h2 ref={heading} tabIndex={-1}>{q.question}</h2>
+          {screen === "q0" && <p className={styles.lede}>Get the workbook and explore automation ideas. You can choose whether to book a call.</p>}
           {q.note ? <p className={styles.lede}>{q.note}</p> : null}
           <div className={`${styles.opts} ${justChose === q.field ? styles.locked : ""}`} role="group" aria-label={q.question}>
             {q.options.map((o, j) => {

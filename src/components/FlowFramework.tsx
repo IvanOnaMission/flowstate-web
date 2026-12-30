@@ -4,7 +4,7 @@ import FlowCheck from "./FlowCheck";
 const stages = [
   ["F", "Find the friction", "Walk through five recent jobs with the people doing them. Where did the work wait, and what did someone have to chase?"],
   ["L", "Lay the foundations", "Agree on the details the office needs. Bring together your rules, examples and approved tools. Decide who can see what."],
-  ["O", "Optimise operations", "Build one fix around how you work. Test it on past jobs and train the team to catch a missing detail before anything goes out."],
+  ["O", "Optimise operations", "Build one fix around how you work. Test it on past jobs, so a missing detail gets caught before anything goes out."],
   ["W", "Watch and refine", "Check what the team actually uses. Compare the next jobs with the first five, fix what still gets stuck and map the next six months."],
 ] as const;
 
