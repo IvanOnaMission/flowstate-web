@@ -2,7 +2,7 @@
 title: Status
 purpose: Current phase, this week's focus, blockers and recent changes
 read_when: starting a session, planning the week
-updated: 2026-12-30
+updated: 2026-12-31
 audience: [Ivan, Johan, agents]
 status: active
 stability: changing
@@ -74,6 +74,7 @@ Thanks Ivan, all logged.
 3. When you have a minute: a prospect asks "does it only do quoting, or can it help with emails and invoicing too?" What do you tell them? And have we built on ServiceM8 or AroFlo, chased overdue invoices for anyone, and which trades have we built for so far?
 
 ## Changes since last update
+2026-12-31: Links and speed rechecked on the live site. 91 external links: 68 ok, 1 dead, 1 moved, 21 refuse scripts. The dead one is the DeepSeek comparison in Jordan's data post; its fix is PR 334, waiting on Jordan. Speed is within budget on the four pages measured (one run each). New: `npm run report:facts` lists how old other companies' facts are, now part of the monthly sweep (PR 333).
 2026-12-30 (later): Third-party facts reread. Fergus: scheduled automations run without asking each time (post fixed, PR 330; pages, PR 331), and its connector for Claude and ChatGPT is now on `/fergus-automation/`; its API is unchanged. Simpro updated its JustDo guide on 22 Dec (post update in PR 332, waiting on Johan or Ivan). ServiceM8: no change. Xero JAX: no change. AroFlo: JustAsk now comes with three seats and can go to five on request (PR 331). Tradify: price and plan unchanged; its three help articles, and Simpro's JustDo and Lightning product pages, refuse automated reading, so someone needs to open those by hand.
 2026-12-30 (late): While Johan was away. Seven new internal links to pages with few links, including four of the five Bing still misses (PR 328). The scorer now counts wins (one question on one engine named in 3 of 5 runs) and can compare two runs; it gives the plan's 11 of 60 for December. Blank sheets for the NZ rerun are in `docs/plans/nz-rerun-2027/`; the date is Johan's to set.
 2026-12-30 (night): Bing rechecked after Johan signed in: four of the nine missing pages are now indexed, five aren't, and indexing was requested for those five (`docs/sweeps/2026-12-28-release-and-index-checks.md`). The Bing Places listing is verified and due to publish in 7 to 12 days.
