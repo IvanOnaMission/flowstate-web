@@ -15,6 +15,7 @@
     "changed:pages": "node scripts/changed-pages.mjs",
     "check:links": "node --max-http-header-size=65536 scripts/check-links.mjs",
     "speed": "node scripts/speed-budget.mjs https://flowstate.net.nz",
+    "report:facts": "node scripts/fact-ages.mjs",
     "report:gsc": "node scripts/gsc-report.mjs",
     "report:crawlers": "node scripts/crawler-report.mjs"
   },
