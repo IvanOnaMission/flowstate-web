@@ -64,8 +64,8 @@ export type Post = {
 
 /**
  * Real people only (playbook 5.4: no invented author or persona byline). Add a person only with their yes.
- * `title` is the job title alone; the byline adds " at Flow State". Jordan's name, title and bio are the
- * ones he wrote in his first post (2026-11-27), approved by Ivan (D46).
+ * `title` is the job title alone; the byline adds " of Flow State". Both are "Co-founder" (D84). Jordan's bio is the
+ * one he wrote for his first post (2026-11-27), approved by Ivan (D46), with the title updated.
  */
 export type Author = {
   name: string;
@@ -76,12 +76,12 @@ export type Author = {
   photo?: { src: string; alt: string; width: number; height: number };
 };
 export const authors = {
-  ivan: { name: "Ivan Barnett", title: "Founder", url: "/about/" },
+  ivan: { name: "Ivan Barnett", title: "Co-founder", url: "/about/" },
   jordan: {
     name: "Jordan Statham",
-    title: "Partner, Business Strategy",
+    title: "Co-founder",
     url: "/jordan-statham/",
-    bio: "Jordan Statham is Partner, Business Strategy at Flow State. He is a registered electrician and electrical inspector who runs an Auckland electrical contracting business, and he built its office automations himself.",
+    bio: "Jordan Statham is a co-founder of Flow State. He is a registered electrician and electrical inspector who runs an Auckland electrical contracting business, and he built its office automations himself.",
     photo: { src: "/assets/team/jordan.jpg", alt: "Jordan Statham", width: 900, height: 1200 },
   },
 } as const satisfies Record<string, Author>;

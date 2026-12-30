@@ -30,7 +30,7 @@ const faqs = [
   },
   {
     q: "Why someone who has been on the tools?",
-    a: "Ivan Barnett, founder of Flow State, spent four years in the trades, most recently as an electrical apprentice. Jordan Statham, who looks after strategy, has been automating his own electrical business for five years.",
+    a: "Ivan Barnett, co-founder of Flow State, spent four years in the trades, most recently as an electrical apprentice. Jordan Statham, the other co-founder, looks after strategy and has been automating his own electrical business for five years.",
   },
 ] as const;
 

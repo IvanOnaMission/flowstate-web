@@ -9,24 +9,25 @@ const post: Post = {
   h1: "What does AI really cost a month to run in a small business?",
   metaTitle: "What Does AI Really Cost a Month for a Small Business?",
   description:
-    "What does AI really cost a month? Jordan Statham's own bill, from about NZ$1,430 at the peak to NZ$530 now, and how Flow State keeps trade AI costs down.",
-  card: "What AI really costs a month to run in a trade business: one owner's bill from NZ$1,430 at the peak to about NZ$530 now, the business plans compared, and how to keep tokens cheap.",
+    "What does AI really cost a month? Jordan Statham's own bill, from about NZ$1,800 at the peak to NZ$600 now, and how Flow State keeps trade AI costs down.",
+  card: "What AI really costs a month to run in a trade business: one owner's bill from NZ$1,800 at the peak to about NZ$600 now, the business plans compared, and how to keep tokens cheap.",
   author: "jordan",
   // Release date: provisional. If the release moves, change this line (and nothing else; leave `updated` out on a new post).
   published: "2026-12-10",
+  updated: "2026-12-28",
   intro:
     "Most of what you'll read about AI costs is a price list. Here's what I actually pay for AI in my own heavily automated business, what it cost at the peak, and why it came down.",
   directAnswer:
-    "Far less to run than to build. My bill peaked at about NZ$1,430 a month while I built the automations that run my business, and now runs at about NZ$530 on one Claude and one ChatGPT plan. Flow State's view: a small trade business shouldn't need much more than NZ$400 a month.",
+    "Far less to run than to build. With all the supporting costs, my bill peaked at about NZ$1,800 a month while I built the automations that run my business, and now runs at about NZ$600. Flow State's view: a small trade business shouldn't need much more than NZ$400 a month.",
   sections: [
     {
       q: "How much do you actually pay for AI tools each month?",
       a: [
-        "About NZ$530 a month now. At the peak, it was about NZ$1,430.",
-        "I started on Claude's Max plan at NZ$173.91 a month. We dived straight in and hit the usage limits quickly, so I moved up to the top plan, which Anthropic now calls Ultra, at NZ$347.83 a month. Then we hit the limits on that too, so we added a second, and then a third. On top of that sat Claude's pay-as-you-go API (the way software, rather than a person, uses the AI) and a ChatGPT plan, for Codex, OpenAI's coding tool, which checks all our code. At the peak, in September 2026, my AI bill came to about NZ$1,430 for the month.",
+        "About NZ$600 a month now. At the peak, it was about NZ$1,800. Both include the supporting costs, not just the AI plans.",
+        "I started on Claude's Max plan at NZ$173.91 a month. We dived straight in and hit the usage limits quickly, so I moved up to the top plan, which Anthropic now calls Ultra, at NZ$347.83 a month. Then we hit the limits on that too, so we added a second, and then a third. On top of that sat Claude's pay-as-you-go API (the way software, rather than a person, uses the AI) and a ChatGPT plan, for Codex, OpenAI's coding tool, which checks all our code. At the peak, in September 2026, the plans and the API came to about NZ$1,430 for the month. The supporting costs, like call transcription, an AI voice and the text messages our systems send, took it to about NZ$1,800.",
         "That was the build. We were building the automations that run my electrical business, and testing what this software could do for Flow State's clients. Building takes far more AI than running.",
         "At that level, I went and studied token economics: what you're actually paying for each time the AI reads and writes, and how to get more out of every dollar. Out of that came a set of tools and standards that I still use. Flow State builds them into its setups now.",
-        "Today my setup runs on one Claude Ultra plan at NZ$347.83 a month, plus a ChatGPT plan at NZ$180.96 that reviews our code. That's about NZ$530 a month, and it's more than enough for a trade business that runs on automation. Flow State's view is that a small to medium business shouldn't need to spend much more than NZ$400 a month in total. My bill sits above that because I'm still building, and the ChatGPT plan is there to check new code.",
+        "Today my setup runs on one Claude Ultra plan at NZ$347.83 a month, plus a ChatGPT plan at NZ$180.96 that reviews our code. That's about NZ$530 a month, or about NZ$600 with the supporting costs, and it's more than enough for a trade business that runs on automation. Flow State's view is that a small to medium business shouldn't need to spend much more than NZ$400 a month in total. My bill sits above that because I'm still building, and the ChatGPT plan is there to check new code.",
         "Those are the amounts on my own bank statements, in New Zealand dollars, up to November 2026. No GST was charged on them.",
         "For a team, Flow State recommends a business plan rather than personal ones. Your heaviest users get bigger seats, and everyone else gets a standard seat.",
       ],
@@ -63,7 +64,7 @@ const post: Post = {
       q: "How much does ongoing maintenance on an AI automation really cost?",
       a: [
         "Very little, in AI spend. Flow State uses AI to write the code an automation runs on. Then it's tested, and tweaked until it works properly. Once it's set, it runs as ordinary code, not AI, so the ongoing AI cost is minimal.",
-        "The real maintenance cost is people's time. Now and then a piece of software the automation connects to gets an update, or its servers go down, and part of the automation stops working as it should. Someone has to go in and sort it out. That's labour, not AI.",
+        "The real maintenance cost is people's time. Now and then a piece of software the automation connects to gets an update, or its servers go down, and part of [the automation stops working as it should](/blog/when-automations-break-silently/). Someone has to go in and sort it out. That's labour, not AI.",
       ],
     },
     {
@@ -131,7 +132,7 @@ const post: Post = {
     },
   ],
   inShort:
-    "Running AI in a trade business costs less than building with it. My bill peaked at about NZ$1,430 a month during the build, and now runs at about NZ$530 on one Claude and one ChatGPT plan. Flow State keeps a business's AI costs down the same ways: short sessions, the right model and effort level for each job, and spending caps on anything that uses the API. Plain automations cost nothing in AI to run, and an AI step costs cents.",
+    "Running AI in a trade business costs less than building with it. With all the supporting costs, my bill peaked at about NZ$1,800 a month during the build, and now runs at about NZ$600. Flow State keeps a business's AI costs down the same ways: short sessions, the right model and effort level for each job, and spending caps on anything that uses the API. Plain automations cost nothing in AI to run, and an AI step costs cents.",
   faq: [
     {
       q: "Do I keep paying for AI after the automation is built, or does it just run on my computer?",
@@ -164,11 +165,12 @@ const post: Post = {
   ],
   closing:
     "If you want to know what AI would cost to run in your business, [Flow State is happy to take a look](https://flowstate.net.nz/services/). A quick chat, no pitch deck.",
-  figures: ["NZ$1,430", "NZ$173.91", "NZ$347.83", "NZ$180.96", "NZ$530", "NZ$400", "US$125", "US$100", "US$25", "US$20", "$125", "$100", "$25", "$30", "$200", "$2,000", "$400", "$20", "five times", "2 to 150", "at least 20 seats", "up to 200"],
+  figures: ["NZ$1,800", "NZ$600", "NZ$1,430", "NZ$173.91", "NZ$347.83", "NZ$180.96", "NZ$530", "NZ$400", "US$125", "US$100", "US$25", "US$20", "$125", "$100", "$25", "$30", "$200", "$2,000", "$400", "$20", "five times", "2 to 150", "at least 20 seats", "up to 200"],
   claims: [
     "Every line of the post: Jordan's copy, docs/interviews/what-ai-really-costs-a-month-answers-jordan.md (his approved upload file, 2026-12-10), published as written; only formatting changed: the summary (L12) is the /blog/ card; the opening paragraph (L24) is the intro; the direct answer (L26) loses its bold; the bold lead-ins of the three lists (L48 to L53, L87 to L89, L117 to L120) and of five paragraphs (L63, L65, L67, L97, L101) are plain text, since the renderer has no bold; the three ### questions (L109, L113, L126) are H3 subheadings inside their section; the call-to-action line (L176) is the closing line; the schema blocks (L188 to L228) aren't pasted, as the page builds BlogPosting and FAQPage from the same data; no hero photo (L14 says \"to choose\"; none chosen, the SOP allows a post without one)",
+    "Internal links added 2026-12-17 on existing words, for navigation only; the wording is unchanged",
     "Byline, title and author bio: D46 (the bio in the copy, L182, matches it word for word); author photo: the one already on /about/ (Jordan asked for it, L9)",
-    "Jordan's own business data, author's own business data under D45, named as his own business, never a client (D42), source his own bank statements in New Zealand dollars up to November 2026, no GST charged (L40), by his ruling of 2026-12-10: Claude Max at NZ$173.91 a month (L32); Claude's top plan, Ultra, at NZ$347.83 a month (L32, L38); a ChatGPT plan at NZ$180.96 (L38); a peak of about NZ$1,430 for the month of September 2026, with a second and third top plan, the API and a ChatGPT plan (L6, L12, L26, L30, L32, L144); about NZ$530 a month now (L6, L12, L26, L30, L38, L144)",
+    "Jordan's own business data, author's own business data under D45, named as his own business, never a client (D42), source his own bank statements in New Zealand dollars up to November 2026, no GST charged (L40), by his ruling of 2026-12-10: Claude Max at NZ$173.91 a month (L32); Claude's top plan, Ultra, at NZ$347.83 a month (L32, L38); a ChatGPT plan at NZ$180.96 (L38); a peak of about NZ$1,430 for the month of September 2026, with a second and third top plan, the API and a ChatGPT plan (L6, L12, L26, L30, L32, L144); about NZ$530 a month now (L6, L12, L26, L30, L38, L144); with the supporting costs (call transcription, AI voice, Google's AI and text message credits), about NZ$1,800 at the peak and about NZ$600 now, by his ruling of 2026-12-27 (D86)",
     "Jordan's own figures from his interview, not Flow State prices or results: a project costing $200 in AI against a person taking a week at $2,000 (L132, an illustration); about $400 of video credits spent by the AI on the Google video account (L138, his own business)",
     "Flow State's view that a small to medium business shouldn't need to spend much more than NZ$400 a month in total on AI (L26, L38): Jordan as co-founder, D48; it is a guide to the client's own AI spend, paid by the client on its own plan (D06: \"client pays own hosting and AI costs\"), not a Flow State price or result",
     "Claude (Anthropic) business plans, from Claude's pricing page (https://claude.com/pricing, linked L63), December 2026, other companies' published prices under D45: Team plan for 2 to 150 people; standard seat $25 a month or $20 billed yearly; premium seat with five times the usage, $125 a month or $100 billed yearly; Enterprise US$20 a seat a month billed yearly, for at least 20 seats, plus usage at API rates; the page names no currency for Team and says prices exclude applicable tax (L63)",
