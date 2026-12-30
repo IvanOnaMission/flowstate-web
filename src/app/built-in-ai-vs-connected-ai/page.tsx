@@ -27,12 +27,12 @@ const products: {
     source: "Fergus NZ Assistant page, help centre, and the 13 September 2026 announcement",
     facts: [
       { label: "What it can see", text: "Jobs, customers, sites, schedules, quotes, costs and invoices already in that person's Fergus account. It follows their Fergus permissions." },
-      { label: "What it can do", text: "Find information, set up jobs, prepare quotes and invoices, adjust the schedule, draft customer messages and build reports. It shows the work before it creates, changes or sends anything." },
-      { label: "Email, files, accounting, prices, calendar", text: "It works inside Fergus. Voice-to-text is on the web. A fuller voice conversation is on Fergus Go. A live link to Gmail, Drive, a supplier price list kept elsewhere, or Xero is not described." },
+      { label: "What it can do", text: "Find information, set up jobs, prepare quotes and invoices, adjust the schedule, draft customer messages and build reports. For a one-off request, it shows the work before it creates, changes or sends anything. A scheduled automation is approved once, then runs without asking each time." },
+      { label: "Email, files, accounting, prices, calendar", text: "It works inside Fergus. Voice-to-text is on the web. A fuller voice conversation is on Fergus Go. A live link to Gmail, Drive, a supplier price list kept elsewhere, or Xero is not described. Separately, Fergus has a connector that lets Claude or ChatGPT work with Fergus records." },
       { label: "Price and NZ", text: "Presented as part of Fergus, which is sold in New Zealand. A separate AI price was not on the pages checked. The AI terms say Fergus will tell you before charging a separate fee, and that pricing can change." },
       { label: "Training", text: "The customer owns their materials. Fergus's AI terms say raw, identifiable conversations and materials are not used to train a model shared across customers unless the customer opts in. Anonymised, aggregated data may be used to train Fergus systems, including trade-specific models. Third-party providers are told not to train their general models on customer materials where that option exists." },
       { label: "Hosting", text: "Where the models are hosted was not stated in the AI terms or on the Assistant pages.", unverified: true },
-      { label: "Limits", text: "It only knows the Fergus record. The product page says you confirm before it creates, changes or sends. The AI terms also say some actions may run without a separate final approval, and that outputs can be wrong. A public complaint roundup was not verified.", unverified: true },
+      { label: "Limits", text: "It only knows the Fergus record. The product page says you confirm before it creates, changes or sends. Fergus's automations guide says a scheduled automation won't ask each time it runs. The AI terms also say some actions may run without a separate final approval, and that outputs can be wrong. A public complaint roundup was not verified.", unverified: true },
     ],
   },
   {
@@ -56,11 +56,11 @@ const products: {
     source: "AroFlo help: JustDo, JustAsk, JobScribe, and AI privacy preferences",
     facts: [
       { label: "What it can see", text: "JustDo works with the AroFlo records that user is allowed to change. JustAsk answers questions across AroFlo business data. JobScribe reads a voice note, a file or a photo into the task." },
-      { label: "What it can do", text: "JustDo can create jobs from an email, schedule, adjust quotes, log parts and raise purchase orders, if that user already has permission. Nothing is saved until the user says yes. JustAsk builds reports. AroFlo's help says a maximum of three users can have JustAsk, and natural-language questions use credits." },
+      { label: "What it can do", text: "JustDo can create jobs from an email, schedule, adjust quotes, log parts and raise purchase orders, if that user already has permission. Nothing is saved until the user says yes. JustAsk builds reports. AroFlo's help says a site comes with three JustAsk seats and can ask for up to five, though another line on the same page still says three is the most. Its natural-language questions use credits." },
       { label: "Email, files, accounting, prices, calendar", text: "You can attach an email, image or document for JustDo or JobScribe to read. A live connection to Gmail, Drive, Xero or an outside supplier list is not described." },
       { label: "Price and NZ", text: "JustDo and JustAsk are Lightning features. AroFlo's site says it is built for Australian and New Zealand businesses, and that AroFlo is part of Simpro Group. Field staff must opt in. A dollar price for the AI was not on the help pages. JustAsk credits can be bought. A webinar page says the subscription price does not change for Lightning. That price-lock line was not repeated on the JustDo help page.", unverified: true },
       { label: "Training and hosting", text: "AroFlo says field AI uses third-party providers, and the user must allow that first. It also says JustDo is trained on field-service workflows, APIs and historical operational data. Whether a customer's live data trains a model shared with other customers, and where it is hosted, was not stated.", unverified: true },
-      { label: "Limits", text: "It follows that user's permission group and works one record at a time. The public site also names FieldReady, JobReady, JobScribe and JobBrief. Those pages make time and money claims that were not checked against a help article, so they are not repeated here. A public complaint roundup was not verified.", unverified: true },
+      { label: "Limits", text: "It follows that user's permission group. In the field app it saves one action at a time, and nothing is saved in bulk. The same help page also lists bulk rescheduling as a benefit, so ask AroFlo which applies in the office. The public site also names FieldReady, JobReady, JobScribe and JobBrief. Those pages make time and money claims that were not checked against a help article, so they are not repeated here. A public complaint roundup was not verified.", unverified: true },
     ],
   },
   {
@@ -125,7 +125,7 @@ const notes: Record<string, { suggest: string; voices: Voice[]; empty?: string; 
     ],
   },
   "AroFlo JustDo, JustAsk and JobScribe": {
-    suggest: "Use JustDo for the job in front of you: a work order, the parts, or a purchase order, and tap yes before it saves. Public comments like the bill scanner. It still works one AroFlo record at a time, and JustAsk is limited to three users. When the office also needs the inbox, the files and the books in one go, Flow State connects those around AroFlo.",
+    suggest: "Use JustDo for the job in front of you: a work order, the parts, or a purchase order, and tap yes before it saves. Public comments like the bill scanner. In the field app it still saves one action at a time, and JustAsk comes with three seats. When the office also needs the inbox, the files and the books in one go, Flow State connects those around AroFlo.",
     voices: [
       { text: "\"AI bill scanner is my new favourite toy, saves me so much time, better than email to import function by far.\"", meta: "Ausure A, bookkeeper, Capterra, 16 November 2026", href: "https://www.capterra.com/p/166811/AroFlo/reviews/" },
       { text: "\"Very simple to use, reliable & like the direction aroflo is heading with AI.\"", meta: "Jordan C, maintenance manager, Capterra, 12 November 2026", href: "https://www.capterra.com/p/166811/AroFlo/reviews/" },
@@ -433,12 +433,14 @@ export default function Page() {
           <ul className="mt-4 grid max-w-[75ch] gap-2 text-[1rem] leading-relaxed text-mute">
             <li><a className="text-atlantic underline underline-offset-4" href="https://www.globenewswire.com/news-release/2026/09/13/3360663/0/en/fergus-launches-ai-first-job-management-for-tradespeople.html">Fergus announcement, 13 September 2026</a></li>
             <li><a className="text-atlantic underline underline-offset-4" href="https://fergus.com/nz/assistant/">Fergus Assistant, New Zealand site</a></li>
+            <li><a className="text-atlantic underline underline-offset-4" href="https://help.fergus.com/en/articles/18484955-automations-in-fergus-assistant">Automations in Fergus Assistant, read 30 December 2026</a></li>
+            <li><a className="text-atlantic underline underline-offset-4" href="https://help.fergus.com/en/articles/15439294-what-is-the-fergus-mcp-server">Fergus MCP Server, read 30 December 2026</a></li>
             <li><a className="text-atlantic underline underline-offset-4" href="https://help.fergus.com/en/articles/16935791-what-is-ai-at-fergus">What is AI at Fergus, help centre, 13 September 2026</a></li>
             <li><a className="text-atlantic underline underline-offset-4" href="https://22232950.fs1.hubspotusercontent-na1.net/hubfs/22232950/Fergus%20AI%20Terms%20of%20Service.pdf">Fergus AI terms (PDF)</a></li>
             <li><a className="text-atlantic underline underline-offset-4" href="https://www.simprogroup.com/blog/manual-data-entry-rekeying-jobs-field-service">Simpro, Introducing JustDo, 17 November 2026</a></li>
             <li><a className="text-atlantic underline underline-offset-4" href="https://www.simprogroup.com/features/justdo-ai-office-assistant-field-service">Simpro JustDo product page</a></li>
             <li><a className="text-atlantic underline underline-offset-4" href="https://help.aroflo.com/articles/hg/justdo">AroFlo help, JustDo, updated 26 November 2026</a></li>
-            <li><a className="text-atlantic underline underline-offset-4" href="https://help.aroflo.com/articles/hg/justask-quick-start">AroFlo help, JustAsk quick start, including the three-user cap</a></li>
+            <li><a className="text-atlantic underline underline-offset-4" href="https://help.aroflo.com/articles/hg/justask-quick-start">AroFlo help, JustAsk quick start, including the seat limit, updated 9 December 2026</a></li>
             <li><a className="text-atlantic underline underline-offset-4" href="https://aroflo.com/about-aroflo">AroFlo, about the company, Australia and New Zealand</a></li>
             <li><a className="text-atlantic underline underline-offset-4" href="https://www.servicem8.com/september-2026-update">ServiceM8, September 2026 update</a></li>
             <li><a className="text-atlantic underline underline-offset-4" href="https://www.servicem8.com/nz/ai-job-management-software-for-trade-contractors">ServiceM8 New Zealand AI page</a></li>
