@@ -24,7 +24,7 @@ function run(t, change = () => {}) {
     mkdirSync(join(dir, name, ".."), { recursive: true });
     writeFileSync(join(dir, name), text);
   }
-  return audit(dir).problems;
+  return audit(dir, [{ decision: "D41", pattern: /trains the team/i, instead: "x" }]).problems;
 }
 
 test("a clean site has no problems", (t) => assert.deepEqual(run(t), []));
@@ -39,6 +39,10 @@ for (const [name, change, expected] of [
   ["wrong canonical", swap("a/index.html", `${SITE}/a/`, `${SITE}/b/`), /canonical/],
   ["one-word brand name", swap("a/index.html", "<p>", "<p>Flowstate builds. "), /D43/],
   ["percentage", swap("a/index.html", "<p>", "<p>Save 20%. "), /D06.*20%/],
+  ["dash", swap("a/index.html", "<p>", "<p>Quotes \u2014 fast. "), /D34/],
+  ["dash in the title", swap("a/index.html", "Title /a/", "A \u2013 B"), /D34/],
+  ["banned wording", swap("a/index.html", "<p>", "<p>It trains the team. "), /\/a\/: "trains the team".*D41/],
+  ["banned wording in llms.txt", swap("llms.txt", "[A]", "[trains the team]"), /llms.txt: "trains the team".*D41/],
   ["broken link", swap("a/index.html", 'href="/"', 'href="/gone/"'), /broken link to \/gone\//],
   ["missing anchor", swap("index.html", "#top", "#nope"), /nothing there has that id/],
   ["orphan page", swap("index.html", '<a href="/a/#top">A</a>', ""), /\/a\/: no other sitemap page links to it/],
