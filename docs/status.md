@@ -39,24 +39,25 @@ Counted as wins (one question on one engine, named in 3 of 5 runs), December is 
 | Johan | Fergus partner training, before the Marketplace listing | issue 196 |
 | Johan | NZBN, Apple and Yellow listings | `docs/content/listings-copy-bing-nzbn-apple-yellow.md` |
 | Johan | open by hand: three Tradify help articles, and Simpro's JustDo and Lightning pages (they refuse automated reading) | the posts' source lists |
-| Ivan | PR 315 (FLOW framework) with the fixes in PR 322; PR 233 (playbook plan) with the privacy fix in PR 339 and a Netlify variable, `PLAN_LINK_SECRET` | GitHub |
+| Ivan | PR 315 (FLOW framework) with the fixes in PR 322; go for PR 233 (playbook plan): the privacy fix is merged into it and its checks pass | GitHub |
+| Johan | add the Netlify variable `PLAN_LINK_SECRET` before PR 233 goes live, then one real test signup after its release (previews don't send the form) | `docs/content/playbook-custom-url-email-draft.md` on PR 233 |
 | Ivan | workbook email before the `/playbook-free/` ad runs | issue 193 |
 | Johan | park or drop the Fergus or Tradify post: Jordan said no on 24 Dec, he hasn't used Tradify enough | `docs/backlog.md`, row 3 |
 
 ## Questions for Ivan
 Only what Johan can't decide himself; everything else Johan settles (D22, D16).
 
-1. "Trains the team" is live on five pages, against D41: `/simpro-automation/`, `/ai-for-ten-plus-admin/`, `/ai-by-business-size/`, and the Fergus AI and Simpro AI posts. Take it out (PR 340 is ready), or change D41? `/ai-for-five-plus-admin/` is built around training, so it would need a rewrite.
-2. The six builder and job-software questions in `docs/briefs/builders-and-job-software-questions.md`.
-3. Which two clients that connect to Xero would act as references for the Xero partner listing (D79)?
-4. Does the 8 to 12% band on the calculator match the trade businesses Flow State works with? The clause saying so stays off until he confirms it (D81, D82).
-5. Which client is the 60-person business? Only if a page needs to name it (D72).
-6. The bright blue buttons with white text on two private sales pages are hard to read (contrast 3.1, the standard asks 4.5). Darken them?
+1. The six builder and job-software questions in `docs/briefs/builders-and-job-software-questions.md`.
+2. Which two clients that connect to Xero would act as references for the Xero partner listing (D79)?
+3. Does the 8 to 12% band on the calculator match the trade businesses Flow State works with? The clause saying so stays off until he confirms it (D81, D82).
+4. Which client is the 60-person business? Only if a page needs to name it (D72).
+5. The bright blue buttons with white text on two private sales pages are hard to read (contrast 3.1, the standard asks 4.5). Darken them?
 
 ## Blockers
 - Claude is blocked in the browser tool, so its 60 checks need Johan by hand. Copilot needs a Microsoft sign-in; Bing's AI answer is used instead.
 
 ## Changes since last update
+2026-12-31 (evening): Johan decided the training question himself, following D41: the claims come out. PR 340 is merged; PR 344 takes out the lines it missed, rewrites `/ai-for-five-plus-admin/` around one shared system, and widens the wording check so they can't come back. PR 339 (plan privacy) is merged into PR 233, which no longer conflicts with `staging`. The offer pages `/ai-makeover/` and `/quote-machine/` still list training as part of those offers.
 2026-12-31 (evening): Checks that catch repeat mistakes, on Johan's go (D87, `docs/plans/2026-12-31-checks-that-catch-mistakes.md`). `npm run audit:site` now fails on wording a decision took off the site and on dashes; `npm test` fails on gaps in the docs index and reused decision numbers. `/ai-for-five-plus-admin/` and `/ai-for-ten-plus-admin/` still have the training claim and are exempt by name (`waiting` in `scripts/banned-wording.mjs`) until they are reworded; PR 340 fixed the other four pages. The workflow half waits for the 4 January release.
 2026-12-31 (while Johan was away): Release check for 4 January: `staging` merges into `main` without conflicts, all checks pass, and the 10 changed pages match the indexing list. Jordan declined the Fergus or Tradify post on 24 Dec ([Slack](https://flowstatelab.slack.com/archives/C0CEPPXUK8U/p1798045434707549)); this page still had it as waiting on him. PR 339 closes the privacy gap that has held PR 233 since 14 Dec. PR 340 takes the training claim out of five pages, for when Ivan answers question 1. Nothing merged, posted or sent.
 2026-12-31 (later): PRs 332 (Simpro post) and 334 (data safety post) merged on Johan's go; every score in the data post was read again on the source site. New: `npm run check:a11y` tests every page for accessibility; the 59 sitemap pages pass, and the faults it found on hand-written pages are fixed (PR 336). This file was cut to what is current; the rest is in `docs/status-archive-2026.md`.
