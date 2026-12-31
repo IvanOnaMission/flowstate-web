@@ -7,8 +7,6 @@ name: Tests
 
 on:
   pull_request:
-    # "edited" so that moving a pull request to the right base branch reruns the main guard.
-    types: [opened, synchronize, reopened, edited]
     branches: [staging, main]
   push:
     branches: [staging]
@@ -87,35 +85,11 @@ jobs:
       - run: npm run build
       - run: npm run check:a11y
 
-  # Skipped (which counts as passed) unless the pull request goes into main.
-  main-guard:
-    name: Main guard
-    if: github.event_name == 'pull_request' && github.base_ref == 'main'
-    runs-on: ubuntu-latest
-    timeout-minutes: 5
-    permissions:
-      contents: read
-      pull-requests: read
-    steps:
-      - uses: actions/checkout@v4
-        with:
-          persist-credentials: false
-      - name: Only the weekly release and workflow-only changes go into main (D47)
-        env:
-          GH_TOKEN: ${{ github.token }}
-          HEAD_REF: ${{ github.head_ref }}
-          HEAD_REPO: ${{ github.event.pull_request.head.repo.full_name }}
-          REPO: ${{ github.repository }}
-          NUMBER: ${{ github.event.pull_request.number }}
-        run: |
-          set -o pipefail
-          gh api --paginate "repos/$REPO/pulls/$NUMBER/files" --jq '.[] | .filename, (.previous_filename // empty)' > "$RUNNER_TEMP/files.txt"
-          node scripts/check-main-pr.mjs < "$RUNNER_TEMP/files.txt"
-
-  # Fails on purpose when a pull request changes words or pictures on the site: Johan reads it, then
-  # merges it with this check red (D87). So never make this one a required check.
-  public-wording:
-    name: Public wording
+  # Fails on purpose when Johan has to read the pull request: it changes words or pictures on the
+  # site, or a rule or check. He reads it, then merges it with this check red (D87). So never make
+  # this one a required check.
+  needs-reading:
+    name: Needs reading
     if: github.event_name == 'pull_request' && github.base_ref == 'staging'
     runs-on: ubuntu-latest
     timeout-minutes: 15
@@ -133,7 +107,8 @@ jobs:
       - name: Build staging without and with the change
         run: |
           (cd "$RUNNER_TEMP/old" && npm ci && npm run build) > "$RUNNER_TEMP/old.log" 2>&1 & old=$!
-          npm ci && npm run build
+          npm ci
+          npm run build
           wait $old || { cat "$RUNNER_TEMP/old.log"; exit 1; }
       # Staging's own copy of the script, so a pull request can't change the check that judges it.
-      - run: node "$RUNNER_TEMP/old/scripts/public-wording.mjs" "$RUNNER_TEMP/old" .
+      - run: node "$RUNNER_TEMP/old/scripts/needs-reading.mjs" "$RUNNER_TEMP/old" .

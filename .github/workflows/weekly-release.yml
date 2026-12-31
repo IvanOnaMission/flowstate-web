@@ -90,7 +90,7 @@ jobs:
           # Give Netlify's checks time to register, then wait for them so a required check can't block the merge.
           sleep 60
           gh pr checks "$pr" --watch --interval 30 || true
-          if gh pr checks "$pr" --json name,state -q '.[] | select(.bucket == "fail" or .bucket == "cancel") | .name' | grep .; then
+          if gh pr checks "$pr" --json name,bucket -q '.[] | select(.bucket == "fail" or .bucket == "cancel") | .name' | grep .; then
             echo "A check on the release PR failed (listed above); main is unchanged." && exit 1
           fi
           gh pr merge "$pr" --merge --subject "$title" --match-head-commit "$built"
