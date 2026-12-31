@@ -34,7 +34,7 @@ export default function Page() {
       does={[
         "Flow State diagnoses where the hours sit, role by role, before it builds.",
         "It connects everyone to the same software and the same data, then builds the drafts into those jobs.",
-        "It trains the team, and it keeps the training going when people join or a process changes. Onboarding AI is treated like onboarding a new employee.",
+        "Onboarding AI is treated like onboarding a new employee.",
         "One-off automations are available where one team has a single painful task. The scope and rate are agreed first. A retainer is optional.",
       ]}
       first={[
@@ -46,7 +46,7 @@ export default function Page() {
       calculator
       faqs={[
         { q: "Will 10 admin staff save hundreds of thousands of dollars?", a: "Flow State does not state that as a fact. The worked example on this page multiplies staff, hours a week, an hourly cost you type, and 48 weeks. The total is yours. It is not a client result." },
-        { q: "What matters most at this size?", a: "That the whole team is on board. Training, a shared system, and a first step easy enough to use on a normal day. An email assistant is often that step." },
+        { q: "What matters most at this size?", a: "That the whole team is on board, with a shared system and a first step easy enough to use on a normal day. An email assistant is often that step." },
         { q: "Is a one-off automation still possible in a large office?", a: "Yes. One-off automations are available. A large office does not have to take a retainer to fix one agreed task." },
       ]}
     />
