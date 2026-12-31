@@ -2,13 +2,15 @@
 title: Brief, Fergus or Tradify: what can you automate?
 purpose: What the post must answer, what it feeds, and what Jordan supplies
 read_when: drafting this post, or sending Jordan its questions
-updated: 2026-12-14
+updated: 2026-12-31
 audience: [Johan, Jordan, agents]
-status: draft
+status: blocked, Jordan declined the post 2026-12-24
 stability: changing
 owner: Johan
 supersedes: none
 ---
+
+**Jordan declined this post on 24 December 2026** ([Slack](https://flowstatelab.slack.com/archives/C0CEPPXUK8U/p1798045434707549)): he hasn't used Tradify enough to compare them, and the separate Fergus AI and Tradify AI posts are already live. The post needs first-hand answers, so nobody should draft it unless someone else can give them.
 
 Backlog row: 3 (score 45), conditional on similarity with row 1, triaged build 2026-11-30; moved to January (December is over D30's cap of four new pages)
 Main searched question (exact words): fergus or tradify
