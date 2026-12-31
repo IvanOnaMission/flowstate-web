@@ -2,7 +2,7 @@
 title: Page backlog, ranked
 purpose: The ranked list of pages to write next, scored Demand x Gap x Fit with evidence, for Johan to triage row by row (playbook-gaps step 3, issue 76)
 read_when: choosing the next pages, writing a brief, planning an interview with Ivan
-updated: 2026-12-14
+updated: 2026-12-31
 audience: [Johan, Ivan, agents]
 status: triaged 2026-11-30 (Johan): build rows 1, 4, 3; the rest parked, none rejected
 stability: changing
@@ -97,7 +97,7 @@ Score = D x G x F (maximum 125). Triage: Johan writes build, park or reject in t
 |---|---|---|---|---|---|---|---|---|
 | 1 | Which job software can you automate? (built as Jordan's post `/blog/which-job-software-can-you-automate/`) | 5 | 5 | 5 | 125 | 1 | sourced | built, released 1 Dec (D61); linked from the Fergus, Simpro and questions pages 10 Dec |
 | 2 | AI phone answering for electricians (`/ai-answering-for-electricians/`) | 5 | 4 | 3 | 60 | 1 | sourced | park |
-| 3 | Fergus or Tradify: what you can automate (`/guides/fergus-or-tradify-automation/`) | 3 | 3 | 5 | 45 | 1 | sourced | build (January: December cap full, Johan 2026-12-01); brief updated and Jordan's questions drafted 2026-12-10 (`docs/briefs/fergus-or-tradify-automation.md`) |
+| 3 | Fergus or Tradify: what you can automate (`/guides/fergus-or-tradify-automation/`) | 3 | 3 | 5 | 45 | 1 | sourced | blocked: Jordan declined it 2026-12-24, he hasn't used Tradify enough to compare them ([Slack](https://flowstatelab.slack.com/archives/C0CEPPXUK8U/p1798045434707549)); Johan to park or drop. Was build for January (`docs/briefs/fergus-or-tradify-automation.md`) |
 | 4 | Is AI worth it for a trade business? (built as Jordan's post `/blog/is-ai-worth-it-for-trades/`) | 3 | 3 | 5 | 45 | 2 | sourced | live 2 Dec, released by hand (D62) |
 | 5 | ServiceM8 vs Simpro: what you can automate (`/guides/servicem8-vs-simpro-automation/`) | 3 | 3 | 5 | 45 | 1 | API facts only: no ServiceM8 build yet (D59) | park |
 | 6 | Fergus vs Simpro: what you can automate (`/guides/fergus-vs-simpro-automation/`) | 2 | 3 | 5 | 30 | 1 | sourced | park |

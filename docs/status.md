@@ -35,18 +35,18 @@ Counted as wins (one question on one engine, named in 3 of 5 runs), December is 
 
 | who | what | where |
 |---|---|---|
-| Johan | date for the NZ rerun; review of the 53 hits | `docs/plans/nz-rerun-2027/`, `docs/sweeps/2026-12-21-after-run.md` |
+| Johan | date for the NZ rerun; review of the 53 hits (prepared: only three need reading) | `docs/plans/nz-rerun-2027/`, `docs/sweeps/2026-12-21-after-run.md` |
 | Johan | Fergus partner training, before the Marketplace listing | issue 196 |
 | Johan | NZBN, Apple and Yellow listings | `docs/content/listings-copy-bing-nzbn-apple-yellow.md` |
 | Johan | open by hand: three Tradify help articles, and Simpro's JustDo and Lightning pages (they refuse automated reading) | the posts' source lists |
-| Ivan | PR 315 (FLOW framework) with the fixes in PR 322; PR 233 (playbook plan) | GitHub |
+| Ivan | PR 315 (FLOW framework) with the fixes in PR 322; PR 233 (playbook plan) with the privacy fix in PR 339 and a Netlify variable, `PLAN_LINK_SECRET` | GitHub |
 | Ivan | workbook email before the `/playbook-free/` ad runs | issue 193 |
-| Jordan | eight answers on Fergus and Tradify, for the page planned for January | `docs/briefs/fergus-or-tradify-automation.md` |
+| Johan | park or drop the Fergus or Tradify post: Jordan said no on 24 Dec, he hasn't used Tradify enough | `docs/backlog.md`, row 3 |
 
 ## Questions for Ivan
 Only what Johan can't decide himself; everything else Johan settles (D22, D16).
 
-1. "Trains the team" is live on four pages, against D41: `/simpro-automation/`, `/ai-for-ten-plus-admin/`, and the Fergus AI and Simpro AI posts. Take it out, or change D41?
+1. "Trains the team" is live on five pages, against D41: `/simpro-automation/`, `/ai-for-ten-plus-admin/`, `/ai-by-business-size/`, and the Fergus AI and Simpro AI posts. Take it out (PR 340 is ready), or change D41? `/ai-for-five-plus-admin/` is built around training, so it would need a rewrite.
 2. The six builder and job-software questions in `docs/briefs/builders-and-job-software-questions.md`.
 3. Which two clients that connect to Xero would act as references for the Xero partner listing (D79)?
 4. Does the 8 to 12% band on the calculator match the trade businesses Flow State works with? The clause saying so stays off until he confirms it (D81, D82).
@@ -57,6 +57,7 @@ Only what Johan can't decide himself; everything else Johan settles (D22, D16).
 - Claude is blocked in the browser tool, so its 60 checks need Johan by hand. Copilot needs a Microsoft sign-in; Bing's AI answer is used instead.
 
 ## Changes since last update
+2026-12-31 (while Johan was away): Release check for 4 January: `staging` merges into `main` without conflicts, all checks pass, and the 10 changed pages match the indexing list. Jordan declined the Fergus or Tradify post on 24 Dec ([Slack](https://flowstatelab.slack.com/archives/C0CEPPXUK8U/p1798045434707549)); this page still had it as waiting on him. PR 339 closes the privacy gap that has held PR 233 since 14 Dec. PR 340 takes the training claim out of five pages, for when Ivan answers question 1. Nothing merged, posted or sent.
 2026-12-31 (later): PRs 332 (Simpro post) and 334 (data safety post) merged on Johan's go; every score in the data post was read again on the source site. New: `npm run check:a11y` tests every page for accessibility; the 59 sitemap pages pass, and the faults it found on hand-written pages are fixed (PR 336). This file was cut to what is current; the rest is in `docs/status-archive-2026.md`.
 2026-12-31: Links and speed rechecked on the live site. 91 external links: 68 ok, 1 dead, 1 moved, 21 refuse scripts. The dead one is the DeepSeek comparison in Jordan's data post; its fix is PR 334, waiting on Jordan. Speed is within budget on the four pages measured (one run each). New: `npm run report:facts` lists how old other companies' facts are, now part of the monthly sweep (PR 333).
 2026-12-30 (later): Third-party facts reread. Fergus: scheduled automations run without asking each time (post fixed, PR 330; pages, PR 331), and its connector for Claude and ChatGPT is now on `/fergus-automation/`; its API is unchanged. Simpro updated its JustDo guide on 22 Dec (post update in PR 332, waiting on Johan or Ivan). ServiceM8: no change. Xero JAX: no change. AroFlo: JustAsk now comes with three seats and can go to five on request (PR 331). Tradify: price and plan unchanged; its three help articles, and Simpro's JustDo and Lightning product pages, refuse automated reading, so someone needs to open those by hand.
