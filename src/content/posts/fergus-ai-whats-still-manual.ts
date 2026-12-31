@@ -46,14 +46,14 @@ const post: Post = {
       q: "Where does a Flow State setup fit around Fergus?",
       a: [
         "Keep Fergus as the job record. The built-in AI is useful when the job, the price and the customer are already in there, and a person is still going to check the draft.",
-        "Flow State is the layer around that. On the [Fergus automation page](/fergus-automation/), the setup connects Fergus to the email, the phone, quoting and the other tools, puts the foundation in the owner's name, and trains the team. That is the email help, the admin that is not already a Fergus record, and the training, rather than a second copy of Fergus Assistant.",
+        "Flow State is the layer around that. On the [Fergus automation page](/fergus-automation/), the setup connects Fergus to the email, the phone, quoting and the other tools, and puts the foundation in the owner's name. That is the email help and the admin that is not already a Fergus record, rather than a second copy of Fergus Assistant.",
         "Flow State is trained and backed by a real electrical company that has been automating its own business for five years. That company is the proving ground, not a paying client. Electricians can start on [AI for tradies in NZ](/ai-for-electricians/). Any other trade can start on [AI for trades](/ai-for-trades-businesses/). How the setup changes with the size of the office is on [AI by business size](/ai-by-business-size/). A wider comparison of built-in AI and a connected setup is on [built-in AI vs connected external AI](/built-in-ai-vs-connected-ai/).",
         "The workbook and the automations PDF are free from Flow State, after a short quiz.",
       ],
     },
   ],
   inShort:
-    "Fergus Assistant works inside Fergus, on the records already there, and a person still confirms anything that matters. Fergus's own pages disagree on whether the newer Fergus AI experience is on for everyone. Flow State fits around Fergus, on the email and the other admin, and trains the team. It is backed by an electrical company that has been automating for five years.",
+    "Fergus Assistant works inside Fergus, on the records already there, and a person still confirms anything that matters. Fergus's own pages disagree on whether the newer Fergus AI experience is on for everyone. Flow State fits around Fergus, on the email and the other admin. It is backed by an electrical company that has been automating for five years.",
   faq: [
     {
       q: "Is Fergus Assistant the same thing as Fergus AI?",
@@ -73,7 +73,7 @@ const post: Post = {
     },
     {
       q: "Do I still need someone to show the team, if Fergus already has AI?",
-      a: "The software still asks a person to check every important draft, and each staff login only sees what Fergus already allows. Flow State trains the team as part of a setup around Fergus. The built-in assistant does not replace that.",
+      a: "Yes. The software still asks a person to check every important draft, and each staff login only sees what Fergus already allows. The built-in assistant does not replace someone showing the team how you want it used.",
     },
   ],
   closing:
@@ -95,7 +95,7 @@ const post: Post = {
     "Fergus AI product page https://fergus.com/fergus-ai/ read 7 December 2026: works across jobs, customers, team and numbers; enquiry to invoice; follow-up emails ready; booking, a new plan when the day changes, missing time; quotes, invoices and follow-ups prepared and the job updated once you confirm; free trial of 14 days with no card. The page does not repeat the help article's 'coming soon' line. No published date was on the page",
     "Fergus Assistant product page https://fergus.com/assistant/ read 7 December 2026: set up jobs, organise the day, prepare paperwork, build reports, draft messages, tables and charts; shows the work before anything important is created, changed or sent; voice-to-text on the web and a fuller voice conversation on Fergus Go; acts only when asked, with a confirmation step; follows existing permissions",
     "Pages checked do not describe a live read of a separate inbox, a shared drive, or Xero. That is an absence on those five pages, not a Fergus denial quoted from a terms document. A file you attach is described in the getting started guide",
-    "Flow State connects Fergus to email, the phone, quoting and the other tools, sets the foundation up in the owner's name, and trains the team; many businesses keep Fergus and add Flow State around it: src/app/fergus-automation/page.tsx, the section 'Fergus has AI now. Do I still need Flow State?'",
+    "Flow State connects Fergus to email, the phone, quoting and the other tools, and sets the foundation up in the owner's name; many businesses keep Fergus and add Flow State around it: src/app/fergus-automation/page.tsx, the section 'Fergus has AI now. Do I still need Flow State?'",
     "Flow State is trained and backed by a real electrical company that has been automating its own business for five years; that business is the proving ground, not a paying client: src/app/about/page.tsx and src/app/jordan-statham/page.tsx. Five years, not six. No client count is used in this post",
     "Workbook and automations PDF are free after a short quiz: existing line on src/app/jordan-statham/page.tsx. The quiz link is FreeQuizLink, which uses freeQuizHref. The quiz contents are not described",
     "Byline: Ivan Barnett, Founder. This post is not from a Jordan interview. Jordan's posts stay his",
