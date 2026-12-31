@@ -42,14 +42,14 @@ const post: Post = {
       q: "Where does a Flow State setup fit around Simpro AI?",
       a: [
         "Keep Simpro as the job record, and keep JustDo's approval step. The built-in assistant is for work you can hand it inside Simpro.",
-        "Flow State is the layer around that. On the [Simpro automation page](/simpro-automation/), the setup connects Simpro to email, the phone, quoting and the other tools, puts the foundation in the owner's name, and trains the team. Jordan Statham's own electrical business uses Simpro day to day. It is the proving ground, not a paying client.",
+        "Flow State is the layer around that. On the [Simpro automation page](/simpro-automation/), the setup connects Simpro to email, the phone, quoting and the other tools, and puts the foundation in the owner's name. Jordan Statham's own electrical business uses Simpro day to day. It is the proving ground, not a paying client.",
         "A comparison of what JustDo can see, and what a connected setup adds, is on [built-in AI vs connected external AI](/built-in-ai-vs-connected-ai/). Electricians who are not on Simpro can read [AI for tradies in NZ](/ai-for-electricians/). How the office setup changes with headcount is on [AI by business size](/ai-by-business-size/).",
         "The workbook and the automations PDF are free from Flow State, after a short quiz.",
       ],
     },
   ],
   inShort:
-    "For an electrical office, switch on Simpro JustDo first and leave the approval step on. JustAsk answers questions. The field tools can wait until the inbox drafts are normal. Flow State connects the rest of the office around Simpro, and trains the team.",
+    "For an electrical office, switch on Simpro JustDo first and leave the approval step on. JustAsk answers questions. The field tools can wait until the inbox drafts are normal. Flow State connects the rest of the office around Simpro.",
   faq: [
     {
       q: "What is Simpro AI, and what is Simpro JustDo?",
@@ -80,7 +80,7 @@ const post: Post = {
     "Help guide helpguide.simprogroup.com/articles/help-guide/justdo, updated 22 December 2026: JustDo is the action tool and JustAsk is the question tool, though JustDo can also retrieve information (technician start and end times, today's jobs); reschedules a sick technician's work, bulk-schedules activities, raises purchase orders, invoices completed jobs; gives guidance when a prompt can't be done; part of Simpro Lightning; early access for Lightning customers; inherits the user's permissions; asks when a field is missing; summarises steps and asks Approve or Reject. Read 7 December 2026 and again 30 December 2026. The product and Lightning pages were not reread",
     "Lightning page simprogroup.com/lightning, read 7 December 2026: FieldReady, JobReady, JobScribe and JobBrief named as available. The 'switch these on later' order is Flow State's reading of Simpro's own office-first examples, not a Simpro ranking",
     "Jordan Statham's electrical business uses Simpro day to day, and it is the proving ground, not a paying client: src/app/simpro-automation/page.tsx and src/app/jordan-statham/page.tsx. No hours, quotes or other results are added in this post",
-    "Flow State connects Simpro to email, the phone and the other tools, sets the foundation up in the owner's name, and trains the team: src/app/simpro-automation/page.tsx",
+    "Flow State connects Simpro to email, the phone and the other tools, and sets the foundation up in the owner's name: src/app/simpro-automation/page.tsx",
     "Workbook and automations PDF are free after a short quiz: src/app/jordan-statham/page.tsx. The link is FreeQuizLink via freeQuizHref",
     "Byline: Ivan Barnett, Founder. Not a Jordan interview",
   ],
