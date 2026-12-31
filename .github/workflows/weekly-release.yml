@@ -57,7 +57,7 @@ jobs:
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
           git merge --no-ff --no-edit -m "Weekly release $(date -u +%F): merge staging into main" origin/staging
 
-      # Build exactly what would ship; a broken build stops the release before main changes.
+      # Build and check exactly what would ship; a failure stops the release before main changes.
       - uses: actions/setup-node@v4
         if: steps.diff.outputs.release == 'true'
         with:
@@ -67,8 +67,11 @@ jobs:
         if: steps.diff.outputs.release == 'true'
         run: |
           npm ci
+          npm test
           npm run check:posts
           npm run build
+          npm run audit:site
+          npm run check:urls
 
       # Publish through a pull request (main is protected), merging only the staging commit built above.
       - name: Publish (merge a staging-to-main PR) and keep staging level with main
