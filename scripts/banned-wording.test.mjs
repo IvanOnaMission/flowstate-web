@@ -28,5 +28,6 @@ for (const text of [
 test("a waiting page may keep the wording, and its entry fails once the wording is gone", () => {
   const rule = [{ decision: "D41", pattern: /trains/, instead: "x", waiting: ["/a/"] }];
   assert.deepEqual(bannedWording(new Map([["/a/", "trains"]]), rule), []);
+  assert.deepEqual(bannedWording(new Map([["/a/", "trains"]]), [{ ...rule[0], waiting: [], allowed: ["/a/"] }]), []);
   assert.match(bannedWording(new Map([["/a/", "fixed"]]), rule)[0], /remove it from "waiting"/);
 });

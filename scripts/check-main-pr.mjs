@@ -10,7 +10,7 @@ export function mainPrProblem({ headRef, headRepo, repo, files }) {
   const other = files.filter((f) => !f.startsWith(".github/workflows/"));
   if (files.length && !other.length) return "";
   return `Pull requests go into staging, not main (D47). ${files.length ? `This one changes ${other.slice(0, 5).join(", ")}${other.length > 5 ? ` and ${other.length - 5} more` : ""}.` : "No changed files were listed."}
-Fix: change the base branch to staging (Edit, next to the title). For an urgent release, merge into staging, then run the Weekly release workflow by hand.`;
+Fix: change the base branch to staging (Edit, next to the title), then close and reopen the pull request so every check runs. For an urgent release, merge into staging, then run the Weekly release workflow by hand.`;
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
