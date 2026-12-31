@@ -4,7 +4,7 @@
 // Exits 1 when he has to, 0 when he doesn't, 2 when it can't tell.
 //
 // Compares, in the built site: each page's visible text, title, meta tags, alt text, labels, schema
-// and picture addresses; every piece of text inside scripts, in order (quiz answers, messages after
+// and picture addresses (stylesheets too); every piece of text inside scripts, in order (quiz answers, messages after
 // a click); text files; and pictures, PDFs and videos. Also the text in the server code that messages
 // leads. It leans towards "read it": restyling a script component counts, because its class names are
 // text too. It doesn't see link targets, layout, plain numbers in script code, or text a page hands
@@ -63,27 +63,34 @@ export function scriptText(code) {
 const walk = (root, dir = "") => !existsSync(join(root, dir)) ? [] : readdirSync(join(root, dir), { withFileTypes: true })
   .flatMap((d) => d.name === "node_modules" ? [] : d.isDirectory() ? walk(root, `${dir}${d.name}/`) : [`${dir}${d.name}`]);
 
+/** Pictures and text set in styles: url(...) except fonts and built-in shapes, and content: "...". */
+export const styleItems = (css) => [...decode(css).matchAll(/url\(\s*["']?([^"')]+)["']?\s*\)|\bcontent:\s*(?:"([^"]+)"|'([^']+)')/gi)]
+  .map((m) => (m[1] ?? m[2] ?? m[3]).trim()).filter((s) => s && !/^(?:data:|#)|\.woff2?/i.test(s));
+
 /** Everything public in one copy of the repo: a value per page or file, and the text of each script. */
 export function snapshot(repo) {
   const out = join(repo, "out");
   if (!existsSync(join(out, "sitemap.xml"))) throw new Error(`${out} has no built site; run npm run build there first`);
-  const items = new Map(), scripts = [];
+  const items = new Map(), scripts = [], styles = new Set();
   const addScript = (code) => { const text = scriptText(code); if (text.length) scripts.push(text); };
   for (const f of walk(out)) {
     const ext = extname(f), read = () => readFileSync(join(out, f), "utf8");
     if (ext === ".html") {
       const html = read();
-      items.set(f, wording(html).join("\n"));
+      const styled = [...html.matchAll(/<style\b[^>]*>([\s\S]*?)<\/style>|\sstyle="([^"]*)"/gi)].flatMap((m) => styleItems(m[1] ?? m[2]));
+      items.set(f, [...wording(html), ...styled].join("\n"));
       // Next.js repeats the page's own text in its data scripts; every other inline script counts.
       for (const m of html.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script>/gi))
         if (!/ld\+json/.test(m[1]) && !m[2].includes("__next_f")) addScript(m[2]);
     } else if (ext === ".js") addScript(read());
+    else if (ext === ".css") for (const s of styleItems(read())) styles.add(s);
     else if (ext === ".txt") { if (!NEXT_DATA.test(f)) items.set(f, read().replace(/\r/g, "")); }
-    else if (![".css", ".xml", ".woff2", ""].includes(ext))
+    else if (![".xml", ".woff2", ""].includes(ext))
       items.set(f, createHash("sha256").update(readFileSync(join(out, f))).digest("hex"));
   }
   for (const dir of SERVER) for (const f of walk(join(repo, dir)))
     if (/\.(?:m?js|ts|gs)$/.test(f) && !/\.test\./.test(f)) addScript(readFileSync(join(repo, dir, f), "utf8"));
+  items.set("pictures and text set in stylesheets", [...styles].sort().join("\n"));
   return { items, scripts };
 }
 
