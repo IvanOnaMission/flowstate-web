@@ -18,7 +18,6 @@ import {
   firstName,
   isFreeEmailDomain,
   planPath,
-  planSlug,
   planUrl,
   publicDomain,
   safeLogoUrl,
@@ -27,10 +26,12 @@ import {
   validSlug,
   visibleText,
 } from '../../public/assets/plan/model.js';
-import {lookupCompany, planResponse, publicPlan, saveCustomPlan} from './custom-plan-store.mjs';
+import * as model from '../../public/assets/plan/model.js';
+import {lookupCompany, planResponse, planSlug, publicPlan, saveCustomPlan} from './custom-plan-store.mjs';
 
 const headers = map => ({get: key => map[String(key).toLowerCase()] ?? null});
 const body = () => ({cancel() {}});
+const SECRET = 'test-secret-that-is-long-enough-to-use';
 const banned = /[$%]|Jordan|Conduction|Terry|Leck|Dry Electrical|SEO/i;
 
 function memory() {
@@ -54,19 +55,48 @@ const lead = (extra = {}) => ({
   ...extra,
 });
 
-test('the slug is a stable 12-character hash of the email', async () => {
-  const a = await planSlug(' Sam@Northwind.co.nz ');
-  const b = await planSlug('sam@northwind.co.nz');
-  assert.equal(a, b);
-  assert.match(a, /^[a-f0-9]{12}$/);
-  assert.notEqual(a, await planSlug('other@northwind.co.nz'));
+test('the slug needs the server secret, and the browser code cannot make one', () => {
+  const a = planSlug(' Sam@Northwind.co.nz ', SECRET);
+  assert.equal(a, planSlug('sam@northwind.co.nz', SECRET));
+  assert.match(a, /^[a-f0-9]{32}$/);
+  assert.notEqual(a, planSlug('other@northwind.co.nz', SECRET));
+  assert.notEqual(a, planSlug('sam@northwind.co.nz', `${SECRET}-2`));
+  assert.equal(model.planSlug, undefined);
+  for (const weak of [undefined, '', 'short']) assert.throws(() => planSlug('sam@northwind.co.nz', weak), /PLAN_LINK_SECRET/);
   assert.equal(planPath(a), `/plan/${a}/`);
   assert.equal(planUrl('demo'), 'https://flowstate.net.nz/plan/demo/');
   assert.equal(slugFromPath('/plan/demo/'), 'demo');
   assert.equal(slugFromPath('/plan/'), '');
   assert.equal(validSlug('demo'), true);
+  assert.equal(validSlug('yours'), true);
   assert.equal(validSlug(a), true);
+  assert.equal(validSlug('0123456789ab'), false);
   assert.equal(validSlug('../admin'), false);
+});
+
+test('without the secret nothing is stored and Kit gets no link', async () => {
+  const store = memory();
+  let calls = 0;
+  await assert.rejects(saveCustomPlan(lead(), {store, secret: '', fetch: async () => { calls++; throw new Error('no'); }}), /PLAN_LINK_SECRET/);
+  assert.equal(store.m.size, 0);
+  assert.equal(calls, 0);
+});
+
+test('the lookup never returns the email or the turnover, and the plan reads the same without them', async () => {
+  const store = memory();
+  const saved = await saveCustomPlan(lead({email: 'sam@gmail.com', turnover: '$10M+'}), {store, secret: SECRET});
+  const res = await planResponse(new Request(`https://flowstate.net.nz/.netlify/functions/custom-plan?slug=${saved.slug}`), {store});
+  const text = await res.text();
+  assert.equal(/gmail|10M|"email"|"turnover"/.test(text), false, text);
+  const {sample, ...rest} = JSON.parse(text);
+  assert.equal(sample, false);
+  const {calendly, ...page} = buildView(rest);
+  const {calendly: prefilled, ...full} = buildView({...rest, email: saved.email, turnover: saved.turnover});
+  assert.deepEqual(page, full);
+  assert.equal(new URL(calendly).searchParams.get('name'), 'Sam Ngata');
+  // The page address for the thank-you screen is on the phone only, never on the server.
+  const yours = await planResponse(new Request('https://flowstate.net.nz/.netlify/functions/custom-plan?slug=yours'), {store});
+  assert.equal(yours.status, 404);
 });
 
 test('free inboxes are skipped and only public hostnames are requested', () => {
@@ -213,6 +243,7 @@ test('a finished quiz stores the plan and a free inbox stores no logo', async ()
   const fetches = [];
   const saved = await saveCustomPlan(lead(), {
     store,
+    secret: SECRET,
     fetch: async url => {
       fetches.push(String(url));
       if (String(url) === 'https://northwind.co.nz/') {
@@ -228,13 +259,12 @@ test('a finished quiz stores the plan and a free inbox stores no logo', async ()
   const res = await planResponse(new Request(`https://flowstate.net.nz/.netlify/functions/custom-plan?slug=${saved.slug}`), {store});
   assert.equal(res.status, 200);
   const json = await res.json();
-  assert.equal(json.email, 'sam@northwind.co.nz');
   assert.equal(json.name, 'Sam Ngata');
   assert.equal(publicPlan(json).timeSink, 'Quoting');
 
   const gmail = memory();
   const gmailFetches = [];
-  const free = await saveCustomPlan(lead({email: 'sam@gmail.com'}), {store: gmail, fetch: async () => { gmailFetches.push('x'); return {ok: false, status: 500, headers: headers({}), body: body()}; }});
+  const free = await saveCustomPlan(lead({email: 'sam@gmail.com'}), {store: gmail, secret: SECRET, fetch: async () => { gmailFetches.push('x'); return {ok: false, status: 500, headers: headers({}), body: body()}; }});
   assert.equal(free.logoUrl, '');
   assert.equal(free.company, '');
   assert.equal(gmailFetches.length, 0);
@@ -246,7 +276,7 @@ test('the demo endpoint needs no stored lead, and Kit gets the plan URL', async 
   assert.equal(demo.status, 200);
   const demoJson = await demo.json();
   assert.equal(demoJson.sample, true);
-  assert.equal(demoJson.email, '');
+  assert.equal('email' in demoJson, false);
   assert.equal((await planResponse(new Request('https://flowstate.net.nz/.netlify/functions/custom-plan?slug=nope'))).status, 404);
 
   const previous = process.env.KIT_API_KEY;
@@ -256,6 +286,7 @@ test('the demo endpoint needs no stored lead, and Kit gets the plan URL', async 
     const store = memory();
     await saveCustomPlan(lead({email: 'sam@gmail.com'}), {
       store,
+      secret: SECRET,
       fetch: async (url, options) => {
         calls.push({url: String(url), body: JSON.parse(options.body)});
         if (calls.length === 1) return {ok: false, status: 422, text: async () => '{"errors":["Custom field custom_plan_url does not exist"]}', headers: headers({})};
@@ -271,6 +302,6 @@ test('the demo endpoint needs no stored lead, and Kit gets the plan URL', async 
   assert.match(calls[0].url, /\/subscribers$/);
   assert.match(calls[1].url, /\/custom_fields$/);
   assert.equal(calls[1].body.label, 'Custom plan URL');
-  assert.match(calls[2].body.fields.custom_plan_url, /^https:\/\/flowstate\.net\.nz\/plan\/[a-f0-9]{12}\/$/);
+  assert.match(calls[2].body.fields.custom_plan_url, /^https:\/\/flowstate\.net\.nz\/plan\/[a-f0-9]{32}\/$/);
   assert.equal(calls[2].body.email_address, 'sam@gmail.com');
 });

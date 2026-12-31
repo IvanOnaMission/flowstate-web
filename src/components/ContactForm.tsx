@@ -46,7 +46,7 @@ export default function ContactForm() {
           >
             Your name
           </label>
-          <input id="name" name="name" type="text" required className={field} />
+          <input id="name" name="name" type="text" autoComplete="name" required className={field} />
         </div>
         <div>
           <label

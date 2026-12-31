@@ -8,7 +8,14 @@ const nextConfig: NextConfig = {
   // Existing URLs are /about/, /services/, /contact/ — keep the slash so
   // nothing 404s and no redirects are needed.
   trailingSlash: true,
-  images: { unoptimized: true },
+  // Photos come as ready-made smaller copies (scripts/build-images.mjs); there
+  // is no image server. These widths match the copies.
+  images: {
+    loader: "custom",
+    loaderFile: "./src/lib/image-loader.ts",
+    deviceSizes: [320, 480, 640, 828, 1080, 1600],
+    imageSizes: [160],
+  },
 };
 
 export default nextConfig;

@@ -99,6 +99,7 @@ export default function SizePage({
             <Link className={link} href="/ai-by-business-size/">All sizes →</Link>
             <Link className={link} href="/ai-automation-cost/">AI automation cost →</Link>
             <Link className={link} href="/services/">Services →</Link>
+            <Link className={link} href="/business-value-calculator/">What is your business worth without you? →</Link>
           </p>
           <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-3">
             <FreeQuizLink />

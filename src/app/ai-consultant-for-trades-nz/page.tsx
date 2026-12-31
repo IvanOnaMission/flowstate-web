@@ -30,7 +30,7 @@ const faqs = [
   },
   {
     q: "Why someone who has been on the tools?",
-    a: "Ivan Barnett, founder of Flow State, spent four years in the trades, most recently as an electrical apprentice. Jordan Statham, who looks after strategy, has been automating his own electrical business for five years.",
+    a: "Ivan Barnett, co-founder of Flow State, spent four years in the trades, most recently as an electrical apprentice. Jordan Statham, the other co-founder, looks after strategy and has been automating his own electrical business for five years.",
   },
 ] as const;
 
@@ -73,13 +73,18 @@ export default function Page() {
 
           <h2 className="h-sec mb-3 mt-14 max-w-[22ch] border-t border-hair pt-9 text-ink">How does getting started work?</h2>
           <p className="mt-5 max-w-measure text-[1.0625rem] leading-relaxed text-mute">{faqs[2].a} The scope and rate are agreed before any build starts.</p>
-          <p className="mt-5"><Link className="inline-flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href="/services/#business-essentials">Business Essentials →</Link></p>
+          <p className="mt-5 flex flex-wrap gap-x-6 gap-y-3">
+            <Link className="inline-flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href="/services/#business-essentials">Business Essentials →</Link>
+            <Link className="inline-flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href="/blog/key-person-risk-in-ai-automations/">If the person who built your automations leaves →</Link>
+          </p>
 
           <h2 className="h-sec mb-3 mt-14 max-w-[16ch] border-t border-hair pt-9 text-ink">Who is it for?</h2>
           <p className="mt-5 max-w-measure text-[1.0625rem] leading-relaxed text-mute">{faqs[3].a} Outcomes already on the site include over 10 hours a week back for Terry, a full view of jobs for Dry Electrical, and daily quoting use at Leck Electricals.</p>
           <p className="mt-5 flex flex-wrap gap-x-6 gap-y-3">
             <Link className="inline-flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href="/case-studies/">Case studies →</Link>
             <Link className="inline-flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href="/ai-for-electricians/">AI for NZ electricians →</Link>
+            <Link className="inline-flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href="/ai-for-a-growing-office/">AI for a growing office →</Link>
+            <Link className="inline-flex min-h-11 items-center font-semibold text-atlantic underline underline-offset-4" href="/ai-for-five-plus-admin/">AI for five or more admin staff →</Link>
           </p>
 
           <h2 className="h-sec mb-3 mt-14 max-w-[24ch] border-t border-hair pt-9 text-ink">Why someone who has been on the tools?</h2>

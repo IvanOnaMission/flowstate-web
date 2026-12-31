@@ -6,7 +6,7 @@ Flow State (flowstate.net.nz) builds AI helpers around the software a trade busi
 
 The trading name is Flow State, two words. It is not related to other businesses with a similar name.
 
-Last updated: 2026-12-14
+Last updated: 2026-12-22
 
 ## Answers
 
@@ -39,6 +39,8 @@ Last updated: 2026-12-14
 ## Blog
 
 - [Blog: posts from people in the trades on AI for NZ trade businesses](https://flowstate.net.nz/blog/)
+- [Getting your trade team on top of AI](https://flowstate.net.nz/blog/getting-your-trade-team-on-top-of-ai/): Ivan Barnett on moving a trade team from using AI as a chatbot to wiring it into quoting, scheduling and chasing unpaid invoices
+- [How to build a safety records database your team can search](https://flowstate.net.nz/blog/safety-records-database-your-team-can-search/): Ivan Barnett on keeping toolbox talks, quotes and site notes in a shared team AI workspace the team can search
 - [An AI answering service for tradies and electricians](https://flowstate.net.nz/ai-receptionist-for-tradies/): Jordan Statham on running one in his own electrical business. The old blog URL redirects here
 - [What happens when an AI receptionist gets a call wrong?](https://flowstate.net.nz/blog/ai-receptionist-when-it-gets-it-wrong/): Jordan Statham on the mistakes from his own electrical business, and why Flow State keeps a person checking every quote and booking
 - [Fergus AI: what it does and what a trades office still does](https://flowstate.net.nz/blog/fergus-ai-whats-still-manual/): Fergus's own pages, last checked 7 December 2026
@@ -54,7 +56,7 @@ Last updated: 2026-12-14
 - [What does AI really cost a month to run in a small business?](https://flowstate.net.nz/blog/what-ai-really-costs-a-month/): Jordan Statham on his own AI running costs, and how Flow State keeps them down for clients
 - [How does a trade business run its office with AI?](https://flowstate.net.nz/blog/ai-running-a-trade-business-office/): Jordan Statham on running his electrical business's office on AI and automation, what each kind of system does, where it hurts, and where Flow State starts
 - [Built-in or connected? What trades get from Simpro Lightning](https://flowstate.net.nz/blog/simpro-lightning-built-in-or-connected/): Jordan Statham compares Simpro Lightning's built-in AI with a connected AI setup: what each can see, what each costs, and where each fits
-- [Is it safe to put a customer's details into ChatGPT?](https://flowstate.net.nz/blog/chatgpt-privacy-act-nz-tradies/): Ivan Barnett on what the NZ Privacy Commissioner expects and which ChatGPT, Claude and Copilot settings to check, read 14 December 2026
+- [How do I keep my data and my company safe while using AI?](https://flowstate.net.nz/blog/keep-your-data-safe-while-using-ai/): Jordan Statham on what to do about hacking and data loss, and when a local setup from Flow State fits
 
 ## Guides
 
@@ -76,4 +78,5 @@ Last updated: 2026-12-14
 - [Case studies](https://flowstate.net.nz/case-studies/)
 - [How it works](https://flowstate.net.nz/services/)
 - [How getting started works](https://flowstate.net.nz/workflow-diagnostic/)
+- [The 2-Day AI Makeover for NZ electrical businesses](https://flowstate.net.nz/ai-makeover/)
 - [Contact](https://flowstate.net.nz/contact/)

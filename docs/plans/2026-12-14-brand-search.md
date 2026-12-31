@@ -2,7 +2,7 @@
 title: Brand search, Flow State first for its own name
 purpose: Goal, targets, levers and a reading table for brand queries ("flowstate", "flow state", "flowstate nz", "flowstate ai"), so each sweep adds one row and we can see whether the work moves them
 read_when: the monthly sweep, a new Search Console or Bing export, work on the site name, Google profile or listings
-updated: 2026-12-14
+updated: 2026-12-15
 audience: [Johan, agents]
 status: active
 stability: changing
@@ -32,7 +32,7 @@ Goal (Johan, 2026-12-14): flowstate.net.nz is the first result when people searc
 | 4 | Google profile: name Flow State (done 26 Nov); description still had "Flowstate" twice at last check | Johan, signed in. Copy in `docs/content/profile-copy-google-linkedin.md` |
 | 5 | Listings with the same name and a link: Bing Places, NZBN trading name, Apple Business Connect, Yellow NZ | drafts in `docs/content/listings-copy-bing-nzbn-apple-yellow.md`; each needs Johan's sign-in |
 | 6 | Directory profiles: GoodFirms (in review), Clutch, Fergus marketplace, Simpro partners | `docs/listings/`; add each live URL to `sameAs` |
-| 7 | Home page title starting with the brand | proposed, not decided: trades a little non-brand weight for brand weight. See the open PR if there is one |
+| 7 | Home page title starting with the brand: "Flow State \| AI consultant for NZ electricians and trades" | merged to staging (PR 259, Johan 2026-12-15), live after the 21 Dec release. The home page gets almost no non-brand queries, so the cost is small |
 
 ## Readings
 

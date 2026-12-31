@@ -9,6 +9,7 @@ Flow State (flowstate.net.nz) builds AI automation for NZ trade businesses. Joha
 | `AGENTS.md` | This index and the rules | every session | stable | propose |
 | `docs/decisions.md` | Settled, proposed and open decisions | before any public change, pricing, naming or targeting work | changing | propose |
 | `docs/status.md` | Phase, focus, blockers, recent changes | starting a session, planning the week | changing | direct |
+| `docs/status-archive-2026.md` | Older status entries, to 22 December 2026, word for word | looking up when something happened, or a line another doc says is in `docs/status.md` | stable | propose (archived, not updated) |
 | `docs/brief.md` | Problem, goal, people, requirements | scoping new work | stable | propose |
 | `docs/mvp-plan.md` | Scope, timeline, success threshold of the first cycle (to the 21 Dec run) | planning, estimating | stable | propose |
 | `docs/plan-jordan-gaps.md` | What from Jordan's SEO plan is done, what Johan can do now, and what waits on someone else | planning site or visibility work against Jordan's plan | changing | direct |
@@ -24,6 +25,7 @@ Flow State (flowstate.net.nz) builds AI automation for NZ trade businesses. Joha
 | `docs/interviews/` | Ivan's answers word for word, recorded by `/seo-interview` | drafting from a brief, checking where a claim came from | stable | propose (new answer files are created by `/seo-interview`; recorded answers are never edited, corrections are added as dated lines) |
 | `docs/sops/blog-posts.md` | SOP for blog posts: Jordan's questions and answers to a live, indexed guide, with gates, cadence, photos and bylines | Jordan sends answers or copy, drafting or publishing a post, planning the publishing week | changing | direct |
 | `docs/sops/linkedin-posts.md` | SOP for LinkedIn post days: Johan's comment, the link comment, the Slack ask to Ivan and Jordan, the 6-hour check, and the comment rules | a LinkedIn post is scheduled or live, editing the LinkedIn scheduled tasks, writing a comment for the page's posts | changing | direct |
+| `docs/sops/search-console-report.md` | How to run the Search Console report from two exports, and the steps to set up API access (not done) | reading Search Console numbers, checking which pages are indexed | changing | direct |
 | `docs/plans/` | Dated plans for a sprint or multi-step change (outcome noted in the header when done), and proposed context-update records | planning or resuming a multi-step change | changing | direct |
 | `docs/research/` | Dated research, such as the third-party source map; a study's own raw data sits in `docs/research/data/` | outreach, listings, planning pages | changing | direct |
 | `docs/sweeps/` | Dated monthly checks (index check, visibility sweep) | the monthly sweep, indexing questions | changing | direct |

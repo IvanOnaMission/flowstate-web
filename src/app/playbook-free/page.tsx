@@ -4,9 +4,9 @@ import PlaybookFunnel from "./PlaybookFunnel";
 import { ANSWERS_FORM, FORM_NAME, PATH, VIDEO_POSTER } from "./playbook";
 import { answerFields, contactFields } from "./questions";
 
-const title = "Free playbook for trades businesses | Flow State";
+const title = "Free eight-step AI playbook for electricians | Flow State";
 const description =
-  "The Building Your Best Employee Playbook: a free workbook on setting up AI to take repeat admin off a New Zealand trades business, with a short video walkthrough.";
+  "A free eight-step AI playbook for electrical business owners, from setting up the foundation to building real automations, with a video at each stage.";
 
 export const metadata: Metadata = {
   title: { absolute: title },

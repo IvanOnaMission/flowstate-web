@@ -167,4 +167,4 @@ Done when: both files are merged, the dry run passes, and the first real intervi
 - **Too little data.** Search Console data is thin on a site this new, so most Demand scores will be 2 to 3. Ties go to measured evidence and customer-sourced questions.
 - **The proxy can mislead.** Search results aren't what the engines read. Pass B on 21 Dec is the check, so don't spend money on targets before then unless the target is clearly cheap.
 - **Re-running the baseline too early.** Running the 12 questions early can taint the 21 Dec comparison. Pass A uses search only.
-- **The D17 threshold** (30 of 360) is likely out of reach (D32 is open). This plan doesn't change it.
+- **The D17 threshold** (30 of 360) is likely out of reach (D32, settled 2026-12-18, keeps it and adds two readings beside it). This plan doesn't change it.

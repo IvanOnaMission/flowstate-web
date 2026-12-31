@@ -13,6 +13,7 @@ const post: Post = {
   card: "What Fergus's own pages say Fergus AI and Fergus Assistant do, what a trades office still checks by hand, and where a setup around Fergus fits.",
   author: "ivan",
   published: "2026-12-07",
+  updated: "2027-01-04",
   quiz: true,
   intro:
     "Last checked: 7 December 2026. This is a plain read for New Zealand electrical and trades businesses that already run on Fergus. The product facts come from Fergus's own pages, linked below. It is an independent view, not a Fergus brochure.",
@@ -28,6 +29,7 @@ const post: Post = {
         "Fergus AI is the newer name. [The Fergus AI page](https://fergus.com/fergus-ai/), read on 7 December 2026, says it works across jobs, customers, the team and the numbers, from the enquiry through to the invoice. It describes pulling an enquiry into a quote, getting follow-up emails ready, booking work, proposing a new plan when the day changes, catching missing time, and preparing quotes, invoices and customer follow-ups for you to confirm. The same page offers a free trial of 14 days, with no card needed.",
         "The help article [What is AI at Fergus?](https://help.fergus.com/en/articles/16935791-what-is-ai-at-fergus), written on 13 September 2026, still calls Fergus AI a beta and says it is coming soon. That article lists the same sort of jobs: see work that needs attention, prepare emails and notes, prepare quotes and invoices, and look at reports. If you are deciding this week, open both pages. They do not agree on whether Fergus AI is already on for everyone.",
         "[The Assistant product page](https://fergus.com/assistant/) matches the help centre more closely. It says Assistant can set up jobs, sort the day, prepare paperwork, draft customer messages, and build a table or a chart from Fergus data. It shows the work before anything important is created, changed, or sent.",
+        "Assistant can also run a job on a schedule. [Fergus's automations guide](https://help.fergus.com/en/articles/18484955-automations-in-fergus-assistant), read on 30 December 2026, says you describe the job, check the card it shows you, and approve it once. After that it runs with your permissions and does not ask for confirmation each time. Fergus says nothing is sent to a customer unless you say so.",
       ],
     },
     {
@@ -59,7 +61,7 @@ const post: Post = {
     },
     {
       q: "Will Fergus AI send a quote or an invoice by itself?",
-      a: "Fergus says no. Assistant only acts when you ask, and it shows a confirmation step before it creates, changes or sends anything. The help centre says you still check customer details, dates, prices, quotes, invoices and messages before you approve them.",
+      a: "Not unless you tell it to. For a one-off request, Fergus says Assistant shows a confirmation step before it creates, changes or sends anything. A scheduled automation is different: you approve it once, then it runs without asking each time. Fergus says nothing is sent to a customer unless you say so. The help centre says you still check customer details, dates, prices, quotes, invoices and messages before you approve them.",
     },
     {
       q: "Does Fergus Assistant cost extra?",
@@ -80,6 +82,7 @@ const post: Post = {
     { label: "Fergus Assistant FAQs (help centre, 8 October 2026)", href: "https://help.fergus.com/en/articles/16915626-fergus-assistant-faqs" },
     { label: "Getting started with Fergus Assistant (help centre, 13 September 2026)", href: "https://help.fergus.com/en/articles/16878798-getting-started-with-fergus-assistant" },
     { label: "What is AI at Fergus? (help centre, 13 September 2026)", href: "https://help.fergus.com/en/articles/16935791-what-is-ai-at-fergus" },
+    { label: "Automations in Fergus Assistant (help centre), read 30 December 2026", href: "https://help.fergus.com/en/articles/18484955-automations-in-fergus-assistant" },
     { label: "Fergus AI product page, read 7 December 2026", href: "https://fergus.com/fergus-ai/" },
     { label: "Fergus Assistant product page, read 7 December 2026", href: "https://fergus.com/assistant/" },
   ],
@@ -88,6 +91,7 @@ const post: Post = {
     "Included in the current monthly subscription at no extra cost for now, with notice before any new price: same FAQ, question 'How much does Fergus Assistant cost?'",
     "Getting started guide (Alyssa Smith, 13 September 2026, help.fergus.com/en/articles/16878798-getting-started-with-fergus-assistant), read 7 December 2026: ask in plain language; it asks for more detail when something is missing or more than one record matches; jobs, quotes from a description or an attached supplier file, finding old jobs, who is free, invoices and the email with them, recording payments after confirmation, unbilled and unassigned work, missing time, charts of numbers already in Fergus, photos and files on the job, voice on Go; checklist before confirming (customer, site, job, dates, addresses, assigned people, lines, quantities, prices, tax, totals, margins, messages, attachments, numbers against source records); if an action is not supported yet, do it in Fergus yourself. Example prompts on that page were not copied, so no sample prices or margins are repeated here",
     "What is AI at Fergus? (Max, 13 September 2026, help.fergus.com/en/articles/16935791-what-is-ai-at-fergus): Assistant list (find jobs and sites, schedules and timesheets, everyday admin, quotes and invoices, reports); Fergus AI described as 'Coming soon' and 'currently in beta', with a support path to join; AI helps with admin and does not replace judgement; check details before approving or sending. Read 7 December 2026",
+    "Automations in Fergus Assistant (Alyssa Smith, help.fergus.com/en/articles/18484955-automations-in-fergus-assistant, no exact date shown), read 30 December 2026: a job handed over once and run on a schedule only; a New automation card to check and approve; runs with the user's current permissions and won't ask for confirmation each time; nothing is sent to a customer unless you say so",
     "Fergus AI product page https://fergus.com/fergus-ai/ read 7 December 2026: works across jobs, customers, team and numbers; enquiry to invoice; follow-up emails ready; booking, a new plan when the day changes, missing time; quotes, invoices and follow-ups prepared and the job updated once you confirm; free trial of 14 days with no card. The page does not repeat the help article's 'coming soon' line. No published date was on the page",
     "Fergus Assistant product page https://fergus.com/assistant/ read 7 December 2026: set up jobs, organise the day, prepare paperwork, build reports, draft messages, tables and charts; shows the work before anything important is created, changed or sent; voice-to-text on the web and a fuller voice conversation on Fergus Go; acts only when asked, with a confirmation step; follows existing permissions",
     "Pages checked do not describe a live read of a separate inbox, a shared drive, or Xero. That is an absence on those five pages, not a Fergus denial quoted from a terms document. A file you attach is described in the getting started guide",

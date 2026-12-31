@@ -16,7 +16,7 @@
 export type Block = string | { list: readonly string[] } | { h3: string };
 
 export type Post = {
-  /** URL slug: 3 to 7 words, lowercase, hyphenated, no year, no "best". */
+  /** URL slug: 3 to 8 words, lowercase, hyphenated, no year, no "best". */
   slug: string;
   /** Public path when the post does not live at /blog/<slug>/. The blog path then redirects here. */
   path?: string;
@@ -64,8 +64,8 @@ export type Post = {
 
 /**
  * Real people only (playbook 5.4: no invented author or persona byline). Add a person only with their yes.
- * `title` is the job title alone; the byline adds " at Flow State". Jordan's name, title and bio are the
- * ones he wrote in his first post (2026-11-27), approved by Ivan (D46).
+ * `title` is the job title alone; the byline adds " of Flow State". Both are "Co-founder" (D84). Jordan's bio is the
+ * one he wrote for his first post (2026-11-27), approved by Ivan (D46), with the title updated.
  */
 export type Author = {
   name: string;
@@ -76,12 +76,12 @@ export type Author = {
   photo?: { src: string; alt: string; width: number; height: number };
 };
 export const authors = {
-  ivan: { name: "Ivan Barnett", title: "Founder", url: "/about/" },
+  ivan: { name: "Ivan Barnett", title: "Co-founder", url: "/about/" },
   jordan: {
     name: "Jordan Statham",
-    title: "Partner, Business Strategy",
+    title: "Co-founder",
     url: "/jordan-statham/",
-    bio: "Jordan Statham is Partner, Business Strategy at Flow State. He is a registered electrician and electrical inspector who runs an Auckland electrical contracting business, and he built its office automations himself.",
+    bio: "Jordan Statham is a co-founder of Flow State. He is a registered electrician and electrical inspector who runs an Auckland electrical contracting business, and he built its office automations himself.",
     photo: { src: "/assets/team/jordan.jpg", alt: "Jordan Statham", width: 900, height: 1200 },
   },
 } as const satisfies Record<string, Author>;
@@ -125,7 +125,7 @@ export function postProblems(p: Post): string[] {
   };
   const slugWords = p.slug.split("-").length;
   if (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(p.slug)) e.push(`slug "${p.slug}" must be lowercase words joined by hyphens`);
-  if (slugWords < 3 || slugWords > 7) e.push(`slug has ${slugWords} words; needs 3 to 7`);
+  if (slugWords < 3 || slugWords > 8) e.push(`slug has ${slugWords} words; needs 3 to 8`);
   if (/\b(19|20)\d\d\b/.test(p.slug) || /\bbest\b/.test(p.slug)) e.push("slug must not contain a year or \"best\"");
   len("H1", p.h1, 10, 60);
   len("meta title", p.metaTitle, 50, 60);
