@@ -34,7 +34,7 @@ export default function Page() {
       does={[
         "Flow State maps where a job changes hands, and where someone is still retyping.",
         "It puts the team on one job system in the cloud, then builds the drafts inside that system. Email assistants help, and they only help if every admin person is looking at the same job.",
-        "It trains each person on the part they actually do, so adopting it is the job, not an extra meeting.",
+        "It fits each draft to the part each person actually does, so using it is the job, not an extra task.",
         "The build is more custom than a one-man band. One-off automations are still available for a single painful step. The scope and rate are agreed first.",
       ]}
       first={[

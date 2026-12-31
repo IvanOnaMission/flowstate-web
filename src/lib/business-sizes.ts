@@ -22,7 +22,7 @@ export const businessSizes = [
     href: "/ai-for-five-plus-admin/",
     name: "5 or more admin staff",
     staff: "5 or more",
-    line: "Training and one shared system matter more than a new login.",
+    line: "One shared system and one set of steps matter more than a new login.",
   },
   {
     href: "/ai-for-ten-plus-admin/",

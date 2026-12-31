@@ -18,7 +18,7 @@ const post: Post = {
   intro:
     "Last checked: 7 December 2026. This is a plain read for New Zealand electrical and trades businesses that already run on Fergus. The product facts come from Fergus's own pages, linked below. It is an independent view, not a Fergus brochure.",
   directAnswer:
-    "Fergus Assistant is the AI inside Fergus. It prepares quotes, invoices and schedule changes from records already in the account, and a person still checks them before anything is sent. Flow State covers the email, the other admin, and team training around Fergus. The product facts come from Fergus's own pages.",
+    "Fergus Assistant is the AI inside Fergus. It prepares quotes, invoices and schedule changes from records already in the account, and a person still checks them before anything is sent. Flow State covers the email and the other admin around Fergus. The product facts come from Fergus's own pages.",
   sections: [
     {
       q: "What does Fergus AI actually do?",

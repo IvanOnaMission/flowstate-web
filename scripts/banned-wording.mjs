@@ -10,10 +10,8 @@
 export const BANNED = [
   {
     decision: "D41",
-    pattern: /\btrains (?:the|your|their) (?:team|staff|people|crew)\b|\btrains (?:people|staff)\b/i,
+    pattern: /\btrains (?:the|your|their) (?:team|staff|people|crew)\b|\btrains (?:people|staff|them|each person)\b|\bteam training around\b|\btraining is short\b/i,
     instead: "training isn't part of the standard offer; leave it out",
-    // Question 1 for Ivan in docs/status.md.
-    waiting: ["/ai-for-five-plus-admin/", "/ai-for-ten-plus-admin/"],
   },
   { decision: "D39", pattern: /\b(?:we|Flow State) hosts? (?:it|them|this|your|the)\b/i, instead: "it runs on the client's own accounts" },
   { decision: "D40", pattern: /\bSingapore\b/i, instead: "name no default hosting region" },

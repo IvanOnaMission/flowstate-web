@@ -58,7 +58,7 @@ export default function Page() {
             A one-man band and a 10 person office do not have the same admin problem. Flow State finds where AI helps at the size you are now and builds that.
           </p>
           <p className="mt-5 max-w-measure text-[1.0625rem] leading-relaxed text-mute">
-            The early stage is a simple business, so a lot of the admin can be automated: quotes, invoices, emails, follow-ups and job booking. As the business and the admin staff grow, the problems get bigger, more complex, and more particular to that company. Once there is more than one admin person, everyone needs the same software, hosted so each person can open the same data. At 5 or more admin staff, training and onboarding become the work. At 10 or more, the whole team has to be on board, or the tools sit unused.
+            The early stage is a simple business, so a lot of the admin can be automated: quotes, invoices, emails, follow-ups and job booking. As the business and the admin staff grow, the problems get bigger, more complex, and more particular to that company. Once there is more than one admin person, everyone needs the same software, hosted so each person can open the same data. At 5 or more admin staff, getting every desk onto the same steps becomes the work. At 10 or more, the whole team has to be on board, or the tools sit unused.
           </p>
           <SizePath current={path} />
           <ul className="mt-6 grid gap-3">

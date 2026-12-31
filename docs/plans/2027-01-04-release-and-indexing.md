@@ -24,7 +24,7 @@ Resubmit `sitemap.xml` first. Then URL Inspection, Request indexing, for each pa
 
 | day | pages | done |
 |---|---|---|
-| 1, changed on 4 January | `/fergus-automation/`, `/built-in-ai-vs-connected-ai/`, `/simpro-automation/`, `/ai-for-electricians/`, `/ai-for-trades-businesses/`, `/ai-consultant-for-trades-nz/`, `/blog/fergus-ai-whats-still-manual/`, `/blog/simpro-ai-what-to-switch-on/`, `/blog/keep-your-data-safe-while-using-ai/`, `/guides/best-ai-tools-for-nz-electricians/` | |
+| 1, changed on 4 January | `/fergus-automation/`, `/built-in-ai-vs-connected-ai/`, `/simpro-automation/`, `/ai-for-electricians/`, `/ai-for-trades-businesses/`, `/ai-consultant-for-trades-nz/`, `/blog/fergus-ai-whats-still-manual/`, `/blog/simpro-ai-what-to-switch-on/`, `/blog/keep-your-data-safe-while-using-ai/`, `/guides/best-ai-tools-for-nz-electricians/`, `/ai-by-business-size/`, `/ai-for-ten-plus-admin/`; and once PR 344 is merged, `/ai-for-five-plus-admin/`, `/ai-for-a-growing-office/`, `/ai-for-sole-traders/` | |
 | 2, changed on 28 December | `/`, `/ai-automation-auckland/`, `/ai-receptionist-for-tradies/`, `/guides/ai-for-builders-nz/`, `/guides/job-software-or-custom-ai/`, `/quote-and-lead-follow-up/`, `/guides/ai-quoting-for-electricians/`, `/questions/`, `/services/`, `/about/` | |
 | 3, changed on 28 December | `/ai-for-tradies-nz/`, `/ai-quoting-for-electricians/`, `/jordan-statham/`, `/blog/what-ai-really-costs-a-month/`, `/blog/learn-ai-with-no-coding-background/`, and Ivan's two 22 December posts if URL Inspection shows them as not indexed | |
 
