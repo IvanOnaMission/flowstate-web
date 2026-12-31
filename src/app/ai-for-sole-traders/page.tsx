@@ -34,7 +34,7 @@ export default function Page() {
       does={[
         "Flow State looks at the week and picks the admin that costs the most time. For a one-man band that is often the inbox and the quote.",
         "It builds the drafts around the job software and the email you already use. An email assistant is a strong first step: it drafts, and you still send.",
-        "Training is short, because there is one person to show. The new way of working has to be easier than the old one, or it will not get used at the end of the day.",
+        "The setup is simpler, because only one person has to use it. The new way of working has to be easier than the old one, or it will not get used at the end of the day.",
         "One-off automations are available. The scope and rate are agreed before that work starts. A retainer after the starting build is optional.",
       ]}
       first={[
