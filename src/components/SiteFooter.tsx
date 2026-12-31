@@ -41,7 +41,7 @@ export default function SiteFooter() {
             across New Zealand.
           </p>
           <p className="mt-3 max-w-[36ch] text-small leading-relaxed text-mute">
-            Flow State is an Auckland-based AI consultancy helping New Zealand trades businesses, founded by Ivan Barnett.
+            Flow State is an Auckland-based AI consultancy helping New Zealand trades businesses, founded by Ivan Barnett and Jordan Statham.
           </p>
         </div>
 
@@ -90,10 +90,13 @@ export default function SiteFooter() {
         </div>
       </div>
 
-      <div className="shell border-t border-hair py-6">
+      <div className="shell flex flex-wrap items-center justify-between gap-x-8 border-t border-hair py-4">
         <p className="text-small text-mute">
           &copy; {new Date().getFullYear()} {site.name}. Built in {site.city}.
         </p>
+        <Link href="/privacy/" className={`${footerLink} text-small`}>
+          Privacy
+        </Link>
       </div>
     </footer>
   );

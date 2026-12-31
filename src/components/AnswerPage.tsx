@@ -60,7 +60,7 @@ export default function AnswerPage({ title, description, path, sections, publish
           : {
               datePublished: published,
               dateModified: pageDates[path]?.modified ?? published,
-              author: { "@type": "Person", "@id": `${site.url}/about/#ivan`, name: "Ivan Barnett", jobTitle: "Founder of Flow State", url: `${site.url}/about/` },
+              author: { "@type": "Person", "@id": `${site.url}/about/#ivan`, name: "Ivan Barnett", jobTitle: "Co-founder of Flow State", url: `${site.url}/about/` },
               publisher: { "@id": `${site.url}/#organization` },
             }),
         mainEntityOfPage: `${site.url}${path}`,

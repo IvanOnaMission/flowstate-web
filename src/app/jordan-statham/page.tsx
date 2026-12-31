@@ -15,11 +15,11 @@ const description = "Over 35 hours a week of admin back in Jordan Statham's elec
 const faqs = [
   {
     q: "Who is Jordan Statham?",
-    a: "Jordan Statham is Partner, Business Strategy at Flow State. He is a registered electrician and electrical inspector, and he runs Conduction Company, an Auckland electrical business. He has been automating that business for about 5 years.",
+    a: "Jordan Statham is a co-founder of Flow State. He is a registered electrician and electrical inspector, and he runs Conduction Company, an Auckland electrical business. He has been automating that business for about 5 years.",
   },
   {
     q: "Is Conduction Company a Flow State client?",
-    a: "No. Conduction Company is Jordan's own electrical business. Flow State partnered with him to turn that trade experience into skills, automations and a roadmap of where AI fits in electrical companies. New AI tools get tested on his business first, not inside client businesses.",
+    a: "No. Conduction Company is Jordan's own electrical business. Flow State turns that trade experience into skills, automations and a roadmap of where AI fits in electrical companies. New AI tools get tested on his business first, not inside client businesses.",
   },
   {
     q: "What changed in Jordan's business?",
@@ -47,7 +47,7 @@ export default function Page() {
         "@type": "Person",
         "@id": `${site.url}${path}#person`,
         name: "Jordan Statham",
-        jobTitle: "Partner, Business Strategy",
+        jobTitle: "Co-founder of Flow State",
         url: `${site.url}${path}`,
         image: `${site.url}/assets/team/jordan.jpg`,
         description,
@@ -77,13 +77,13 @@ export default function Page() {
             ))}
           </ul>
           <p className="mt-6 max-w-measure text-[1.0625rem] leading-relaxed text-mute">
-            Jordan Statham is Partner, Business Strategy at Flow State. He runs Conduction Company, his own Auckland electrical business, and has been automating it for about 5 years. It is the proving ground, not a paying client.
+            Jordan Statham is a co-founder of Flow State. He runs Conduction Company, his own Auckland electrical business, and has been automating it for about 5 years. It is the proving ground, not a paying client.
           </p>
           <div className="mt-8 grid items-start gap-8 sm:grid-cols-[16rem_1fr]">
-            <Image src="/assets/team/jordan.jpg" alt="Jordan Statham, Partner, Business Strategy at Flow State" width={900} height={1200} sizes="(max-width: 639px) 100vw, 16rem" className="h-auto w-full max-w-[16rem] rounded-2xl" />
+            <Image src="/assets/team/jordan.jpg" alt="Jordan Statham, co-founder of Flow State" width={900} height={1200} sizes="(max-width: 639px) 100vw, 16rem" className="h-auto w-full max-w-[16rem] rounded-2xl" />
             <div>
               <p className="max-w-measure text-[1.0625rem] leading-relaxed text-mute">
-                He is a registered electrician and electrical inspector. Flow State partnered with him to turn that trade experience into skills, automations and a roadmap of where AI fits in electrical companies.
+                He is a registered electrician and electrical inspector. Flow State turns that trade experience into skills, automations and a roadmap of where AI fits in electrical companies.
               </p>
               <p className="mt-5 max-w-measure text-[1.0625rem] leading-relaxed text-mute">
                 New AI tools get tested on Jordan&apos;s business first, not inside client businesses. He also co-hosts the <Link className="font-semibold text-atlantic underline underline-offset-4" href="/live/">free live sessions</Link>.

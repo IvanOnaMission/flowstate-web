@@ -38,3 +38,6 @@
 # Personal plans. The shell is public/plan/index.html. Assets live under /assets/plan/ so this does not shadow them.
 # A file at the path wins; only unknown /plan/<slug>/ URLs rewrite here.
 /plan/*   /plan/index.html   200
+# Removed 21 Dec 2026 (#294). The data safety post covers customer details in AI tools.
+/blog/chatgpt-privacy-act-nz-tradies/  /blog/keep-your-data-safe-while-using-ai/  301
+/blog/chatgpt-privacy-act-nz-tradies   /blog/keep-your-data-safe-while-using-ai/  301

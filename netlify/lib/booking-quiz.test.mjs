@@ -12,7 +12,7 @@ test('only the actual Calendly frame can open the quiz, once per booking', () =>
   let receive;
   const opened = [], tracked = [], frame = {};
   const link = {href: 'https://calendly.com/ivan-flowstate/30min', replaceWith() {}};
-  const box = {querySelector: () => link, hasAttribute: () => false, contains: () => true};
+  const box = {dataset: {}, querySelector: () => link, hasAttribute: () => false, contains: () => true};
   const widget = {dataset: {}, querySelector: () => ({contentWindow: frame}), after() {}};
   vm.runInNewContext(readFileSync(new URL('../../public/assets/quoting/booking.js', import.meta.url), 'utf8'), {
     URL, location: {pathname: '/transformation-partner/'},
@@ -44,7 +44,7 @@ test('Quote Machine calendar stages are counted once, without contact details or
   let receive;
   const tracked = [], opened = [], frame = {};
   const link = {href: 'https://calendly.com/ivan-flowstate/30min?email=private%40example.test', replaceWith() {}};
-  const box = {querySelector: () => link, hasAttribute: () => false, contains: () => true};
+  const box = {dataset: {}, querySelector: () => link, hasAttribute: () => false, contains: () => true};
   const widget = {dataset: {}, querySelector: () => ({contentWindow: frame}), after() {}};
   vm.runInNewContext(readFileSync(new URL('../../public/assets/quoting/booking.js', import.meta.url), 'utf8'), {
     URL, location: {pathname: '/quote-machine/'},
@@ -83,7 +83,7 @@ test('contact details unlock the calendar without waiting for the quiz', () => {
   const listeners = new Map();
   let built = 0;
   const link = {href: 'https://calendly.com/ivan-flowstate/30min', replaceWith() {built++;}};
-  const box = {hasAttribute: key => key === 'data-after-lead', querySelector: () => link, contains: () => true};
+  const box = {dataset: {}, hasAttribute: key => key === 'data-after-lead', querySelector: () => link, contains: () => true};
   vm.runInNewContext(readFileSync(new URL('../../public/assets/quoting/booking.js', import.meta.url), 'utf8'), {
     URL, location: {pathname: '/transformation-partner/'},
     document: {querySelector: () => box, querySelectorAll: () => [], addEventListener: (type, handler) => listeners.set(type, handler), createElement: () => ({dataset: {}, after() {}}), head: {appendChild() {}}},

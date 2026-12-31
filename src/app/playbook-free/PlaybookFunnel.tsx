@@ -26,7 +26,7 @@ import { useQuizSound } from "../essentials/duo";
 import SoundButton from "../essentials/SoundButton";
 import MorphSubmit from "../essentials/MorphSubmit";
 import { questions } from "./questions";
-import { fitLabel, isQualified } from "./qualify";
+import { fitLabel, hidesVsl, isMetaQualified, isQualified } from "./qualify";
 import { ANSWERS_FORM, CALENDLY, CAMPAIGN, COURSE_PATH, FORM_NAME, OFFER, VIDEO, VIDEO_POSTER, WORKBOOK_PDF } from "./playbook";
 import { buildView, planPath, planSlug, planStorageKey } from "../../../public/assets/plan/model.js";
 import page from "./playbook.module.css";
@@ -136,6 +136,7 @@ export default function PlaybookFunnel() {
   const busy = useRef(false);
   const sent = useRef(false);
   const answersSent = useRef(false);
+  const qualifiedEventId = useRef("");
   const answersRef = useRef<Record<string, string>>({});
   const detailsRef = useRef<Details>(EMPTY);
   const navigated = useRef(false);
@@ -196,12 +197,17 @@ export default function PlaybookFunnel() {
     if (!production()) return;
     const d = detailsRef.current;
     const complete = questions.every((q) => given[q.field]);
+    const click = metaClick();
     const body = new URLSearchParams({
       "form-name": ANSWERS_FORM,
       "bot-field": "",
       ...d,
       ...given,
       fit: fitLabel(given, complete),
+      fbclid: click.fbclid || "",
+      fbc: click.fbc || "",
+      fbp: click.fbp || "",
+      qualified_event_id: qualifiedEventId.current,
     });
     if (beacon && navigator.sendBeacon) {
       navigator.sendBeacon(location.pathname, body);
@@ -315,8 +321,16 @@ export default function PlaybookFunnel() {
       if (last) {
         // In this click, before the screen swap: the tap is the user gesture.
         // Drop inert first so the off-screen player can start with sound.
+        // Under $5,000 is playbook only, so the video stays parked and silent.
         vslBlock.current?.removeAttribute("inert");
-        startVideo();
+        if (!hidesVsl(next.invest)) startVideo();
+        // Owner with 3+ admin staff, once the quiz is complete. The id is posted
+        // with the answers so the Conversions API can send the same QualifiedLead.
+        if (isMetaQualified(next) && !qualifiedEventId.current) {
+          const id = typeof window.crypto?.randomUUID === "function" ? window.crypto.randomUUID() : String(Date.now());
+          qualifiedEventId.current = `qualified-${id}`;
+          fbq("trackCustom", "QualifiedLead", { content_name: OFFER }, { eventID: qualifiedEventId.current });
+        }
         sendAnswers();
         void storePlan(next, detailsRef.current);
         busy.current = false;
@@ -418,14 +432,14 @@ export default function PlaybookFunnel() {
       return (
         <div className={page.landing}>
           <div className={page.hero}>
-          <p className={page.eyebrow}>Free workbook for trades businesses</p>
-          <h1 ref={heading} tabIndex={-1} className={live.title}>Admin is running the day.</h1>
+          <p className={page.eyebrow}>Free eight-step playbook</p>
+          <h1 ref={heading} tabIndex={-1} className={live.title}>Electricians, stop using AI like an advisor.</h1>
           <picture className={page.preview}>
             <source srcSet="/playbook/workbook-preview.webp" type="image/webp" />
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src="/playbook/workbook-preview.png"
-              alt="Cover of the free Building Your Best Employee Playbook workbook"
+              alt="Cover of the free eight-step AI playbook"
               width={1200}
               height={1484}
               loading="eager"
@@ -433,8 +447,7 @@ export default function PlaybookFunnel() {
             />
           </picture>
           <p className={live.sub}>
-            Quoting, invoicing, scheduling, emails, chasing payments. It piles up in a trades business, and it still lands on you.
-            The Building Your Best Employee Playbook is a free workbook on setting up AI to take that repeat admin on, with a short video walkthrough.
+            For electrical business owners. It takes you from setting up the foundation to building real automations, with a video at each stage. Answer a few questions and it lands in your inbox.
           </p>
           <form onSubmit={submit} noValidate className={live.form}>
             <h2 className={live.formTitle}>Get the playbook</h2>
@@ -445,7 +458,7 @@ export default function PlaybookFunnel() {
             </div>
             <MorphSubmit
               state={doneText ? "done" : sending ? "sending" : "idle"}
-              label="Send me the playbook"
+              label="Send it to my inbox"
               sendingLabel="Sending…"
               done={doneText}
               wide
@@ -466,7 +479,7 @@ export default function PlaybookFunnel() {
             </details>
             <details>
               <summary>Who is it for?</summary>
-              <p>People running a trades business who are buried in admin. You don&apos;t need to be technical.</p>
+              <p>Electrical business owners. You don&apos;t need to be technical.</p>
             </details>
           </div>
         </div>
@@ -528,10 +541,11 @@ export default function PlaybookFunnel() {
   const onThanks = screen === "vsl";
   const pct = onThanks ? 100 : asking ? Math.max(3, (answered / questions.length) * 100) : 0;
   const qualified = isQualified(answers);
+  const showVsl = !hidesVsl(answers.invest);
   const screenClass = [styles.screen, fromLeft ? styles.fromLeft : "", leaving ? styles.leaving : ""].join(" ");
 
   return (
-    <section ref={root} className={`${styles.quiz} ${live.page} ${page.funnel} ${duo.duo}`} aria-label="Free playbook for trades businesses">
+    <section ref={root} className={`${styles.quiz} ${live.page} ${page.funnel} ${duo.duo}`} aria-label="Free eight-step AI playbook for electrical business owners">
       <div className={`${styles.inner} ${live.inner} ${screen === "signup" ? `${live.wide} ${page.signup}` : ""}`}>
         <header className={styles.top}>
           <div className={styles.topRow}>
@@ -560,37 +574,48 @@ export default function PlaybookFunnel() {
             aria-hidden={screen !== "vsl"}
             inert={screen !== "vsl"}
             data-fit={qualified ? "qualified" : "nurture"}
+            data-vsl={showVsl ? "shown" : "hidden"}
           >
-            <p className={page.sentNote}>Your playbook is on its way.</p>
+            {showVsl ? (
+              <p className={page.sentNote}>The playbook is on its way to your inbox.</p>
+            ) : (
+              <h2 ref={screen === "vsl" ? heading : undefined} tabIndex={-1} className={page.sentNote}>
+                The playbook is on its way to your inbox.
+              </h2>
+            )}
             {planHref ? (
               <a className={page.planCard} href={planHref}>
                 <strong>Your plan is ready</strong>
                 <span>Where I&apos;d focus your time, from the answers you just gave.</span>
               </a>
             ) : null}
-            <Link className={page.course} href={COURSE_PATH}>Start the workbook course</Link>
-            <a className={page.download} href={WORKBOOK_PDF} download>Download the workbook (PDF)</a>
-            <h2 ref={screen === "vsl" ? heading : undefined} tabIndex={-1}>Before you go, watch this.</h2>
-            <div className={page.frame}>
-              <video
-                ref={vsl}
-                className="vsl"
-                aria-label="Walkthrough of the Building Your Best Employee Playbook"
-                data-name="Best Employee Playbook"
-                data-marks="25,50,75,100"
-                data-progress="sound-on"
-                src={VIDEO}
-                poster={VIDEO_POSTER}
-                playsInline
-                preload="metadata"
-                controls={screen === "vsl"}
-              />
-              {screen === "vsl" && needsSound ? (
-                <button type="button" className={page.tap} onClick={enableSound}>
-                  <span>Tap for sound</span>
-                </button>
-              ) : null}
-            </div>
+            <Link className={page.course} href={COURSE_PATH}>Start the playbook</Link>
+            <a className={page.download} href={WORKBOOK_PDF} download>Download the playbook (PDF)</a>
+            {showVsl ? (
+              <>
+                <h2 ref={screen === "vsl" ? heading : undefined} tabIndex={-1}>Before you go, watch this.</h2>
+                <div className={page.frame}>
+                  <video
+                    ref={vsl}
+                    className="vsl"
+                    aria-label="Walkthrough of the Building Your Best Employee Playbook"
+                    data-name="Best Employee Playbook"
+                    data-marks="25,50,75,100"
+                    data-progress="sound-on"
+                    src={VIDEO}
+                    poster={VIDEO_POSTER}
+                    playsInline
+                    preload="metadata"
+                    controls={screen === "vsl"}
+                  />
+                  {screen === "vsl" && needsSound ? (
+                    <button type="button" className={page.tap} onClick={enableSound}>
+                      <span>Tap for sound</span>
+                    </button>
+                  ) : null}
+                </div>
+              </>
+            ) : null}
             {qualified ? (
               <a
                 className={page.book}
