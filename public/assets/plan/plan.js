@@ -1,4 +1,4 @@
-import { buildView, demoInput, planStorageKey, slugFromPath, validSlug } from "/assets/plan/model.js?v=8";
+import { DEVICE_SLUG, buildView, demoInput, planStorageKey, slugFromPath, validSlug } from "/assets/plan/model.js?v=9";
 
 const app = document.getElementById("app");
 
@@ -363,6 +363,11 @@ async function load(slug) {
   }
   const cached = readCache(slug);
   const cachedView = cached ? buildView(cached) : null;
+  if (slug === DEVICE_SLUG) {
+    if (cachedView) paint(cachedView);
+    else missing();
+    return;
+  }
   if (cachedView) paint(cachedView);
   else app.replaceChildren(el("p", "loading", "Putting your plan together…"));
   try {

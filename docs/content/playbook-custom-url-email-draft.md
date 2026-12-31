@@ -2,7 +2,7 @@
 title: Playbook delivery email, personal plan link (draft)
 purpose: Paste-ready Kit email that sends a /playbook-free/ lead their personal plan URL and the bonus playbook
 read_when: setting up the playbook delivery email in Kit, editing the /playbook-free/ funnel
-updated: 2026-12-11
+updated: 2026-12-31
 status: draft, not set up in Kit, nothing sent
 owner: Johan
 ---
@@ -53,7 +53,9 @@ Flow State
 
 ## What the code does
 
+- **Set this up first:** a Netlify environment variable `PLAN_LINK_SECRET`, a random string of at least 32 characters, available to functions. It makes each plan's address impossible to work out from an email. Without it no plan is stored and no link reaches Kit. Changing it later gives new quizzes new addresses; links already emailed keep working.
 - Quiz completion stores the plan and sets `custom_plan_url` to `https://flowstate.net.nz/plan/<slug>/`.
 - A work email is checked for a company name and a logo on that same site. Gmail, Xtra, Outlook and the other free inboxes are skipped. If no clean logo is found, the page shows their name and leaves the logo slot out.
-- The thank-you screen on `/playbook-free/` links to the same URL. On a preview deploy the form is not sent, so the sample is `https://<preview>/plan/demo/` and a finished quiz on that preview opens the plan on that phone only.
+- The thank-you screen on `/playbook-free/` links to `/plan/yours/`, a copy kept on that phone only. The emailed link is the one to keep. On a preview deploy the form is not sent, so the sample is `https://<preview>/plan/demo/` and a finished quiz on that preview opens the plan on that phone only.
+- The plan lookup returns the name, company, trade and quiz answers the page shows. It never returns the email or the turnover.
 - The bonus page is `/playbook/more-customers/`. It is noindex, and it is not in the nav, the sitemap or the lesson list.

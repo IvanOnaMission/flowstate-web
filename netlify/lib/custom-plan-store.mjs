@@ -2,6 +2,7 @@
 // back for /plan/<slug>/. The copy lives in public/assets/plan/model.js.
 // Logo lookup only requests the work-email domain (https, no redirects off that
 // host). A free inbox, a failed lookup, or a broken image leaves the logo off.
+import {createHmac} from 'node:crypto';
 import {getStore} from '@netlify/blobs';
 import {clean} from './messages.mjs';
 import {
@@ -12,7 +13,6 @@ import {
   demoInput,
   emailDomain,
   isFreeEmailDomain,
-  planSlug,
   planUrl,
   publicDomain,
   safeLogoUrl,
@@ -23,6 +23,17 @@ const cleanEmail = value => {
   const email = clean(value);
   return email.length <= 200 && /^[^\s@"\\]+@[^\s@"\\]+\.[^\s@"\\]+$/.test(email) ? email.toLowerCase() : '';
 };
+
+/**
+ * The page address for a lead. Keyed with a secret only the server has, so knowing
+ * someone's email isn't enough to open their plan. Throws without a proper secret:
+ * no plan is better than a guessable one.
+ */
+export function planSlug(email, secret = process.env.PLAN_LINK_SECRET) {
+  if (!secret || secret.length < 32) throw new Error('PLAN_LINK_SECRET is missing or under 32 characters');
+  const norm = String(email || '').trim().toLowerCase();
+  return createHmac('sha256', secret).update(`flowstate-plan-v2:${norm}`).digest('hex').slice(0, 32);
+}
 
 export function planStore() {
   return getStore({name: STORE, consistency: 'strong'});
@@ -216,7 +227,7 @@ export function planReady(input) {
 export async function saveCustomPlan(data, deps = {}) {
   const input = planInput(data);
   if (!planReady(input)) return null;
-  const slug = await planSlug(input.email);
+  const slug = planSlug(input.email, deps.secret);
   const domain = publicDomain(emailDomain(input.email));
   let company = '';
   let logoUrl = '';
@@ -240,19 +251,18 @@ export async function saveCustomPlan(data, deps = {}) {
   return row;
 }
 
+/** What the page needs and nothing more: the email and turnover stay on the server. */
 export function publicPlan(row) {
   if (!row?.slug) return null;
   return {
     slug: row.slug,
     sample: Boolean(row.sample),
     name: row.name || '',
-    email: row.email || '',
     company: row.company || '',
     logoUrl: safeLogoUrl(row.logoUrl),
     trade: row.trade || '',
     timeSink: row.timeSink || '',
     adminStaff: row.adminStaff || '',
-    turnover: row.turnover || '',
     growth: row.growth || '',
     role: row.role || '',
   };
@@ -267,7 +277,7 @@ export async function planResponse(req, deps = {}) {
   let slug = '';
   try { slug = new URL(req.url).searchParams.get('slug') || ''; } catch { return json(400, {error: 'bad url'}); }
   if (slug === 'demo') return json(200, publicPlan(demoInput()));
-  if (!/^[a-f0-9]{12}$/.test(slug)) return json(404, {error: 'not_found'});
+  if (!/^[a-f0-9]{32}$/.test(slug)) return json(404, {error: 'not_found'});
   try {
     const store = deps.store || planStore();
     const row = await store.get(slug, {type: 'json'});

@@ -1,10 +1,10 @@
 /**
  * Personal plan for a /playbook-free/ lead.
  * Pure: no network, no DOM. The thank-you screen, the plan page and the
- * Netlify function all import this file so the slug and the copy stay one place.
+ * Netlify function all import this file so the copy stays in one place.
  *
  * Visible copy must not include a price, a percentage, a client name or a result
- * figure (D06). Turnover is used only to choose a sentence, never printed.
+ * figure (D06). Turnover is never printed.
  */
 
 export const PLAN_ORIGIN = "https://flowstate.net.nz";
@@ -169,6 +169,13 @@ const SIZES = [
 
 const cap = (value) => (value ? value.charAt(0).toUpperCase() + value.slice(1) : "");
 
+/**
+ * The thank-you screen's plan: read from this phone only, never from the server.
+ * The emailed address is made in netlify/lib/custom-plan-store.mjs with a server
+ * secret. Never build that address here: this file is public.
+ */
+export const DEVICE_SLUG = "yours";
+
 export function planPath(slug) {
   return `/plan/${slug}/`;
 }
@@ -188,15 +195,7 @@ export function slugFromPath(pathname) {
 }
 
 export function validSlug(slug) {
-  return slug === "demo" || /^[a-f0-9]{12}$/.test(slug || "");
-}
-
-/** Same hash in the browser and in the Netlify function, so the thank-you link matches the email. */
-export async function planSlug(email) {
-  const norm = String(email || "").trim().toLowerCase();
-  const data = new TextEncoder().encode(`flowstate-plan-v1:${norm}`);
-  const buf = await crypto.subtle.digest("SHA-256", data);
-  return [...new Uint8Array(buf)].map((b) => b.toString(16).padStart(2, "0")).join("").slice(0, 12);
+  return slug === "demo" || slug === DEVICE_SLUG || /^[a-f0-9]{32}$/.test(slug || "");
 }
 
 export function emailDomain(email) {
