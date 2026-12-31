@@ -7,6 +7,7 @@
 
 import { existsSync, readFileSync, readdirSync, statSync } from "node:fs";
 import { join } from "node:path";
+import { BANNED, bannedWording } from "./banned-wording.mjs";
 
 const SITE = "https://flowstate.net.nz";
 // In the sitemap but left out of llms.txt on purpose.
@@ -81,7 +82,7 @@ function walk(dir, base = "") {
     d.isDirectory() ? walk(dir, `${base}${d.name}/`) : d.name === "index.html" ? [`/${base}`] : []);
 }
 
-export function audit(out) {
+export function audit(out, banned = BANNED) {
   const problems = [], notes = [];
   const pages = new Map(walk(out).map((p) => [p, parsePage(readFileSync(join(out, p, "index.html"), "utf8"))]));
   const sitemapXml = readFileSync(join(out, "sitemap.xml"), "utf8");
@@ -107,6 +108,8 @@ export function audit(out) {
     if (!page.description) problems.push(`${path}: no meta description`); else descriptions.set(page.description, [...(descriptions.get(page.description) ?? []), path]);
     if (/flowstate/i.test(page.text.replace(/\S*flowstate\.(?:net\.)?nz|\S+@\S+/gi, "")))
       problems.push(`${path}: "Flowstate" in visible text (D43)`);
+    const dash = `${page.title} ${page.description} ${page.text}`.match(/.{0,25}[–—].{0,25}/);
+    if (dash) problems.push(`${path}: em or en dash (D34): "${dash[0].trim()}"`);
     const figures = FIGURES_OK(path) ? [] : page.text.match(/(?:NZ)?\$\s?\d[\d,.]*k?|\d+(?:\.\d+)?\s?%/gi) ?? [];
     if (figures.length) problems.push(`${path}: price or percentage in visible text (D06): ${[...new Set(figures)].join(", ")}`);
   }
@@ -150,8 +153,16 @@ export function audit(out) {
     }
   }
 
+  // Wording that settled decisions took off the site.
+  const llmsText = readFileSync(join(out, "llms.txt"), "utf8");
+  const texts = new Map(listed.filter((p) => pages.has(p)).map((p) => {
+    const { title, description, text } = pages.get(p);
+    return [p, `${title}\n${description}\n${text}`];
+  }));
+  problems.push(...bannedWording(texts.set("llms.txt", llmsText), banned));
+
   // llms.txt against the sitemap, both ways.
-  const llms = new Set([...readFileSync(join(out, "llms.txt"), "utf8").matchAll(/https:\/\/flowstate\.net\.nz(\/[^\s)\]>,"]*)?/g)].map((m) => (m[1] ?? "/").replace(/[.:;]+$/, "")));
+  const llms = new Set([...llmsText.matchAll(/https:\/\/flowstate\.net\.nz(\/[^\s)\]>,"]*)?/g)].map((m) => (m[1] ?? "/").replace(/[.:;]+$/, "")));
   for (const p of listed) if (!llms.has(p) && !NOT_IN_LLMS.has(p)) problems.push(`llms.txt: missing ${p}`);
   for (const p of llms) if (!pages.has(p) && !isFile(p)) problems.push(`llms.txt: links to ${p}, which isn't built`);
 

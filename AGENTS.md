@@ -17,6 +17,12 @@ Flow State (flowstate.net.nz) builds AI automation for NZ trade businesses. Joha
 | `docs/content/profile-copy-google-linkedin.md` | Paste-ready Google profile and LinkedIn page copy, with sources per claim | editing the Google profile or LinkedIn page, writing their posts, replying to reviews | changing | direct |
 | `docs/content/listings-copy-bing-nzbn-apple-yellow.md` | Paste-ready fields, links and steps for the Bing Places, NZBN, Apple Business Connect and Yellow NZ listings, from the Google profile facts | creating or editing one of those four listings | changing | direct |
 | `docs/content/gbp-posts-*.md` | Google profile posts for one posting period (one file per period), ready to paste, with photo, date and source per post, plus review-reply templates | posting to the Google profile, replying to a review | changing | direct |
+| `docs/content/key-facts-block-draft.md` | Wording of the facts block on the home page and `/about/`, with the source of each line | changing the facts block, or matching facts across the site, Google profile and listings | stable | propose |
+| `docs/content/linkedin-clips.md` | Paste-ready post text for each of Jordan's clips, with sources and a tracker | posting a clip, checking which clips are ready | changing | direct |
+| `docs/content/workbook-email-sequence-draft.md` | Draft of the five emails that follow the free workbook on `/playbook-free/` | setting up the workbook emails, editing that funnel | changing | direct |
+| `docs/listings/` | Paste-ready directory profiles, partner applications, pitches and outreach replies, with what was sent where | submitting a listing or a pitch, checking what was sent | changing | direct |
+| `docs/meta-crm-events.md` | How CRM stage changes are sent to Meta (Conversions API) | changing lead tracking or the CRM sync | stable | propose |
+| `docs/superpowers/` | Early design specs, kept as written | looking up why the August 2026 copy rewrite was done as it was | stable | propose |
 | `docs/baseline/` | Visibility baseline: protocol, questions, raw results per engine | running or comparing the "after" run | stable | propose |
 | `docs/plans/after-run-2026-12-21/` | Run sheet and blank result sheets (one CSV per engine) for the 21 Dec "after" visibility run; the method is `docs/baseline/protocol.md` | running the 21 Dec after run, comparing it with the baseline | changing | direct |
 | `docs/audits/` | Dated audits of external profiles (Google Business Profile first) with proposed fixes | editing the Google profile or planning local or AI-visibility work | changing | direct |
@@ -43,6 +49,8 @@ Flow State (flowstate.net.nz) builds AI automation for NZ trade businesses. Joha
 - Never type or store passwords. Johan logs in himself.
 - Tasks are GitHub Issues on `flowstate-web`, one per deliverable, each with an owner and a `Context:` line listing 1 to 3 docs.
 - Website changes go through PRs on `flowstate-web` into `staging`; check the Netlify preview or the `staging` branch deploy (staging--flowstate-nz.netlify.app) before merging. The Weekly release workflow merges `staging` into `main` (production) every Monday morning NZ time; an urgent fix can be released early by running it by hand. Changes under `.github/workflows/` go straight to `main` in a PR with "[skip netlify]" in the squash title (D47).
+- A fix for a mistake that could happen again includes a check that would have caught it, tested against that mistake: a phrase in `scripts/banned-wording.mjs`, a rule in `scripts/audit-site.mjs` or `src/lib/post-rules.ts`, a lint rule or a test. If no check can catch it (whether a fact is true, whether a sentence reads well), the PR says so in one line. Never loosen a check to get a PR through; say what it caught and ask Johan.
+- An agent may merge a PR into `staging` without Johan reading it only when every check on it has finished and passed, "Needs reading" included (D87). "Needs reading" fails when the PR changes words or pictures on the site, a decision, a check, a workflow or this file: Johan reads those first. Until that check runs on GitHub, he reads every PR.
 - The "after" visibility run must repeat `docs/baseline/protocol.md` exactly (same questions, engines, modes, run count).
 
 ## Context rules
