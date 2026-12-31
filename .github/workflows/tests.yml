@@ -1,16 +1,21 @@
-# Runs the test suite on every pull request into `staging` or `main`.
+# Runs every check on each pull request into `staging` or `main`, and on each push to `staging`.
+# The push runs matter for the Weekly release: its pull request is opened by GITHUB_TOKEN, which
+# starts no workflows, so the checks it needs are the ones already on the staging commit it releases.
+# What each check is for: docs/plans/2026-12-31-checks-that-catch-mistakes.md.
 # Changes to this file go straight into `main` with "[skip netlify]" in the squash title (D47).
 name: Tests
 
 on:
   pull_request:
     branches: [staging, main]
+  push:
+    branches: [staging]
 
 permissions:
   contents: read
 
 concurrency:
-  group: tests-${{ github.event.pull_request.number }}
+  group: tests-${{ github.event.pull_request.number || github.ref }}
   cancel-in-progress: true
 
 jobs:
@@ -48,3 +53,62 @@ jobs:
       - run: npm run audit:site
       - run: npm run check:urls
         if: ${{ !cancelled() }}
+
+  lint:
+    name: Lint
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22 # same as NODE_VERSION in netlify.toml
+          cache: npm
+      - run: npm ci
+      - run: npm run lint
+
+  a11y:
+    name: Accessibility
+    runs-on: ubuntu-latest # has Chrome installed, which the check uses
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22 # same as NODE_VERSION in netlify.toml
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - run: npm run check:a11y
+
+  # Fails on purpose when Johan has to read the pull request: it changes words or pictures on the
+  # site, or a rule or check. He reads it, then merges it with this check red (D87). So never make
+  # this one a required check.
+  needs-reading:
+    name: Needs reading
+    if: github.event_name == 'pull_request' && github.base_ref == 'staging'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      # The checkout is the pull request merged into staging; its first parent is staging without it.
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          fetch-depth: 2
+      - run: git worktree add "$RUNNER_TEMP/old" HEAD^1
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22 # same as NODE_VERSION in netlify.toml
+          cache: npm
+      - name: Build staging without and with the change
+        run: |
+          (cd "$RUNNER_TEMP/old" && npm ci && npm run build) > "$RUNNER_TEMP/old.log" 2>&1 & old=$!
+          npm ci
+          npm run build
+          wait $old || { cat "$RUNNER_TEMP/old.log"; exit 1; }
+      # Staging's own copy of the script, so a pull request can't change the check that judges it.
+      - run: node "$RUNNER_TEMP/old/scripts/needs-reading.mjs" "$RUNNER_TEMP/old" .

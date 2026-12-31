@@ -1,0 +1,38 @@
+# Fails a pull request into `main` that should have gone into `staging` (D47).
+# On its own, so that moving a pull request to another base branch ("edited") reruns only this.
+name: Main guard
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, edited]
+    branches: [main]
+  # On staging pushes it passes without checking anything: the Weekly release's pull request starts
+  # no workflows, so a required check has to be on the staging commit already.
+  push:
+    branches: [staging]
+
+permissions:
+  contents: read
+  pull-requests: read
+
+jobs:
+  main-guard:
+    name: Main guard
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        if: github.event_name == 'pull_request'
+        with:
+          persist-credentials: false
+      - name: Only the weekly release and workflow-only changes go into main
+        if: github.event_name == 'pull_request'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          HEAD_REF: ${{ github.head_ref }}
+          HEAD_REPO: ${{ github.event.pull_request.head.repo.full_name }}
+          REPO: ${{ github.repository }}
+          NUMBER: ${{ github.event.pull_request.number }}
+        run: |
+          gh api --paginate "repos/$REPO/pulls/$NUMBER/files" --jq '.[] | .filename, (.previous_filename // empty)' > "$RUNNER_TEMP/files.txt"
+          node scripts/check-main-pr.mjs < "$RUNNER_TEMP/files.txt"
