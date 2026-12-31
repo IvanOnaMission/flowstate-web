@@ -9,6 +9,7 @@ Flow State (flowstate.net.nz) builds AI automation for NZ trade businesses. Joha
 | `AGENTS.md` | This index and the rules | every session | stable | propose |
 | `docs/decisions.md` | Settled, proposed and open decisions | before any public change, pricing, naming or targeting work | changing | propose |
 | `docs/status.md` | Phase, focus, blockers, recent changes | starting a session, planning the week | changing | direct |
+| `docs/status-archive-2026.md` | Older status entries, to 22 December 2026, word for word | looking up when something happened, or a line another doc says is in `docs/status.md` | stable | propose (archived, not updated) |
 | `docs/brief.md` | Problem, goal, people, requirements | scoping new work | stable | propose |
 | `docs/mvp-plan.md` | Scope, timeline, success threshold of the first cycle (to the 21 Dec run) | planning, estimating | stable | propose |
 | `docs/plan-jordan-gaps.md` | What from Jordan's SEO plan is done, what Johan can do now, and what waits on someone else | planning site or visibility work against Jordan's plan | changing | direct |
