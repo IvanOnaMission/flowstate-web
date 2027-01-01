@@ -248,3 +248,5 @@ Sources: Auckland (Google profile copy); starting with electrical businesses (D5
 | 2026-12-18 | Wisely | emailed team@wiselyglobal.tech as drafted (section 6), from Johan's Gmail; sent before agencies.nz action 3 and PR 268, on Johan's direct go ("send the Wisely email") | Claude, Johan's go |
 | 2026-12-30 | Bing Places | listing found imported from Google and verified, waiting for publication (Bing says 7 to 12 days); nothing edited | Claude, read only |
 | 2026-12-30 | agencies.nz | correction sent for review: "six years" to "five years" (D71), nothing else changed; confirmation: sent to the agencies.nz review inbox | Claude, Johan's go |
+| 2027-01-01 | Yellow NZ | two Flow State listings already exist, neither with a "Claimed" badge: 027 200 6121, flowstate.net.nz, Computer Consultants, 8A Rowe Street shown on both. First: https://www.yellow.co.nz/auckland/bpp/flow-state-583807697. Who made them isn't known; nothing edited | Claude, read only |
+| 2027-01-01 | Fergus (PartnerStack), Apple | both ask for a sign-in, so nothing was started | Claude, read only |

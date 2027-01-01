@@ -2,7 +2,7 @@
 title: Listing copy for Bing Places, NZBN, Apple Business Connect and Yellow NZ
 purpose: Paste-ready fields for the four free listings Johan picked from the December listings research, using the same facts as the Google profile
 read_when: creating or editing the Bing Places, NZBN, Apple Business Connect or Yellow NZ listing
-updated: 2026-12-10
+updated: 2027-01-01
 audience: [Johan, agents]
 status: draft
 stability: changing
@@ -85,7 +85,7 @@ Sources: entity sentence (D23); trades D05; drafting D25(c), (e), (g); approval 
 ## 4. Yellow NZ
 
 1. Search yellow.co.nz for "Flow State" first. The existing "Flow State NZ" listing (Kerikeri, mushrooms) is a different business: don't claim or edit it.
-2. Create a free listing (Johan signs in). Use the Shared fields, the short description and the Yellow UTM link.
+2. Don't create a new listing. Two of ours already exist (seen 1 January 2027: same phone, same website, 8A Rowe Street on both). Johan signs in, claims https://www.yellow.co.nz/auckland/bpp/flow-state-583807697, fills it from the Shared fields, the short description and the Yellow UTM link, and asks Yellow to remove the other one.
 3. Free base profile only: decline Premium, ads and any trial (budget is Ivan's to decide).
 4. If Yellow asks for a street address to publish, choose "don't show address" or stop and log it.
 5. Log it.
