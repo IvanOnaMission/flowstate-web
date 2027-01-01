@@ -25,7 +25,7 @@ Answers file: $ARGUMENTS
    - If a sentence has no source, put it in your report as `UNSOURCED: <sentence>` and leave it out of the post.
    - Inline links stay as `[text](url)` inside the strings. A finished post's opening paragraph goes in `intro`, its closing line in `closing`, and its subheadings inside a section as `{ h3: "..." }` blocks. Its schema blocks aren't copied: the page builds them.
 3. No page file: `src/app/blog/[slug]/page.tsx` renders every post in `posts`.
-4. Import the post in `src/lib/posts.ts` and add it at the top of `posts`, which is ordered newest first. Then add it to `src/lib/related-posts.ts`: name three posts on the same subject, and name the new post in three other entries, replacing the three it points to there, so every post keeps three links. `npm test` checks this.
+4. Import the post in `src/lib/posts.ts` and add it at the top of `posts`, which is ordered newest first. Then add it to `src/lib/related-posts.ts`: name three posts on the same subject. Then, for each of those three, find a different entry that names it and put the new post there instead, so every post keeps three links. Run `npm test` to check.
 5. Run `npm run check:posts`. Fix what it reports by cutting or reordering the speaker's words, never by adding new ones. Repeat until it passes.
 
 ## Report

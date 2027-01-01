@@ -33,7 +33,7 @@ test("at least three other posts point to every post", () => {
 });
 
 test("the fourth link is the newest post not already shown", () => {
-  const order = ["new", "a", "ai-receptionist-when-it-gets-it-wrong", "ai-running-a-trade-business-office", "when-automations-break-silently", "ai-receptionist-for-tradies"];
+  const order = ["new", "a", ...relatedBySubject["ai-receptionist-for-tradies"], "ai-receptionist-for-tradies"];
   assert.deepEqual(relatedSlugs("ai-receptionist-for-tradies", order), [...relatedBySubject["ai-receptionist-for-tradies"], "new"]);
   assert.deepEqual(relatedSlugs("new", order), order.slice(1, 5));
 });
