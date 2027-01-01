@@ -8,7 +8,7 @@ import JordanDifferentiator from "@/components/JordanDifferentiator";
 export const metadata: Metadata = {
   alternates: { canonical: "/services/" },
   openGraph: { url: "/services/", images: ["/assets/hero/workshop-hook.jpg"] },
-  title: "Services",
+  title: "AI automation services for NZ trades",
   description: "Flow State services for NZ trade businesses. Business Essentials is priced by business size and scope. One-off automations are available, retainer optional.",
 };
 
