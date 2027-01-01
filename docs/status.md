@@ -39,9 +39,9 @@ Counted as wins (one question on one engine, named in 3 of 5 runs), December is 
 | Johan | Fergus partner training, before the Marketplace listing | issue 196 |
 | Johan | NZBN, Apple and Yellow listings | `docs/content/listings-copy-bing-nzbn-apple-yellow.md` |
 | Johan | open by hand: three Tradify help articles, and Simpro's JustDo and Lightning pages (they refuse automated reading) | the posts' source lists |
-| Ivan | PR 315 (FLOW framework) with the fixes in PR 322; go for PR 233 (playbook plan): the privacy fix is merged into it and its checks pass | GitHub |
-| Johan | add the Netlify variable `PLAN_LINK_SECRET` before PR 233 goes live, then one real test signup after its release (previews don't send the form) | `docs/content/playbook-custom-url-email-draft.md` on PR 233 |
-| Ivan | workbook email before the `/playbook-free/` ad runs | issue 193 |
+| Ivan | PR 315 (FLOW framework) with the fixes in PR 322 | GitHub |
+| Johan | one real test signup on `/playbook-free/` after the 4 January release (previews don't send the form); it also shows whether `PLAN_LINK_SECRET` works | `docs/content/playbook-custom-url-email-draft.md` |
+| Ivan | workbook email with the plan link, set up in Kit; the ad waits for it and for Johan's test signup | issue 193, `docs/content/playbook-custom-url-email-draft.md` |
 | Johan | park or drop the Fergus or Tradify post: Jordan said no on 24 Dec, he hasn't used Tradify enough | `docs/backlog.md`, row 3 |
 
 ## Questions for Ivan
@@ -57,6 +57,7 @@ Only what Johan can't decide himself; everything else Johan settles (D22, D16).
 - Claude is blocked in the browser tool, so its 60 checks need Johan by hand. Copilot needs a Microsoft sign-in; Bing's AI answer is used instead.
 
 ## Changes since last update
+2027-01-01 (later): PR 233 (personal plan pages and the bonus playbook) is merged into `staging` on Ivan's OK (Slack DM, 1 January) and Johan's go, for the 4 January release. Johan says he has saved `PLAN_LINK_SECRET` in Netlify; the test signup after the release confirms it. Against the latest `staging` the PR failed the docs index test and the lint limit, so three small fixes went in first. The pages load on the staging deploy. They are noindex, so the indexing list doesn't change.
 2027-01-01: Sent 15 pages from the 28 December release to Google on Johan's go, all accepted, and resubmitted the sitemap (59 pages, Success). Google had last crawled the receptionist page on 25 November and the quoting guide on 9 September. Bing now has one more of its five missing pages; four are left. Brave has the home page only, because its form runs a human check. Ivan hasn't answered the 17 December review request in the DM. Yellow already has two Flow State listings with the street address showing: claim one, have the other removed (`docs/listings/third-party-outreach-2026-12.md`). The January check and progress report draft are scheduled for 5 January.
 2026-12-31 (evening): Johan decided the training question himself, following D41: the claims come out. PR 340 is merged; PR 344 takes out the lines it missed, rewrites `/ai-for-five-plus-admin/` around one shared system, and widens the wording check so they can't come back. PR 339 (plan privacy) is merged into PR 233, which no longer conflicts with `staging`. The offer pages `/ai-makeover/` and `/quote-machine/` still list training as part of those offers.
 2026-12-31 (evening): Checks that catch repeat mistakes, on Johan's go (D87, `docs/plans/2026-12-31-checks-that-catch-mistakes.md`). `npm run audit:site` now fails on wording a decision took off the site and on dashes; `npm test` fails on gaps in the docs index and reused decision numbers. No page is exempt from the wording check: PRs 340 and 344 took out the training claims it was waiting on. The workflow half waits for the 4 January release.
