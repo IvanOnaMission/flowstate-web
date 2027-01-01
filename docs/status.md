@@ -2,7 +2,7 @@
 title: Status
 purpose: Current phase, this week's focus, what is waiting on whom, and recent changes
 read_when: starting a session, planning the week
-updated: 2026-12-31
+updated: 2027-01-01
 audience: [Ivan, Johan, agents]
 status: active
 stability: changing
@@ -27,9 +27,9 @@ Counted as wins (one question on one engine, named in 3 of 5 runs), December is 
 
 ## This week's focus
 1. **Release Monday 4 January.** What it changes: `npm run changed:pages -- https://flowstate.net.nz`.
-2. **One indexing list** for both releases, because the 28 December pages were never sent: `docs/plans/2027-01-04-release-and-indexing.md`.
+2. **Indexing:** the 15 pages that don't change on Monday went to Google on 1 January. Left: the day 1 pages after the release, and Brave by hand (Johan). List: `docs/plans/2027-01-04-release-and-indexing.md`.
 3. **Google posts, batch 2** (gbp-21 to gbp-26, 11 to 22 January): Johan reads them before 10 January, then they are scheduled. gbp-23 only after Monday's release. File: `docs/content/gbp-posts-2027-01.md`.
-4. **January sweep:** the five pages Bing hadn't crawled, the agencies.nz correction, the Bing Places listing, `npm run report:facts`, `npm run check:links`.
+4. **January sweep:** the four pages Bing hasn't crawled, the agencies.nz correction, the Bing Places listing, `npm run report:facts`, `npm run check:links`.
 
 ## Waiting on
 
@@ -57,6 +57,7 @@ Only what Johan can't decide himself; everything else Johan settles (D22, D16).
 - Claude is blocked in the browser tool, so its 60 checks need Johan by hand. Copilot needs a Microsoft sign-in; Bing's AI answer is used instead.
 
 ## Changes since last update
+2027-01-01: Sent 15 pages from the 28 December release to Google on Johan's go, all accepted, and resubmitted the sitemap (59 pages, Success). Google had last crawled the receptionist page on 25 November and the quoting guide on 9 September. Bing now has one more of its five missing pages; four are left. Brave has the home page only, because its form runs a human check. Ivan hasn't answered the 17 December review request in the DM. Yellow already has two Flow State listings with the street address showing: claim one, have the other removed (`docs/listings/third-party-outreach-2026-12.md`). The January check and progress report draft are scheduled for 5 January.
 2026-12-31 (evening): Johan decided the training question himself, following D41: the claims come out. PR 340 is merged; PR 344 takes out the lines it missed, rewrites `/ai-for-five-plus-admin/` around one shared system, and widens the wording check so they can't come back. PR 339 (plan privacy) is merged into PR 233, which no longer conflicts with `staging`. The offer pages `/ai-makeover/` and `/quote-machine/` still list training as part of those offers.
 2026-12-31 (evening): Checks that catch repeat mistakes, on Johan's go (D87, `docs/plans/2026-12-31-checks-that-catch-mistakes.md`). `npm run audit:site` now fails on wording a decision took off the site and on dashes; `npm test` fails on gaps in the docs index and reused decision numbers. No page is exempt from the wording check: PRs 340 and 344 took out the training claims it was waiting on. The workflow half waits for the 4 January release.
 2026-12-31 (while Johan was away): Release check for 4 January: `staging` merges into `main` without conflicts, all checks pass, and the 10 changed pages match the indexing list. Jordan declined the Fergus or Tradify post on 24 Dec ([Slack](https://flowstatelab.slack.com/archives/C0CEPPXUK8U/p1798045434707549)); this page still had it as waiting on him. PR 339 closes the privacy gap that has held PR 233 since 14 Dec. PR 340 takes the training claim out of five pages, for when Ivan answers question 1. Nothing merged, posted or sent.
