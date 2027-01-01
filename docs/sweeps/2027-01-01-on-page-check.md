@@ -16,6 +16,7 @@ Checked the built site (59 sitemap pages) and read Search Console in Johan's Chr
 
 - **Related posts (PR 347).** Every post linked to the same four newest posts, so older ones had as few as 3 pages linking to them. Each now links to three posts on its own subject, then the newest. The lowest count is now 5.
 - **Services title (PR 348).** From "Services" to "AI automation services for NZ trades". Average position 31.8, so the rule protecting titles at position 1 to 20 doesn't apply.
+- **Job software guide.** Its title, "Your job management software runs the job. There's still manual work around it.", never asks the question people type, and the page won nothing on Q8. Average position is 15, so the title rule protects it, but on 4 impressions in 28 days. Johan approved an exception on 1 January: the browser title becomes "Job software or custom AI for your trade business?". The H1 and the address stay the same.
 
 ## Search Console, 3 to 30 December
 
@@ -29,6 +30,5 @@ No technical fault found. The receptionist page passes Bing's live test, returns
 
 ## Left alone
 
-- **Job software guide.** Its title, "Your job management software runs the job. There's still manual work around it.", never asks the question people type, and the page won nothing on Q8. Average position is 15, so the title rule protects it, but on 4 impressions in 28 days. Worth an exception. Suggested title: "Job software or custom AI for your trade business?" Johan decides.
 - **Trades page and consultant page.** They still overlap. `/ai-consultant-for-trades-nz/` gets 45 impressions, mostly for searches that aren't ours (Airtable, Wairarapa). `/ai-for-trades-businesses/` gets 10. Decide after the NZ run.
 - **Copies on netlify.app.** The production and staging addresses there return the same pages. Their canonical tags point to flowstate.net.nz, so nothing was changed.

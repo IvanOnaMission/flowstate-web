@@ -6,6 +6,8 @@ import CallButton from "@/components/CallButton";
 import StructuredData from "@/components/StructuredData";
 import { LastUpdated, articleFields } from "@/components/PageFreshness";
 
+// The browser and search title asks the question people type; the H1 keeps its own wording.
+const metaTitle = "Job software or custom AI for your trade business?";
 const title = "Your job management software runs the job. There’s still manual work around it.";
 const description = "Flow State builds AI workflows for the repetitive work around your job software, using your processes and tools. Your team checks the results.";
 const path = "/guides/job-software-or-custom-ai/";
@@ -24,10 +26,10 @@ const choices = [
 ] as const;
 
 export const metadata: Metadata = {
-  title,
+  title: { absolute: metaTitle },
   description,
   alternates: { canonical: path },
-  openGraph: { title, description, url: path, images: ["/assets/guides/job-information-to-invoice.webp"] },
+  openGraph: { title: metaTitle, description, url: path, images: ["/assets/guides/job-information-to-invoice.webp"] },
 };
 
 export default function Page() {
