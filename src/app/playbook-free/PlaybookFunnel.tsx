@@ -10,7 +10,10 @@
  *    pages keep the quiz inside their own components, so this page reuses the pieces
  *    rather than editing them. Answers post as "playbook-free-answers", matched on email.
  * 3. The VSL. play() is called inside the last answer's click, so it can start with sound.
- * Contact details never reach the pixel or browser storage.
+ * Email and phone never reach the pixel or browser storage. The name and quiz answers
+ * are kept in sessionStorage on this device so /plan/yours/ can open straight away.
+ * The emailed plan has its own address, made on the server with a secret: this page
+ * can't know it, so nobody can open a lead's plan by knowing their email.
  *
  * The workbook email is started in Kit by the KIT_TAG_WORKBOOK_LEAD tag.
  */
@@ -26,6 +29,7 @@ import MorphSubmit from "../essentials/MorphSubmit";
 import { questions } from "./questions";
 import { fitLabel, hidesVsl, isMetaQualified, isQualified } from "./qualify";
 import { ANSWERS_FORM, CALENDLY, CAMPAIGN, COURSE_PATH, FORM_NAME, OFFER, VIDEO, VIDEO_POSTER, WORKBOOK_PDF } from "./playbook";
+import { DEVICE_SLUG, buildView, planPath, planStorageKey } from "../../../public/assets/plan/model.js";
 import page from "./playbook.module.css";
 
 type Screen = "signup" | "vsl" | `q${number}`;
@@ -123,6 +127,7 @@ export default function PlaybookFunnel() {
   const [status, setStatus] = useState("");
   const [doneText, setDoneText] = useState<string | null>(null);
   const [needsSound, setNeedsSound] = useState(false);
+  const [planHref, setPlanHref] = useState("");
 
   const { soundOn: quizSound, toggle: toggleQuizSound, ding } = useQuizSound();
   const vsl = useRef<HTMLVideoElement>(null);
@@ -259,6 +264,25 @@ export default function PlaybookFunnel() {
     }
   }, []);
 
+  const storePlan = useCallback((given: Record<string, string>, d: Details) => {
+    try {
+      const input = {
+        slug: DEVICE_SLUG,
+        name: d.name,
+        trade: given.trade || "",
+        timeSink: given.time_sink || "",
+        adminStaff: given.admin_staff || "",
+        growth: given.growth || "",
+        role: given.role || "",
+      };
+      if (!buildView(input)) return;
+      sessionStorage.setItem(planStorageKey(DEVICE_SLUG), JSON.stringify(input));
+      setPlanHref(planPath(DEVICE_SLUG));
+    } catch {
+      /* The email link is saved when the form reaches Netlify. */
+    }
+  }, []);
+
   function enableSound() {
     const v = vsl.current;
     if (!v) return;
@@ -307,6 +331,7 @@ export default function PlaybookFunnel() {
           fbq("trackCustom", "QualifiedLead", { content_name: OFFER }, { eventID: qualifiedEventId.current });
         }
         sendAnswers();
+        storePlan(next, detailsRef.current);
         busy.current = false;
         navigated.current = true;
         setFromLeft(false);
@@ -318,7 +343,7 @@ export default function PlaybookFunnel() {
       }
       window.setTimeout(() => go(`q${i + 1}` as Screen), reduce.current ? 150 : 440);
     },
-    [ding, go, sendAnswers, startVideo],
+    [ding, go, sendAnswers, startVideo, storePlan],
   );
 
   useEffect(() => {
@@ -557,6 +582,12 @@ export default function PlaybookFunnel() {
                 The playbook is on its way to your inbox.
               </h2>
             )}
+            {planHref ? (
+              <a className={page.planCard} href={planHref}>
+                <strong>Your plan is ready</strong>
+                <span>Where I&apos;d focus your time, from the answers you just gave.</span>
+              </a>
+            ) : null}
             <Link className={page.course} href={COURSE_PATH}>Start the playbook</Link>
             <a className={page.download} href={WORKBOOK_PDF} download>Download the playbook (PDF)</a>
             {showVsl ? (

@@ -20,6 +20,7 @@ Flow State (flowstate.net.nz) builds AI automation for NZ trade businesses. Joha
 | `docs/content/key-facts-block-draft.md` | Wording of the facts block on the home page and `/about/`, with the source of each line | changing the facts block, or matching facts across the site, Google profile and listings | stable | propose |
 | `docs/content/linkedin-clips.md` | Paste-ready post text for each of Jordan's clips, with sources and a tracker | posting a clip, checking which clips are ready | changing | direct |
 | `docs/content/workbook-email-sequence-draft.md` | Draft of the five emails that follow the free workbook on `/playbook-free/` | setting up the workbook emails, editing that funnel | changing | direct |
+| `docs/content/playbook-custom-url-email-draft.md` | Draft Kit email that sends a `/playbook-free/` lead their plan link and the bonus playbook, with the Netlify setting it needs | setting up the playbook delivery email in Kit, changing the plan pages | changing | direct |
 | `docs/listings/` | Paste-ready directory profiles, partner applications, pitches and outreach replies, with what was sent where | submitting a listing or a pitch, checking what was sent | changing | direct |
 | `docs/meta-crm-events.md` | How CRM stage changes are sent to Meta (Conversions API) | changing lead tracking or the CRM sync | stable | propose |
 | `docs/superpowers/` | Early design specs, kept as written | looking up why the August 2026 copy rewrite was done as it was | stable | propose |
