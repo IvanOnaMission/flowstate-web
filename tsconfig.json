@@ -29,7 +29,8 @@
     "**/*.tsx",
     ".next/types/**/*.ts",
     ".next/dev/types/**/*.ts",
-    "**/*.mts"
+    "**/*.mts",
+    "public/assets/plan/model.js"
   ],
   "exclude": ["node_modules", "supabase/functions"]
 }
