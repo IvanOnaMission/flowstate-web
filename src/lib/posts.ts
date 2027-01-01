@@ -24,7 +24,7 @@ import keyPersonRiskInAiAutomations from "@/content/posts/key-person-risk-in-ai-
  * so a new post is never an orphan.
  *
  * To add a post, follow docs/sops/blog-posts.md (or run /seo-draft): write
- * src/content/posts/<slug>.ts and import it here, at the top.
+ * src/content/posts/<slug>.ts, import it here, at the top, and add it to related-posts.ts.
  */
 export const posts: readonly Post[] = [gettingYourTradeTeamOnTopOfAi, safetyRecordsDatabaseYourTeamCanSearch, aiRunningATradeBusinessOffice, keepYourDataSafeWhileUsingAi, simproLightningBuiltInOrConnected, aiReceptionistWhenItGetsItWrong, whatAiReallyCostsAMonth, learnAiWithNoCodingBackground, tradifyAiWhatsStillManual, servicem8AiWhatsStillManual, simproAiWhatToSwitchOn, fergusAiWhatsStillManual, whenAutomationsBreakSilently, isAiWorthItForATradeBusiness, whichJobSoftwareCanYouAutomate, aiElectricalCertificatesAndTradePaperwork, keyPersonRiskInAiAutomations, aiReceptionistForTradies];
 
