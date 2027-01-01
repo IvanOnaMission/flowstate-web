@@ -1,3 +1,4 @@
+import FlowFramework from "@/components/FlowFramework";
 import SoftwareExplanation from "@/components/SoftwareExplanation";
 import imageLoader, { srcSet } from "@/lib/image-loader";
 import type { Metadata } from "next";
@@ -94,12 +95,12 @@ export default function Home() {
                 {/* Plan 4.1 / rule 3: the first sentence says who Flow State is and who it's for,
                     with the name in it. The H1 above stays as it is (rule 5). Trades: D05. */}
                 <div className="hero-in" style={{ "--i": 2 } as React.CSSProperties}>
-                  <p className="max-w-[46ch] text-[clamp(1.0625rem,1.6vw,1.25rem)] leading-relaxed text-white/90">Flow State builds AI automation for New Zealand trade businesses, mainly electricians.</p>
+                  <p className="max-w-[46ch] text-[clamp(1.0625rem,1.6vw,1.25rem)] leading-relaxed text-white/90">Flow State builds AI automation for New Zealand trade businesses, mainly electricians. Start with one job your team keeps chasing.</p>
                 </div>
                 <div className="hero-in hero-in--cta" style={{ "--i": 3 } as React.CSSProperties}>
                   <div className="flex flex-wrap items-center gap-x-7 gap-y-4">
                     <CallButton tone="sky" className="!px-6 !py-4">Book a free call</CallButton>
-                    <Link href="/services/" className="inline-flex min-h-11 items-center font-semibold text-white underline decoration-white/40 underline-offset-4 hover:decoration-white">See how it works →</Link>
+                    <Link href="#flow" className="inline-flex min-h-11 items-center font-semibold text-white underline decoration-white/40 underline-offset-4 hover:decoration-white">See FLOW in action →</Link>
                   </div>
                   <p className="mt-4 max-w-[52ch] text-small text-white/75">Free introductory call · about 30 minutes · then a plan if it&apos;s a fit</p>
                 </div>
@@ -206,17 +207,7 @@ export default function Home() {
 
       <section id="roadmap" className="scroll-mt-8 border-y border-hair bg-white">
         <div className="shell py-[clamp(3.25rem,7vw,5.75rem)]">
-          <Reveal variant="wipe">
-          <section aria-labelledby="plan-heading" className="grid gap-6 rounded-2xl border border-atlantic/15 border-l-4 border-l-atlantic bg-[#EBFDFF] p-[clamp(1.5rem,4vw,3rem)] md:grid-cols-[1fr_1.2fr] md:gap-12">
-            <h2 id="plan-heading" className="h-sec max-w-[18ch] text-atlantic">A clear plan. An AI partner to help you act on it.</h2>
-            <div>
-              <p className="max-w-[60ch] text-[1.0625rem] leading-relaxed text-mute">
-                After a free 30-minute call, Flow State builds a custom implementation plan if it&apos;s a fit. The foundation takes 2 to 3 days, then Flow State adds helpers one at a time. The ongoing AI partnership brings agreed implementation and support.
-              </p>
-              <a href="/workflow-diagnostic/" className="mt-6 inline-flex min-h-11 items-center gap-3 font-semibold text-atlantic underline decoration-atlantic/30 underline-offset-4 transition-colors hover:decoration-atlantic">See how getting started works →</a>
-            </div>
-          </section>
-          </Reveal>
+          <FlowFramework />
         </div>
       </section>
 

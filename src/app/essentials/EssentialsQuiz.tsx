@@ -92,6 +92,16 @@ const Check = () => (
   </svg>
 );
 
+function Resources() {
+  return (
+    <aside className="my-5 rounded-2xl bg-white p-5 text-left text-ink" aria-label="Free resources">
+      <p className="font-bold">Your free resources</p>
+      <a className="flex min-h-11 items-center text-atlantic underline underline-offset-4" href="/playbook/Flowstate-AI-Setup-Workbook.pdf" target="_blank" rel="noopener noreferrer">Open the AI setup workbook (PDF) ↗</a>
+      <a className="flex min-h-11 items-center text-atlantic underline underline-offset-4" href="/ai-use-cases-for-trades/" target="_blank" rel="noopener noreferrer">Explore automation ideas for your team ↗</a>
+    </aside>
+  );
+}
+
 export default function EssentialsQuiz() {
   // No start screen: the page opens on question 1.
   const [screen, setScreen] = useState<Screen>("q0");
@@ -375,6 +385,7 @@ export default function EssentialsQuiz() {
             // Keeps question 1 lined up with the rest, which all have a Back button.
             <span className={`${styles.back} ${styles.spacer}`} aria-hidden="true">←</span>
           )}
+          {screen === "q0" && <p className={styles.lede}>Get the workbook and explore automation ideas. You can choose whether to book a call.</p>}
           <h2 ref={heading} tabIndex={-1}>{q.question}</h2>
           {q.note ? <p className={styles.lede}>{q.note}</p> : null}
           <div className={`${styles.opts} ${justChose === q.field ? styles.locked : ""}`} role="group" aria-label={q.question}>
@@ -457,8 +468,9 @@ export default function EssentialsQuiz() {
       return (
         <>
           {back("details")}
-          <h2 ref={heading} tabIndex={-1}>Pick a time for your audit</h2>
-          <p className={styles.lede}>30 minutes with Ivan on Google Meet. Times are NZ time.</p>
+          <Resources />
+          <h2 ref={heading} tabIndex={-1}>Want to talk through one job?</h2>
+          <p className={styles.lede}>Booking is optional. Choose a free 30-minute call with Ivan on Google Meet. Times are NZ time.</p>
           <p className={styles.status} role="status">{status}</p>
         </>
       );
@@ -478,6 +490,7 @@ export default function EssentialsQuiz() {
           <p className={styles.lede}>
             Your calendar invite is on its way{details.email ? ` to ${details.email}` : ""}, with the Google Meet link.
           </p>
+          <Resources />
           <div className={styles.summary}>
             <p className={styles.summaryTitle}>Ivan sees this before your call</p>
             <dl>
@@ -504,6 +517,7 @@ export default function EssentialsQuiz() {
     return (
       <>
         {back("q0", "Change my answer")}
+        <Resources />
         <h2 ref={heading} tabIndex={-1}>This one&apos;s built for business owners.</h2>
         <p className={styles.lede}>
           If you reckon it&apos;d help where you work, send this page to whoever runs the business.
