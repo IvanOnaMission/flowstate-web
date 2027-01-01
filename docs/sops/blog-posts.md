@@ -55,7 +55,7 @@ Johan saves the answers exactly as they arrived in `docs/interviews/<slug>-answe
 Run `/seo-draft docs/interviews/<slug>-answers-jordan.md`. The command:
 
 1. writes a coverage map: every question gets one fate (heading, FAQ item, answered on another page, or dropped with a reason);
-2. builds `src/content/posts/<slug>.ts` and adds it to `src/lib/posts.ts`; the page itself comes from `src/app/blog/[slug]/page.tsx`, so no page file is written per post;
+2. builds `src/content/posts/<slug>.ts` and adds it to `src/lib/posts.ts` and `src/lib/related-posts.ts` (three posts on the same subject, and the new post named in three other entries in place of those three); the page itself comes from `src/app/blog/[slug]/page.tsx`, so no page file is written per post;
 3. uses Jordan's sentences, reordered into the template; it cuts and orders, it doesn't invent;
 4. marks any sentence it can't source as `UNSOURCED` in its report, and leaves that sentence out;
 5. runs `npm run check:posts` until it passes;

@@ -9,6 +9,7 @@ import { FreeQuizLink } from "@/components/JordanDifferentiator";
 import { callPromise, conductionCompany, site } from "@/lib/site";
 import { authors, plain, type Author, type Block, type Post } from "@/lib/post-rules";
 import { posts, postHref } from "@/lib/posts";
+import { relatedSlugs } from "@/lib/related-posts";
 import { srcSet } from "@/lib/image-loader";
 
 const fallbackImage = "/assets/hero/workshop-hook.jpg";
@@ -82,7 +83,7 @@ export default function BlogPost({ post }: { post: Post }) {
   const path = postHref(post);
   const url = `${site.url}${path}`;
   const author: Author = authors[post.author];
-  const related = posts.filter((x) => x.slug !== post.slug).slice(0, 4);
+  const related = relatedSlugs(post.slug, posts.map((x) => x.slug)).flatMap((slug) => posts.filter((x) => x.slug === slug));
   return (
     <>
       <SiteNav />
